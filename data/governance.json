@@ -1,0 +1,614 @@
+{
+  "schema_version": 1,
+  "revision": "ed91098d57ac5388",
+  "codex_version": "23",
+  "updated_at_utc": "2026-12-28T23:30:22+00:00",
+  "date_rp": "17 avril 1298 · 16h08",
+  "mode": "lecture seule",
+  "rules": [
+    "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
+    "Les événements du joueur ne sont actifs qu’après validation MJ.",
+    "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.",
+    "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif.",
+    "Essais militaires uniquement dans la parcelle Entraînement, pas dans les parcelles Citadelle, Sauvage et Terrain de jeu ; circulation et résidence des unités permises selon accès.",
+    "Les coordonnées de seuils de référentiels différents ne sont ni comparables ni reliées par une distance physique. Les protections ne modifient pas les permissions ni le gabarit ; aucune maîtrise territoriale extérieure."
+  ],
+  "registry": {
+    "source": "C23 · 17 avril 1298 16h08 · AUD-MORPH-001, AUD-SOUT-001, REG-FONC-001 puis PROJ-PASS-MON-001 et REG-MORPH-001 (transfert confirmé MJ)",
+    "date_rp": "17 avril 1298 · 16h08",
+    "morphology": {
+      "id": "AUD-MORPH-001",
+      "status": "PARTIEL · actualisation progressive",
+      "criteria": [
+        "Gabarit physique",
+        "Masse",
+        "Pression au sol",
+        "Capacités de déplacement",
+        "Particularités magiques ou biologiques"
+      ],
+      "reference_sizes": {
+        "passage_ordinaire_m": [
+          8,
+          8
+        ],
+        "passage_collectif_m": [
+          24,
+          24
+        ],
+        "passage_monumental_m": [
+          80,
+          80
+        ],
+        "avenue_monumentale_m": 100,
+        "route_royale_m": 24,
+        "route_interquartiers_m": 16,
+        "route_principale_m": 10,
+        "route_secondaire_m": 5,
+        "galerie_principale_m": [
+          6,
+          3.6
+        ],
+        "galerie_collectrice_m": [
+          10,
+          5
+        ]
+      },
+      "creatures": [
+        {
+          "name": "Atlas",
+          "rank": "SS",
+          "length_m": 68,
+          "width_m": 26,
+          "height_m": 29,
+          "status": "Gabarit 80×80 compatible géométriquement seulement ; portance et manœuvres à vérifier."
+        },
+        {
+          "name": "L’Enclume de Khar-Dem",
+          "rank": "S",
+          "status": "Six membres, circulation monumentale prioritaire ; validation individuelle des ouvertures et de la portance."
+        },
+        {
+          "name": "Biscuit",
+          "rank": "A",
+          "status": "Circulation terrestre monumentale ; charges dynamiques course/sauts non certifiées."
+        },
+        {
+          "name": "Bastion",
+          "status": "Gabarit Meroval massif, portance."
+        },
+        {
+          "name": "Nyssara et wyvernes",
+          "status": "Envergure et dégagement aérien."
+        },
+        {
+          "name": "Fouisseurs",
+          "status": "Diamètre des cavités, stabilité souterraine."
+        },
+        {
+          "name": "Créatures corrosives",
+          "status": "Résistance chimique."
+        },
+        {
+          "name": "Prédateurs de Fenrir",
+          "status": "Largeur, mobilité, circulation collective."
+        },
+        {
+          "name": "Escouade bestiale",
+          "status": "Morphologie individuelle."
+        },
+        {
+          "name": "Escouade Bahamut",
+          "status": "Gabarit/capacités propres."
+        },
+        {
+          "name": "Montures",
+          "status": "Contrôle individuel distinct du cavalier."
+        },
+        {
+          "name": "Humanoïdes",
+          "status": "Taille, équipement, encombrement."
+        }
+      ],
+      "alerts": [
+        {
+          "id": "MORPH-PASS-020-021",
+          "status": "GABARIT ADAPTÉ · portance inconnue",
+          "detail": "Ancien 24×24 incompatible Atlas. Transfert monumental exécuté : 80×80, zones externes 160×160, 100 m libres. Compatibilité géométrique seulement ; rayons de giration, charges, accès restent à vérifier."
+        }
+      ],
+      "limits": "Aucune masse, pression, capacité de charge, vitesse ou durée inventée ; Atlas, Biscuit et Enclume aux Confins, aucun Rappel."
+    },
+    "underground": {
+      "id": "AUD-SOUT-001",
+      "status": "PARTIEL · V2 étude approfondie en cours",
+      "controls": {
+        "galeries": 121,
+        "conduites": 559,
+        "nappes": 28,
+        "installations_hydrauliques_repertoriees": 25,
+        "ponts": 12,
+        "collecteurs": 1384
+      },
+      "points": [
+        {
+          "id": "SOUT-001",
+          "location": "Palais",
+          "diagnostic": "Compatibilité verticale des fondations et réseaux à confirmer individuellement",
+          "followup": "Fondations du palais",
+          "proposed_correction": "Renforcement local",
+          "status": "À ÉTUDIER · aucune correction"
+        },
+        {
+          "id": "SOUT-002",
+          "location": "OUV-MON-001",
+          "diagnostic": "Surveillance des hautes eaux sous la voie logistique",
+          "followup": "Hautes eaux",
+          "proposed_correction": "Drainage redondant",
+          "status": "À ÉTUDIER · aucune correction"
+        },
+        {
+          "id": "SOUT-003",
+          "location": "Centre cognitif",
+          "diagnostic": "Raccordements après déplacements successifs à consolider",
+          "followup": "Raccordements",
+          "proposed_correction": "Réorganisation des jonctions",
+          "status": "À ÉTUDIER · aucune correction"
+        },
+        {
+          "id": "SOUT-004",
+          "location": "URG-001",
+          "diagnostic": "Étanchéité des chambres profondes à vérifier",
+          "followup": "Étanchéité",
+          "proposed_correction": "Enveloppe étanche indépendante",
+          "status": "À ÉTUDIER · aucune correction"
+        },
+        {
+          "id": "SOUT-005",
+          "location": "Parcelle Sauvage",
+          "diagnostic": "Risque de rencontre galeries futures et cavernes naturelles",
+          "followup": "Stabilité des cavernes",
+          "proposed_correction": "Périmètres d’exclusion",
+          "status": "À ÉTUDIER · aucune correction"
+        },
+        {
+          "id": "SOUT-006",
+          "location": "Terrain de jeu",
+          "diagnostic": "Incompatibilité des réseaux permanents ordinaires avec renouvellement hebdomadaire",
+          "followup": "Renouvellement",
+          "proposed_correction": "Réseaux limités aux noyaux permanents",
+          "status": "À ÉTUDIER · aucune correction"
+        },
+        {
+          "id": "SOUT-007",
+          "location": "Ponts",
+          "diagnostic": "Charges colossales maximales non validées",
+          "followup": "Portance",
+          "proposed_correction": "Renforcement selon les essais",
+          "status": "À ÉTUDIER · aucune correction"
+        },
+        {
+          "id": "SOUT-008",
+          "location": "Réseaux hydrauliques",
+          "diagnostic": "Débit durable et niveau maximal des nappes non déterminés",
+          "followup": "Variations des nappes",
+          "proposed_correction": "Réserves et régulation hydraulique",
+          "status": "À ÉTUDIER · aucune correction"
+        }
+      ],
+      "monumental": {
+        "avenue_z_m": -8,
+        "lower_road_z_m": -22,
+        "observed_water_z_m": -30,
+        "vertical_difference_m": 14,
+        "observed_difference_water_m": 8,
+        "limit": "Écart d’altitude observé, non garantie étanchéité/hautes eaux."
+      },
+      "scenarios": [
+        "Précipitations prolongées et saturation des sols",
+        "Fonte massive des neiges",
+        "Crues simultanées",
+        "Remontée maximale des nappes",
+        "Obstruction des drainages",
+        "Infiltration cavités/fondations",
+        "Érosion souterraine et affaissements"
+      ]
+    },
+    "land": {
+      "id": "REG-FONC-001",
+      "status": "ACTIF · registre permanent",
+      "scope": "40 000 km² : surfaces terrestres, souterrains et espace aérien ; aucune superficie nette constructible attestée. Un terrain vide n’est pas automatiquement constructible.",
+      "parcel_policies": {
+        "PAR-CITADELLE": "Construction selon quartiers et vocations",
+        "PAR-004": "Infrastructures militaires et scientifiques autorisées, sous validation",
+        "PAR-SAUVAGE": "Préservation des habitats naturels",
+        "PAR-JEU": "Aucune construction permanente hors zones protégées autorisées"
+      },
+      "checks": [
+        "Emprise complète bâtiment et fondations",
+        "Cavernes, nappes, gisements",
+        "Accès routiers et passages",
+        "Raccordements aux réseaux",
+        "Distances de sécurité et extensions réservées",
+        "Compatibilité vocation parcelle"
+      ],
+      "permissions": "Trent et Caeldran consultent dans les limites de leurs délégations existantes. Alternative proposée avant construction en cas d’incompatibilité ; aucune permission nouvelle."
+    },
+    "morph_registry": {
+      "id": "REG-MORPH-001",
+      "status": "ACTIF · relevés progressifs",
+      "target_links": 4878,
+      "fields": [
+        "Espèce et morphologie",
+        "Longueur totale",
+        "Largeur maximale",
+        "Hauteur statique",
+        "Hauteur dynamique",
+        "Masse corporelle",
+        "Masse avec équipement",
+        "Répartition des charges",
+        "Surface d’appui",
+        "Pression au sol",
+        "Envergure",
+        "Rayon de giration",
+        "Contraintes de déplacement",
+        "Particularités magiques",
+        "Compatibilité des infrastructures",
+        "Historique des mesures"
+      ],
+      "priority": {
+        "Maximale": [
+          "Atlas",
+          "L’Enclume de Khar-Dem",
+          "Biscuit"
+        ],
+        "Haute": [
+          "Bastion",
+          "Nyssara et wyvernes",
+          "Bahamut",
+          "Bestiale",
+          "Fouisseurs",
+          "Prédateurs de Fenrir"
+        ],
+        "Normale": [
+          "Montures",
+          "Humanoïdes"
+        ]
+      },
+      "limit": "Identifiants existants, mesures accessibles uniquement. Aucun Rappel ; pas de mesure créée depuis genre ou rang."
+    },
+    "structural": {
+      "id": "EXP-STRUCT-001",
+      "status": "ACTIVÉ SOUS CONDITIONS · aucun résultat expérimental annoncé",
+      "owners": [
+        "Trent",
+        "Caeldran",
+        "Halvek",
+        "Varek"
+      ],
+      "parcel": "PAR-004",
+      "modules": [
+        {
+          "id": "STRUCT-01",
+          "name": "Charges statiques",
+          "status": "Conditionné à profil et validation"
+        },
+        {
+          "id": "STRUCT-02",
+          "name": "Pressions localisées des membres",
+          "status": "Conditionné à profil et validation"
+        },
+        {
+          "id": "STRUCT-03",
+          "name": "Marche et charges répétées",
+          "status": "Conditionné à profil et validation"
+        },
+        {
+          "id": "STRUCT-04",
+          "name": "Course et freinage",
+          "status": "Conditionné à profil et validation"
+        },
+        {
+          "id": "STRUCT-05",
+          "name": "Sauts et réceptions",
+          "status": "Conditionné à profil et validation"
+        },
+        {
+          "id": "STRUCT-06",
+          "name": "Torsion et changements de direction",
+          "status": "Conditionné à profil et validation"
+        },
+        {
+          "id": "STRUCT-07",
+          "name": "Fatigue des matériaux",
+          "status": "Conditionné à profil et validation"
+        },
+        {
+          "id": "STRUCT-08",
+          "name": "Ponts et ouvrages suspendus",
+          "status": "Conditionné à profil et validation"
+        },
+        {
+          "id": "STRUCT-09",
+          "name": "Fondations et affaissements",
+          "status": "Conditionné à profil et validation"
+        },
+        {
+          "id": "STRUCT-10",
+          "name": "Vibrations et résonances",
+          "status": "Conditionné à profil et validation"
+        },
+        {
+          "id": "STRUCT-11",
+          "name": "Circulation simultanée",
+          "status": "Conditionné à profil et validation"
+        },
+        {
+          "id": "STRUCT-12",
+          "name": "Contraintes magiques particulières",
+          "status": "Conditionné à profil et validation"
+        }
+      ],
+      "steps": [
+        "Validation profil morphologique individuel",
+        "Reproduction artificielle masse/appuis",
+        "Essais progressifs",
+        "Analyse déformations/dommages",
+        "Validation charges admissibles",
+        "REG-PORTANCE-001",
+        "AUD-MORPH-001"
+      ],
+      "limits": "Reproductions artificielles dépourvues d’âme, conscience ou Lien ; aucun sujet lié, aucune infrastructure réelle comme éprouvette destructive ; échec interrompt le module et enregistre/avertit. Aucun palier chiffré ni résultat validé."
+    },
+    "load_registry": {
+      "id": "REG-PORTANCE-001",
+      "status": "ACTIF · résultats attendus",
+      "fields": [
+        "Charges statiques et dynamiques admissibles",
+        "Pressions maximales",
+        "Vitesses autorisées",
+        "Marges de sécurité",
+        "Restrictions de circulation",
+        "Résultats expérimentaux"
+      ],
+      "limits": "Aucune valeur admissible attestée."
+    }
+  },
+  "passage_adaptation": {
+    "id": "PROJ-PASS-MON-001",
+    "status": "TERMINÉ DANS LE RP",
+    "source": "C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001",
+    "changes": {
+      "PASS-TERR-020": {
+        "old_slot": "R2-008",
+        "new_slot": "R1-005",
+        "old_A": {
+          "repere": "NEC",
+          "xyz_m": [
+            3610.884,
+            589.665,
+            6
+          ],
+          "altitude_m": 6,
+          "azimut_sortie_deg": 10.6499,
+          "environnement": "CAR-TERR-001 • R2-008",
+          "raccordement": "Anneau 2 → radiale N",
+          "origine_xy": "V3 • R2-008",
+          "id": "PASS-TERR-020-A",
+          "zone_id": "ZR-PASS-TERR-020-A",
+          "largeur_zone_m": 28,
+          "profondeur_zone_m": 32,
+          "hauteur_libre_min_m": 24,
+          "emprise_xy_m": [
+            [
+              3597.1252,
+              592.2523
+            ],
+            [
+              3624.6428,
+              587.0777
+            ],
+            [
+              3630.5567,
+              618.5265
+            ],
+            [
+              3603.039,
+              623.7011
+            ]
+          ],
+          "protection": "Réservation territoriale et contrôle avant transit",
+          "source_z": "Relevé MJ • 16 h 08",
+          "environment_audit": {
+            "nearest_water_id": "RIV-C-01",
+            "horizontal_distance_to_bank_m": 2515.74,
+            "intersections": [],
+            "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+          }
+        },
+        "old_B": {
+          "repere": "NEC",
+          "xyz_m": [
+            100000,
+            0,
+            184
+          ],
+          "altitude_m": 184,
+          "azimut_sortie_deg": 0,
+          "environnement": "Sauvage • replat rocheux sec en terrain ouvert",
+          "raccordement": "Dégagement nord → terrain naturel praticable",
+          "origine_xy": "Centre de réception V3 • seuil confirmé MJ",
+          "id": "PASS-TERR-020-B",
+          "zone_id": "ZR-PASS-TERR-020-B",
+          "largeur_zone_m": 64,
+          "profondeur_zone_m": 64,
+          "hauteur_libre_min_m": 24,
+          "emprise_xy_m": [
+            [
+              99968.0,
+              0.0
+            ],
+            [
+              100032.0,
+              0.0
+            ],
+            [
+              100032.0,
+              64.0
+            ],
+            [
+              99968.0,
+              64.0
+            ]
+          ],
+          "protection": "Réservation territoriale et contrôle avant transit",
+          "source_z": "Relevé MJ • 16 h 08",
+          "ancrage_central": true,
+          "noyau_protege_rayon_m": 100,
+          "tampon_exterieur_rayon_m": 250,
+          "exclusion_renouvellement": true,
+          "environment_audit": {
+            "nearest_water_id": "LAC-S-04B",
+            "horizontal_distance_to_bank_m": 8858.9,
+            "intersections": [],
+            "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+          }
+        },
+        "old_opening_m": [
+          24,
+          24
+        ],
+        "source": "C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001",
+        "source_xyz": [
+          3378.044,
+          433.159,
+          6
+        ],
+        "azimuth_derived": 344.2754,
+        "calculated_environment_intersections": {
+          "A": [],
+          "B": []
+        }
+      },
+      "PASS-TERR-021": {
+        "old_slot": "R2-009",
+        "new_slot": "R1-015",
+        "old_A": {
+          "repere": "NEC",
+          "xyz_m": [
+            3389.116,
+            589.665,
+            6
+          ],
+          "altitude_m": 6,
+          "azimut_sortie_deg": 349.3501,
+          "environnement": "CAR-TERR-001 • R2-009",
+          "raccordement": "Anneau 2 → radiale N",
+          "origine_xy": "V3 • R2-009",
+          "id": "PASS-TERR-021-A",
+          "zone_id": "ZR-PASS-TERR-021-A",
+          "largeur_zone_m": 28,
+          "profondeur_zone_m": 32,
+          "hauteur_libre_min_m": 24,
+          "emprise_xy_m": [
+            [
+              3375.3572,
+              587.0777
+            ],
+            [
+              3402.8748,
+              592.2523
+            ],
+            [
+              3396.961,
+              623.7011
+            ],
+            [
+              3369.4433,
+              618.5265
+            ]
+          ],
+          "protection": "Réservation territoriale et contrôle avant transit",
+          "source_z": "Relevé MJ • 16 h 08",
+          "environment_audit": {
+            "nearest_water_id": "RIV-C-01",
+            "horizontal_distance_to_bank_m": 2621.54,
+            "intersections": [],
+            "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+          }
+        },
+        "old_B": {
+          "repere": "NEC",
+          "xyz_m": [
+            200000,
+            0,
+            236
+          ],
+          "altitude_m": 236,
+          "azimut_sortie_deg": 0,
+          "environnement": "Terrain de jeu • terrasse sèche sur roche stable",
+          "raccordement": "Dégagement nord → sortie naturelle recontrôlée à chaque cycle",
+          "origine_xy": "Centre de réception V3 • seuil confirmé MJ",
+          "id": "PASS-TERR-021-B",
+          "zone_id": "ZR-PASS-TERR-021-B",
+          "largeur_zone_m": 64,
+          "profondeur_zone_m": 64,
+          "hauteur_libre_min_m": 24,
+          "emprise_xy_m": [
+            [
+              199968.0,
+              0.0
+            ],
+            [
+              200032.0,
+              0.0
+            ],
+            [
+              200032.0,
+              64.0
+            ],
+            [
+              199968.0,
+              64.0
+            ]
+          ],
+          "protection": "Réservation territoriale et contrôle avant transit",
+          "source_z": "Relevé MJ • 16 h 08",
+          "ancrage_central": true,
+          "noyau_protege_rayon_m": 100,
+          "tampon_exterieur_rayon_m": 250,
+          "exclusion_renouvellement": true,
+          "environment_audit": {
+            "nearest_water_id": "LAC-J01-05B",
+            "horizontal_distance_to_bank_m": 5994.6,
+            "intersections": [],
+            "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+          }
+        },
+        "old_opening_m": [
+          24,
+          24
+        ],
+        "source": "C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001",
+        "source_xyz": [
+          3892.525,
+          -220.054,
+          6
+        ],
+        "azimuth_derived": 119.2755,
+        "calculated_environment_intersections": {
+          "A": [],
+          "B": []
+        }
+      }
+    },
+    "zone_overlap_xy_count": 0,
+    "zone_overlap_method": "SAT projetée entre les 184 zones de même repère. A : gabarits types R1 reconstruits ; B : carrés documentaires centrés ; aucune certification 3D, manœuvre ou portance.",
+    "note": "R1-005 et R1-015 sont exacts d’après le REG-CART-001. Le texte MJ les décrit comme diamétralement opposés, mais leur séparation angulaire calculée est 135° et non 180°. Aucun déplacement supplémentaire n’est déduit. Les GLB précédents figurent l’état antérieur.",
+    "angle_between_selected_places_deg": 135,
+    "source_snapshots": [
+      "REG-PASS-001 C23-1608",
+      "REG-ENV-001 C23-1608-TOPO-01",
+      "REG-CART-001 C23-1608-ARCH-01"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "17c5ff85d60aa5dc",
-  "codex_version": "22",
-  "updated_at_utc": "2026-12-28T23:09:31+00:00",
+  "revision": "ed91098d57ac5388",
+  "codex_version": "23",
+  "updated_at_utc": "2026-12-28T23:30:22+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
@@ -145,6 +145,12 @@
       "version": "22",
       "event": "REG-CART-001 C23-1608-ARCH-01, 1 476 fiches reprises sans doublement des 193 références antérieures, ouvertures, niveaux, fondations, routes, galeries, conduites, maquettes GLB et contrôle de 181 zones. Les 11 identifiants V1–V11 désignent à la fois un objet de plan et un axe, non deux infrastructures. Aucune modification physique ni consommation, Liens inchangés.",
       "type": "Relevé canonique documentaire MJ"
+    },
+    {
+      "date_rp": "17 avril 1298 · 16h08",
+      "version": "23",
+      "event": "AUD-MORPH/SOUT partiels, REG-FONC actif, transfert exécuté 020/021 sur R1-005/R1-015, protections 250/500m, REG-MORPH et REG-PORTANCE actifs, EXP-STRUCT activé sous conditions. Aucun temps/mana ni nouvelle liaison ; sources terrain/architecture originales conservées en instantanés, données actuelles superposées. Annexe documentaire : 36 paroles et engagements sourcés, sans créer ni modifier une promesse RP.",
+      "type": "Validation MJ et changement physique confirmé (portails seulement)"
     }
   ],
   "military_updates": [

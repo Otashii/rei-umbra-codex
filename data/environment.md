@@ -1,6 +1,6 @@
 # REG-ENV-001 · Environnement des quatre parcelles
 
-Canon : 17 avril 1298 · 16h08 · révision 17c5ff85d60aa5dc · actualisation 2026-12-28T23:09:31+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision ed91098d57ac5388 · actualisation 2026-12-28T23:30:22+00:00. Lecture seule.
 
 **Relevé MJ canonique à 16h08 : 4 005 001 points de terrain, maille de 100 m, 27 962 courbes de niveau, 442 fiches individuelles. Aucune transformation physique et aucun temps RP.**
 
@@ -46,8 +46,8 @@ Canon : 17 avril 1298 · 16h08 · révision 17c5ff85d60aa5dc · actualisation 20
 181 seuils NEC contrôlés par le MJ, 3 externes hors périmètre ; aucune intersection signalée avec eaux/cavernes/canyon/bassins minéraux.
 | Seuil | XYZ | Rive la plus proche | Distance horizontale m | Noyau / contrôle m |
 | --- | --- | --- | --- | --- |
-| PASS-TERR-020-B | [100000, 0, 184] | LAC-S-04B | 8858.9 | 100 / 250 |
-| PASS-TERR-021-B | [200000, 0, 236] | LAC-J01-05B | 5994.6 | 100 / 250 |
+| PASS-TERR-020-B | [100000, 0, 184] | LAC-S-04B | 8858.9 | 250 / 500 |
+| PASS-TERR-021-B | [200000, 0, 236] | LAC-J01-05B | 5994.6 | 250 / 500 |
 
 
 ## Ponts
@@ -91,3 +91,5 @@ Canon : 17 avril 1298 · 16h08 · révision 17c5ff85d60aa5dc · actualisation 20
 - Pour le Terrain de jeu, archiver la couche J01 au renouvellement réel, pas avant. Reconduire le point fixe de PASS-TERR-021 et son noyau. Relever le nouveau terrain et recontrôler le dégagement avant réouverture. Aucun changement de rythme ou de permissions.
 - Intégration par identifiant dans REG-ENV-001. Conserver les ID historiques, enrichir les objets et apparier les extrémités à REG-PASS-001. Ne pas dupliquer REL-01 à REL-05, X3, I4, les ponts ou les portails. Les données détaillées des passages proviennent de l’export complémentaire de 16 h 08, postérieur aux données embarquées dans V18.
 Les fichiers JSON par parcelle contiennent les 442 fiches complètes, incluant polygones, axes, profils, cavernes, gisements, strates et nappes. Les grilles numériques et tracés lourds sont hébergés sur le Site, pas répliqués dans le miroir textuel GitHub.
+
+Après le relevé, PROJ-PASS-MON-001 est exécuté : quatre seuils ont des projections actualisées depuis REG-PASS. Les contrôles d’origine sont disponibles séparément dans le JSON. Les deux noyaux externes sont désormais 250 m permanents, surveillance 500 m. Aucun contrôle 3D exhaustif ni portance certifiée.

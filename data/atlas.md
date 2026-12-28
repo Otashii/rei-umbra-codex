@@ -1,6 +1,6 @@
 # Atlas souverain
 
-Canon : 17 avril 1298 · 16h08 · révision 17c5ff85d60aa5dc · actualisation 2026-12-28T23:09:31+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision ed91098d57ac5388 · actualisation 2026-12-28T23:30:22+00:00. Lecture seule.
 
 ## Territoire
 | Parcelle | Centre X | Centre Y | Bornes X | Bornes Y | km² |
@@ -324,6 +324,8 @@ Canon : 17 avril 1298 · 16h08 · révision 17c5ff85d60aa5dc · actualisation 20
 | 17 avril 1298 · 16h08 | A | RELEVÉ | 240×160m, toiture +24m, observatoire +35m, assise −12m ; galeries −2,4m et réseau −9m. |
 | 17 avril 1298 · 16h08 | A5/A8 | CONSERVÉ | 90m² de jonction fonctionnelle non additionnables. |
 | 17 avril 1298 · 16h08 | MIL | RELEVÉ | Routes 1 342 400m, galeries 1 094 800m, conduites 3 878 600m ; totaux historiques conservés. |
+| 17 avril 1298 · 16h08 | PASS-TERR-020 | TRANSFÉRÉ · ACTIF | R2-008 → R1-005 à [3378.044, 433.159, 6]; 80×80, centre destination verrouillé. |
+| 17 avril 1298 · 16h08 | PASS-TERR-021 | TRANSFÉRÉ · ACTIF | R2-009 → R1-015 à [3892.525, -220.054, 6]; 80×80, centre destination verrouillé. |
 
 
 [Plan original PDF historique](/atlas-original.pdf) · [Plan de masse PNG historique](/citadelle-original.png)
@@ -456,8 +458,8 @@ Surface brute : 246 km². Relevés enrichis par REG-ENV-001 ; voir environment.m
 | PASS-TERR-017 | MIL-12-CAR-001 | MIL-16 Logistique | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
 | PASS-TERR-018 | Carrefour de la Citadelle | CAR-TERR-001 | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
 | PASS-TERR-019 | CAR-TERR-001 | Parcelle Citadelle | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
-| PASS-TERR-020 | CAR-TERR-001 | Parcelle Sauvage | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
-| PASS-TERR-021 | CAR-TERR-001 | Terrain de jeu | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-020 | CAR-TERR-001 | Parcelle Sauvage | [80, 80] | ACTIF | C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001 |
+| PASS-TERR-021 | CAR-TERR-001 | Terrain de jeu | [80, 80] | ACTIF | C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001 |
 | PASS-TERR-022 | CAR-TERR-001 | Parcelle Entraînement | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
 | PASS-TERR-023 | CAR-TERR-001 | MIL-01 Essais destructifs | [80, 80] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
 | PASS-TERR-024 | CAR-TERR-001 | MIL-02 Colosses | [80, 80] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
@@ -530,7 +532,7 @@ Surface brute : 246 km². Relevés enrichis par REG-ENV-001 ; voir environment.m
 L’audit 16h08 cote les 184 extrémités et zones de réception ; voir [passages.md](passages.md) et [passages.json](passages.json). Les 241 places (72 occupées, 169 libres) sont conservées. Les 7 extrémités XY de V3 restent historiques.
 
 ## Commande de consultation complémentaire – non exécutée
-Autorité de Nécropole, diagnostic tridimensionnel approfondi des fondations, galeries, conduites, raccordements terminaux et nappes phréatiques, contrôle des croisements, marges de sécurité, hautes eaux, portance et risques d'infiltration, restitution des anomalies sans correction physique immédiate.
+Autorité de Nécropole, consultation documentaire des résultats effectivement enregistrés dans AUD-SOUT-001 V2, REG-PORTANCE-001 et EXP-STRUCT-001, distinction stricte entre résultats validés, études en cours et données inconnues, sans lancer d’essai, correction, déplacement ni progression du temps RP.
 
 ## Audit géométrique — 17 avril 1298 · 13h47
 CORR-0002 V3 exécutée ; MJ atteste 0 conflit résiduel aux 8 sites déplacés. Jonction A5/A8 légitime ; volumes des réseaux secondaires et gabarits non intégralement cotés.
@@ -649,7 +651,7 @@ Axes V3 : {"acces_COG_est":[[-2300,300],[-2500,300]],"acces_COG_nord":[[-2300,0]
 | R1-002 | [3892.525,220.054] | 80 | Libre | Non attesté |
 | R1-003 | [3720.054,392.525] | 80 | Libre | Non attesté |
 | R1-004 | [3621.956,433.159] | 80 | PASS-TERR-062 | Aire des colosses de la Citadelle |
-| R1-005 | [3378.044,433.159] | 80 | Libre | Non attesté |
+| R1-005 | [3378.044,433.159] | 80 | PASS-TERR-020 | Parcelle Sauvage |
 | R1-006 | [3279.946,392.525] | 80 | PASS-TERR-050 | Aire monumentale de restauration |
 | R1-007 | [3107.475,220.054] | 80 | PASS-TERR-043 | Massif REL-01 |
 | R1-008 | [3066.841,121.956] | 80 | PASS-TERR-036 | MIL-14 Sièges et villes |
@@ -659,7 +661,7 @@ Axes V3 : {"acces_COG_est":[[-2300,300],[-2500,300]],"acces_COG_nord":[[-2300,0]
 | R1-012 | [3378.044,-433.159] | 80 | PASS-TERR-025 | MIL-03 Combat aérien |
 | R1-013 | [3621.956,-433.159] | 80 | PASS-TERR-042 | Complexe de destruction |
 | R1-014 | [3720.054,-392.525] | 80 | PASS-TERR-044 | Massif REL-02 |
-| R1-015 | [3892.525,-220.054] | 80 | Libre | Non attesté |
+| R1-015 | [3892.525,-220.054] | 80 | PASS-TERR-021 | Terrain de jeu |
 | R1-016 | [3933.159,-121.956] | 80 | Libre | Non attesté |
 | R2-001 | [4089.665,110.884] | 24 | Libre | Non attesté |
 | R2-002 | [4068.828,190.879] | 24 | Libre | Non attesté |
@@ -668,8 +670,8 @@ Axes V3 : {"acces_COG_est":[[-2300,300],[-2500,300]],"acces_COG_nord":[[-2300,0]
 | R2-005 | [3838.55,495.363] | 24 | Libre | Non attesté |
 | R2-006 | [3767.251,537.194] | 24 | Libre | Non attesté |
 | R2-007 | [3690.879,568.828] | 24 | PASS-TERR-061 | Casernes de la Citadelle |
-| R2-008 | [3610.884,589.665] | 24 | PASS-TERR-020 | Parcelle Sauvage |
-| R2-009 | [3389.116,589.665] | 24 | PASS-TERR-021 | Terrain de jeu |
+| R2-008 | [3610.884,589.665] | 24 | Libre | Non attesté |
+| R2-009 | [3389.116,589.665] | 24 | Libre | Non attesté |
 | R2-010 | [3309.121,568.828] | 24 | PASS-TERR-063 | Écuries de la Citadelle |
 | R2-011 | [3232.749,537.194] | 24 | Libre | Non attesté |
 | R2-012 | [3161.45,495.363] | 24 | PASS-TERR-053 | Entrepôts alimentaires |
@@ -886,7 +888,7 @@ Axes V3 : {"acces_COG_est":[[-2300,300],[-2500,300]],"acces_COG_nord":[[-2300,0]
 | R4-127 | [4391.581,-122.816] | 8 | Libre | Non attesté |
 | R4-128 | [4395.723,-87.642] | 8 | Libre | Non attesté |
 
-Implantation V3. Les références R correspondent aux places, jamais à des passages supplémentaires. 72 occupées dont PASS-TERR-018 au centre, 169 disponibles. Contrôle morphologique individuel.
+V3 positions des places conservées ; PROJ-PASS-MON-001 transfert final MJ. 72 occupées dont PASS-TERR-018 au centre, 169 disponibles ; 12/16 monumentaux, 27/64 collectifs et 32/160 ordinaires. Aucun doublon. Contrôle morphologique individuel requis.
 {"pending":"Plantations massives en attente stocks végétaux ; quartiers culturels non bâtis.","preserved":["Témoins Issen","Mare naturalisée","Chalet et massif montagneux","Quatre ponts"],"restored":["Anciennes emprises restaurées","Écoulements naturels rétablis","Sols destinés aux plantations préparés","Corridors écologiques et réserves forestières délimités","Emprises jardins et promenades aménagées"],"state":"EXÉCUTÉ PARTIELLEMENT"}
 {"area_km2":625,"gravity":1,"id":"PROJ-MIL-NHK-001","note":"MIL-13 réserve stratégique. Reliefs de Nhar-Kel à étudier.","owners":["Maeris","Narziel","Varek"],"sector":"MIL-15","state":"ÉTUDE DÉTAILLÉE · aucune affectation ni ouvrage nouveau","time_factor":1,"x":-87500,"y":-37500}
 

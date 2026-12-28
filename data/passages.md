@@ -1,6 +1,6 @@
 # REG-PASS-001 — seuils, réception et accès
 
-Canon : 17 avril 1298 · 16h08 · révision 17c5ff85d60aa5dc · actualisation 2026-12-28T23:09:31+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision ed91098d57ac5388 · actualisation 2026-12-28T23:30:22+00:00. Lecture seule.
 
 ## Référentiels et protections
 | Référentiel | Description |
@@ -40,8 +40,8 @@ Canon : 17 avril 1298 · 16h08 · révision 17c5ff85d60aa5dc · actualisation 20
 | PASS-TERR-017 | Territorial | MIL-12-CAR-001 | MIL-16 Logistique | [24, 24] | Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées. | NEC [-62622.388,-12450.552,42] | NEC [-62660,-49300,18] |
 | PASS-TERR-018 | Territorial | Carrefour de la Citadelle | CAR-TERR-001 | [24, 24] | Circulation interne. Chaque destination conserve ses permissions. | NEC [-320,-45,0] | NEC [3500,0,6] |
 | PASS-TERR-019 | Territorial | CAR-TERR-001 | Parcelle Citadelle | [24, 24] | Circulation interne. Aucun essai militaire. | NEC [3402.125,743.586,6] | NEC [5000,0,8] |
-| PASS-TERR-020 | Territorial | CAR-TERR-001 | Parcelle Sauvage | [24, 24] | Circulation autorisée dans le domaine. Faune prioritaire hors accueil. Aucun essai militaire. | NEC [3610.884,589.665,6] | NEC [100000,0,184] |
-| PASS-TERR-021 | Territorial | CAR-TERR-001 | Terrain de jeu | [24, 24] | Loisirs. Entrées suspendues dès H−2, sorties possibles jusqu’à évacuation. Fermeture intégrale à vide. Aucun essai militaire. | NEC [3389.116,589.665,6] | NEC [200000,0,236] |
+| PASS-TERR-020 | Territorial | CAR-TERR-001 | Parcelle Sauvage | [80, 80] | Circulation autorisée dans le domaine. Faune prioritaire hors accueil. Aucun essai militaire. | NEC [3378.044,433.159,6] | NEC [100000,0,184] |
+| PASS-TERR-021 | Territorial | CAR-TERR-001 | Terrain de jeu | [80, 80] | Loisirs. Entrées suspendues dès H−2, sorties possibles jusqu’à évacuation. Fermeture intégrale à vide. Aucun essai militaire. | NEC [3892.525,-220.054,6] | NEC [200000,0,236] |
 | PASS-TERR-022 | Territorial | CAR-TERR-001 | Parcelle Entraînement | [24, 24] | Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées. | NEC [3346.825,734.192,6] | NEC [-100000,0,68] |
 | PASS-TERR-023 | Territorial | CAR-TERR-001 | MIL-01 Essais destructifs | [80, 80] | Accès militaire autorisé hors confinement. Verrouillage entrant pendant les tirs et essais. Sortie sûre prioritaire. | NEC [3279.946,-392.525,6] | NEC [-137340,25700,165] |
 | PASS-TERR-024 | Territorial | CAR-TERR-001 | MIL-02 Colosses | [80, 80] | Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées. | NEC [3107.475,-220.054,6] | NEC [-112340,25700,108] |
@@ -156,10 +156,10 @@ Canon : 17 avril 1298 · 16h08 · révision 17c5ff85d60aa5dc · actualisation 20
 | PASS-TERR-018-B | NEC | [3500,0,6] | 270 | CAR-TERR-001 • place centrale | Axe ouest → AV-002 | ZR-PASS-TERR-018-B | 28 × 32 × 24 | [[3500.0,-14.0],[3500.0,14.0],[3468.0,14.0],[3468.0,-14.0]] | Réservation territoriale et contrôle avant transit | V3 / Relevé MJ • 16 h 08 |
 | PASS-TERR-019-A | NEC | [3402.125,743.586,6] | 352.5015 | CAR-TERR-001 • R3-017 | Anneau 3 → radiale N | ZR-PASS-TERR-019-A | 28 × 32 × 24 | [[3388.2447,741.759],[3416.0053,745.413],[3411.8293,777.1393],[3384.0687,773.4853]] | Réservation territoriale et contrôle avant transit | V3 • R3-017 / Relevé MJ • 16 h 08 |
 | PASS-TERR-019-B | NEC | [5000,0,8] | 0 | Accueil oriental • sol minéral | Prolongement est du Grand Carrefour | ZR-PASS-TERR-019-B | 28 × 32 × 24 | [[4986.0,0.0],[5014.0,0.0],[5014.0,32.0],[4986.0,32.0]] | Réservation territoriale et contrôle avant transit | Centre de réception V3 • seuil confirmé MJ / Relevé MJ • 16 h 08 |
-| PASS-TERR-020-A | NEC | [3610.884,589.665,6] | 10.6499 | CAR-TERR-001 • R2-008 | Anneau 2 → radiale N | ZR-PASS-TERR-020-A | 28 × 32 × 24 | [[3597.1252,592.2523],[3624.6428,587.0777],[3630.5567,618.5265],[3603.039,623.7011]] | Réservation territoriale et contrôle avant transit | V3 • R2-008 / Relevé MJ • 16 h 08 |
-| PASS-TERR-020-B | NEC | [100000,0,184] | 0 | Sauvage • replat rocheux sec en terrain ouvert | Dégagement nord → terrain naturel praticable | ZR-PASS-TERR-020-B | 64 × 64 × 24 | [[99968.0,0.0],[100032.0,0.0],[100032.0,64.0],[99968.0,64.0]] | Réservation territoriale et contrôle avant transit | Centre de réception V3 • seuil confirmé MJ / Relevé MJ • 16 h 08 |
-| PASS-TERR-021-A | NEC | [3389.116,589.665,6] | 349.3501 | CAR-TERR-001 • R2-009 | Anneau 2 → radiale N | ZR-PASS-TERR-021-A | 28 × 32 × 24 | [[3375.3572,587.0777],[3402.8748,592.2523],[3396.961,623.7011],[3369.4433,618.5265]] | Réservation territoriale et contrôle avant transit | V3 • R2-009 / Relevé MJ • 16 h 08 |
-| PASS-TERR-021-B | NEC | [200000,0,236] | 0 | Terrain de jeu • terrasse sèche sur roche stable | Dégagement nord → sortie naturelle recontrôlée à chaque cycle | ZR-PASS-TERR-021-B | 64 × 64 × 24 | [[199968.0,0.0],[200032.0,0.0],[200032.0,64.0],[199968.0,64.0]] | Réservation territoriale et contrôle avant transit | Centre de réception V3 • seuil confirmé MJ / Relevé MJ • 16 h 08 |
+| PASS-TERR-020-A | NEC | [3378.044,433.159,6] | 344.2754 | CAR-TERR-001 • R1-005 · monumental | Anneau 1 → raccordement monumental à contrôler ; terminal non certifié. | ZR-PASS-TERR-020-A | 88 × 90 × 80 | [[3335.6907,421.2344],[3420.3973,445.0836],[3396.0061,531.7154],[3311.2994,507.8662]] | Réservation territoriale • projection du gabarit type R1, contrôle tridimensionnel complémentaire requis | REG-CART-001 C23-1608-ARCH-01, places_carrefour, coordonnées du milieu des emplacements · R1-005 / REG-CART-001 C23-1608-ARCH-01, places_carrefour, coordonnées du milieu des emplacements · Z +6 m |
+| PASS-TERR-020-B | NEC | [100000,0,184] | 0 | Sauvage • replat rocheux sec en terrain ouvert | Raccordement monumental 100 m validé ; tracé longitudinal et portance à confirmer. | ZR-PASS-TERR-020-B | 160 × 160 × 100 | [[99920.0,-80.0],[100080.0,-80.0],[100080.0,80.0],[99920.0,80.0]] | Noyau permanent rayon 250 m et surveillance 500 m ; réception 160×160 m, 100 m libre ; aucune certification de portance. | Centre de réception V3 • seuil confirmé MJ / Relevé MJ • 16 h 08 |
+| PASS-TERR-021-A | NEC | [3892.525,-220.054,6] | 119.2755 | CAR-TERR-001 • R1-015 · monumental | Anneau 1 → raccordement monumental à contrôler ; terminal non certifié. | ZR-PASS-TERR-021-A | 88 × 90 × 80 | [[3914.0414,-181.6737],[3871.0086,-258.4343],[3949.5136,-302.4451],[3992.5465,-225.6846]] | Réservation territoriale • projection du gabarit type R1, contrôle tridimensionnel complémentaire requis | REG-CART-001 C23-1608-ARCH-01, places_carrefour, coordonnées du milieu des emplacements · R1-015 / REG-CART-001 C23-1608-ARCH-01, places_carrefour, coordonnées du milieu des emplacements · Z +6 m |
+| PASS-TERR-021-B | NEC | [200000,0,236] | 0 | Terrain de jeu • terrasse sèche sur roche stable | Raccordement monumental 100 m validé ; tracé longitudinal et portance à confirmer. | ZR-PASS-TERR-021-B | 160 × 160 × 100 | [[199920.0,-80.0],[200080.0,-80.0],[200080.0,80.0],[199920.0,80.0]] | Noyau permanent rayon 250 m et surveillance 500 m ; réception 160×160 m, 100 m libre ; aucune certification de portance. | Centre de réception V3 • seuil confirmé MJ / Relevé MJ • 16 h 08 |
 | PASS-TERR-022-A | NEC | [3346.825,734.192,6] | 348.2154 | CAR-TERR-001 • R3-018 | Anneau 3 → radiale N | ZR-PASS-TERR-022-A | 28 × 32 × 24 | [[3333.1201,731.3327],[3360.5299,737.0513],[3353.9945,768.3768],[3326.5846,762.6583]] | Réservation territoriale et contrôle avant transit | V3 • R3-018 / Relevé MJ • 16 h 08 |
 | PASS-TERR-022-B | NEC | [-100000,0,68] | 0 | Entraînement • jonction centrale à ×1 | Axes principaux de la parcelle | ZR-PASS-TERR-022-B | 28 × 32 × 24 | [[-100014.0,0.0],[-99986.0,0.0],[-99986.0,32.0],[-100014.0,32.0]] | Réservation territoriale et contrôle avant transit | Centre de réception V3 • seuil confirmé MJ / Relevé MJ • 16 h 08 |
 | PASS-TERR-023-A | NEC | [3279.946,-392.525,6] | 209.2755 | CAR-TERR-001 • R1-011 | Anneau 1 → radiale SO | ZR-PASS-TERR-023-A | 88 × 90 × 80 | [[3318.3263,-414.0414],[3241.5657,-371.0086],[3197.5549,-449.5136],[3274.3154,-492.5465]] | Réservation territoriale et contrôle avant transit | V3 • R1-011 / Relevé MJ • 16 h 08 |
@@ -307,9 +307,18 @@ Canon : 17 avril 1298 · 16h08 · révision 17c5ff85d60aa5dc · actualisation 20
 ## Noyaux centraux permanents
 | Seuil | XYZ | Noyau m | Couronne m | Exclu renouvellement |
 | --- | --- | --- | --- | --- |
-| PASS-TERR-020-B | [100000,0,184] | 100 | 250 | True |
-| PASS-TERR-021-B | [200000,0,236] | 100 | 250 | True |
+| PASS-TERR-020-B | [100000,0,184] | 250 | 500 | True |
+| PASS-TERR-021-B | [200000,0,236] | 250 | 500 | True |
 
 
-Source : C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) ; aucun déplacement physique, aucun mana, aucun temps RP.
+Source : C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001 ; aucun déplacement physique, aucun mana, aucun temps RP.
 
+## Adaptation monumentale après relevé
+| Passage | Ancienne place | Nouvelle place | XYZ A actuel | Ouverture actuelle | Noyau / surveillance m |
+| --- | --- | --- | --- | --- | --- |
+| PASS-TERR-020 | R2-008 | R1-005 | [3378.044, 433.159, 6] | 80 × 80 | 250 / 500 |
+| PASS-TERR-021 | R2-009 | R1-015 | [3892.525, -220.054, 6] | 80 × 80 | 250 / 500 |
+
+
+SAT projetée entre les 184 zones de même repère. A : gabarits types R1 reconstruits ; B : carrés documentaires centrés ; aucune certification 3D, manœuvre ou portance.
+R1-005 et R1-015 sont exacts d’après le REG-CART-001. Le texte MJ les décrit comme diamétralement opposés, mais leur séparation angulaire calculée est 135° et non 180°. Aucun déplacement supplémentaire n’est déduit. Les GLB précédents figurent l’état antérieur.

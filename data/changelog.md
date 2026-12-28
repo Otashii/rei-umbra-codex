@@ -1,6 +1,6 @@
 # Historique des modifications
 
-Canon : 17 avril 1298 · 16h08 · révision 17c5ff85d60aa5dc · actualisation 2026-12-28T23:09:31+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision ed91098d57ac5388 · actualisation 2026-12-28T23:30:22+00:00. Lecture seule.
 
 | Date RP | Version | Événement | Type |
 | --- | --- | --- | --- |
@@ -26,6 +26,7 @@ Canon : 17 avril 1298 · 16h08 · révision 17c5ff85d60aa5dc · actualisation 20
 | 17 avril 1298 · 16h08 | 20 | Annexe Mémoire du monde : 16 fiches historiques sourcées, lacunes et consultations MJ, distinctes du canon actif. Révision purement documentaire, aucun changement de Liens, rangs, mana, constructions, affectations, coordonnées ni heure RP. | Documentation uniquement |
 | 17 avril 1298 · 16h08 | 21 | REG-ENV-001 C23-1608-TOPO-01 : relevé terminé, 442 fiches, 4 005 001 points de maille 100 m, 27 962 courbes, 181 réceptions sans intersection signalée ; exactitude des infrastructures et protections permanentes préservée, temps/mana/4 878 Liens inchangés. | Relevé canonique documentaire MJ |
 | 17 avril 1298 · 16h08 | 22 | REG-CART-001 C23-1608-ARCH-01, 1 476 fiches reprises sans doublement des 193 références antérieures, ouvertures, niveaux, fondations, routes, galeries, conduites, maquettes GLB et contrôle de 181 zones. Les 11 identifiants V1–V11 désignent à la fois un objet de plan et un axe, non deux infrastructures. Aucune modification physique ni consommation, Liens inchangés. | Relevé canonique documentaire MJ |
+| 17 avril 1298 · 16h08 | 23 | AUD-MORPH/SOUT partiels, REG-FONC actif, transfert exécuté 020/021 sur R1-005/R1-015, protections 250/500m, REG-MORPH et REG-PORTANCE actifs, EXP-STRUCT activé sous conditions. Aucun temps/mana ni nouvelle liaison ; sources terrain/architecture originales conservées en instantanés, données actuelles superposées. Annexe documentaire : 36 paroles et engagements sourcés, sans créer ni modifier une promesse RP. | Validation MJ et changement physique confirmé (portails seulement) |
 
 | Date RP | Registre militaire |
 | --- | --- |

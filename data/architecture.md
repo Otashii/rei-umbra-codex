@@ -1,6 +1,6 @@
 # REG-CART-001 · Relevé architectural tridimensionnel
 
-Canon : 17 avril 1298 · 16h08 · révision 17c5ff85d60aa5dc · actualisation 2026-12-28T23:09:31+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision ed91098d57ac5388 · actualisation 2026-12-28T23:30:22+00:00. Lecture seule.
 
 **Relevé canonique à 16h08 : 1 476 fiches, 193 références historiques conservées, 2 792 ouvertures, 129 axes, 121 galeries, 559 conduites, 12 ponts. Aucune construction, aucun déplacement, aucun temps RP.**
 
@@ -90,3 +90,5 @@ Canon : 17 avril 1298 · 16h08 · révision 17c5ff85d60aa5dc · actualisation 20
 - Les 3 seuils externes restent dans leur propre repère. Les attributs des passages sont conservés sans nouvelle ouverture. La topographie et les protections du cycle J01 ne sont pas modifiées. Les collecteurs mobiles et équipements sont hors métrés architecturaux. Leurs comptes agrégés sont annexés sans inventer leur position.
 - Priorité à REG-PASS-001 et REG-ENV-001 pour les seuils et l’eau, à CORR-0002 pour les déplacements déjà exécutés, aux identifiants V20 pour le rapprochement. Ne pas remplacer un état énergétique, opérationnel ou de sécurité par une déduction tirée de la géométrie.
 Les 1 244 interfaces, 181 seuils et 241 places ainsi que les index sont dans [architecture.json](architecture.json). Ne pas additionner parents et enfants, ni les 11 V1–V11 présents comme objet de plan et comme axe. Les fichiers GLB (sur le Site seulement) sont des vues se recoupant, sans terrain continu, mobilier fin ou menuiserie exhaustive.
+
+**Transfert monumental 020/021 exécuté après ce relevé :** les GLB originaux sont historiques ; les seuils et places actuels sont superposés dans le JSON et le plan interactif. Les snapshots sont conservés sans déplacement fictif des structures.

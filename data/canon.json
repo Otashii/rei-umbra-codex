@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "17c5ff85d60aa5dc",
-  "codex_version": "22",
-  "updated_at_utc": "2026-12-28T23:09:31+00:00",
+  "revision": "ed91098d57ac5388",
+  "codex_version": "23",
+  "updated_at_utc": "2026-12-28T23:30:22+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
@@ -2543,73 +2543,75 @@
       "status": "ACTIF",
       "entretien_mana_h": 0,
       "opening_m": [
-        24,
-        24
+        80,
+        80
       ],
       "time_factor": 1,
-      "source": "C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)",
+      "source": "C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001",
       "reception_center_xy": [
         100000,
         0
       ],
-      "note": "Audit 16h08 : deux seuils XYZ et zones sûres attestés. Circulation autorisée dans le domaine. Faune prioritaire hors accueil. Aucun essai militaire.",
+      "note": "Transfert exécuté, identifiants préservés, aucune nouvelle liaison, portance non garantie. XYZ de la place attesté ; azimut radial et enveloppe 88×90×80 dérivés du type R1, non nouvel export MJ. Dimensions et centre validés MJ ; projection carrée centrée selon le schéma de réception, sans prétendre au nouveau relevé exhaustif.",
       "hub_place": "R2-008",
-      "origin_x": 3610.884,
-      "origin_y": 589.665,
+      "origin_x": 3378.044,
+      "origin_y": 433.159,
       "origin_z": 6,
       "from_arch_xy": [
-        3610.884,
-        589.665
+        3378.044,
+        433.159
       ],
       "type": "Territorial",
       "from_legacy": "CAR-TERR-001",
       "to_legacy": "Parcelle Sauvage",
-      "source_ouverture": "Registre antérieur",
+      "source_ouverture": "C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001",
       "restrictions": "Circulation autorisée dans le domaine. Faune prioritaire hors accueil. Aucun essai militaire.",
-      "source_previous": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "source_previous": "C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)",
       "A": {
         "repere": "NEC",
         "xyz_m": [
-          3610.884,
-          589.665,
+          3378.044,
+          433.159,
           6
         ],
         "altitude_m": 6,
-        "azimut_sortie_deg": 10.6499,
-        "environnement": "CAR-TERR-001 • R2-008",
-        "raccordement": "Anneau 2 → radiale N",
-        "origine_xy": "V3 • R2-008",
+        "azimut_sortie_deg": 344.2754,
+        "environnement": "CAR-TERR-001 • R1-005 · monumental",
+        "raccordement": "Anneau 1 → raccordement monumental à contrôler ; terminal non certifié.",
+        "origine_xy": "REG-CART-001 C23-1608-ARCH-01, places_carrefour, coordonnées du milieu des emplacements · R1-005",
         "id": "PASS-TERR-020-A",
         "zone_id": "ZR-PASS-TERR-020-A",
-        "largeur_zone_m": 28,
-        "profondeur_zone_m": 32,
-        "hauteur_libre_min_m": 24,
+        "largeur_zone_m": 88,
+        "profondeur_zone_m": 90,
+        "hauteur_libre_min_m": 80,
         "emprise_xy_m": [
           [
-            3597.1252,
-            592.2523
+            3335.6907,
+            421.2344
           ],
           [
-            3624.6428,
-            587.0777
+            3420.3973,
+            445.0836
           ],
           [
-            3630.5567,
-            618.5265
+            3396.0061,
+            531.7154
           ],
           [
-            3603.039,
-            623.7011
+            3311.2994,
+            507.8662
           ]
         ],
-        "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08",
+        "protection": "Réservation territoriale • projection du gabarit type R1, contrôle tridimensionnel complémentaire requis",
+        "source_z": "REG-CART-001 C23-1608-ARCH-01, places_carrefour, coordonnées du milieu des emplacements · Z +6 m",
         "environment_audit": {
           "nearest_water_id": "RIV-C-01",
-          "horizontal_distance_to_bank_m": 2515.74,
+          "horizontal_distance_to_bank_m": 2763.94,
           "intersections": [],
-          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
-        }
+          "source": "Calcul documentaire XY à partir des emprises REG-ENV-001 et de la projection des réceptions après transfert ; pas de nouveau diagnostic MJ ni portance.",
+          "status": "CALCUL DOCUMENTAIRE · contrôle en plan seulement"
+        },
+        "geometry_status": "XYZ de la place attesté ; azimut radial et enveloppe 88×90×80 dérivés du type R1, non nouvel export MJ"
       },
       "B": {
         "repere": "NEC",
@@ -2621,43 +2623,45 @@
         "altitude_m": 184,
         "azimut_sortie_deg": 0,
         "environnement": "Sauvage • replat rocheux sec en terrain ouvert",
-        "raccordement": "Dégagement nord → terrain naturel praticable",
+        "raccordement": "Raccordement monumental 100 m validé ; tracé longitudinal et portance à confirmer.",
         "origine_xy": "Centre de réception V3 • seuil confirmé MJ",
         "id": "PASS-TERR-020-B",
         "zone_id": "ZR-PASS-TERR-020-B",
-        "largeur_zone_m": 64,
-        "profondeur_zone_m": 64,
-        "hauteur_libre_min_m": 24,
+        "largeur_zone_m": 160,
+        "profondeur_zone_m": 160,
+        "hauteur_libre_min_m": 100,
         "emprise_xy_m": [
           [
-            99968.0,
-            0.0
+            99920.0,
+            -80.0
           ],
           [
-            100032.0,
-            0.0
+            100080.0,
+            -80.0
           ],
           [
-            100032.0,
-            64.0
+            100080.0,
+            80.0
           ],
           [
-            99968.0,
-            64.0
+            99920.0,
+            80.0
           ]
         ],
-        "protection": "Réservation territoriale et contrôle avant transit",
+        "protection": "Noyau permanent rayon 250 m et surveillance 500 m ; réception 160×160 m, 100 m libre ; aucune certification de portance.",
         "source_z": "Relevé MJ • 16 h 08",
         "ancrage_central": true,
-        "noyau_protege_rayon_m": 100,
-        "tampon_exterieur_rayon_m": 250,
+        "noyau_protege_rayon_m": 250,
+        "tampon_exterieur_rayon_m": 500,
         "exclusion_renouvellement": true,
         "environment_audit": {
           "nearest_water_id": "LAC-S-04B",
           "horizontal_distance_to_bank_m": 8858.9,
           "intersections": [],
-          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
-        }
+          "source": "Calcul documentaire XY à partir des emprises REG-ENV-001 et de la projection des réceptions après transfert ; pas de nouveau diagnostic MJ ni portance.",
+          "status": "CALCUL DOCUMENTAIRE · contrôle en plan seulement"
+        },
+        "geometry_status": "Dimensions et centre validés MJ ; projection carrée centrée selon le schéma de réception, sans prétendre au nouveau relevé exhaustif"
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Parcelle Sauvage.",
       "access": "Circulation autorisée dans le domaine. Faune prioritaire hors accueil. Aucun essai militaire.",
@@ -2668,7 +2672,9 @@
       "destination_x": 100000,
       "destination_y": 0,
       "destination_z": 184,
-      "gravity_factor": 1
+      "gravity_factor": 1,
+      "origin_slot": "R1-005",
+      "reception_update": "Monumental 80×80 ; noyau externe permanent 250 m, surveillance 500 m, portance non certifiée."
     },
     {
       "id": "PASS-TERR-021",
@@ -2678,73 +2684,75 @@
       "status": "ACTIF",
       "entretien_mana_h": 0,
       "opening_m": [
-        24,
-        24
+        80,
+        80
       ],
       "time_factor": 1,
-      "source": "C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)",
+      "source": "C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001",
       "reception_center_xy": [
         200000,
         0
       ],
-      "note": "Audit 16h08 : deux seuils XYZ et zones sûres attestés. Loisirs. Entrées suspendues dès H−2, sorties possibles jusqu’à évacuation. Fermeture intégrale à vide. Aucun essai militaire.",
+      "note": "Transfert exécuté, identifiants préservés, aucune nouvelle liaison, portance non garantie. XYZ de la place attesté ; azimut radial et enveloppe 88×90×80 dérivés du type R1, non nouvel export MJ. Dimensions et centre validés MJ ; projection carrée centrée selon le schéma de réception, sans prétendre au nouveau relevé exhaustif.",
       "hub_place": "R2-009",
-      "origin_x": 3389.116,
-      "origin_y": 589.665,
+      "origin_x": 3892.525,
+      "origin_y": -220.054,
       "origin_z": 6,
       "from_arch_xy": [
-        3389.116,
-        589.665
+        3892.525,
+        -220.054
       ],
       "type": "Territorial",
       "from_legacy": "CAR-TERR-001",
       "to_legacy": "Terrain de jeu",
-      "source_ouverture": "Registre antérieur",
+      "source_ouverture": "C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001",
       "restrictions": "Loisirs. Entrées suspendues dès H−2, sorties possibles jusqu’à évacuation. Fermeture intégrale à vide. Aucun essai militaire.",
-      "source_previous": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "source_previous": "C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)",
       "A": {
         "repere": "NEC",
         "xyz_m": [
-          3389.116,
-          589.665,
+          3892.525,
+          -220.054,
           6
         ],
         "altitude_m": 6,
-        "azimut_sortie_deg": 349.3501,
-        "environnement": "CAR-TERR-001 • R2-009",
-        "raccordement": "Anneau 2 → radiale N",
-        "origine_xy": "V3 • R2-009",
+        "azimut_sortie_deg": 119.2755,
+        "environnement": "CAR-TERR-001 • R1-015 · monumental",
+        "raccordement": "Anneau 1 → raccordement monumental à contrôler ; terminal non certifié.",
+        "origine_xy": "REG-CART-001 C23-1608-ARCH-01, places_carrefour, coordonnées du milieu des emplacements · R1-015",
         "id": "PASS-TERR-021-A",
         "zone_id": "ZR-PASS-TERR-021-A",
-        "largeur_zone_m": 28,
-        "profondeur_zone_m": 32,
-        "hauteur_libre_min_m": 24,
+        "largeur_zone_m": 88,
+        "profondeur_zone_m": 90,
+        "hauteur_libre_min_m": 80,
         "emprise_xy_m": [
           [
-            3375.3572,
-            587.0777
+            3914.0414,
+            -181.6737
           ],
           [
-            3402.8748,
-            592.2523
+            3871.0086,
+            -258.4343
           ],
           [
-            3396.961,
-            623.7011
+            3949.5136,
+            -302.4451
           ],
           [
-            3369.4433,
-            618.5265
+            3992.5465,
+            -225.6846
           ]
         ],
-        "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08",
+        "protection": "Réservation territoriale • projection du gabarit type R1, contrôle tridimensionnel complémentaire requis",
+        "source_z": "REG-CART-001 C23-1608-ARCH-01, places_carrefour, coordonnées du milieu des emplacements · Z +6 m",
         "environment_audit": {
           "nearest_water_id": "RIV-C-01",
-          "horizontal_distance_to_bank_m": 2621.54,
+          "horizontal_distance_to_bank_m": 3012.25,
           "intersections": [],
-          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
-        }
+          "source": "Calcul documentaire XY à partir des emprises REG-ENV-001 et de la projection des réceptions après transfert ; pas de nouveau diagnostic MJ ni portance.",
+          "status": "CALCUL DOCUMENTAIRE · contrôle en plan seulement"
+        },
+        "geometry_status": "XYZ de la place attesté ; azimut radial et enveloppe 88×90×80 dérivés du type R1, non nouvel export MJ"
       },
       "B": {
         "repere": "NEC",
@@ -2756,43 +2764,45 @@
         "altitude_m": 236,
         "azimut_sortie_deg": 0,
         "environnement": "Terrain de jeu • terrasse sèche sur roche stable",
-        "raccordement": "Dégagement nord → sortie naturelle recontrôlée à chaque cycle",
+        "raccordement": "Raccordement monumental 100 m validé ; tracé longitudinal et portance à confirmer.",
         "origine_xy": "Centre de réception V3 • seuil confirmé MJ",
         "id": "PASS-TERR-021-B",
         "zone_id": "ZR-PASS-TERR-021-B",
-        "largeur_zone_m": 64,
-        "profondeur_zone_m": 64,
-        "hauteur_libre_min_m": 24,
+        "largeur_zone_m": 160,
+        "profondeur_zone_m": 160,
+        "hauteur_libre_min_m": 100,
         "emprise_xy_m": [
           [
-            199968.0,
-            0.0
+            199920.0,
+            -80.0
           ],
           [
-            200032.0,
-            0.0
+            200080.0,
+            -80.0
           ],
           [
-            200032.0,
-            64.0
+            200080.0,
+            80.0
           ],
           [
-            199968.0,
-            64.0
+            199920.0,
+            80.0
           ]
         ],
-        "protection": "Réservation territoriale et contrôle avant transit",
+        "protection": "Noyau permanent rayon 250 m et surveillance 500 m ; réception 160×160 m, 100 m libre ; aucune certification de portance.",
         "source_z": "Relevé MJ • 16 h 08",
         "ancrage_central": true,
-        "noyau_protege_rayon_m": 100,
-        "tampon_exterieur_rayon_m": 250,
+        "noyau_protege_rayon_m": 250,
+        "tampon_exterieur_rayon_m": 500,
         "exclusion_renouvellement": true,
         "environment_audit": {
           "nearest_water_id": "LAC-J01-05B",
           "horizontal_distance_to_bank_m": 5994.6,
           "intersections": [],
-          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
-        }
+          "source": "Calcul documentaire XY à partir des emprises REG-ENV-001 et de la projection des réceptions après transfert ; pas de nouveau diagnostic MJ ni portance.",
+          "status": "CALCUL DOCUMENTAIRE · contrôle en plan seulement"
+        },
+        "geometry_status": "Dimensions et centre validés MJ ; projection carrée centrée selon le schéma de réception, sans prétendre au nouveau relevé exhaustif"
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Terrain de jeu.",
       "access": "Loisirs. Entrées suspendues dès H−2, sorties possibles jusqu’à évacuation. Fermeture intégrale à vide. Aucun essai militaire.",
@@ -2803,7 +2813,9 @@
       "destination_x": 200000,
       "destination_y": 0,
       "destination_z": 236,
-      "gravity_factor": 1
+      "gravity_factor": 1,
+      "origin_slot": "R1-015",
+      "reception_update": "Monumental 80×80 ; noyau externe permanent 250 m, surveillance 500 m, portance non certifiée."
     },
     {
       "id": "PASS-TERR-022",
@@ -11513,7 +11525,7 @@
       "gravity_factor": 1
     }
   ],
-  "source": "Chapitre 23 · 17 avril 1298 16h08, REG-PASS-001, REG-ENV-001 et REG-CART-001",
+  "source": "Chapitre 23 · 17 avril 1298 16h08, REG-CART-001, registres de diagnostic et transfert monumental",
   "knowledge_limits": {
     "source": "C23 15h30–16h08",
     "note": "Umbra connaissent les aménagements présentés, les projets et réserves sous leurs restrictions. Huit visiteurs ont franchi le Carrefour historique, Grand Carrefour (15h49), puis PASS-TERR-039 vers Académie (15h54). Accès familial autorisé depuis salle secrète ; Darius autorisé à enseigner occasionnellement, coordination Varek en attente. Cassian souhaite reconstituer des batailles ; aucune simulation lancée. Prochaine destination Sauvage puis jardins, non franchie à 16h08. Lyria à Esmeran, géants toujours aux Confins. Les vivants n’entendent pas le Lien ; Corven ignore destination des plantes. Elenya n’est pas la mère de Nerys.",
@@ -12230,8 +12242,8 @@
         "protected_reception": {
           "endpoint_id": "PASS-TERR-020-B",
           "zone_id": "ZR-PASS-TERR-020-B",
-          "source": "C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)",
-          "note": "Noyau central sec et porteur permanent. Rayon 100 m protégé, couronne 100–250 m issue praticable ; aucun obstacle ni barrière matérielle. Exclu du renouvellement."
+          "source": "C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001",
+          "note": "Noyau central permanent rayon 250 m, surveillance 500 m, réception 160×160, hauteur libre 100 m et axe monumental 100 m ; portance et raccords fins non attestés. Exclu du renouvellement."
         },
         "sommet_xyz_m": [
           102000,
@@ -12281,8 +12293,8 @@
         "protected_reception": {
           "endpoint_id": "PASS-TERR-021-B",
           "zone_id": "ZR-PASS-TERR-021-B",
-          "source": "C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)",
-          "note": "Noyau central sec et porteur permanent. Rayon 100 m protégé, couronne 100–250 m issue praticable ; aucun obstacle ni barrière matérielle. Exclu du renouvellement."
+          "source": "C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001",
+          "note": "Noyau central permanent rayon 250 m, surveillance 500 m, réception 160×160, hauteur libre 100 m et axe monumental 100 m ; portance et raccords fins non attestés. Exclu du renouvellement."
         },
         "sommet_xyz_m": [
           222000,
@@ -14199,7 +14211,7 @@
       "historic_massif_estimate": "8–12 km de largeur, sommets estimés 800–1200m au C22 R343 ; référence historique non cotée, pas de correspondance automatique avec le sommet 1935m.",
       "water_note": "23 cours d’eau (14 rivières, 9 fleuves), 46 lacs, X3 et I4, 28 nappes ; axes et emprises cotés, débits instantanés seulement, durabilité inconnue.",
       "visual_policy": "Terrain interpolé à partir de la grille attestée 100 m ; les vues d’ensemble peuvent sous-échantillonner explicitement. Les structures, ponts, passages et seuils cotés priment sur la maille. Les volumes architecturaux incomplets ne sont pas inventés.",
-      "survey_request": "Autorité de Nécropole, diagnostic tridimensionnel approfondi des fondations, galeries, conduites, raccordements terminaux et nappes phréatiques, contrôle des croisements, marges de sécurité, hautes eaux, portance et risques d'infiltration, restitution des anomalies sans correction physique immédiate.",
+      "survey_request": "Autorité de Nécropole, consultation documentaire des résultats effectivement enregistrés dans AUD-SOUT-001 V2, REG-PORTANCE-001 et EXP-STRUCT-001, distinction stricte entre résultats validés, études en cours et données inconnues, sans lancer d’essai, correction, déplacement ni progression du temps RP.",
       "historic_before_reg_env": {
         "source": "C22 R343,R371–374 ; C23 atlas souverain 08h43 ; C23 09h54–10h06 ; C23 10h06–10h14",
         "status": "Reliefs MIL-01 façonnés et cotés (5 emprises, sommets/profondeur/plateau). Relief territorial et hydrologie naturelle sans relevé XY/Z complet communiqué.",
@@ -14253,8 +14265,9 @@
         "visual_policy": "Les 5 relevés de MIL-01 sont attestés ; forme des pentes, base, contours et eau illustratifs, pas un modèle topographique exhaustif. Les fragments d’eau en pointillés ne sont pas des tracés mesurés."
       },
       "historic_survey_command": "Autorité de Nécropole, consultation et export du référentiel topographique et hydrologique intégral des quatre parcelles, sans modification du territoire : pour chaque relief, massif, sommet, vallée, canyon, plateau, cours d’eau, lac, bassin et nappe, fournir ID stable, parcelle et secteur, limites XY métriques, points XYZ cotés et courbes de niveau, altitudes min/max et du terrain de base, coordonnées des sommets et fonds, tracé des rives et axes d’écoulement, sens, largeur, profondeur, profil longitudinal et débits lorsqu’attestés ; distinguer mesures exactes, approximations, lacunes et références historiques. Relever également les implantations, altitudes de base, hauteurs, niveaux et emprises des bâtiments, routes, ponts, galeries, conduites, passages et installations non encore cotés. Synchroniser ces relevés avec l’Atlas dynamique, sans construction, façonnage, changement de standard ou progression du temps RP ; fournir tableaux structurés et points de relevé exportables.",
-      "survey_request_label": "Diagnostic souterrain et portance · proposé, non exécuté",
-      "historic_architectural_survey_command": "Autorité de Nécropole, relevé architectural tridimensionnel intégral de toutes les infrastructures existantes, coordonnées XYZ, emprises polygonales, hauteurs, fondations, étages, sous-sols, volumes intérieurs, ouvertures, accès, raccordements, galeries, conduites, ouvrages routiers et distances de sécurité, synchronisation avec REG-ENV-001, REG-PASS-001 et l'Atlas dynamique, sans modification physique."
+      "survey_request_label": "Consultation des résultats attestés · non exécutée",
+      "historic_architectural_survey_command": "Autorité de Nécropole, relevé architectural tridimensionnel intégral de toutes les infrastructures existantes, coordonnées XYZ, emprises polygonales, hauteurs, fondations, étages, sous-sols, volumes intérieurs, ouvertures, accès, raccordements, galeries, conduites, ouvrages routiers et distances de sécurité, synchronisation avec REG-ENV-001, REG-PASS-001 et l'Atlas dynamique, sans modification physique.",
+      "historic_diagnostic_command": "Autorité de Nécropole, diagnostic tridimensionnel approfondi des fondations, galeries, conduites, raccordements terminaux et nappes phréatiques, contrôle des croisements, marges de sécurité, hautes eaux, portance et risques d'infiltration, restitution des anomalies sans correction physique immédiate."
     },
     "surveyed_reliefs": [
       {
@@ -14598,8 +14611,8 @@
       "id": "REG-PASS-001",
       "state": "ACTIF · audit complet",
       "count": 89,
-      "source": "C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)",
-      "note": "89 passages territoriaux et 3 interdimensionnels ; 184 seuils et zones, 181 NEC / 3 référentiels locaux extérieurs. Aucun déplacement physique. 72 places occupées, 169 libres.",
+      "source": "C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001",
+      "note": "89 passages territoriaux et 3 interdimensionnels ; 184 seuils, 181 NEC / 3 externes. PASS-TERR-020/021 déplacés au Grand Carrefour et agrandis, aucune nouvelle liaison. 72 places occupées, 169 libres. Statut actif ; pas de garantie de portance.",
       "reserved": [],
       "audit": {
         "id": "REG-PASS-001",
@@ -14629,7 +14642,8 @@
           "Repères locaux externes indépendants. Axe +X à droite en regardant +Y, Z vertical positif. Aucun rattachement altimétrique global entre mondes, ni entre les deux sites d’Aetharis.",
           "Azimut de sortie en degrés dans le sens horaire depuis +Y. Les angles décrivent la marche après franchissement. Ouvertures utiles en largeur × hauteur. Les rectangles de réception partent du milieu du seuil, dans le sens de sortie. Sommets dérivés arrondis à 0,1 mm.",
           "Les protections réservent les espaces libres existants. Un volume plus grand peut être nécessaire selon le convoi. Aucun élargissement automatique. Les raccordements indiquent la voie accessible, sans présumer du gabarit de tout le parcours.",
-          "Le contrôle géométrique porte sur les emprises de réception entre elles. Le modèle complet des fonds, sols, eaux et reliefs est indisponible dans V17. Les contrôles dynamiques relèvent du jeu."
+          "Le contrôle géométrique porte sur les emprises de réception entre elles. Le modèle complet des fonds, sols, eaux et reliefs est indisponible dans V17. Les contrôles dynamiques relèvent du jeu.",
+          "Le relevé REG-PASS initial est historique pour les quatre seuils révisés par PROJ-PASS-MON-001 ; consulter adaptation et les seuils actuels dans D.state. Contrôle SAT actuel en plan sur projections, non certification 3D."
         ],
         "protection": [
           "Les deux sens sont protégés. Avant engagement, contrôler autorisations, gabarit complet, charge, portance, dégagement, eau, pente, obstacles, stabilité, confinement et issue praticable.",
@@ -14651,7 +14665,245 @@
           "places_grand_carrefour_libres": 169
         }
       },
-      "source_sha256": "380ead0b0127c212e3590ff8f0cc94cd14346ca6c46a03cb568118c8099cb199"
+      "source_sha256": "380ead0b0127c212e3590ff8f0cc94cd14346ca6c46a03cb568118c8099cb199",
+      "adaptation": {
+        "id": "PROJ-PASS-MON-001",
+        "status": "TERMINÉ DANS LE RP",
+        "source": "C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001",
+        "changes": {
+          "PASS-TERR-020": {
+            "old_slot": "R2-008",
+            "new_slot": "R1-005",
+            "old_A": {
+              "repere": "NEC",
+              "xyz_m": [
+                3610.884,
+                589.665,
+                6
+              ],
+              "altitude_m": 6,
+              "azimut_sortie_deg": 10.6499,
+              "environnement": "CAR-TERR-001 • R2-008",
+              "raccordement": "Anneau 2 → radiale N",
+              "origine_xy": "V3 • R2-008",
+              "id": "PASS-TERR-020-A",
+              "zone_id": "ZR-PASS-TERR-020-A",
+              "largeur_zone_m": 28,
+              "profondeur_zone_m": 32,
+              "hauteur_libre_min_m": 24,
+              "emprise_xy_m": [
+                [
+                  3597.1252,
+                  592.2523
+                ],
+                [
+                  3624.6428,
+                  587.0777
+                ],
+                [
+                  3630.5567,
+                  618.5265
+                ],
+                [
+                  3603.039,
+                  623.7011
+                ]
+              ],
+              "protection": "Réservation territoriale et contrôle avant transit",
+              "source_z": "Relevé MJ • 16 h 08",
+              "environment_audit": {
+                "nearest_water_id": "RIV-C-01",
+                "horizontal_distance_to_bank_m": 2515.74,
+                "intersections": [],
+                "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+              }
+            },
+            "old_B": {
+              "repere": "NEC",
+              "xyz_m": [
+                100000,
+                0,
+                184
+              ],
+              "altitude_m": 184,
+              "azimut_sortie_deg": 0,
+              "environnement": "Sauvage • replat rocheux sec en terrain ouvert",
+              "raccordement": "Dégagement nord → terrain naturel praticable",
+              "origine_xy": "Centre de réception V3 • seuil confirmé MJ",
+              "id": "PASS-TERR-020-B",
+              "zone_id": "ZR-PASS-TERR-020-B",
+              "largeur_zone_m": 64,
+              "profondeur_zone_m": 64,
+              "hauteur_libre_min_m": 24,
+              "emprise_xy_m": [
+                [
+                  99968.0,
+                  0.0
+                ],
+                [
+                  100032.0,
+                  0.0
+                ],
+                [
+                  100032.0,
+                  64.0
+                ],
+                [
+                  99968.0,
+                  64.0
+                ]
+              ],
+              "protection": "Réservation territoriale et contrôle avant transit",
+              "source_z": "Relevé MJ • 16 h 08",
+              "ancrage_central": true,
+              "noyau_protege_rayon_m": 100,
+              "tampon_exterieur_rayon_m": 250,
+              "exclusion_renouvellement": true,
+              "environment_audit": {
+                "nearest_water_id": "LAC-S-04B",
+                "horizontal_distance_to_bank_m": 8858.9,
+                "intersections": [],
+                "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+              }
+            },
+            "old_opening_m": [
+              24,
+              24
+            ],
+            "source": "C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001",
+            "source_xyz": [
+              3378.044,
+              433.159,
+              6
+            ],
+            "azimuth_derived": 344.2754,
+            "calculated_environment_intersections": {
+              "A": [],
+              "B": []
+            }
+          },
+          "PASS-TERR-021": {
+            "old_slot": "R2-009",
+            "new_slot": "R1-015",
+            "old_A": {
+              "repere": "NEC",
+              "xyz_m": [
+                3389.116,
+                589.665,
+                6
+              ],
+              "altitude_m": 6,
+              "azimut_sortie_deg": 349.3501,
+              "environnement": "CAR-TERR-001 • R2-009",
+              "raccordement": "Anneau 2 → radiale N",
+              "origine_xy": "V3 • R2-009",
+              "id": "PASS-TERR-021-A",
+              "zone_id": "ZR-PASS-TERR-021-A",
+              "largeur_zone_m": 28,
+              "profondeur_zone_m": 32,
+              "hauteur_libre_min_m": 24,
+              "emprise_xy_m": [
+                [
+                  3375.3572,
+                  587.0777
+                ],
+                [
+                  3402.8748,
+                  592.2523
+                ],
+                [
+                  3396.961,
+                  623.7011
+                ],
+                [
+                  3369.4433,
+                  618.5265
+                ]
+              ],
+              "protection": "Réservation territoriale et contrôle avant transit",
+              "source_z": "Relevé MJ • 16 h 08",
+              "environment_audit": {
+                "nearest_water_id": "RIV-C-01",
+                "horizontal_distance_to_bank_m": 2621.54,
+                "intersections": [],
+                "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+              }
+            },
+            "old_B": {
+              "repere": "NEC",
+              "xyz_m": [
+                200000,
+                0,
+                236
+              ],
+              "altitude_m": 236,
+              "azimut_sortie_deg": 0,
+              "environnement": "Terrain de jeu • terrasse sèche sur roche stable",
+              "raccordement": "Dégagement nord → sortie naturelle recontrôlée à chaque cycle",
+              "origine_xy": "Centre de réception V3 • seuil confirmé MJ",
+              "id": "PASS-TERR-021-B",
+              "zone_id": "ZR-PASS-TERR-021-B",
+              "largeur_zone_m": 64,
+              "profondeur_zone_m": 64,
+              "hauteur_libre_min_m": 24,
+              "emprise_xy_m": [
+                [
+                  199968.0,
+                  0.0
+                ],
+                [
+                  200032.0,
+                  0.0
+                ],
+                [
+                  200032.0,
+                  64.0
+                ],
+                [
+                  199968.0,
+                  64.0
+                ]
+              ],
+              "protection": "Réservation territoriale et contrôle avant transit",
+              "source_z": "Relevé MJ • 16 h 08",
+              "ancrage_central": true,
+              "noyau_protege_rayon_m": 100,
+              "tampon_exterieur_rayon_m": 250,
+              "exclusion_renouvellement": true,
+              "environment_audit": {
+                "nearest_water_id": "LAC-J01-05B",
+                "horizontal_distance_to_bank_m": 5994.6,
+                "intersections": [],
+                "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+              }
+            },
+            "old_opening_m": [
+              24,
+              24
+            ],
+            "source": "C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001",
+            "source_xyz": [
+              3892.525,
+              -220.054,
+              6
+            ],
+            "azimuth_derived": 119.2755,
+            "calculated_environment_intersections": {
+              "A": [],
+              "B": []
+            }
+          }
+        },
+        "zone_overlap_xy_count": 0,
+        "zone_overlap_method": "SAT projetée entre les 184 zones de même repère. A : gabarits types R1 reconstruits ; B : carrés documentaires centrés ; aucune certification 3D, manœuvre ou portance.",
+        "note": "R1-005 et R1-015 sont exacts d’après le REG-CART-001. Le texte MJ les décrit comme diamétralement opposés, mais leur séparation angulaire calculée est 135° et non 180°. Aucun déplacement supplémentaire n’est déduit. Les GLB précédents figurent l’état antérieur.",
+        "angle_between_selected_places_deg": 135,
+        "source_snapshots": [
+          "REG-PASS-001 C23-1608",
+          "REG-ENV-001 C23-1608-TOPO-01",
+          "REG-CART-001 C23-1608-ARCH-01"
+        ]
+      }
     },
     "restoration_registry": {
       "id": "REG-REST-001",
@@ -26270,7 +26522,9 @@
             ],
             "source": "MJ-1608"
           }
-        ]
+        ],
+        "post_survey_change": "PROJ-PASS-MON-001",
+        "active_reception_source": "C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001"
       }
     },
     "architectural_consolidation": {
@@ -57408,7 +57662,9 @@
           "Ouvertures secondaires et menuiseries non exhaustives",
           "Compatibilité exhaustive des croisements souterrains à vérifier"
         ],
-        "old_reference_count": 193
+        "old_reference_count": 193,
+        "post_survey_change": "PROJ-PASS-MON-001",
+        "model_note": "Les GLB et le JSON REG-CART-001 original conservent le relevé antérieur au transfert. La consultation actuelle superpose les seuils et places issus du modèle D.state et REG-PASS ; aucune nouvelle maquette MJ livrée."
       }
     },
     "master_plan_v3": {
@@ -57998,7 +58254,8 @@
                 ],
                 "ouverture_m": 80,
                 "place": "R1-005",
-                "passage": null
+                "passage": "PASS-TERR-020",
+                "destination": "Parcelle Sauvage"
               },
               {
                 "xy": [
@@ -58097,7 +58354,8 @@
                 ],
                 "ouverture_m": 80,
                 "place": "R1-015",
-                "passage": null
+                "passage": "PASS-TERR-021",
+                "destination": "Terrain de jeu"
               },
               {
                 "xy": [
@@ -58186,8 +58444,7 @@
                 ],
                 "ouverture_m": 24,
                 "place": "R2-008",
-                "passage": "PASS-TERR-020",
-                "destination": "Parcelle Sauvage"
+                "passage": null
               },
               {
                 "xy": [
@@ -58196,8 +58453,7 @@
                 ],
                 "ouverture_m": 24,
                 "place": "R2-009",
-                "passage": "PASS-TERR-021",
-                "destination": "Terrain de jeu"
+                "passage": null
               },
               {
                 "xy": [
@@ -60209,9 +60465,35 @@
             ]
           }
         ],
-        "controle": "Implantation V3. Les références R correspondent aux places, jamais à des passages supplémentaires. 72 occupées dont PASS-TERR-018 au centre, 169 disponibles. Contrôle morphologique individuel.",
+        "controle": "V3 positions des places conservées ; PROJ-PASS-MON-001 transfert final MJ. 72 occupées dont PASS-TERR-018 au centre, 169 disponibles ; 12/16 monumentaux, 27/64 collectifs et 32/160 ordinaires. Aucun doublon. Contrôle morphologique individuel requis.",
         "ouvrages_actifs": 72,
-        "places_libres": 169
+        "places_libres": 169,
+        "allocation_current": [
+          {
+            "type": "Central",
+            "total": 1,
+            "occupied": 1,
+            "free": 0
+          },
+          {
+            "type": "Monumentaux",
+            "total": 16,
+            "occupied": 12,
+            "free": 4
+          },
+          {
+            "type": "Collectifs",
+            "total": 64,
+            "occupied": 27,
+            "free": 37
+          },
+          {
+            "type": "Ordinaires",
+            "total": 160,
+            "occupied": 32,
+            "free": 128
+          }
+        ]
       },
       "extremites_locales_xy": {
         "PASS-TERR-048": [

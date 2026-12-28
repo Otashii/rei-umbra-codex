@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "17c5ff85d60aa5dc",
-  "codex_version": "22",
-  "updated_at_utc": "2026-12-28T23:09:31+00:00",
+  "revision": "ed91098d57ac5388",
+  "codex_version": "23",
+  "updated_at_utc": "2026-12-28T23:30:22+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
@@ -8472,6 +8472,8 @@
         "source": "MJ-1608"
       }
     ],
+    "post_survey_change": "PROJ-PASS-MON-001",
+    "active_reception_source": "C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001",
     "assets": {
       "env-grid-M.bin": {
         "sha256": "c556fb294aaa9c3c2d7468f826257e58a7d6d946aef016cd44ed6f62772ce7f5",
@@ -8601,7 +8603,7 @@
         "site_url": "https://rei-umbra-codex-necropole.charlotteallaert.chatgpt.site/env-model.json"
       }
     },
-    "controls": [
+    "controls_original": [
       {
         "id": "PASS-TERR-001-A",
         "zone": "ZR-PASS-TERR-001-A",
@@ -14037,6 +14039,5524 @@
         "eau_proche": "I4",
         "distance_horizontale_seuil_rive_m": 772.21,
         "intersections": []
+      }
+    ],
+    "controls": [
+      {
+        "id": "PASS-TERR-001-A",
+        "zone": "ZR-PASS-TERR-001-A",
+        "xyz_m": [
+          -380,
+          -45,
+          0
+        ],
+        "emprise_xy_m": [
+          [
+            -385.0,
+            -45.0
+          ],
+          [
+            -375.0,
+            -45.0
+          ],
+          [
+            -375.0,
+            -33.0
+          ],
+          [
+            -385.0,
+            -33.0
+          ]
+        ],
+        "eau_proche": "I4",
+        "distance_horizontale_seuil_rive_m": 797.6,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-001-B",
+        "zone": "ZR-PASS-TERR-001-B",
+        "xyz_m": [
+          18018,
+          23978,
+          1859
+        ],
+        "emprise_xy_m": [
+          [
+            18018.0,
+            23973.0
+          ],
+          [
+            18018.0,
+            23983.0
+          ],
+          [
+            18006.0,
+            23983.0
+          ],
+          [
+            18006.0,
+            23973.0
+          ]
+        ],
+        "eau_proche": "RIV-C-04",
+        "distance_horizontale_seuil_rive_m": 6213.54,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-002-A",
+        "zone": "ZR-PASS-TERR-002-A",
+        "xyz_m": [
+          -440,
+          -45,
+          0
+        ],
+        "emprise_xy_m": [
+          [
+            -454.0,
+            -45.0
+          ],
+          [
+            -426.0,
+            -45.0
+          ],
+          [
+            -426.0,
+            -19.0
+          ],
+          [
+            -454.0,
+            -19.0
+          ]
+        ],
+        "eau_proche": "I4",
+        "distance_horizontale_seuil_rive_m": 763.0,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-002-B",
+        "zone": "ZR-PASS-TERR-002-B",
+        "xyz_m": [
+          -62500,
+          -12500,
+          42
+        ],
+        "emprise_xy_m": [
+          [
+            -62514.0,
+            -12500.0
+          ],
+          [
+            -62486.0,
+            -12500.0
+          ],
+          [
+            -62486.0,
+            -12468.0
+          ],
+          [
+            -62514.0,
+            -12468.0
+          ]
+        ],
+        "eau_proche": "LAC-M-04B",
+        "distance_horizontale_seuil_rive_m": 15883.08,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-003-A",
+        "zone": "ZR-PASS-TERR-003-A",
+        "xyz_m": [
+          -62583.07,
+          -12397.417,
+          42
+        ],
+        "emprise_xy_m": [
+          [
+            -62593.95,
+            -12406.2275
+          ],
+          [
+            -62572.19,
+            -12388.6065
+          ],
+          [
+            -62592.3282,
+            -12363.7378
+          ],
+          [
+            -62614.0883,
+            -12381.3588
+          ]
+        ],
+        "eau_proche": "LAC-M-04B",
+        "distance_horizontale_seuil_rive_m": 15827.62,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-003-B",
+        "zone": "ZR-PASS-TERR-003-B",
+        "xyz_m": [
+          -137660,
+          25700,
+          165
+        ],
+        "emprise_xy_m": [
+          [
+            -137674.0,
+            25700.0
+          ],
+          [
+            -137646.0,
+            25700.0
+          ],
+          [
+            -137646.0,
+            25732.0
+          ],
+          [
+            -137674.0,
+            25732.0
+          ]
+        ],
+        "eau_proche": "LAC-M-01B",
+        "distance_horizontale_seuil_rive_m": 10541.86,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-004-A",
+        "zone": "ZR-PASS-TERR-004-A",
+        "xyz_m": [
+          -62500.0,
+          -12368.0,
+          42
+        ],
+        "emprise_xy_m": [
+          [
+            -62544.0,
+            -12368.0
+          ],
+          [
+            -62456.0,
+            -12368.0
+          ],
+          [
+            -62456.0,
+            -12308.0
+          ],
+          [
+            -62544.0,
+            -12308.0
+          ]
+        ],
+        "eau_proche": "LAC-M-04B",
+        "distance_horizontale_seuil_rive_m": 15915.4,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-004-B",
+        "zone": "ZR-PASS-TERR-004-B",
+        "xyz_m": [
+          -112660,
+          25700,
+          108
+        ],
+        "emprise_xy_m": [
+          [
+            -112704.0,
+            25700.0
+          ],
+          [
+            -112616.0,
+            25700.0
+          ],
+          [
+            -112616.0,
+            25790.0
+          ],
+          [
+            -112704.0,
+            25790.0
+          ]
+        ],
+        "eau_proche": "RIV-M-01",
+        "distance_horizontale_seuil_rive_m": 5338.65,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-005-A",
+        "zone": "ZR-PASS-TERR-005-A",
+        "xyz_m": [
+          -62500.0,
+          -12632.0,
+          42
+        ],
+        "emprise_xy_m": [
+          [
+            -62456.0,
+            -12632.0
+          ],
+          [
+            -62544.0,
+            -12632.0
+          ],
+          [
+            -62544.0,
+            -12692.0
+          ],
+          [
+            -62456.0,
+            -12692.0
+          ]
+        ],
+        "eau_proche": "LAC-M-04B",
+        "distance_horizontale_seuil_rive_m": 15851.55,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-005-B",
+        "zone": "ZR-PASS-TERR-005-B",
+        "xyz_m": [
+          -87660,
+          25700,
+          76
+        ],
+        "emprise_xy_m": [
+          [
+            -87704.0,
+            25700.0
+          ],
+          [
+            -87616.0,
+            25700.0
+          ],
+          [
+            -87616.0,
+            25790.0
+          ],
+          [
+            -87704.0,
+            25790.0
+          ]
+        ],
+        "eau_proche": "RIV-M-02",
+        "distance_horizontale_seuil_rive_m": 11645.3,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-006-A",
+        "zone": "ZR-PASS-TERR-006-A",
+        "xyz_m": [
+          -62416.93,
+          -12397.417,
+          42
+        ],
+        "emprise_xy_m": [
+          [
+            -62427.81,
+            -12388.6065
+          ],
+          [
+            -62406.05,
+            -12406.2275
+          ],
+          [
+            -62385.9117,
+            -12381.3588
+          ],
+          [
+            -62407.6718,
+            -12363.7378
+          ]
+        ],
+        "eau_proche": "LAC-M-04B",
+        "distance_horizontale_seuil_rive_m": 15988.62,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-006-B",
+        "zone": "ZR-PASS-TERR-006-B",
+        "xyz_m": [
+          -62660,
+          25700,
+          45
+        ],
+        "emprise_xy_m": [
+          [
+            -62674.0,
+            25700.0
+          ],
+          [
+            -62646.0,
+            25700.0
+          ],
+          [
+            -62646.0,
+            25732.0
+          ],
+          [
+            -62674.0,
+            25732.0
+          ]
+        ],
+        "eau_proche": "LAC-M-02B",
+        "distance_horizontale_seuil_rive_m": 9047.47,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-007-A",
+        "zone": "ZR-PASS-TERR-007-A",
+        "xyz_m": [
+          -62390.567,
+          -12426.187,
+          42
+        ],
+        "emprise_xy_m": [
+          [
+            -62398.3957,
+            -12414.5805
+          ],
+          [
+            -62382.7383,
+            -12437.7935
+          ],
+          [
+            -62356.2091,
+            -12419.8994
+          ],
+          [
+            -62371.8665,
+            -12396.6863
+          ]
+        ],
+        "eau_proche": "LAC-M-04B",
+        "distance_horizontale_seuil_rive_m": 16007.14,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-007-B",
+        "zone": "ZR-PASS-TERR-007-B",
+        "xyz_m": [
+          -137660,
+          700,
+          128
+        ],
+        "emprise_xy_m": [
+          [
+            -137674.0,
+            700.0
+          ],
+          [
+            -137646.0,
+            700.0
+          ],
+          [
+            -137646.0,
+            732.0
+          ],
+          [
+            -137674.0,
+            732.0
+          ]
+        ],
+        "eau_proche": "LAC-M-01B",
+        "distance_horizontale_seuil_rive_m": 16627.66,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-008-A",
+        "zone": "ZR-PASS-TERR-008-A",
+        "xyz_m": [
+          -62373.768,
+          -12461.407,
+          42
+        ],
+        "emprise_xy_m": [
+          [
+            -62377.8612,
+            -12448.0187
+          ],
+          [
+            -62369.6748,
+            -12474.7953
+          ],
+          [
+            -62339.073,
+            -12465.4394
+          ],
+          [
+            -62347.2595,
+            -12438.6628
+          ]
+        ],
+        "eau_proche": "LAC-M-04B",
+        "distance_horizontale_seuil_rive_m": 16014.89,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-008-B",
+        "zone": "ZR-PASS-TERR-008-B",
+        "xyz_m": [
+          -112660,
+          700,
+          95
+        ],
+        "emprise_xy_m": [
+          [
+            -112674.0,
+            700.0
+          ],
+          [
+            -112646.0,
+            700.0
+          ],
+          [
+            -112646.0,
+            732.0
+          ],
+          [
+            -112674.0,
+            732.0
+          ]
+        ],
+        "eau_proche": "LAC-M-03A",
+        "distance_horizontale_seuil_rive_m": 8966.65,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-009-A",
+        "zone": "ZR-PASS-TERR-009-A",
+        "xyz_m": [
+          -62368.0,
+          -12500.0,
+          42
+        ],
+        "emprise_xy_m": [
+          [
+            -62368.0,
+            -12486.0
+          ],
+          [
+            -62368.0,
+            -12514.0
+          ],
+          [
+            -62336.0,
+            -12514.0
+          ],
+          [
+            -62336.0,
+            -12486.0
+          ]
+        ],
+        "eau_proche": "LAC-M-04B",
+        "distance_horizontale_seuil_rive_m": 16011.22,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-009-B",
+        "zone": "ZR-PASS-TERR-009-B",
+        "xyz_m": [
+          -87660,
+          700,
+          64
+        ],
+        "emprise_xy_m": [
+          [
+            -87674.0,
+            700.0
+          ],
+          [
+            -87646.0,
+            700.0
+          ],
+          [
+            -87646.0,
+            732.0
+          ],
+          [
+            -87674.0,
+            732.0
+          ]
+        ],
+        "eau_proche": "LAC-M-04B",
+        "distance_horizontale_seuil_rive_m": 17610.17,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-010-A",
+        "zone": "ZR-PASS-TERR-010-A",
+        "xyz_m": [
+          -62373.768,
+          -12538.593,
+          42
+        ],
+        "emprise_xy_m": [
+          [
+            -62369.6748,
+            -12525.2047
+          ],
+          [
+            -62377.8612,
+            -12551.9813
+          ],
+          [
+            -62347.2595,
+            -12561.3372
+          ],
+          [
+            -62339.073,
+            -12534.5606
+          ]
+        ],
+        "eau_proche": "LAC-M-04B",
+        "distance_horizontale_seuil_rive_m": 15996.42,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-010-B",
+        "zone": "ZR-PASS-TERR-010-B",
+        "xyz_m": [
+          -62660,
+          700,
+          32
+        ],
+        "emprise_xy_m": [
+          [
+            -62674.0,
+            700.0
+          ],
+          [
+            -62646.0,
+            700.0
+          ],
+          [
+            -62646.0,
+            732.0
+          ],
+          [
+            -62674.0,
+            732.0
+          ]
+        ],
+        "eau_proche": "LAC-M-02B",
+        "distance_horizontale_seuil_rive_m": 14167.84,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-011-A",
+        "zone": "ZR-PASS-TERR-011-A",
+        "xyz_m": [
+          -62390.567,
+          -12573.813,
+          42
+        ],
+        "emprise_xy_m": [
+          [
+            -62382.7383,
+            -12562.2065
+          ],
+          [
+            -62398.3957,
+            -12585.4195
+          ],
+          [
+            -62371.8665,
+            -12603.3137
+          ],
+          [
+            -62356.2091,
+            -12580.1006
+          ]
+        ],
+        "eau_proche": "LAC-M-04B",
+        "distance_horizontale_seuil_rive_m": 15971.7,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-011-B",
+        "zone": "ZR-PASS-TERR-011-B",
+        "xyz_m": [
+          -137660,
+          -24300,
+          104
+        ],
+        "emprise_xy_m": [
+          [
+            -137674.0,
+            -24300.0
+          ],
+          [
+            -137646.0,
+            -24300.0
+          ],
+          [
+            -137646.0,
+            -24268.0
+          ],
+          [
+            -137674.0,
+            -24268.0
+          ]
+        ],
+        "eau_proche": "RIV-M-03",
+        "distance_horizontale_seuil_rive_m": 8249.64,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-012-A",
+        "zone": "ZR-PASS-TERR-012-A",
+        "xyz_m": [
+          -62416.93,
+          -12602.583,
+          42
+        ],
+        "emprise_xy_m": [
+          [
+            -62406.05,
+            -12593.7725
+          ],
+          [
+            -62427.81,
+            -12611.3935
+          ],
+          [
+            -62407.6718,
+            -12636.2622
+          ],
+          [
+            -62385.9117,
+            -12618.6412
+          ]
+        ],
+        "eau_proche": "LAC-M-04B",
+        "distance_horizontale_seuil_rive_m": 15939.24,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-012-B",
+        "zone": "ZR-PASS-TERR-012-B",
+        "xyz_m": [
+          -112660,
+          -24300,
+          72
+        ],
+        "emprise_xy_m": [
+          [
+            -112674.0,
+            -24300.0
+          ],
+          [
+            -112646.0,
+            -24300.0
+          ],
+          [
+            -112646.0,
+            -24268.0
+          ],
+          [
+            -112674.0,
+            -24268.0
+          ]
+        ],
+        "eau_proche": "RIV-M-03",
+        "distance_horizontale_seuil_rive_m": 11807.97,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-013-A",
+        "zone": "ZR-PASS-TERR-013-A",
+        "xyz_m": [
+          -62583.07,
+          -12602.583,
+          42
+        ],
+        "emprise_xy_m": [
+          [
+            -62572.19,
+            -12611.3935
+          ],
+          [
+            -62593.95,
+            -12593.7725
+          ],
+          [
+            -62614.0883,
+            -12618.6412
+          ],
+          [
+            -62592.3282,
+            -12636.2622
+          ]
+        ],
+        "eau_proche": "LAC-M-04B",
+        "distance_horizontale_seuil_rive_m": 15777.89,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-013-B",
+        "zone": "ZR-PASS-TERR-013-B",
+        "xyz_m": [
+          -87660,
+          -24300,
+          48
+        ],
+        "emprise_xy_m": [
+          [
+            -87674.0,
+            -24300.0
+          ],
+          [
+            -87646.0,
+            -24300.0
+          ],
+          [
+            -87646.0,
+            -24268.0
+          ],
+          [
+            -87674.0,
+            -24268.0
+          ]
+        ],
+        "eau_proche": "RIV-M-04",
+        "distance_horizontale_seuil_rive_m": 4614.07,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-014-A",
+        "zone": "ZR-PASS-TERR-014-A",
+        "xyz_m": [
+          -62609.433,
+          -12573.813,
+          42
+        ],
+        "emprise_xy_m": [
+          [
+            -62601.6043,
+            -12585.4195
+          ],
+          [
+            -62617.2617,
+            -12562.2065
+          ],
+          [
+            -62643.7909,
+            -12580.1006
+          ],
+          [
+            -62628.1335,
+            -12603.3137
+          ]
+        ],
+        "eau_proche": "LAC-M-04B",
+        "distance_horizontale_seuil_rive_m": 15759.15,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-014-B",
+        "zone": "ZR-PASS-TERR-014-B",
+        "xyz_m": [
+          -137660,
+          -49300,
+          88
+        ],
+        "emprise_xy_m": [
+          [
+            -137674.0,
+            -49300.0
+          ],
+          [
+            -137646.0,
+            -49300.0
+          ],
+          [
+            -137646.0,
+            -49268.0
+          ],
+          [
+            -137674.0,
+            -49268.0
+          ]
+        ],
+        "eau_proche": "LAC-M-03B",
+        "distance_horizontale_seuil_rive_m": 14064.99,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-015-A",
+        "zone": "ZR-PASS-TERR-015-A",
+        "xyz_m": [
+          -62626.232,
+          -12538.593,
+          42
+        ],
+        "emprise_xy_m": [
+          [
+            -62622.1388,
+            -12551.9813
+          ],
+          [
+            -62630.3252,
+            -12525.2047
+          ],
+          [
+            -62660.927,
+            -12534.5606
+          ],
+          [
+            -62652.7405,
+            -12561.3372
+          ]
+        ],
+        "eau_proche": "LAC-M-04B",
+        "distance_horizontale_seuil_rive_m": 15751.27,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-015-B",
+        "zone": "ZR-PASS-TERR-015-B",
+        "xyz_m": [
+          -112660,
+          -49300,
+          60
+        ],
+        "emprise_xy_m": [
+          [
+            -112674.0,
+            -49300.0
+          ],
+          [
+            -112646.0,
+            -49300.0
+          ],
+          [
+            -112646.0,
+            -49268.0
+          ],
+          [
+            -112674.0,
+            -49268.0
+          ]
+        ],
+        "eau_proche": "LAC-M-04A",
+        "distance_horizontale_seuil_rive_m": 14072.59,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-016-A",
+        "zone": "ZR-PASS-TERR-016-A",
+        "xyz_m": [
+          -62632.0,
+          -12500.0,
+          42
+        ],
+        "emprise_xy_m": [
+          [
+            -62632.0,
+            -12514.0
+          ],
+          [
+            -62632.0,
+            -12486.0
+          ],
+          [
+            -62664.0,
+            -12486.0
+          ],
+          [
+            -62664.0,
+            -12514.0
+          ]
+        ],
+        "eau_proche": "LAC-M-04B",
+        "distance_horizontale_seuil_rive_m": 15755.0,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-016-B",
+        "zone": "ZR-PASS-TERR-016-B",
+        "xyz_m": [
+          -87660,
+          -49300,
+          22
+        ],
+        "emprise_xy_m": [
+          [
+            -87674.0,
+            -49300.0
+          ],
+          [
+            -87646.0,
+            -49300.0
+          ],
+          [
+            -87646.0,
+            -49268.0
+          ],
+          [
+            -87674.0,
+            -49268.0
+          ]
+        ],
+        "eau_proche": "RIV-M-04",
+        "distance_horizontale_seuil_rive_m": 18248.59,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-017-A",
+        "zone": "ZR-PASS-TERR-017-A",
+        "xyz_m": [
+          -62622.388,
+          -12450.552,
+          42
+        ],
+        "emprise_xy_m": [
+          [
+            -62627.6325,
+            -12463.5326
+          ],
+          [
+            -62617.1435,
+            -12437.5714
+          ],
+          [
+            -62646.8134,
+            -12425.584
+          ],
+          [
+            -62657.3024,
+            -12451.5452
+          ]
+        ],
+        "eau_proche": "LAC-M-04B",
+        "distance_horizontale_seuil_rive_m": 15776.4,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-017-B",
+        "zone": "ZR-PASS-TERR-017-B",
+        "xyz_m": [
+          -62660,
+          -49300,
+          18
+        ],
+        "emprise_xy_m": [
+          [
+            -62674.0,
+            -49300.0
+          ],
+          [
+            -62646.0,
+            -49300.0
+          ],
+          [
+            -62646.0,
+            -49268.0
+          ],
+          [
+            -62674.0,
+            -49268.0
+          ]
+        ],
+        "eau_proche": "RIV-M-04",
+        "distance_horizontale_seuil_rive_m": 28759.8,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-018-A",
+        "zone": "ZR-PASS-TERR-018-A",
+        "xyz_m": [
+          -320,
+          -45,
+          0
+        ],
+        "emprise_xy_m": [
+          [
+            -334.0,
+            -45.0
+          ],
+          [
+            -306.0,
+            -45.0
+          ],
+          [
+            -306.0,
+            -19.0
+          ],
+          [
+            -334.0,
+            -19.0
+          ]
+        ],
+        "eau_proche": "I4",
+        "distance_horizontale_seuil_rive_m": 835.09,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-018-B",
+        "zone": "ZR-PASS-TERR-018-B",
+        "xyz_m": [
+          3500,
+          0,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3500.0,
+            -14.0
+          ],
+          [
+            3500.0,
+            14.0
+          ],
+          [
+            3468.0,
+            14.0
+          ],
+          [
+            3468.0,
+            -14.0
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 3089.08,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-019-A",
+        "zone": "ZR-PASS-TERR-019-A",
+        "xyz_m": [
+          3402.125,
+          743.586,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3388.2447,
+            741.759
+          ],
+          [
+            3416.0053,
+            745.413
+          ],
+          [
+            3411.8293,
+            777.1393
+          ],
+          [
+            3384.0687,
+            773.4853
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2482.1,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-019-B",
+        "zone": "ZR-PASS-TERR-019-B",
+        "xyz_m": [
+          5000,
+          0,
+          8
+        ],
+        "emprise_xy_m": [
+          [
+            4986.0,
+            0.0
+          ],
+          [
+            5014.0,
+            0.0
+          ],
+          [
+            5014.0,
+            32.0
+          ],
+          [
+            4986.0,
+            32.0
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2048.02,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-020-A",
+        "zone": "ZR-PASS-TERR-020-A",
+        "xyz_m": [
+          3378.044,
+          433.159,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3335.6907,
+            421.2344
+          ],
+          [
+            3420.3973,
+            445.0836
+          ],
+          [
+            3396.0061,
+            531.7154
+          ],
+          [
+            3311.2994,
+            507.8662
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2763.94,
+        "intersections": [],
+        "geometry_status": "XYZ de la place attesté ; azimut radial et enveloppe 88×90×80 dérivés du type R1, non nouvel export MJ",
+        "source": "Calcul documentaire XY à partir des emprises REG-ENV-001 et de la projection des réceptions après transfert ; pas de nouveau diagnostic MJ ni portance."
+      },
+      {
+        "id": "PASS-TERR-020-B",
+        "zone": "ZR-PASS-TERR-020-B",
+        "xyz_m": [
+          100000,
+          0,
+          184
+        ],
+        "emprise_xy_m": [
+          [
+            99920.0,
+            -80.0
+          ],
+          [
+            100080.0,
+            -80.0
+          ],
+          [
+            100080.0,
+            80.0
+          ],
+          [
+            99920.0,
+            80.0
+          ]
+        ],
+        "eau_proche": "LAC-S-04B",
+        "distance_horizontale_seuil_rive_m": 8858.9,
+        "intersections": [],
+        "noyau_m": 250,
+        "controle_m": 500,
+        "secteur_fixe": true,
+        "geometry_status": "Dimensions et centre validés MJ ; projection carrée centrée selon le schéma de réception, sans prétendre au nouveau relevé exhaustif",
+        "source": "Calcul documentaire XY à partir des emprises REG-ENV-001 et de la projection des réceptions après transfert ; pas de nouveau diagnostic MJ ni portance."
+      },
+      {
+        "id": "PASS-TERR-021-A",
+        "zone": "ZR-PASS-TERR-021-A",
+        "xyz_m": [
+          3892.525,
+          -220.054,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3914.0414,
+            -181.6737
+          ],
+          [
+            3871.0086,
+            -258.4343
+          ],
+          [
+            3949.5136,
+            -302.4451
+          ],
+          [
+            3992.5465,
+            -225.6846
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 3012.25,
+        "intersections": [],
+        "geometry_status": "XYZ de la place attesté ; azimut radial et enveloppe 88×90×80 dérivés du type R1, non nouvel export MJ",
+        "source": "Calcul documentaire XY à partir des emprises REG-ENV-001 et de la projection des réceptions après transfert ; pas de nouveau diagnostic MJ ni portance."
+      },
+      {
+        "id": "PASS-TERR-021-B",
+        "zone": "ZR-PASS-TERR-021-B",
+        "xyz_m": [
+          200000,
+          0,
+          236
+        ],
+        "emprise_xy_m": [
+          [
+            199920.0,
+            -80.0
+          ],
+          [
+            200080.0,
+            -80.0
+          ],
+          [
+            200080.0,
+            80.0
+          ],
+          [
+            199920.0,
+            80.0
+          ]
+        ],
+        "eau_proche": "LAC-J01-05B",
+        "distance_horizontale_seuil_rive_m": 5994.6,
+        "intersections": [],
+        "noyau_m": 250,
+        "controle_m": 500,
+        "secteur_fixe": true,
+        "geometry_status": "Dimensions et centre validés MJ ; projection carrée centrée selon le schéma de réception, sans prétendre au nouveau relevé exhaustif",
+        "source": "Calcul documentaire XY à partir des emprises REG-ENV-001 et de la projection des réceptions après transfert ; pas de nouveau diagnostic MJ ni portance."
+      },
+      {
+        "id": "PASS-TERR-022-A",
+        "zone": "ZR-PASS-TERR-022-A",
+        "xyz_m": [
+          3346.825,
+          734.192,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3333.1201,
+            731.3327
+          ],
+          [
+            3360.5299,
+            737.0513
+          ],
+          [
+            3353.9945,
+            768.3768
+          ],
+          [
+            3326.5846,
+            762.6583
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2519.04,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-022-B",
+        "zone": "ZR-PASS-TERR-022-B",
+        "xyz_m": [
+          -100000,
+          0,
+          68
+        ],
+        "emprise_xy_m": [
+          [
+            -100014.0,
+            0.0
+          ],
+          [
+            -99986.0,
+            0.0
+          ],
+          [
+            -99986.0,
+            32.0
+          ],
+          [
+            -100014.0,
+            32.0
+          ]
+        ],
+        "eau_proche": "LAC-M-03A",
+        "distance_horizontale_seuil_rive_m": 17810.84,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-023-A",
+        "zone": "ZR-PASS-TERR-023-A",
+        "xyz_m": [
+          3279.946,
+          -392.525,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3318.3263,
+            -414.0414
+          ],
+          [
+            3241.5657,
+            -371.0086
+          ],
+          [
+            3197.5549,
+            -449.5136
+          ],
+          [
+            3274.3154,
+            -492.5465
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 3538.6,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-023-B",
+        "zone": "ZR-PASS-TERR-023-B",
+        "xyz_m": [
+          -137340,
+          25700,
+          165
+        ],
+        "emprise_xy_m": [
+          [
+            -137384.0,
+            25700.0
+          ],
+          [
+            -137296.0,
+            25700.0
+          ],
+          [
+            -137296.0,
+            25790.0
+          ],
+          [
+            -137384.0,
+            25790.0
+          ]
+        ],
+        "eau_proche": "LAC-M-01B",
+        "distance_horizontale_seuil_rive_m": 10339.5,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-024-A",
+        "zone": "ZR-PASS-TERR-024-A",
+        "xyz_m": [
+          3107.475,
+          -220.054,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3128.9914,
+            -258.4343
+          ],
+          [
+            3085.9586,
+            -181.6737
+          ],
+          [
+            3007.4535,
+            -225.6846
+          ],
+          [
+            3050.4864,
+            -302.4451
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 3467.35,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-024-B",
+        "zone": "ZR-PASS-TERR-024-B",
+        "xyz_m": [
+          -112340,
+          25700,
+          108
+        ],
+        "emprise_xy_m": [
+          [
+            -112384.0,
+            25700.0
+          ],
+          [
+            -112296.0,
+            25700.0
+          ],
+          [
+            -112296.0,
+            25790.0
+          ],
+          [
+            -112384.0,
+            25790.0
+          ]
+        ],
+        "eau_proche": "RIV-M-01",
+        "distance_horizontale_seuil_rive_m": 5658.18,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-025-A",
+        "zone": "ZR-PASS-TERR-025-A",
+        "xyz_m": [
+          3378.044,
+          -433.159,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3420.3973,
+            -445.0836
+          ],
+          [
+            3335.6907,
+            -421.2344
+          ],
+          [
+            3311.2994,
+            -507.8662
+          ],
+          [
+            3396.0061,
+            -531.7154
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 3532.2,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-025-B",
+        "zone": "ZR-PASS-TERR-025-B",
+        "xyz_m": [
+          -87340,
+          25700,
+          76
+        ],
+        "emprise_xy_m": [
+          [
+            -87384.0,
+            25700.0
+          ],
+          [
+            -87296.0,
+            25700.0
+          ],
+          [
+            -87296.0,
+            25790.0
+          ],
+          [
+            -87384.0,
+            25790.0
+          ]
+        ],
+        "eau_proche": "RIV-M-02",
+        "distance_horizontale_seuil_rive_m": 11444.79,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-026-A",
+        "zone": "ZR-PASS-TERR-026-A",
+        "xyz_m": [
+          3066.841,
+          -121.956,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3078.7656,
+            -164.3093
+          ],
+          [
+            3054.9164,
+            -79.6027
+          ],
+          [
+            2968.2846,
+            -103.9939
+          ],
+          [
+            2992.1338,
+            -188.7006
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 3400.25,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-026-B",
+        "zone": "ZR-PASS-TERR-026-B",
+        "xyz_m": [
+          -62340,
+          25700,
+          45
+        ],
+        "emprise_xy_m": [
+          [
+            -62384.0,
+            25700.0
+          ],
+          [
+            -62296.0,
+            25700.0
+          ],
+          [
+            -62296.0,
+            25790.0
+          ],
+          [
+            -62384.0,
+            25790.0
+          ]
+        ],
+        "eau_proche": "LAC-M-02B",
+        "distance_horizontale_seuil_rive_m": 9172.88,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-027-A",
+        "zone": "ZR-PASS-TERR-027-A",
+        "xyz_m": [
+          3043.413,
+          -595.003,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3054.5197,
+            -603.526
+          ],
+          [
+            3032.3063,
+            -586.48
+          ],
+          [
+            3012.8252,
+            -611.8668
+          ],
+          [
+            3035.0387,
+            -628.9127
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 3827.83,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-027-B",
+        "zone": "ZR-PASS-TERR-027-B",
+        "xyz_m": [
+          -137340,
+          700,
+          128
+        ],
+        "emprise_xy_m": [
+          [
+            -137354.0,
+            700.0
+          ],
+          [
+            -137326.0,
+            700.0
+          ],
+          [
+            -137326.0,
+            732.0
+          ],
+          [
+            -137354.0,
+            732.0
+          ]
+        ],
+        "eau_proche": "LAC-M-01B",
+        "distance_horizontale_seuil_rive_m": 16483.23,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-028-A",
+        "zone": "ZR-PASS-TERR-028-A",
+        "xyz_m": [
+          3004.637,
+          -338.55,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3012.5365,
+            -350.1085
+          ],
+          [
+            2996.7375,
+            -326.9915
+          ],
+          [
+            2970.3182,
+            -345.0475
+          ],
+          [
+            2986.1172,
+            -368.1644
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 3620.44,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-028-B",
+        "zone": "ZR-PASS-TERR-028-B",
+        "xyz_m": [
+          -112340,
+          700,
+          95
+        ],
+        "emprise_xy_m": [
+          [
+            -112354.0,
+            700.0
+          ],
+          [
+            -112326.0,
+            700.0
+          ],
+          [
+            -112326.0,
+            732.0
+          ],
+          [
+            -112354.0,
+            732.0
+          ]
+        ],
+        "eau_proche": "LAC-M-03A",
+        "distance_horizontale_seuil_rive_m": 9099.73,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-029-A",
+        "zone": "ZR-PASS-TERR-029-A",
+        "xyz_m": [
+          3161.45,
+          -495.363,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3173.0085,
+            -503.2625
+          ],
+          [
+            3149.8915,
+            -487.4635
+          ],
+          [
+            3131.8356,
+            -513.8828
+          ],
+          [
+            3154.9525,
+            -529.6818
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 3684.32,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-029-B",
+        "zone": "ZR-PASS-TERR-029-B",
+        "xyz_m": [
+          -87340,
+          700,
+          64
+        ],
+        "emprise_xy_m": [
+          [
+            -87354.0,
+            700.0
+          ],
+          [
+            -87326.0,
+            700.0
+          ],
+          [
+            -87326.0,
+            732.0
+          ],
+          [
+            -87354.0,
+            732.0
+          ]
+        ],
+        "eau_proche": "LAC-M-04B",
+        "distance_horizontale_seuil_rive_m": 17483.36,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-030-A",
+        "zone": "ZR-PASS-TERR-030-A",
+        "xyz_m": [
+          3089.159,
+          -627.463,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3100.8716,
+            -635.132
+          ],
+          [
+            3077.4464,
+            -619.794
+          ],
+          [
+            3059.9171,
+            -646.5657
+          ],
+          [
+            3083.3424,
+            -661.9038
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 3834.88,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-030-B",
+        "zone": "ZR-PASS-TERR-030-B",
+        "xyz_m": [
+          -62340,
+          700,
+          32
+        ],
+        "emprise_xy_m": [
+          [
+            -62354.0,
+            700.0
+          ],
+          [
+            -62326.0,
+            700.0
+          ],
+          [
+            -62326.0,
+            732.0
+          ],
+          [
+            -62354.0,
+            732.0
+          ]
+        ],
+        "eau_proche": "LAC-M-02B",
+        "distance_horizontale_seuil_rive_m": 14255.51,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-031-A",
+        "zone": "ZR-PASS-TERR-031-A",
+        "xyz_m": [
+          3137.203,
+          -656.413,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3149.456,
+            -663.1852
+          ],
+          [
+            3124.95,
+            -649.6408
+          ],
+          [
+            3109.4706,
+            -677.6477
+          ],
+          [
+            3133.9767,
+            -691.1922
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 3838.52,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-031-B",
+        "zone": "ZR-PASS-TERR-031-B",
+        "xyz_m": [
+          -137340,
+          -24300,
+          104
+        ],
+        "emprise_xy_m": [
+          [
+            -137354.0,
+            -24300.0
+          ],
+          [
+            -137326.0,
+            -24300.0
+          ],
+          [
+            -137326.0,
+            -24268.0
+          ],
+          [
+            -137354.0,
+            -24268.0
+          ]
+        ],
+        "eau_proche": "RIV-M-03",
+        "distance_horizontale_seuil_rive_m": 7988.25,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-032-A",
+        "zone": "ZR-PASS-TERR-032-A",
+        "xyz_m": [
+          3232.749,
+          -537.194,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3245.2835,
+            -543.4299
+          ],
+          [
+            3220.2145,
+            -530.9581
+          ],
+          [
+            3205.9611,
+            -559.6085
+          ],
+          [
+            3231.0301,
+            -572.0802
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 3689.08,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-032-B",
+        "zone": "ZR-PASS-TERR-032-B",
+        "xyz_m": [
+          -112340,
+          -24300,
+          72
+        ],
+        "emprise_xy_m": [
+          [
+            -112354.0,
+            -24300.0
+          ],
+          [
+            -112326.0,
+            -24300.0
+          ],
+          [
+            -112326.0,
+            -24268.0
+          ],
+          [
+            -112354.0,
+            -24268.0
+          ]
+        ],
+        "eau_proche": "RIV-M-03",
+        "distance_horizontale_seuil_rive_m": 12071.99,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-033-A",
+        "zone": "ZR-PASS-TERR-033-A",
+        "xyz_m": [
+          2962.806,
+          -267.251,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            2969.0419,
+            -279.7855
+          ],
+          [
+            2956.5701,
+            -254.7165
+          ],
+          [
+            2927.9198,
+            -268.9699
+          ],
+          [
+            2940.3915,
+            -294.0389
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 3577.6,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-033-B",
+        "zone": "ZR-PASS-TERR-033-B",
+        "xyz_m": [
+          -87340,
+          -24300,
+          48
+        ],
+        "emprise_xy_m": [
+          [
+            -87354.0,
+            -24300.0
+          ],
+          [
+            -87326.0,
+            -24300.0
+          ],
+          [
+            -87326.0,
+            -24268.0
+          ],
+          [
+            -87354.0,
+            -24268.0
+          ]
+        ],
+        "eau_proche": "RIV-M-04",
+        "distance_horizontale_seuil_rive_m": 4499.68,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-034-A",
+        "zone": "ZR-PASS-TERR-034-A",
+        "xyz_m": [
+          3187.277,
+          -681.692,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3200.0019,
+            -687.5295
+          ],
+          [
+            3174.5521,
+            -675.8545
+          ],
+          [
+            3161.2092,
+            -704.94
+          ],
+          [
+            3186.659,
+            -716.615
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 3838.78,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-034-B",
+        "zone": "ZR-PASS-TERR-034-B",
+        "xyz_m": [
+          -62500,
+          -12760,
+          42
+        ],
+        "emprise_xy_m": [
+          [
+            -62486.0,
+            -12760.0
+          ],
+          [
+            -62514.0,
+            -12760.0
+          ],
+          [
+            -62514.0,
+            -12792.0
+          ],
+          [
+            -62486.0,
+            -12792.0
+          ]
+        ],
+        "eau_proche": "LAC-M-04B",
+        "distance_horizontale_seuil_rive_m": 15821.31,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-035-A",
+        "zone": "ZR-PASS-TERR-035-A",
+        "xyz_m": [
+          2796.842,
+          -260.9,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            2801.7121,
+            -274.0256
+          ],
+          [
+            2791.9719,
+            -247.7744
+          ],
+          [
+            2761.9705,
+            -258.9061
+          ],
+          [
+            2771.7107,
+            -285.1574
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 3654.85,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-035-B",
+        "zone": "ZR-PASS-TERR-035-B",
+        "xyz_m": [
+          -137340,
+          -49300,
+          88
+        ],
+        "emprise_xy_m": [
+          [
+            -137354.0,
+            -49300.0
+          ],
+          [
+            -137326.0,
+            -49300.0
+          ],
+          [
+            -137326.0,
+            -49268.0
+          ],
+          [
+            -137354.0,
+            -49268.0
+          ]
+        ],
+        "eau_proche": "LAC-M-03B",
+        "distance_horizontale_seuil_rive_m": 14021.77,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-036-A",
+        "zone": "ZR-PASS-TERR-036-A",
+        "xyz_m": [
+          3066.841,
+          121.956,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3054.9164,
+            79.6027
+          ],
+          [
+            3078.7656,
+            164.3093
+          ],
+          [
+            2992.1338,
+            188.7006
+          ],
+          [
+            2968.2846,
+            103.9939
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 3187.76,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-036-B",
+        "zone": "ZR-PASS-TERR-036-B",
+        "xyz_m": [
+          -112340,
+          -49300,
+          60
+        ],
+        "emprise_xy_m": [
+          [
+            -112384.0,
+            -49300.0
+          ],
+          [
+            -112296.0,
+            -49300.0
+          ],
+          [
+            -112296.0,
+            -49210.0
+          ],
+          [
+            -112384.0,
+            -49210.0
+          ]
+        ],
+        "eau_proche": "LAC-M-04A",
+        "distance_horizontale_seuil_rive_m": 13891.27,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-037-A",
+        "zone": "ZR-PASS-TERR-037-A",
+        "xyz_m": [
+          2931.172,
+          -190.879,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            2935.6258,
+            -204.1516
+          ],
+          [
+            2926.7182,
+            -177.6064
+          ],
+          [
+            2896.3807,
+            -187.7866
+          ],
+          [
+            2905.2884,
+            -214.3319
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 3526.44,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-037-B",
+        "zone": "ZR-PASS-TERR-037-B",
+        "xyz_m": [
+          -87340,
+          -49300,
+          22
+        ],
+        "emprise_xy_m": [
+          [
+            -87354.0,
+            -49300.0
+          ],
+          [
+            -87326.0,
+            -49300.0
+          ],
+          [
+            -87326.0,
+            -49268.0
+          ],
+          [
+            -87354.0,
+            -49268.0
+          ]
+        ],
+        "eau_proche": "RIV-M-04",
+        "distance_horizontale_seuil_rive_m": 18394.22,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-038-A",
+        "zone": "ZR-PASS-TERR-038-A",
+        "xyz_m": [
+          3309.121,
+          -568.828,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3322.3936,
+            -573.2818
+          ],
+          [
+            3295.8484,
+            -564.3742
+          ],
+          [
+            3285.6681,
+            -594.7116
+          ],
+          [
+            3312.2134,
+            -603.6193
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 3684.3,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-038-B",
+        "zone": "ZR-PASS-TERR-038-B",
+        "xyz_m": [
+          -62340,
+          -49300,
+          18
+        ],
+        "emprise_xy_m": [
+          [
+            -62354.0,
+            -49300.0
+          ],
+          [
+            -62326.0,
+            -49300.0
+          ],
+          [
+            -62326.0,
+            -49268.0
+          ],
+          [
+            -62354.0,
+            -49268.0
+          ]
+        ],
+        "eau_proche": "RIV-M-04",
+        "distance_horizontale_seuil_rive_m": 28975.88,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-039-A",
+        "zone": "ZR-PASS-TERR-039-A",
+        "xyz_m": [
+          2779.31,
+          -207.618,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            2783.1855,
+            -221.0709
+          ],
+          [
+            2775.4345,
+            -194.1651
+          ],
+          [
+            2744.685,
+            -203.0235
+          ],
+          [
+            2752.4361,
+            -229.9293
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 3618.51,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-039-B",
+        "zone": "ZR-PASS-TERR-039-B",
+        "xyz_m": [
+          -62500,
+          -12000,
+          42
+        ],
+        "emprise_xy_m": [
+          [
+            -62486.0,
+            -12000.0
+          ],
+          [
+            -62514.0,
+            -12000.0
+          ],
+          [
+            -62514.0,
+            -12032.0
+          ],
+          [
+            -62486.0,
+            -12032.0
+          ]
+        ],
+        "eau_proche": "LAC-M-04B",
+        "distance_horizontale_seuil_rive_m": 16010.89,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-040-A",
+        "zone": "ZR-PASS-TERR-040-A",
+        "xyz_m": [
+          2765.808,
+          -153.175,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            2768.6673,
+            -166.8799
+          ],
+          [
+            2762.9487,
+            -139.4701
+          ],
+          [
+            2731.6232,
+            -146.0055
+          ],
+          [
+            2737.3417,
+            -173.4154
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 3579.54,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-040-B",
+        "zone": "ZR-PASS-TERR-040-B",
+        "xyz_m": [
+          -62500,
+          -37900,
+          19
+        ],
+        "emprise_xy_m": [
+          [
+            -62486.0,
+            -37900.0
+          ],
+          [
+            -62514.0,
+            -37900.0
+          ],
+          [
+            -62514.0,
+            -37932.0
+          ],
+          [
+            -62486.0,
+            -37932.0
+          ]
+        ],
+        "eau_proche": "RIV-M-04",
+        "distance_horizontale_seuil_rive_m": 21859.26,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-041-A",
+        "zone": "ZR-PASS-TERR-041-A",
+        "xyz_m": [
+          2910.335,
+          -110.884,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            2912.9223,
+            -124.6428
+          ],
+          [
+            2907.7477,
+            -97.1252
+          ],
+          [
+            2876.2989,
+            -103.039
+          ],
+          [
+            2881.4735,
+            -130.5567
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 3467.84,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-041-B",
+        "zone": "ZR-PASS-TERR-041-B",
+        "xyz_m": [
+          -137500,
+          11750,
+          136
+        ],
+        "emprise_xy_m": [
+          [
+            -137486.0,
+            11750.0
+          ],
+          [
+            -137514.0,
+            11750.0
+          ],
+          [
+            -137514.0,
+            11718.0
+          ],
+          [
+            -137486.0,
+            11718.0
+          ]
+        ],
+        "eau_proche": "LAC-M-01B",
+        "distance_horizontale_seuil_rive_m": 8193.04,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-042-A",
+        "zone": "ZR-PASS-TERR-042-A",
+        "xyz_m": [
+          3621.956,
+          -433.159,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3664.3093,
+            -421.2344
+          ],
+          [
+            3579.6027,
+            -445.0836
+          ],
+          [
+            3603.9939,
+            -531.7154
+          ],
+          [
+            3688.7006,
+            -507.8662
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 3356.55,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-042-B",
+        "zone": "ZR-PASS-TERR-042-B",
+        "xyz_m": [
+          -137500,
+          36000,
+          201
+        ],
+        "emprise_xy_m": [
+          [
+            -137456.0,
+            36000.0
+          ],
+          [
+            -137544.0,
+            36000.0
+          ],
+          [
+            -137544.0,
+            35910.0
+          ],
+          [
+            -137456.0,
+            35910.0
+          ]
+        ],
+        "eau_proche": "RIV-M-01",
+        "distance_horizontale_seuil_rive_m": 16969.75,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-043-A",
+        "zone": "ZR-PASS-TERR-043-A",
+        "xyz_m": [
+          3107.475,
+          220.054,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3085.9586,
+            181.6737
+          ],
+          [
+            3128.9914,
+            258.4343
+          ],
+          [
+            3050.4864,
+            302.4451
+          ],
+          [
+            3007.4535,
+            225.6846
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 3082.64,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-043-B",
+        "zone": "ZR-PASS-TERR-043-B",
+        "xyz_m": [
+          -140800,
+          38000,
+          342
+        ],
+        "emprise_xy_m": [
+          [
+            -140800.0,
+            38044.0
+          ],
+          [
+            -140800.0,
+            37956.0
+          ],
+          [
+            -140710.0,
+            37956.0
+          ],
+          [
+            -140710.0,
+            38044.0
+          ]
+        ],
+        "eau_proche": "RIV-M-01",
+        "distance_horizontale_seuil_rive_m": 20673.29,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-044-A",
+        "zone": "ZR-PASS-TERR-044-A",
+        "xyz_m": [
+          3720.054,
+          -392.525,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3758.4343,
+            -371.0086
+          ],
+          [
+            3681.6737,
+            -414.0414
+          ],
+          [
+            3725.6846,
+            -492.5465
+          ],
+          [
+            3802.4451,
+            -449.5136
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 3255.24,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-044-B",
+        "zone": "ZR-PASS-TERR-044-B",
+        "xyz_m": [
+          -136000,
+          42800,
+          287
+        ],
+        "emprise_xy_m": [
+          [
+            -135956.0,
+            42800.0
+          ],
+          [
+            -136044.0,
+            42800.0
+          ],
+          [
+            -136044.0,
+            42710.0
+          ],
+          [
+            -135956.0,
+            42710.0
+          ]
+        ],
+        "eau_proche": "RIV-M-01",
+        "distance_horizontale_seuil_rive_m": 17196.12,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-045-A",
+        "zone": "ZR-PASS-TERR-045-A",
+        "xyz_m": [
+          3389.116,
+          -589.665,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3402.8748,
+            -592.2523
+          ],
+          [
+            3375.3572,
+            -587.0777
+          ],
+          [
+            3369.4433,
+            -618.5265
+          ],
+          [
+            3396.961,
+            -623.7011
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 3635.8,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-045-B",
+        "zone": "ZR-PASS-TERR-045-B",
+        "xyz_m": [
+          -137000,
+          32200,
+          249
+        ],
+        "emprise_xy_m": [
+          [
+            -137014.0,
+            32200.0
+          ],
+          [
+            -136986.0,
+            32200.0
+          ],
+          [
+            -136986.0,
+            32232.0
+          ],
+          [
+            -137014.0,
+            32232.0
+          ]
+        ],
+        "eau_proche": "LAC-M-01B",
+        "distance_horizontale_seuil_rive_m": 15431.04,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-046-A",
+        "zone": "ZR-PASS-TERR-046-A",
+        "xyz_m": [
+          2756.414,
+          -97.875,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            2758.241,
+            -111.7553
+          ],
+          [
+            2754.587,
+            -83.9947
+          ],
+          [
+            2722.8607,
+            -88.1707
+          ],
+          [
+            2726.5147,
+            -115.9313
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 3538.07,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-046-B",
+        "zone": "ZR-PASS-TERR-046-B",
+        "xyz_m": [
+          -130300,
+          39000,
+          364
+        ],
+        "emprise_xy_m": [
+          [
+            -130300.0,
+            38986.0
+          ],
+          [
+            -130300.0,
+            39014.0
+          ],
+          [
+            -130332.0,
+            39014.0
+          ],
+          [
+            -130332.0,
+            38986.0
+          ]
+        ],
+        "eau_proche": "RIV-M-01",
+        "distance_horizontale_seuil_rive_m": 10565.67,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-047-A",
+        "zone": "ZR-PASS-TERR-047-A",
+        "xyz_m": [
+          3597.875,
+          -743.586,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3611.7553,
+            -741.759
+          ],
+          [
+            3583.9947,
+            -745.413
+          ],
+          [
+            3588.1707,
+            -777.1393
+          ],
+          [
+            3615.9313,
+            -773.4853
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 3576.34,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-047-B",
+        "zone": "ZR-PASS-TERR-047-B",
+        "xyz_m": [
+          -131200,
+          30000,
+          307
+        ],
+        "emprise_xy_m": [
+          [
+            -131200.0,
+            29986.0
+          ],
+          [
+            -131200.0,
+            30014.0
+          ],
+          [
+            -131232.0,
+            30014.0
+          ],
+          [
+            -131232.0,
+            29986.0
+          ]
+        ],
+        "eau_proche": "RIV-M-01",
+        "distance_horizontale_seuil_rive_m": 10385.59,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-048-A",
+        "zone": "ZR-PASS-TERR-048-A",
+        "xyz_m": [
+          2910.335,
+          110.884,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            2907.7477,
+            97.1252
+          ],
+          [
+            2912.9223,
+            124.6428
+          ],
+          [
+            2881.4735,
+            130.5567
+          ],
+          [
+            2876.2989,
+            103.039
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 3279.2,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-048-B",
+        "zone": "ZR-PASS-TERR-048-B",
+        "xyz_m": [
+          -2500,
+          300,
+          4
+        ],
+        "emprise_xy_m": [
+          [
+            -2500.0,
+            314.0
+          ],
+          [
+            -2500.0,
+            286.0
+          ],
+          [
+            -2468.0,
+            286.0
+          ],
+          [
+            -2468.0,
+            314.0
+          ]
+        ],
+        "eau_proche": "I4",
+        "distance_horizontale_seuil_rive_m": 1587.09,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-049-A",
+        "zone": "ZR-PASS-TERR-049-A",
+        "xyz_m": [
+          2931.172,
+          190.879,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            2926.7182,
+            177.6064
+          ],
+          [
+            2935.6258,
+            204.1516
+          ],
+          [
+            2905.2884,
+            214.3319
+          ],
+          [
+            2896.3807,
+            187.7866
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 3200.74,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-049-B",
+        "zone": "ZR-PASS-TERR-049-B",
+        "xyz_m": [
+          -3700,
+          600,
+          4
+        ],
+        "emprise_xy_m": [
+          [
+            -3714.0,
+            600.0
+          ],
+          [
+            -3686.0,
+            600.0
+          ],
+          [
+            -3686.0,
+            632.0
+          ],
+          [
+            -3714.0,
+            632.0
+          ]
+        ],
+        "eau_proche": "I4",
+        "distance_horizontale_seuil_rive_m": 2760.0,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-050-A",
+        "zone": "ZR-PASS-TERR-050-A",
+        "xyz_m": [
+          3279.946,
+          392.525,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3241.5657,
+            371.0086
+          ],
+          [
+            3318.3263,
+            414.0414
+          ],
+          [
+            3274.3154,
+            492.5465
+          ],
+          [
+            3197.5549,
+            449.5136
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2846.88,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-050-B",
+        "zone": "ZR-PASS-TERR-050-B",
+        "xyz_m": [
+          -3700,
+          -600,
+          4
+        ],
+        "emprise_xy_m": [
+          [
+            -3656.0,
+            -600.0
+          ],
+          [
+            -3744.0,
+            -600.0
+          ],
+          [
+            -3744.0,
+            -690.0
+          ],
+          [
+            -3656.0,
+            -690.0
+          ]
+        ],
+        "eau_proche": "X3",
+        "distance_horizontale_seuil_rive_m": 2586.58,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-051-A",
+        "zone": "ZR-PASS-TERR-051-A",
+        "xyz_m": [
+          2904.997,
+          456.587,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            2896.474,
+            445.4803
+          ],
+          [
+            2913.52,
+            467.6937
+          ],
+          [
+            2888.1332,
+            487.1748
+          ],
+          [
+            2871.0873,
+            464.9613
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2997.36,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-051-B",
+        "zone": "ZR-PASS-TERR-051-B",
+        "xyz_m": [
+          -720,
+          1200,
+          5
+        ],
+        "emprise_xy_m": [
+          [
+            -706.0,
+            1200.0
+          ],
+          [
+            -734.0,
+            1200.0
+          ],
+          [
+            -734.0,
+            1168.0
+          ],
+          [
+            -706.0,
+            1168.0
+          ]
+        ],
+        "eau_proche": "I4",
+        "distance_horizontale_seuil_rive_m": 594.71,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-052-A",
+        "zone": "ZR-PASS-TERR-052-A",
+        "xyz_m": [
+          2928.6,
+          695.343,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            2924.737,
+            692.1686
+          ],
+          [
+            2932.463,
+            698.5174
+          ],
+          [
+            2924.8444,
+            707.7887
+          ],
+          [
+            2917.1183,
+            701.4398
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2793.79,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-052-B",
+        "zone": "ZR-PASS-TERR-052-B",
+        "xyz_m": [
+          -790,
+          650,
+          2
+        ],
+        "emprise_xy_m": [
+          [
+            -790.0,
+            655.0
+          ],
+          [
+            -790.0,
+            645.0
+          ],
+          [
+            -778.0,
+            645.0
+          ],
+          [
+            -778.0,
+            655.0
+          ]
+        ],
+        "eau_proche": "I4",
+        "distance_horizontale_seuil_rive_m": 75.39,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-053-A",
+        "zone": "ZR-PASS-TERR-053-A",
+        "xyz_m": [
+          3161.45,
+          495.363,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3149.8915,
+            487.4635
+          ],
+          [
+            3173.0085,
+            503.2625
+          ],
+          [
+            3154.9525,
+            529.6818
+          ],
+          [
+            3131.8356,
+            513.8828
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2819.99,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-053-B",
+        "zone": "ZR-PASS-TERR-053-B",
+        "xyz_m": [
+          -800,
+          960,
+          0
+        ],
+        "emprise_xy_m": [
+          [
+            -800.0,
+            974.0
+          ],
+          [
+            -800.0,
+            946.0
+          ],
+          [
+            -768.0,
+            946.0
+          ],
+          [
+            -768.0,
+            974.0
+          ]
+        ],
+        "eau_proche": "I4",
+        "distance_horizontale_seuil_rive_m": 343.28,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-054-A",
+        "zone": "ZR-PASS-TERR-054-A",
+        "xyz_m": [
+          2804.657,
+          571.4,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            2801.4826,
+            567.537
+          ],
+          [
+            2807.8314,
+            575.263
+          ],
+          [
+            2798.5602,
+            582.8817
+          ],
+          [
+            2792.2113,
+            575.1556
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2967.97,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-054-B",
+        "zone": "ZR-PASS-TERR-054-B",
+        "xyz_m": [
+          -1452,
+          1000,
+          5
+        ],
+        "emprise_xy_m": [
+          [
+            -1452.0,
+            1005.0
+          ],
+          [
+            -1452.0,
+            995.0
+          ],
+          [
+            -1440.0,
+            995.0
+          ],
+          [
+            -1440.0,
+            1005.0
+          ]
+        ],
+        "eau_proche": "I4",
+        "distance_horizontale_seuil_rive_m": 636.42,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-055-A",
+        "zone": "ZR-PASS-TERR-055-A",
+        "xyz_m": [
+          3587.642,
+          895.723,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3582.6658,
+            896.2099
+          ],
+          [
+            3592.6182,
+            895.2361
+          ],
+          [
+            3593.7868,
+            907.1791
+          ],
+          [
+            3583.8343,
+            908.1529
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2257.48,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-055-B",
+        "zone": "ZR-PASS-TERR-055-B",
+        "xyz_m": [
+          1146,
+          900,
+          8
+        ],
+        "emprise_xy_m": [
+          [
+            1146.0,
+            895.0
+          ],
+          [
+            1146.0,
+            905.0
+          ],
+          [
+            1134.0,
+            905.0
+          ],
+          [
+            1134.0,
+            895.0
+          ]
+        ],
+        "eau_proche": "I4",
+        "distance_horizontale_seuil_rive_m": 2025.17,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-056-A",
+        "zone": "ZR-PASS-TERR-056-A",
+        "xyz_m": [
+          3412.358,
+          895.723,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3407.3818,
+            895.2361
+          ],
+          [
+            3417.3342,
+            896.2099
+          ],
+          [
+            3416.1657,
+            908.1529
+          ],
+          [
+            3406.2132,
+            907.1791
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2347.54,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-056-B",
+        "zone": "ZR-PASS-TERR-056-B",
+        "xyz_m": [
+          2400,
+          -1680,
+          12
+        ],
+        "emprise_xy_m": [
+          [
+            2395.0,
+            -1680.0
+          ],
+          [
+            2405.0,
+            -1680.0
+          ],
+          [
+            2405.0,
+            -1668.0
+          ],
+          [
+            2395.0,
+            -1668.0
+          ]
+        ],
+        "eau_proche": "X3",
+        "distance_horizontale_seuil_rive_m": 3596.32,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-057-A",
+        "zone": "ZR-PASS-TERR-057-A",
+        "xyz_m": [
+          3597.875,
+          743.586,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3592.9178,
+            744.2385
+          ],
+          [
+            3602.8322,
+            742.9335
+          ],
+          [
+            3604.3982,
+            754.8309
+          ],
+          [
+            3594.4838,
+            756.1359
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2386.39,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-057-B",
+        "zone": "ZR-PASS-TERR-057-B",
+        "xyz_m": [
+          17982,
+          23978,
+          1859
+        ],
+        "emprise_xy_m": [
+          [
+            17982.0,
+            23983.0
+          ],
+          [
+            17982.0,
+            23973.0
+          ],
+          [
+            17994.0,
+            23973.0
+          ],
+          [
+            17994.0,
+            23983.0
+          ]
+        ],
+        "eau_proche": "RIV-C-04",
+        "distance_horizontale_seuil_rive_m": 6177.7,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-058-A",
+        "zone": "ZR-PASS-TERR-058-A",
+        "xyz_m": [
+          3622.816,
+          891.581,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3617.8628,
+            892.2633
+          ],
+          [
+            3627.7692,
+            890.8987
+          ],
+          [
+            3629.4068,
+            902.7864
+          ],
+          [
+            3619.5003,
+            904.1511
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2244.27,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-058-B",
+        "zone": "ZR-PASS-TERR-058-B",
+        "xyz_m": [
+          -1150,
+          -980,
+          -6
+        ],
+        "emprise_xy_m": [
+          [
+            -1145.0,
+            -980.0
+          ],
+          [
+            -1155.0,
+            -980.0
+          ],
+          [
+            -1155.0,
+            -992.0
+          ],
+          [
+            -1145.0,
+            -992.0
+          ]
+        ],
+        "eau_proche": "X3",
+        "distance_horizontale_seuil_rive_m": 80.09,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-059-A",
+        "zone": "ZR-PASS-TERR-059-A",
+        "xyz_m": [
+          4095.003,
+          -456.587,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            4103.526,
+            -445.4803
+          ],
+          [
+            4086.48,
+            -467.6937
+          ],
+          [
+            4111.8668,
+            -487.1748
+          ],
+          [
+            4128.9127,
+            -464.9613
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 3012.59,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-059-B",
+        "zone": "ZR-PASS-TERR-059-B",
+        "xyz_m": [
+          1200,
+          -2000,
+          -10
+        ],
+        "emprise_xy_m": [
+          [
+            1186.0,
+            -2000.0
+          ],
+          [
+            1214.0,
+            -2000.0
+          ],
+          [
+            1214.0,
+            -1968.0
+          ],
+          [
+            1186.0,
+            -1968.0
+          ]
+        ],
+        "eau_proche": "X3",
+        "distance_horizontale_seuil_rive_m": 2559.0,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-060-A",
+        "zone": "ZR-PASS-TERR-060-A",
+        "xyz_m": [
+          3292.382,
+          720.69,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3278.9291,
+            716.8145
+          ],
+          [
+            3305.8349,
+            724.5655
+          ],
+          [
+            3296.9765,
+            755.315
+          ],
+          [
+            3270.0707,
+            747.5639
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2559.66,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-060-B",
+        "zone": "ZR-PASS-TERR-060-B",
+        "xyz_m": [
+          356,
+          -204,
+          0
+        ],
+        "emprise_xy_m": [
+          [
+            356.0,
+            -190.0
+          ],
+          [
+            356.0,
+            -218.0
+          ],
+          [
+            388.0,
+            -218.0
+          ],
+          [
+            388.0,
+            -190.0
+          ]
+        ],
+        "eau_proche": "I4",
+        "distance_horizontale_seuil_rive_m": 1453.37,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-061-A",
+        "zone": "ZR-PASS-TERR-061-A",
+        "xyz_m": [
+          3690.879,
+          568.828,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3677.6064,
+            573.2818
+          ],
+          [
+            3704.1516,
+            564.3742
+          ],
+          [
+            3714.3319,
+            594.7116
+          ],
+          [
+            3687.7866,
+            603.6193
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2496.15,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-061-B",
+        "zone": "ZR-PASS-TERR-061-B",
+        "xyz_m": [
+          -420,
+          255,
+          0
+        ],
+        "emprise_xy_m": [
+          [
+            -434.0,
+            255.0
+          ],
+          [
+            -406.0,
+            255.0
+          ],
+          [
+            -406.0,
+            275.0
+          ],
+          [
+            -434.0,
+            275.0
+          ]
+        ],
+        "eau_proche": "I4",
+        "distance_horizontale_seuil_rive_m": 554.23,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-062-A",
+        "zone": "ZR-PASS-TERR-062-A",
+        "xyz_m": [
+          3621.956,
+          433.159,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3579.6027,
+            445.0836
+          ],
+          [
+            3664.3093,
+            421.2344
+          ],
+          [
+            3688.7006,
+            507.8662
+          ],
+          [
+            3603.9939,
+            531.7154
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2648.28,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-062-B",
+        "zone": "ZR-PASS-TERR-062-B",
+        "xyz_m": [
+          328,
+          145,
+          0
+        ],
+        "emprise_xy_m": [
+          [
+            284.0,
+            145.0
+          ],
+          [
+            372.0,
+            145.0
+          ],
+          [
+            372.0,
+            235.0
+          ],
+          [
+            284.0,
+            235.0
+          ]
+        ],
+        "eau_proche": "I4",
+        "distance_horizontale_seuil_rive_m": 1269.31,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-063-A",
+        "zone": "ZR-PASS-TERR-063-A",
+        "xyz_m": [
+          3309.121,
+          568.828,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3295.8484,
+            564.3742
+          ],
+          [
+            3322.3936,
+            573.2818
+          ],
+          [
+            3312.2134,
+            603.6193
+          ],
+          [
+            3285.6681,
+            594.7116
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2679.8,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-063-B",
+        "zone": "ZR-PASS-TERR-063-B",
+        "xyz_m": [
+          -403,
+          -264,
+          0
+        ],
+        "emprise_xy_m": [
+          [
+            -417.0,
+            -264.0
+          ],
+          [
+            -389.0,
+            -264.0
+          ],
+          [
+            -389.0,
+            -232.0
+          ],
+          [
+            -417.0,
+            -232.0
+          ]
+        ],
+        "eau_proche": "X3",
+        "distance_horizontale_seuil_rive_m": 944.25,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-064-A",
+        "zone": "ZR-PASS-TERR-064-A",
+        "xyz_m": [
+          3377.184,
+          891.581,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3372.2308,
+            890.8987
+          ],
+          [
+            3382.1372,
+            892.2633
+          ],
+          [
+            3380.4997,
+            904.1511
+          ],
+          [
+            3370.5932,
+            902.7864
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2370.22,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-064-B",
+        "zone": "ZR-PASS-TERR-064-B",
+        "xyz_m": [
+          -1800,
+          460,
+          4
+        ],
+        "emprise_xy_m": [
+          [
+            -1805.0,
+            460.0
+          ],
+          [
+            -1795.0,
+            460.0
+          ],
+          [
+            -1795.0,
+            472.0
+          ],
+          [
+            -1805.0,
+            472.0
+          ]
+        ],
+        "eau_proche": "I4",
+        "distance_horizontale_seuil_rive_m": 870.07,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-065-A",
+        "zone": "ZR-PASS-TERR-065-A",
+        "xyz_m": [
+          3657.8,
+          886.058,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3652.8775,
+            886.9347
+          ],
+          [
+            3662.7225,
+            885.1813
+          ],
+          [
+            3664.8266,
+            896.9954
+          ],
+          [
+            3654.9815,
+            898.7488
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2232.54,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-065-B",
+        "zone": "ZR-PASS-TERR-065-B",
+        "xyz_m": [
+          -2100,
+          440,
+          4
+        ],
+        "emprise_xy_m": [
+          [
+            -2105.0,
+            440.0
+          ],
+          [
+            -2095.0,
+            440.0
+          ],
+          [
+            -2095.0,
+            452.0
+          ],
+          [
+            -2105.0,
+            452.0
+          ]
+        ],
+        "eau_proche": "I4",
+        "distance_horizontale_seuil_rive_m": 1169.92,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-066-A",
+        "zone": "ZR-PASS-TERR-066-A",
+        "xyz_m": [
+          3342.2,
+          886.058,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3337.2775,
+            885.1813
+          ],
+          [
+            3347.1225,
+            886.9347
+          ],
+          [
+            3345.0185,
+            898.7488
+          ],
+          [
+            3335.1734,
+            896.9954
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2394.24,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-066-B",
+        "zone": "ZR-PASS-TERR-066-B",
+        "xyz_m": [
+          1500,
+          430,
+          7
+        ],
+        "emprise_xy_m": [
+          [
+            1495.0,
+            430.0
+          ],
+          [
+            1505.0,
+            430.0
+          ],
+          [
+            1505.0,
+            442.0
+          ],
+          [
+            1495.0,
+            442.0
+          ]
+        ],
+        "eau_proche": "I4",
+        "distance_horizontale_seuil_rive_m": 2365.55,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-067-A",
+        "zone": "ZR-PASS-TERR-067-A",
+        "xyz_m": [
+          3653.175,
+          734.192,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3648.2804,
+            735.2132
+          ],
+          [
+            3658.0696,
+            733.1708
+          ],
+          [
+            3660.5204,
+            744.9179
+          ],
+          [
+            3650.7312,
+            746.9602
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2368.44,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-067-B",
+        "zone": "ZR-PASS-TERR-067-B",
+        "xyz_m": [
+          -1650,
+          1550,
+          9
+        ],
+        "emprise_xy_m": [
+          [
+            -1655.0,
+            1550.0
+          ],
+          [
+            -1645.0,
+            1550.0
+          ],
+          [
+            -1645.0,
+            1562.0
+          ],
+          [
+            -1655.0,
+            1562.0
+          ]
+        ],
+        "eau_proche": "I4",
+        "distance_horizontale_seuil_rive_m": 1168.45,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-068-A",
+        "zone": "ZR-PASS-TERR-068-A",
+        "xyz_m": [
+          3692.54,
+          879.163,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3687.6558,
+            880.2327
+          ],
+          [
+            3697.4242,
+            878.0933
+          ],
+          [
+            3699.9914,
+            889.8155
+          ],
+          [
+            3690.223,
+            891.9548
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2222.14,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-068-B",
+        "zone": "ZR-PASS-TERR-068-B",
+        "xyz_m": [
+          -1850,
+          1540,
+          10
+        ],
+        "emprise_xy_m": [
+          [
+            -1855.0,
+            1540.0
+          ],
+          [
+            -1845.0,
+            1540.0
+          ],
+          [
+            -1845.0,
+            1552.0
+          ],
+          [
+            -1855.0,
+            1552.0
+          ]
+        ],
+        "eau_proche": "I4",
+        "distance_horizontale_seuil_rive_m": 1292.6,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-069-A",
+        "zone": "ZR-PASS-TERR-069-A",
+        "xyz_m": [
+          3307.46,
+          879.163,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3302.5758,
+            878.0933
+          ],
+          [
+            3312.3442,
+            880.2327
+          ],
+          [
+            3309.777,
+            891.9548
+          ],
+          [
+            3300.0086,
+            889.8155
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2419.54,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-069-B",
+        "zone": "ZR-PASS-TERR-069-B",
+        "xyz_m": [
+          900,
+          -660,
+          -4
+        ],
+        "emprise_xy_m": [
+          [
+            895.0,
+            -660.0
+          ],
+          [
+            905.0,
+            -660.0
+          ],
+          [
+            905.0,
+            -648.0
+          ],
+          [
+            895.0,
+            -648.0
+          ]
+        ],
+        "eau_proche": "X3",
+        "distance_horizontale_seuil_rive_m": 2022.74,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-070-A",
+        "zone": "ZR-PASS-TERR-070-A",
+        "xyz_m": [
+          4071.4,
+          -695.343,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            4075.263,
+            -692.1686
+          ],
+          [
+            4067.537,
+            -698.5174
+          ],
+          [
+            4075.1556,
+            -707.7887
+          ],
+          [
+            4082.8817,
+            -701.4398
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 3193.03,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-070-B",
+        "zone": "ZR-PASS-TERR-070-B",
+        "xyz_m": [
+          500,
+          -2240,
+          -11
+        ],
+        "emprise_xy_m": [
+          [
+            495.0,
+            -2240.0
+          ],
+          [
+            505.0,
+            -2240.0
+          ],
+          [
+            505.0,
+            -2228.0
+          ],
+          [
+            495.0,
+            -2228.0
+          ]
+        ],
+        "eau_proche": "X3",
+        "distance_horizontale_seuil_rive_m": 2094.61,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-071-A",
+        "zone": "ZR-PASS-TERR-071-A",
+        "xyz_m": [
+          3726.982,
+          870.907,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3722.1436,
+            872.168
+          ],
+          [
+            3731.8204,
+            869.646
+          ],
+          [
+            3734.8468,
+            881.2581
+          ],
+          [
+            3725.1701,
+            883.7801
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2213.07,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-071-B",
+        "zone": "ZR-PASS-TERR-071-B",
+        "xyz_m": [
+          1800,
+          -840,
+          -7
+        ],
+        "emprise_xy_m": [
+          [
+            1795.0,
+            -840.0
+          ],
+          [
+            1805.0,
+            -840.0
+          ],
+          [
+            1805.0,
+            -828.0
+          ],
+          [
+            1795.0,
+            -828.0
+          ]
+        ],
+        "eau_proche": "X3",
+        "distance_horizontale_seuil_rive_m": 2909.88,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-072-A",
+        "zone": "ZR-PASS-TERR-072-A",
+        "xyz_m": [
+          3273.018,
+          870.907,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3268.1796,
+            869.646
+          ],
+          [
+            3277.8564,
+            872.168
+          ],
+          [
+            3274.8299,
+            883.7801
+          ],
+          [
+            3265.1532,
+            881.2581
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2446.02,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-072-B",
+        "zone": "ZR-PASS-TERR-072-B",
+        "xyz_m": [
+          18200,
+          24265,
+          1872
+        ],
+        "emprise_xy_m": [
+          [
+            18195.0,
+            24265.0
+          ],
+          [
+            18205.0,
+            24265.0
+          ],
+          [
+            18205.0,
+            24277.0
+          ],
+          [
+            18195.0,
+            24277.0
+          ]
+        ],
+        "eau_proche": "RIV-C-04",
+        "distance_horizontale_seuil_rive_m": 6375.09,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-073-A",
+        "zone": "ZR-PASS-TERR-073-A",
+        "xyz_m": [
+          4195.343,
+          571.4,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            4192.1686,
+            575.263
+          ],
+          [
+            4198.5174,
+            567.537
+          ],
+          [
+            4207.7887,
+            575.1556
+          ],
+          [
+            4201.4398,
+            582.8817
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2291.82,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-073-B",
+        "zone": "ZR-PASS-TERR-073-B",
+        "xyz_m": [
+          -136650,
+          25700,
+          166
+        ],
+        "emprise_xy_m": [
+          [
+            -136655.0,
+            25700.0
+          ],
+          [
+            -136645.0,
+            25700.0
+          ],
+          [
+            -136645.0,
+            25712.0
+          ],
+          [
+            -136655.0,
+            25712.0
+          ]
+        ],
+        "eau_proche": "LAC-M-01B",
+        "distance_horizontale_seuil_rive_m": 9906.58,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-074-A",
+        "zone": "ZR-PASS-TERR-074-A",
+        "xyz_m": [
+          4071.4,
+          695.343,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            4067.537,
+            698.5174
+          ],
+          [
+            4075.263,
+            692.1686
+          ],
+          [
+            4082.8817,
+            701.4398
+          ],
+          [
+            4075.1556,
+            707.7887
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2221.17,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-074-B",
+        "zone": "ZR-PASS-TERR-074-B",
+        "xyz_m": [
+          -111650,
+          25700,
+          109
+        ],
+        "emprise_xy_m": [
+          [
+            -111655.0,
+            25700.0
+          ],
+          [
+            -111645.0,
+            25700.0
+          ],
+          [
+            -111645.0,
+            25712.0
+          ],
+          [
+            -111655.0,
+            25712.0
+          ]
+        ],
+        "eau_proche": "RIV-M-01",
+        "distance_horizontale_seuil_rive_m": 6347.32,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-075-A",
+        "zone": "ZR-PASS-TERR-075-A",
+        "xyz_m": [
+          4095.003,
+          456.587,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            4091.9591,
+            460.5537
+          ],
+          [
+            4098.0469,
+            452.6203
+          ],
+          [
+            4107.567,
+            459.9257
+          ],
+          [
+            4101.4791,
+            467.8591
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2435.18,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-075-B",
+        "zone": "ZR-PASS-TERR-075-B",
+        "xyz_m": [
+          -86650,
+          25700,
+          77
+        ],
+        "emprise_xy_m": [
+          [
+            -86655.0,
+            25700.0
+          ],
+          [
+            -86645.0,
+            25700.0
+          ],
+          [
+            -86645.0,
+            25712.0
+          ],
+          [
+            -86655.0,
+            25712.0
+          ]
+        ],
+        "eau_proche": "RIV-M-02",
+        "distance_horizontale_seuil_rive_m": 11027.69,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-076-A",
+        "zone": "ZR-PASS-TERR-076-A",
+        "xyz_m": [
+          4217.287,
+          543.599,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            4214.267,
+            547.5839
+          ],
+          [
+            4220.307,
+            539.6141
+          ],
+          [
+            4229.8708,
+            546.8621
+          ],
+          [
+            4223.8308,
+            554.8319
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2297.6,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-076-B",
+        "zone": "ZR-PASS-TERR-076-B",
+        "xyz_m": [
+          -61650,
+          25700,
+          46
+        ],
+        "emprise_xy_m": [
+          [
+            -61655.0,
+            25700.0
+          ],
+          [
+            -61645.0,
+            25700.0
+          ],
+          [
+            -61645.0,
+            25712.0
+          ],
+          [
+            -61655.0,
+            25712.0
+          ]
+        ],
+        "eau_proche": "LAC-M-02B",
+        "distance_horizontale_seuil_rive_m": 9467.06,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-077-A",
+        "zone": "ZR-PASS-TERR-077-A",
+        "xyz_m": [
+          4043.599,
+          717.287,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            4039.6141,
+            720.307
+          ],
+          [
+            4047.5839,
+            714.267
+          ],
+          [
+            4054.8319,
+            723.8308
+          ],
+          [
+            4046.8621,
+            729.8708
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2211.05,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-077-B",
+        "zone": "ZR-PASS-TERR-077-B",
+        "xyz_m": [
+          -136650,
+          700,
+          129
+        ],
+        "emprise_xy_m": [
+          [
+            -136655.0,
+            700.0
+          ],
+          [
+            -136645.0,
+            700.0
+          ],
+          [
+            -136645.0,
+            712.0
+          ],
+          [
+            -136655.0,
+            712.0
+          ]
+        ],
+        "eau_proche": "LAC-M-01B",
+        "distance_horizontale_seuil_rive_m": 16186.94,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-078-A",
+        "zone": "ZR-PASS-TERR-078-A",
+        "xyz_m": [
+          4238.119,
+          514.956,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            4235.2581,
+            519.0567
+          ],
+          [
+            4240.9799,
+            510.8553
+          ],
+          [
+            4250.8215,
+            517.7214
+          ],
+          [
+            4245.0997,
+            525.9227
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2296.96,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-078-B",
+        "zone": "ZR-PASS-TERR-078-B",
+        "xyz_m": [
+          -111650,
+          700,
+          96
+        ],
+        "emprise_xy_m": [
+          [
+            -111655.0,
+            700.0
+          ],
+          [
+            -111645.0,
+            700.0
+          ],
+          [
+            -111645.0,
+            712.0
+          ],
+          [
+            -111655.0,
+            712.0
+          ]
+        ],
+        "eau_proche": "LAC-M-03A",
+        "distance_horizontale_seuil_rive_m": 9414.51,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-079-A",
+        "zone": "ZR-PASS-TERR-079-A",
+        "xyz_m": [
+          4014.956,
+          738.119,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            4010.8553,
+            740.9799
+          ],
+          [
+            4019.0567,
+            735.2581
+          ],
+          [
+            4025.9227,
+            745.0997
+          ],
+          [
+            4017.7214,
+            750.8215
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2202.8,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-079-B",
+        "zone": "ZR-PASS-TERR-079-B",
+        "xyz_m": [
+          -86650,
+          700,
+          65
+        ],
+        "emprise_xy_m": [
+          [
+            -86655.0,
+            700.0
+          ],
+          [
+            -86645.0,
+            700.0
+          ],
+          [
+            -86645.0,
+            712.0
+          ],
+          [
+            -86655.0,
+            712.0
+          ]
+        ],
+        "eau_proche": "LAC-M-04B",
+        "distance_horizontale_seuil_rive_m": 17226.98,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-080-A",
+        "zone": "ZR-PASS-TERR-080-A",
+        "xyz_m": [
+          4127.463,
+          410.841,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            4124.7241,
+            415.0241
+          ],
+          [
+            4130.2019,
+            406.6579
+          ],
+          [
+            4140.2413,
+            413.2314
+          ],
+          [
+            4134.7635,
+            421.5975
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2447.32,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-080-B",
+        "zone": "ZR-PASS-TERR-080-B",
+        "xyz_m": [
+          -61650,
+          700,
+          33
+        ],
+        "emprise_xy_m": [
+          [
+            -61655.0,
+            700.0
+          ],
+          [
+            -61645.0,
+            700.0
+          ],
+          [
+            -61645.0,
+            712.0
+          ],
+          [
+            -61655.0,
+            712.0
+          ]
+        ],
+        "eau_proche": "LAC-M-02B",
+        "distance_horizontale_seuil_rive_m": 14466.84,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-081-A",
+        "zone": "ZR-PASS-TERR-081-A",
+        "xyz_m": [
+          4257.809,
+          485.516,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            4255.1117,
+            489.7261
+          ],
+          [
+            4260.5063,
+            481.3059
+          ],
+          [
+            4270.6104,
+            487.7795
+          ],
+          [
+            4265.2158,
+            496.1996
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2297.71,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-081-B",
+        "zone": "ZR-PASS-TERR-081-B",
+        "xyz_m": [
+          -136650,
+          -24300,
+          105
+        ],
+        "emprise_xy_m": [
+          [
+            -136655.0,
+            -24300.0
+          ],
+          [
+            -136645.0,
+            -24300.0
+          ],
+          [
+            -136645.0,
+            -24288.0
+          ],
+          [
+            -136655.0,
+            -24288.0
+          ]
+        ],
+        "eau_proche": "RIV-M-03",
+        "distance_horizontale_seuil_rive_m": 7433.94,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-082-A",
+        "zone": "ZR-PASS-TERR-082-A",
+        "xyz_m": [
+          3985.516,
+          757.809,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3981.3059,
+            760.5063
+          ],
+          [
+            3989.7261,
+            755.1117
+          ],
+          [
+            3996.1996,
+            765.2158
+          ],
+          [
+            3987.7795,
+            770.6104
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2196.47,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-082-B",
+        "zone": "ZR-PASS-TERR-082-B",
+        "xyz_m": [
+          -111650,
+          -24300,
+          73
+        ],
+        "emprise_xy_m": [
+          [
+            -111655.0,
+            -24300.0
+          ],
+          [
+            -111645.0,
+            -24300.0
+          ],
+          [
+            -111645.0,
+            -24288.0
+          ],
+          [
+            -111655.0,
+            -24288.0
+          ]
+        ],
+        "eau_proche": "RIV-M-03",
+        "distance_horizontale_seuil_rive_m": 12647.3,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-083-A",
+        "zone": "ZR-PASS-TERR-083-A",
+        "xyz_m": [
+          4276.325,
+          455.324,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            4273.7954,
+            459.6369
+          ],
+          [
+            4278.8546,
+            451.0111
+          ],
+          [
+            4289.2056,
+            457.0821
+          ],
+          [
+            4284.1464,
+            465.7079
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2299.86,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-083-B",
+        "zone": "ZR-PASS-TERR-083-B",
+        "xyz_m": [
+          -86650,
+          -24300,
+          49
+        ],
+        "emprise_xy_m": [
+          [
+            -86655.0,
+            -24300.0
+          ],
+          [
+            -86645.0,
+            -24300.0
+          ],
+          [
+            -86645.0,
+            -24288.0
+          ],
+          [
+            -86655.0,
+            -24288.0
+          ]
+        ],
+        "eau_proche": "RIV-M-04",
+        "distance_horizontale_seuil_rive_m": 4229.8,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-084-A",
+        "zone": "ZR-PASS-TERR-084-A",
+        "xyz_m": [
+          3955.324,
+          776.325,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3951.0111,
+            778.8546
+          ],
+          [
+            3959.6369,
+            773.7954
+          ],
+          [
+            3965.7079,
+            784.1464
+          ],
+          [
+            3957.0821,
+            789.2056
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2192.07,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-084-B",
+        "zone": "ZR-PASS-TERR-084-B",
+        "xyz_m": [
+          -61650,
+          -24300,
+          43
+        ],
+        "emprise_xy_m": [
+          [
+            -61655.0,
+            -24300.0
+          ],
+          [
+            -61645.0,
+            -24300.0
+          ],
+          [
+            -61645.0,
+            -24288.0
+          ],
+          [
+            -61655.0,
+            -24288.0
+          ]
+        ],
+        "eau_proche": "LAC-M-04B",
+        "distance_horizontale_seuil_rive_m": 17710.97,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-085-A",
+        "zone": "ZR-PASS-TERR-085-A",
+        "xyz_m": [
+          4156.413,
+          362.797,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            4153.9943,
+            367.1731
+          ],
+          [
+            4158.8317,
+            358.4209
+          ],
+          [
+            4169.3343,
+            364.2257
+          ],
+          [
+            4164.497,
+            372.9778
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2451.15,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-085-B",
+        "zone": "ZR-PASS-TERR-085-B",
+        "xyz_m": [
+          -136650,
+          -49300,
+          89
+        ],
+        "emprise_xy_m": [
+          [
+            -136655.0,
+            -49300.0
+          ],
+          [
+            -136645.0,
+            -49300.0
+          ],
+          [
+            -136645.0,
+            -49288.0
+          ],
+          [
+            -136655.0,
+            -49288.0
+          ]
+        ],
+        "eau_proche": "LAC-M-03B",
+        "distance_horizontale_seuil_rive_m": 13953.12,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-086-A",
+        "zone": "ZR-PASS-TERR-086-A",
+        "xyz_m": [
+          4293.639,
+          424.427,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            4291.2811,
+            428.8361
+          ],
+          [
+            4295.9969,
+            420.0179
+          ],
+          [
+            4306.5788,
+            425.6769
+          ],
+          [
+            4301.8629,
+            434.4951
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2303.39,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-086-B",
+        "zone": "ZR-PASS-TERR-086-B",
+        "xyz_m": [
+          -111650,
+          -49300,
+          61
+        ],
+        "emprise_xy_m": [
+          [
+            -111655.0,
+            -49300.0
+          ],
+          [
+            -111645.0,
+            -49300.0
+          ],
+          [
+            -111645.0,
+            -49288.0
+          ],
+          [
+            -111655.0,
+            -49288.0
+          ]
+        ],
+        "eau_proche": "LAC-M-04A",
+        "distance_horizontale_seuil_rive_m": 13517.81,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-087-A",
+        "zone": "ZR-PASS-TERR-087-A",
+        "xyz_m": [
+          3924.427,
+          793.639,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            3920.0179,
+            795.9969
+          ],
+          [
+            3928.8361,
+            791.2811
+          ],
+          [
+            3934.4951,
+            801.8629
+          ],
+          [
+            3925.6769,
+            806.5788
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2189.62,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-087-B",
+        "zone": "ZR-PASS-TERR-087-B",
+        "xyz_m": [
+          -86650,
+          -49300,
+          23
+        ],
+        "emprise_xy_m": [
+          [
+            -86655.0,
+            -49300.0
+          ],
+          [
+            -86645.0,
+            -49300.0
+          ],
+          [
+            -86645.0,
+            -49288.0
+          ],
+          [
+            -86655.0,
+            -49288.0
+          ]
+        ],
+        "eau_proche": "RIV-M-04",
+        "distance_horizontale_seuil_rive_m": 18723.0,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-088-A",
+        "zone": "ZR-PASS-TERR-088-A",
+        "xyz_m": [
+          4309.723,
+          392.872,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            4307.5404,
+            397.3705
+          ],
+          [
+            4311.9056,
+            388.3735
+          ],
+          [
+            4322.7019,
+            393.6118
+          ],
+          [
+            4318.3367,
+            402.6087
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 2308.31,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-088-B",
+        "zone": "ZR-PASS-TERR-088-B",
+        "xyz_m": [
+          -61650,
+          -49300,
+          19
+        ],
+        "emprise_xy_m": [
+          [
+            -61655.0,
+            -49300.0
+          ],
+          [
+            -61645.0,
+            -49300.0
+          ],
+          [
+            -61645.0,
+            -49288.0
+          ],
+          [
+            -61655.0,
+            -49288.0
+          ]
+        ],
+        "eau_proche": "RIV-M-04",
+        "distance_horizontale_seuil_rive_m": 29448.23,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-089-A",
+        "zone": "ZR-PASS-TERR-089-A",
+        "xyz_m": [
+          4195.343,
+          -571.4,
+          6
+        ],
+        "emprise_xy_m": [
+          [
+            4198.5174,
+            -567.537
+          ],
+          [
+            4192.1686,
+            -575.263
+          ],
+          [
+            4201.4398,
+            -582.8817
+          ],
+          [
+            4207.7887,
+            -575.1556
+          ]
+        ],
+        "eau_proche": "RIV-C-01",
+        "distance_horizontale_seuil_rive_m": 3017.75,
+        "intersections": []
+      },
+      {
+        "id": "PASS-TERR-089-B",
+        "zone": "ZR-PASS-TERR-089-B",
+        "xyz_m": [
+          2400,
+          -3270,
+          -12
+        ],
+        "emprise_xy_m": [
+          [
+            2405.0,
+            -3270.0
+          ],
+          [
+            2395.0,
+            -3270.0
+          ],
+          [
+            2395.0,
+            -3282.0
+          ],
+          [
+            2405.0,
+            -3282.0
+          ]
+        ],
+        "eau_proche": "X3",
+        "distance_horizontale_seuil_rive_m": 4235.39,
+        "intersections": []
+      },
+      {
+        "id": "C1-A",
+        "zone": "ZR-C1-A",
+        "xyz_m": [
+          -440,
+          40,
+          0
+        ],
+        "emprise_xy_m": [
+          [
+            -437.5,
+            40.0
+          ],
+          [
+            -442.5,
+            40.0
+          ],
+          [
+            -442.5,
+            35.0
+          ],
+          [
+            -437.5,
+            35.0
+          ]
+        ],
+        "eau_proche": "I4",
+        "distance_horizontale_seuil_rive_m": 693.62,
+        "intersections": []
+      },
+      {
+        "id": "C2-A",
+        "zone": "ZR-C2-A",
+        "xyz_m": [
+          -380,
+          40,
+          0
+        ],
+        "emprise_xy_m": [
+          [
+            -372.0,
+            40.0
+          ],
+          [
+            -388.0,
+            40.0
+          ],
+          [
+            -388.0,
+            20.0
+          ],
+          [
+            -372.0,
+            20.0
+          ]
+        ],
+        "eau_proche": "I4",
+        "distance_horizontale_seuil_rive_m": 731.51,
+        "intersections": []
+      },
+      {
+        "id": "C3-A",
+        "zone": "ZR-C3-A",
+        "xyz_m": [
+          -320,
+          40,
+          0
+        ],
+        "emprise_xy_m": [
+          [
+            -310.0,
+            40.0
+          ],
+          [
+            -330.0,
+            40.0
+          ],
+          [
+            -330.0,
+            16.0
+          ],
+          [
+            -310.0,
+            16.0
+          ]
+        ],
+        "eau_proche": "I4",
+        "distance_horizontale_seuil_rive_m": 772.21,
+        "intersections": []
+      }
+    ],
+    "active_centres": [
+      {
+        "id": "PASS-TERR-020-B",
+        "zone": "ZR-PASS-TERR-020-B",
+        "xyz_m": [
+          100000,
+          0,
+          184
+        ],
+        "emprise_xy_m": [
+          [
+            99920.0,
+            -80.0
+          ],
+          [
+            100080.0,
+            -80.0
+          ],
+          [
+            100080.0,
+            80.0
+          ],
+          [
+            99920.0,
+            80.0
+          ]
+        ],
+        "eau_proche": "LAC-S-04B",
+        "distance_horizontale_seuil_rive_m": 8858.9,
+        "intersections": [],
+        "noyau_m": 250,
+        "controle_m": 500,
+        "secteur_fixe": true,
+        "geometry_status": "Dimensions et centre validés MJ ; projection carrée centrée selon le schéma de réception, sans prétendre au nouveau relevé exhaustif",
+        "source": "Calcul documentaire XY à partir des emprises REG-ENV-001 et de la projection des réceptions après transfert ; pas de nouveau diagnostic MJ ni portance."
+      },
+      {
+        "id": "PASS-TERR-021-B",
+        "zone": "ZR-PASS-TERR-021-B",
+        "xyz_m": [
+          200000,
+          0,
+          236
+        ],
+        "emprise_xy_m": [
+          [
+            199920.0,
+            -80.0
+          ],
+          [
+            200080.0,
+            -80.0
+          ],
+          [
+            200080.0,
+            80.0
+          ],
+          [
+            199920.0,
+            80.0
+          ]
+        ],
+        "eau_proche": "LAC-J01-05B",
+        "distance_horizontale_seuil_rive_m": 5994.6,
+        "intersections": [],
+        "noyau_m": 250,
+        "controle_m": 500,
+        "secteur_fixe": true,
+        "geometry_status": "Dimensions et centre validés MJ ; projection carrée centrée selon le schéma de réception, sans prétendre au nouveau relevé exhaustif",
+        "source": "Calcul documentaire XY à partir des emprises REG-ENV-001 et de la projection des réceptions après transfert ; pas de nouveau diagnostic MJ ni portance."
       }
     ],
     "records_by_parcel": {

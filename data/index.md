@@ -1,6 +1,6 @@
 # Index général du Codex
 
-Canon : 17 avril 1298 · 16h08 · révision 17c5ff85d60aa5dc · actualisation 2026-12-28T23:09:31+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision ed91098d57ac5388 · actualisation 2026-12-28T23:30:22+00:00. Lecture seule.
 
 Commencer par [briefing.md](briefing.md) pour le résumé ciblé, puis [canon.md](canon.md), choisir ensuite le registre concerné. Les mêmes données sont disponibles en JSON. Les révisions identiques garantissent une génération commune. GitHub raw main peut être mis en cache : vérifier la révision de l’index et du fichier ciblé ; si elles divergent, lire dans un même commit GitHub figé. Ne pas considérer les dates réelles de génération comme dates fictives.
 
@@ -46,6 +46,8 @@ Commencer par [briefing.md](briefing.md) pour le résumé ciblé, puis [canon.md
 | REG-CART-001 : axes routiers, tracés, bandes et chaînages | [architecture-roads.json](/data/architecture-roads.json) | [architecture-roads.md](/data/architecture-roads.md) |
 | REG-CART-001 : galeries techniques, radier, sections, accès et conduites | [architecture-galleries.json](/data/architecture-galleries.json) | [architecture-galleries.md](/data/architecture-galleries.md) |
 | REG-CART-001 : conduites, circuit, diamètre et axes | [architecture-pipes.json](/data/architecture-pipes.json) | [architecture-pipes.md](/data/architecture-pipes.md) |
+| Serments et engagements documentaires : termes, destinataires, preuves, conditions et suivi | [promises.json](/data/promises.json) | [promises.md](/data/promises.md) |
+| AUD-MORPH-001, AUD-SOUT-001 V2, REG-FONC-001, REG-MORPH, EXP-STRUCT et REG-PORTANCE : états et limites | [governance.json](/data/governance.json) | [governance.md](/data/governance.md) |
 
 ## Règles du MJ
 - Rang distinct du grade ; ne jamais déduire une identité d’un total.

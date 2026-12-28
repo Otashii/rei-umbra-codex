@@ -1,6 +1,6 @@
 # Projets et chantiers
 
-Canon : 17 avril 1298 · 16h08 · révision 17c5ff85d60aa5dc · actualisation 2026-12-28T23:09:31+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision ed91098d57ac5388 · actualisation 2026-12-28T23:30:22+00:00. Lecture seule.
 
 | Projet | État | Responsables | Résultats / obstacles | Échéance |
 | --- | --- | --- | --- | --- |
@@ -102,5 +102,12 @@ Canon : 17 avril 1298 · 16h08 · révision 17c5ff85d60aa5dc · actualisation 20
 | Programme pédagogique de Darius | À organiser | Darius / Varek | Participation occasionnelle acceptée 15h59, compatible avec obligations à Auréliane ; aucun cours. | Non attesté |
 | Reconstitution de batailles historiques | En étude | Cassian / Darius / Varek | Simulations possibles, données attestées distinctes des hypothèses, aucun scénario lancé. | Non attesté |
 | REG-PASS-001 · Audit complet | Terminé | Autorité / Rei | 92 liaisons, 184 seuils et zones ; noyaux centraux protégés. Toutes les cotes antérieures conservées, aucune création ou translation. | Non attesté |
+| AUD-MORPH-001 | Partiel | Autorité / responsables compétents | Audit de compatibilité morphologique · Actualisation progressive par mesures individuelles ; masses, portance et itinéraires non certifiés. | Non attesté |
+| AUD-SOUT-001 | Étude en cours | Autorité / responsables compétents | Diagnostic souterrain V2 · Huit points de vigilance ; scénarios hydrologiques, aucune correction physique. | Non attesté |
+| REG-FONC-001 | Actif | Autorité / responsables compétents | Registre foncier dynamique · 40 000 km², volumes terrestres/souterrains/aériens ; pas de surface constructible nette attestée. | Non attesté |
+| PROJ-PASS-MON-001 | Terminé | Autorité / responsables compétents | Adaptation monumentale passages Sauvage/Jeu · 80×80, transfert final R1-005/R1-015, 72/169 ; aucune garantie de portance. | Non attesté |
+| REG-MORPH-001 | Actif | Autorité / responsables compétents | Registre morphologique individuel · 4 878 Liens présents et futurs, mesures accessibles seulement ; aucun Rappel. | Non attesté |
+| EXP-STRUCT-001 | Activé sous conditions | Autorité / responsables compétents | Programme expérimental de validation structurelle · 12 modules, artefacts seulement, PAR-004, interruption sur anomalie, aucun palier validé. | Non attesté |
+| REG-PORTANCE-001 | Actif | Autorité / responsables compétents | Registre portance · Résultats attendus ; aucun seuil admissible attesté. | Non attesté |
 
 

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "17c5ff85d60aa5dc",
-  "codex_version": "22",
-  "updated_at_utc": "2026-12-28T23:09:31+00:00",
+  "revision": "ed91098d57ac5388",
+  "codex_version": "23",
+  "updated_at_utc": "2026-12-28T23:30:22+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
@@ -698,6 +698,55 @@
       "state": "Terminé",
       "owners": "Autorité / Rei",
       "result_and_blocker": "92 liaisons, 184 seuils et zones ; noyaux centraux protégés. Toutes les cotes antérieures conservées, aucune création ou translation.",
+      "deadline_rp": null
+    },
+    {
+      "name": "AUD-MORPH-001",
+      "state": "Partiel",
+      "owners": "Autorité / responsables compétents",
+      "result_and_blocker": "Audit de compatibilité morphologique · Actualisation progressive par mesures individuelles ; masses, portance et itinéraires non certifiés.",
+      "deadline_rp": null
+    },
+    {
+      "name": "AUD-SOUT-001",
+      "state": "Étude en cours",
+      "owners": "Autorité / responsables compétents",
+      "result_and_blocker": "Diagnostic souterrain V2 · Huit points de vigilance ; scénarios hydrologiques, aucune correction physique.",
+      "deadline_rp": null
+    },
+    {
+      "name": "REG-FONC-001",
+      "state": "Actif",
+      "owners": "Autorité / responsables compétents",
+      "result_and_blocker": "Registre foncier dynamique · 40 000 km², volumes terrestres/souterrains/aériens ; pas de surface constructible nette attestée.",
+      "deadline_rp": null
+    },
+    {
+      "name": "PROJ-PASS-MON-001",
+      "state": "Terminé",
+      "owners": "Autorité / responsables compétents",
+      "result_and_blocker": "Adaptation monumentale passages Sauvage/Jeu · 80×80, transfert final R1-005/R1-015, 72/169 ; aucune garantie de portance.",
+      "deadline_rp": null
+    },
+    {
+      "name": "REG-MORPH-001",
+      "state": "Actif",
+      "owners": "Autorité / responsables compétents",
+      "result_and_blocker": "Registre morphologique individuel · 4 878 Liens présents et futurs, mesures accessibles seulement ; aucun Rappel.",
+      "deadline_rp": null
+    },
+    {
+      "name": "EXP-STRUCT-001",
+      "state": "Activé sous conditions",
+      "owners": "Autorité / responsables compétents",
+      "result_and_blocker": "Programme expérimental de validation structurelle · 12 modules, artefacts seulement, PAR-004, interruption sur anomalie, aucun palier validé.",
+      "deadline_rp": null
+    },
+    {
+      "name": "REG-PORTANCE-001",
+      "state": "Actif",
+      "owners": "Autorité / responsables compétents",
+      "result_and_blocker": "Registre portance · Résultats attendus ; aucun seuil admissible attesté.",
       "deadline_rp": null
     }
   ],

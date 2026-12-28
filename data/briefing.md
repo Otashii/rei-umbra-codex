@@ -1,43 +1,45 @@
 # Briefing MJ
 
-Canon : 17 avril 1298 · 16h08 · révision 17c5ff85d60aa5dc · actualisation 2026-12-28T23:09:31+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision ed91098d57ac5388 · actualisation 2026-12-28T23:30:22+00:00. Lecture seule.
 
 (HRP : briefing documentaire, lecture seule. Ne pas exécuter automatiquement. Ne pas faire progresser le RP.)
-**17 avril 1298 · 16h08 · édition 22**
+**17 avril 1298 · 16h08 · édition 23**
 Souverain : Rei Umbra · Reine : Serya Vael’Shir · Lieu : Nécropole · Parcelle Entraînement · Académie militaire (devant le passage de retour).
-Source principale : Chapitre 23 · 17 avril 1298 16h08, REG-PASS-001, REG-ENV-001 et REG-CART-001 ; relevé militaire : 17 avril 1298 · 16h08.
+Source principale : Chapitre 23 · 17 avril 1298 16h08, REG-CART-001, registres de diagnostic et transfert monumental ; relevé militaire : 17 avril 1298 · 16h08.
 
 ## Situation actuelle
 - **Liens actifs : 4878.** Solde canonique ; ne pas additionner morts nommés, cohortes de provenance et fiches historiques. Source : 17 avril 1298 · 16h08
 - **Mana personnel : 285 mana.** Maximum 285 Source : 17 avril 1298 · 16h08
 - **Soleil noir — réserve : 197.1 unités.** Affectées 100 ; libres 97.1. Affectation ≠ extraction. Source : 17 avril 1298 · 16h08
 - **Soleil noir — alimentation native autorisée : Non.** Source : 17 avril 1298 · 16h08
-- **Territoire : 40000 km².** 4 parcelles répertoriées. Source : Chapitre 23 · 17 avril 1298 16h08, REG-PASS-001, REG-ENV-001 et REG-CART-001
+- **Territoire : 40000 km².** 4 parcelles répertoriées. Source : Chapitre 23 · 17 avril 1298 16h08, REG-CART-001, registres de diagnostic et transfert monumental
 - **Portails royaux actifs : 3.** Auréliane, Confins de Noire-Ronce, Nhar-Kel Source : 17 avril 1298 · 16h08
-- **Passages territoriaux actifs : 89.** 0 entrée(s) réservée(s) répertoriée(s), non additionnées aux actifs. Source : C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)
-- **Extrémités et zones de réception protégées : 184.** 181 NEC et 3 externes en repères indépendants ; 0 chevauchement de zones. Source : C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)
-- **PASS-TERR-020 — Parcelle Sauvage : 100000, 0, 184 m (NEC XYZ).** Noyau permanent rayon 100 m, couronne surveillée 250 m, exclu du renouvellement. Source : C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)
-- **PASS-TERR-021 — Terrain de jeu : 200000, 0, 236 m (NEC XYZ).** Noyau permanent rayon 100 m, couronne surveillée 250 m, exclu du renouvellement. Source : C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)
+- **Passages territoriaux actifs : 89.** 0 entrée(s) réservée(s) répertoriée(s), non additionnées aux actifs. Source : C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001
+- **Extrémités et zones de réception protégées : 184.** 181 NEC et 3 externes en repères indépendants ; 0 chevauchement de zones. Source : C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001
+- **PASS-TERR-020 — Parcelle Sauvage : 100000, 0, 184 m (NEC XYZ).** Noyau permanent rayon 250 m, couronne surveillée 500 m, exclu du renouvellement. Source : C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001
+- **PASS-TERR-021 — Terrain de jeu : 200000, 0, 236 m (NEC XYZ).** Noyau permanent rayon 250 m, couronne surveillée 500 m, exclu du renouvellement. Source : C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001
 - **REG-ENV-001 — relevé environnemental : 442 fiches.** 4005001 points de terrain à 100 m ; 27962 tracés à 50 m ; 181 réceptions internes sans intersection signalée. Terrain de jeu cycle J01, noyau inchangé. Voir environment.md. Source : C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)
 - **REG-CART-001 — relevé architectural : 1476 fiches.** 193 références historiques conservées ; 2792 ouvertures, 129 axes, 121 galeries, 559 conduites, 12 ponts. Pas de modification physique. Charges, hautes eaux et raccordements terminaux non certifiés. Voir architecture.md. Source : C23 · 17 avril 1298 16h08 · REG-CART-001 C23-1608-ARCH-01, relevé MJ (aucune modification physique)
+- **Conseil des infrastructures : AUD-MORPH partiel ; AUD-SOUT V2 en cours ; REG-FONC actif.** REG-MORPH/REG-PORTANCE actifs, EXP-STRUCT conditionnel et essais artificiels PAR-004 seulement. Aucun palier validé. Voir governance.md. Source : C23 · 17 avril 1298 16h08 · AUD-MORPH-001, AUD-SOUT-001, REG-FONC-001 puis PROJ-PASS-MON-001 et REG-MORPH-001 (transfert confirmé MJ)
+- **Registre des paroles : 36 engagements historiques et conditionnels.** Sources documentaires et dernier état attesté ; ne pas assimiler absence de preuve à rupture. Voir promises.md.
 - **Routes territoriales cotées (global) : Non communiqué.** V3 : cinq axes principaux cotés, total territorial non communiqué. Dernier total 12h26 avant travaux : 1503187 m. Source : C23 13h00–14h02 · PROJ-TERR-001 V3 ; totaux historiques 12h26 (avant refonte), nouveaux totaux NON COMMUNIQUÉS.
 - **Galeries techniques territoriales (global) : Non communiqué.** Source : C23 13h00–14h02 · PROJ-TERR-001 V3 ; derniers totaux 12h26 antérieurs à V3 ; nouveaux métrés non communiqués.
 - **Conduites territoriales (global) : Non communiqué.** Source : C23 13h00–14h02 · PROJ-TERR-001 V3 ; derniers totaux 12h26 antérieurs à V3 ; nouveaux métrés non communiqués.
 - **Eau réellement stockée (dernier relevé) : 60 m³.** Capacité nominale réseau relevé : 60000 m³, pas un stock réel. Source : 17 avril 1298 09h29–09h33
 - **Banque de semences — stock : Non communiqué.** Quantité bancaire non attestée ; BOT-COL-003 livré au carrefour 15h05, réception/inventaire par Issen à confirmer. Lots originaux à conserver. Source : C23 11h18–11h46
 - **Collecteurs intelligents : 1384.** 877.76 m³ de capacité nominale ; volume réellement rempli non déduit. Source : C23 11h56–12h12
-- **Recensement des consciences : 100 %.** Classification exhaustive : Non ; nouveaux éveils confirmés : 0. Source : Chapitre 23 · 17 avril 1298 16h08, REG-PASS-001, REG-ENV-001 et REG-CART-001
+- **Recensement des consciences : 100 %.** Classification exhaustive : Non ; nouveaux éveils confirmés : 0. Source : Chapitre 23 · 17 avril 1298 16h08, REG-CART-001, registres de diagnostic et transfert monumental
 
 ## Derniers événements attestés
-- 17 avr. 1298 · 15h49–15h54 — **Visite du Grand Carrefour puis Académie**. 8 visiteurs, PASS-TERR-039 franchi ; académie 48 ha, référentiel ×1 ; aucun cours. · C23
-- 17 avr. 1298 · 15h59 — **Participation de Darius**. Accès familial confirmé, Darius autorisé à enseigner occasionnellement ; coordination Varek à organiser. · C23
-- 17 avr. 1298 · 16h07–16h08 — **Séparation des essais militaires**. Uniquement Entraînement ; les trois autres parcelles exclues. Retour par 039 puis 020 vers Sauvage proposé, non engagé. · C23
 - 17 avr. 1298 · 16h08 — **Audit REG-PASS-001**. 92 liaisons et 184 extrémités / zones cartographiées. Noyaux Sauvage et Terrain de jeu protégés et permanents ; aucun temps ni mana dépensé, aucune création/déplacement. · C23 · REG-PASS-001
 - 17 avr. 1298 · 16h08 — **Relevé REG-ENV-001**. 4 005 001 points de terrain, 442 fiches environnementales, 27 962 courbes de 50 m. Aucun déplacement, mana ni temps RP ; 181 réceptions intérieures contrôlées. · C23 · REG-ENV-001
 - 17 avr. 1298 · 16h08 — **Relevé REG-CART-001**. 1 476 fiches architecturales et techniques, 2 792 ouvertures, 129 axes, 121 galeries, 559 conduites, 12 ponts ; aucun déplacement, mana ni temps RP ; 181 réceptions sans chevauchement bâti signalé. · C23 · REG-CART-001
+- 17 avr. 1298 · 16h08 — **Diagnostiques et foncier**. AUD-MORPH-001 et AUD-SOUT-001 partiels ; REG-FONC-001 actif, pas de correction. · C23
+- 17 avr. 1298 · 16h08 — **Transfert monumental 020/021**. R1-005 et R1-015 activés après transfert ; 80×80, réceptions 160×160 et 100m libre, rayon permanent250/surveillance500 ; aucun temps ni mana. · C23
+- 17 avr. 1298 · 16h08 — **REG-MORPH / EXP-STRUCT / REG-PORTANCE**. Registres actifs, essais artificiels conditionnels, aucun palier validé. · C23
 
 ## Dossiers ouverts : état, responsabilités et obstacles
-98 projets recensés ; 74 non clôturés au sens documentaire. Statuts : Terminé 23, À lancer 5, En cours 52, Actif 10, Suspendu 1, En attente 1, Exécuté · suivi 1, Préparation active 1, En préparation 1, Projet non activé 1, À organiser 1, En étude 1.
+105 projets recensés ; 80 non clôturés au sens documentaire. Statuts : Terminé 24, À lancer 5, En cours 52, Actif 13, Suspendu 1, En attente 1, Exécuté · suivi 1, Préparation active 1, En préparation 1, Projet non activé 1, À organiser 1, En étude 1, Partiel 1, Étude en cours 1, Activé sous conditions 1.
 
 ### Échéances encore ouvertes
 - **Premier essai territorial déchets** — Six essais réussis · Trent · échéance RP : 17 avril 1298 · vers 12h20. Échantillons intacts ; longues distances, volumes, liquides, dangereux à valider. · C23 12h26–12h42
@@ -65,23 +67,23 @@ Source principale : Chapitre 23 · 17 avril 1298 16h08, REG-PASS-001, REG-ENV-00
 - **Reconstitution de batailles historiques** — En étude · Cassian / Darius / Varek. Simulations possibles, données attestées distinctes des hypothèses, aucun scénario lancé.
 
 ### Derniers projets non clôturés (sélection)
-- **PROJ-PAYS-001** — En cours · Autorité / Issen. Anciennes emprises restaurées, sols et corridors préparés, jardins aménagés ; plantations massives attendent stocks.
-- **PROJ-MIL-NHK-001** — En cours · Maeris / Narziel / Varek. MIL-15 625 km² retenu pour étude détaillée ; architecture et reliefs à concevoir, aucune affectation automatique.
-- **BOT-COL-003** — En cours · Elenya / Issen. 13 lignes d’inventaire par unité ; transport terminé à 15h03, dépôt 15h05, réception/plantation à confirmer, originaux protégés.
-- **PROTO-ENT-001** — Préparation active · Varek / Draeven / Halvek. V3 : enseignement réciproque, évaluations, repos, rotations ; rangs C/S conservés, volontaire, aucune activation réelle.
-- **EXP-COMB-001** — En préparation · Halvek / spécialistes. Croiser les coefficients artificiels validés, suivi actif ; aucun essai combiné réel.
-- **Tournoi des officiers** — Projet non activé · Rei / Varek. Arène spéciale envisagée, catégories/règles et invitation Ilyra à étudier ; aucun chantier ni invitation.
 - **Programme pédagogique de Darius** — À organiser · Darius / Varek. Participation occasionnelle acceptée 15h59, compatible avec obligations à Auréliane ; aucun cours.
 - **Reconstitution de batailles historiques** — En étude · Cassian / Darius / Varek. Simulations possibles, données attestées distinctes des hypothèses, aucun scénario lancé.
+- **AUD-MORPH-001** — Partiel · Autorité / responsables compétents. Audit de compatibilité morphologique · Actualisation progressive par mesures individuelles ; masses, portance et itinéraires non certifiés.
+- **AUD-SOUT-001** — Étude en cours · Autorité / responsables compétents. Diagnostic souterrain V2 · Huit points de vigilance ; scénarios hydrologiques, aucune correction physique.
+- **REG-FONC-001** — Actif · Autorité / responsables compétents. Registre foncier dynamique · 40 000 km², volumes terrestres/souterrains/aériens ; pas de surface constructible nette attestée.
+- **REG-MORPH-001** — Actif · Autorité / responsables compétents. Registre morphologique individuel · 4 878 Liens présents et futurs, mesures accessibles seulement ; aucun Rappel.
+- **EXP-STRUCT-001** — Activé sous conditions · Autorité / responsables compétents. Programme expérimental de validation structurelle · 12 modules, artefacts seulement, PAR-004, interruption sur anomalie, aucun palier validé.
+- **REG-PORTANCE-001** — Actif · Autorité / responsables compétents. Registre portance · Résultats attendus ; aucun seuil admissible attesté.
 
 ## Limites de recherche et arbitrages
-18 limitations de recherche et 10 lacunes militaires renseignées ; sélection ci-dessous.
-- **Rappel automatique comptable** (Simulation) : Aucun Rappel ou prélèvement réel. · C23 11h56–12h12
+19 limitations de recherche et 10 lacunes militaires renseignées ; sélection ci-dessous.
 - **Accumulateurs runo-cristallins indépendants** (Expérimental) : Aucune recharge native ou automatique. · C23 12h26–12h42
 - **Accumulateurs runo-cristallins de mana souverain** (Expérimental) : Calibration à vide en préparation ; premier stockage 0,1 mana nécessite autorisation. · C23 12h26–12h42
 - **Maturation végétale expérimentale** (Expérimental) : Herbes et graminées réagissent bien. Jeunes arbres : solidité des racines à vérifier. Pas de maturité fruitière, coefficient opérationnel général, rendement ou exportation confirmé. Lots originels intacts ; aucun stock chiffré. · C23 14h06
 - **Enseignement martial réciproque Varek / Draeven** (Préparation active · activation réelle en attente) : Participation volontaire, intensité progressive adaptée au niveau réel de Varek, diversité des adversaires, repos subjectif, rotations compatibles commandement, évaluation individuelle, surveillance corporelle et spirituelle, arrêt possible ; aucune progression automatique, ni activation réelle. · C23 15h35–15h37
 - **Temporalité et gravité combinées** (Protocole en préparation) : Coefficients indépendamment validés seulement ; essais exclusivement artificiels au départ, aucun sujet réel. · C23 15h30–15h37 · programmes expérimentaux
+- **Validation structurelle expérimentale** (ACTIVÉ SOUS CONDITIONS) : Uniquement PAR-004, reproductions artificielles, aucun mort lié ni infrastructure réelle comme éprouvette, interruption sur anomalie. · C23 · 17 avril 1298 16h08 · AUD-MORPH-001, AUD-SOUT-001, REG-FONC-001 puis PROJ-PASS-MON-001 et REG-MORPH-001 (transfert confirmé MJ)
 - **Korr** : Deux rangs de pertes manquants et un rôle ; 98 actifs, pas 102. · v102
 - **Chevaux** : 4 rangs non établis, dont Sombrevent. · v91
 - **Nhar-Kel** : Maeris : rang explicitement non attesté ; grades individuels des officiers 63 à confirmer. · nhar
@@ -90,7 +92,7 @@ Source principale : Chapitre 23 · 17 avril 1298 16h08, REG-PASS-001, REG-ENV-00
 - **Total 4 878** : Mouvements, positions et identités des cohortes non intégralement renseignés ; solde souverain confirmé mais somme des fiches historiques non équivalente. · latest_state
 
 ## Révision récente et conventions
-- 17 avril 1298 · 16h08 · v22 · Relevé canonique documentaire MJ : REG-CART-001 C23-1608-ARCH-01, 1 476 fiches reprises sans doublement des 193 références antérieures, ouvertures, niveaux, fondations, routes, galeries, conduites, maquettes GLB et contrôle de 181 zones. Les 11 identifiants V1–V11 désignent à la fois un objet de plan et un axe, non deux infrastructures. Aucune modification physique ni consommation, Liens inchangés.
+- 17 avril 1298 · 16h08 · v23 · Validation MJ et changement physique confirmé (portails seulement) : AUD-MORPH/SOUT partiels, REG-FONC actif, transfert exécuté 020/021 sur R1-005/R1-015, protections 250/500m, REG-MORPH et REG-PORTANCE actifs, EXP-STRUCT activé sous conditions. Aucun temps/mana ni nouvelle liaison ; sources terrain/architecture originales conservées en instantanés, données actuelles superposées. Annexe documentaire : 36 paroles et engagements sourcés, sans créer ni modifier une promesse RP.
 - Rang distinct du grade ; ne jamais déduire une identité d’un total.
 - Les événements du joueur ne sont actifs qu’après validation MJ.
 - Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.
@@ -108,6 +110,8 @@ Source principale : Chapitre 23 · 17 avril 1298 16h08, REG-PASS-001, REG-ENV-00
 ## Registres ciblés
 - [État canonique](/data/canon.md)
 - [Atlas](/data/atlas.md)
+- [Serments et promesses](/data/promises.md)
+- [Conseil des infrastructures](/data/governance.md)
 - [Environnement REG-ENV-001](/data/environment.md)
 - [Architecture REG-CART-001](/data/architecture.md)
 - [Portails et passages](/data/passages.md)

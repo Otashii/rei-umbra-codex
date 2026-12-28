@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "17c5ff85d60aa5dc",
-  "codex_version": "22",
-  "updated_at_utc": "2026-12-28T23:09:31+00:00",
+  "revision": "ed91098d57ac5388",
+  "codex_version": "23",
+  "updated_at_utc": "2026-12-28T23:30:22+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
@@ -16,7 +16,7 @@
   "sovereign": "Rei Umbra",
   "queen": "Serya Vael’Shir",
   "location": "Nécropole · Parcelle Entraînement · Académie militaire (devant le passage de retour)",
-  "source": "Chapitre 23 · 17 avril 1298 16h08, REG-PASS-001, REG-ENV-001 et REG-CART-001",
+  "source": "Chapitre 23 · 17 avril 1298 16h08, REG-CART-001, registres de diagnostic et transfert monumental",
   "military_updated_rp": "17 avril 1298 · 16h08",
   "facts": [
     {
@@ -51,7 +51,7 @@
       "label": "Territoire",
       "value": 40000,
       "unit": "km²",
-      "source": "Chapitre 23 · 17 avril 1298 16h08, REG-PASS-001, REG-ENV-001 et REG-CART-001",
+      "source": "Chapitre 23 · 17 avril 1298 16h08, REG-CART-001, registres de diagnostic et transfert monumental",
       "note": "4 parcelles répertoriées."
     },
     {
@@ -65,29 +65,29 @@
       "label": "Passages territoriaux actifs",
       "value": 89,
       "unit": null,
-      "source": "C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)",
+      "source": "C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001",
       "note": "0 entrée(s) réservée(s) répertoriée(s), non additionnées aux actifs."
     },
     {
       "label": "Extrémités et zones de réception protégées",
       "value": 184,
       "unit": null,
-      "source": "C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)",
+      "source": "C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001",
       "note": "181 NEC et 3 externes en repères indépendants ; 0 chevauchement de zones."
     },
     {
       "label": "PASS-TERR-020 — Parcelle Sauvage",
       "value": "100000, 0, 184",
       "unit": "m (NEC XYZ)",
-      "source": "C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)",
-      "note": "Noyau permanent rayon 100 m, couronne surveillée 250 m, exclu du renouvellement."
+      "source": "C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001",
+      "note": "Noyau permanent rayon 250 m, couronne surveillée 500 m, exclu du renouvellement."
     },
     {
       "label": "PASS-TERR-021 — Terrain de jeu",
       "value": "200000, 0, 236",
       "unit": "m (NEC XYZ)",
-      "source": "C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)",
-      "note": "Noyau permanent rayon 100 m, couronne surveillée 250 m, exclu du renouvellement."
+      "source": "C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001",
+      "note": "Noyau permanent rayon 250 m, couronne surveillée 500 m, exclu du renouvellement."
     },
     {
       "label": "REG-ENV-001 — relevé environnemental",
@@ -102,6 +102,20 @@
       "unit": "fiches",
       "source": "C23 · 17 avril 1298 16h08 · REG-CART-001 C23-1608-ARCH-01, relevé MJ (aucune modification physique)",
       "note": "193 références historiques conservées ; 2792 ouvertures, 129 axes, 121 galeries, 559 conduites, 12 ponts. Pas de modification physique. Charges, hautes eaux et raccordements terminaux non certifiés. Voir architecture.md."
+    },
+    {
+      "label": "Conseil des infrastructures",
+      "value": "AUD-MORPH partiel ; AUD-SOUT V2 en cours ; REG-FONC actif",
+      "unit": null,
+      "source": "C23 · 17 avril 1298 16h08 · AUD-MORPH-001, AUD-SOUT-001, REG-FONC-001 puis PROJ-PASS-MON-001 et REG-MORPH-001 (transfert confirmé MJ)",
+      "note": "REG-MORPH/REG-PORTANCE actifs, EXP-STRUCT conditionnel et essais artificiels PAR-004 seulement. Aucun palier validé. Voir governance.md."
+    },
+    {
+      "label": "Registre des paroles",
+      "value": 36,
+      "unit": "engagements historiques et conditionnels",
+      "source": null,
+      "note": "Sources documentaires et dernier état attesté ; ne pas assimiler absence de preuve à rupture. Voir promises.md."
     },
     {
       "label": "Routes territoriales cotées (global)",
@@ -149,29 +163,11 @@
       "label": "Recensement des consciences",
       "value": 100,
       "unit": "%",
-      "source": "Chapitre 23 · 17 avril 1298 16h08, REG-PASS-001, REG-ENV-001 et REG-CART-001",
+      "source": "Chapitre 23 · 17 avril 1298 16h08, REG-CART-001, registres de diagnostic et transfert monumental",
       "note": "Classification exhaustive : Non ; nouveaux éveils confirmés : 0."
     }
   ],
   "recent_events": [
-    {
-      "date_rp": "17 avr. 1298 · 15h49–15h54",
-      "title": "Visite du Grand Carrefour puis Académie",
-      "detail": "8 visiteurs, PASS-TERR-039 franchi ; académie 48 ha, référentiel ×1 ; aucun cours.",
-      "source": "C23"
-    },
-    {
-      "date_rp": "17 avr. 1298 · 15h59",
-      "title": "Participation de Darius",
-      "detail": "Accès familial confirmé, Darius autorisé à enseigner occasionnellement ; coordination Varek à organiser.",
-      "source": "C23"
-    },
-    {
-      "date_rp": "17 avr. 1298 · 16h07–16h08",
-      "title": "Séparation des essais militaires",
-      "detail": "Uniquement Entraînement ; les trois autres parcelles exclues. Retour par 039 puis 020 vers Sauvage proposé, non engagé.",
-      "source": "C23"
-    },
     {
       "date_rp": "17 avr. 1298 · 16h08",
       "title": "Audit REG-PASS-001",
@@ -189,13 +185,31 @@
       "title": "Relevé REG-CART-001",
       "detail": "1 476 fiches architecturales et techniques, 2 792 ouvertures, 129 axes, 121 galeries, 559 conduites, 12 ponts ; aucun déplacement, mana ni temps RP ; 181 réceptions sans chevauchement bâti signalé.",
       "source": "C23 · REG-CART-001"
+    },
+    {
+      "date_rp": "17 avr. 1298 · 16h08",
+      "title": "Diagnostiques et foncier",
+      "detail": "AUD-MORPH-001 et AUD-SOUT-001 partiels ; REG-FONC-001 actif, pas de correction.",
+      "source": "C23"
+    },
+    {
+      "date_rp": "17 avr. 1298 · 16h08",
+      "title": "Transfert monumental 020/021",
+      "detail": "R1-005 et R1-015 activés après transfert ; 80×80, réceptions 160×160 et 100m libre, rayon permanent250/surveillance500 ; aucun temps ni mana.",
+      "source": "C23"
+    },
+    {
+      "date_rp": "17 avr. 1298 · 16h08",
+      "title": "REG-MORPH / EXP-STRUCT / REG-PORTANCE",
+      "detail": "Registres actifs, essais artificiels conditionnels, aucun palier validé.",
+      "source": "C23"
     }
   ],
   "projects_summary": {
-    "Terminé": 23,
+    "Terminé": 24,
     "À lancer": 5,
     "En cours": 52,
-    "Actif": 10,
+    "Actif": 13,
     "Suspendu": 1,
     "En attente": 1,
     "Exécuté · suivi": 1,
@@ -203,47 +217,14 @@
     "En préparation": 1,
     "Projet non activé": 1,
     "À organiser": 1,
-    "En étude": 1
+    "En étude": 1,
+    "Partiel": 1,
+    "Étude en cours": 1,
+    "Activé sous conditions": 1
   },
-  "projects_total": 98,
-  "open_project_count": 74,
+  "projects_total": 105,
+  "open_project_count": 80,
   "recent_open_projects": [
-    {
-      "name": "PROJ-PAYS-001",
-      "state": "En cours",
-      "owner": "Autorité / Issen",
-      "note": "Anciennes emprises restaurées, sols et corridors préparés, jardins aménagés ; plantations massives attendent stocks."
-    },
-    {
-      "name": "PROJ-MIL-NHK-001",
-      "state": "En cours",
-      "owner": "Maeris / Narziel / Varek",
-      "note": "MIL-15 625 km² retenu pour étude détaillée ; architecture et reliefs à concevoir, aucune affectation automatique."
-    },
-    {
-      "name": "BOT-COL-003",
-      "state": "En cours",
-      "owner": "Elenya / Issen",
-      "note": "13 lignes d’inventaire par unité ; transport terminé à 15h03, dépôt 15h05, réception/plantation à confirmer, originaux protégés."
-    },
-    {
-      "name": "PROTO-ENT-001",
-      "state": "Préparation active",
-      "owner": "Varek / Draeven / Halvek",
-      "note": "V3 : enseignement réciproque, évaluations, repos, rotations ; rangs C/S conservés, volontaire, aucune activation réelle."
-    },
-    {
-      "name": "EXP-COMB-001",
-      "state": "En préparation",
-      "owner": "Halvek / spécialistes",
-      "note": "Croiser les coefficients artificiels validés, suivi actif ; aucun essai combiné réel."
-    },
-    {
-      "name": "Tournoi des officiers",
-      "state": "Projet non activé",
-      "owner": "Rei / Varek",
-      "note": "Arène spéciale envisagée, catégories/règles et invitation Ilyra à étudier ; aucun chantier ni invitation."
-    },
     {
       "name": "Programme pédagogique de Darius",
       "state": "À organiser",
@@ -255,6 +236,42 @@
       "state": "En étude",
       "owner": "Cassian / Darius / Varek",
       "note": "Simulations possibles, données attestées distinctes des hypothèses, aucun scénario lancé."
+    },
+    {
+      "name": "AUD-MORPH-001",
+      "state": "Partiel",
+      "owner": "Autorité / responsables compétents",
+      "note": "Audit de compatibilité morphologique · Actualisation progressive par mesures individuelles ; masses, portance et itinéraires non certifiés."
+    },
+    {
+      "name": "AUD-SOUT-001",
+      "state": "Étude en cours",
+      "owner": "Autorité / responsables compétents",
+      "note": "Diagnostic souterrain V2 · Huit points de vigilance ; scénarios hydrologiques, aucune correction physique."
+    },
+    {
+      "name": "REG-FONC-001",
+      "state": "Actif",
+      "owner": "Autorité / responsables compétents",
+      "note": "Registre foncier dynamique · 40 000 km², volumes terrestres/souterrains/aériens ; pas de surface constructible nette attestée."
+    },
+    {
+      "name": "REG-MORPH-001",
+      "state": "Actif",
+      "owner": "Autorité / responsables compétents",
+      "note": "Registre morphologique individuel · 4 878 Liens présents et futurs, mesures accessibles seulement ; aucun Rappel."
+    },
+    {
+      "name": "EXP-STRUCT-001",
+      "state": "Activé sous conditions",
+      "owner": "Autorité / responsables compétents",
+      "note": "Programme expérimental de validation structurelle · 12 modules, artefacts seulement, PAR-004, interruption sur anomalie, aucun palier validé."
+    },
+    {
+      "name": "REG-PORTANCE-001",
+      "state": "Actif",
+      "owner": "Autorité / responsables compétents",
+      "note": "Registre portance · Résultats attendus ; aucun seuil admissible attesté."
     }
   ],
   "intrigues": [
@@ -425,16 +442,8 @@
       "note": "BOT-COL-003 au carrefour. Stocks Confins en essai ; pas de plantation massive ou floraison attestée."
     }
   ],
-  "research_limit_count": 18,
+  "research_limit_count": 19,
   "research_limits": [
-    {
-      "id": "EXP-RAP-URG-001",
-      "name": "Rappel automatique comptable",
-      "state": "Simulation",
-      "owner": "Halvek / Sept Cercles",
-      "source": "C23 11h56–12h12",
-      "limits": "Aucun Rappel ou prélèvement réel."
-    },
     {
       "id": "PROJ-URG-001",
       "name": "Accumulateurs runo-cristallins indépendants",
@@ -474,6 +483,14 @@
       "owner": "Halvek / spécialistes",
       "source": "C23 15h30–15h37 · programmes expérimentaux",
       "limits": "Coefficients indépendamment validés seulement ; essais exclusivement artificiels au départ, aucun sujet réel."
+    },
+    {
+      "id": "EXP-STRUCT-001",
+      "name": "Validation structurelle expérimentale",
+      "state": "ACTIVÉ SOUS CONDITIONS",
+      "owner": "Trent / Caeldran / Halvek / Varek",
+      "source": "C23 · 17 avril 1298 16h08 · AUD-MORPH-001, AUD-SOUT-001, REG-FONC-001 puis PROJ-PASS-MON-001 et REG-MORPH-001 (transfert confirmé MJ)",
+      "limits": "Uniquement PAR-004, reproductions artificielles, aucun mort lié ni infrastructure réelle comme éprouvette, interruption sur anomalie."
     }
   ],
   "audit_gap_count": 10,
@@ -516,9 +533,9 @@
   },
   "latest_change": {
     "date_rp": "17 avril 1298 · 16h08",
-    "version": "22",
-    "event": "REG-CART-001 C23-1608-ARCH-01, 1 476 fiches reprises sans doublement des 193 références antérieures, ouvertures, niveaux, fondations, routes, galeries, conduites, maquettes GLB et contrôle de 181 zones. Les 11 identifiants V1–V11 désignent à la fois un objet de plan et un axe, non deux infrastructures. Aucune modification physique ni consommation, Liens inchangés.",
-    "type": "Relevé canonique documentaire MJ"
+    "version": "23",
+    "event": "AUD-MORPH/SOUT partiels, REG-FONC actif, transfert exécuté 020/021 sur R1-005/R1-015, protections 250/500m, REG-MORPH et REG-PORTANCE actifs, EXP-STRUCT activé sous conditions. Aucun temps/mana ni nouvelle liaison ; sources terrain/architecture originales conservées en instantanés, données actuelles superposées. Annexe documentaire : 36 paroles et engagements sourcés, sans créer ni modifier une promesse RP.",
+    "type": "Validation MJ et changement physique confirmé (portails seulement)"
   },
   "limitations": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -540,6 +557,14 @@
     {
       "label": "Atlas",
       "path": "/data/atlas.md"
+    },
+    {
+      "label": "Serments et promesses",
+      "path": "/data/promises.md"
+    },
+    {
+      "label": "Conseil des infrastructures",
+      "path": "/data/governance.md"
     },
     {
       "label": "Environnement REG-ENV-001",
