@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "3768f7df68385207",
-  "codex_version": "18",
-  "updated_at_utc": "2026-12-28T20:16:09+00:00",
+  "revision": "9f9883f17f1e38c0",
+  "codex_version": "19",
+  "updated_at_utc": "2026-12-28T20:36:15+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
@@ -10,7 +10,8 @@
     "Les événements du joueur ne sont actifs qu’après validation MJ.",
     "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.",
     "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif.",
-    "Essais militaires uniquement dans la parcelle Entraînement, pas dans les parcelles Citadelle, Sauvage et Terrain de jeu ; circulation et résidence des unités permises selon accès."
+    "Essais militaires uniquement dans la parcelle Entraînement, pas dans les parcelles Citadelle, Sauvage et Terrain de jeu ; circulation et résidence des unités permises selon accès.",
+    "Les coordonnées de seuils de référentiels différents ne sont ni comparables ni reliées par une distance physique. Les protections ne modifient pas les permissions ni le gabarit ; aucune maîtrise territoriale extérieure."
   ],
   "registry": {
     "schema_version": 1,
@@ -211,8 +212,9 @@
         "destination": "Auréliane",
         "type": "royal",
         "status": "actif",
-        "summary": "Portail royal maintenu à Auréliane. Alimentation naturelle du domaine ; entretien personnel 0 mana/h depuis le 16 avril 21h31. Coût de traversée non attesté dans cette fiche.",
-        "source": "C22 16 avr. 21h31 ; C23 registre"
+        "summary": "Portail royal maintenu à Auréliane. Alimentation naturelle du domaine ; entretien personnel 0 mana/h depuis le 16 avril 21h31. Coût de traversée non attesté dans cette fiche. · REG-PASS-001 : seuils locaux XYZ cotés, référentiels indépendants, contrôle limité aux seuils.",
+        "source": "C22 16 avr. 21h31 ; C23 registre ; C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)",
+        "passage_id": "C1"
       },
       {
         "id": "PORT-ROY-CONF",
@@ -221,8 +223,9 @@
         "destination": "Confins de Noire-Ronce",
         "type": "royal",
         "status": "actif",
-        "summary": "Accès royal vers les Confins, distinct de la rupture naturelle de 1258. Alimentation native, 0 mana/h personnel.",
-        "source": "C22 16 avr. 21h31 ; C23"
+        "summary": "Accès royal vers les Confins, distinct de la rupture naturelle de 1258. Alimentation native, 0 mana/h personnel. · REG-PASS-001 : seuils locaux XYZ cotés, référentiels indépendants, contrôle limité aux seuils.",
+        "source": "C22 16 avr. 21h31 ; C23 ; C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)",
+        "passage_id": "C2"
       },
       {
         "id": "PORT-ROY-NHAR",
@@ -231,8 +234,9 @@
         "destination": "Nhar-Kel",
         "type": "royal",
         "status": "actif",
-        "summary": "Passage maintenu. Alimentation native, 0 mana/h personnel.",
-        "source": "C22 16 avr. 21h31 ; C23"
+        "summary": "Passage maintenu. Alimentation native, 0 mana/h personnel. · REG-PASS-001 : seuils locaux XYZ cotés, référentiels indépendants, contrôle limité aux seuils.",
+        "source": "C22 16 avr. 21h31 ; C23 ; C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)",
+        "passage_id": "C3"
       },
       {
         "id": "PORT-NAT-VEY",

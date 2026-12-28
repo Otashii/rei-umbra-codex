@@ -1,6 +1,6 @@
 # Chronologie
 
-Canon : 17 avril 1298 · 16h08 · révision 3768f7df68385207 · actualisation 2026-12-28T20:16:09+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 9f9883f17f1e38c0 · actualisation 2026-12-28T20:36:15+00:00. Lecture seule.
 
 | Date | Événement | Résultat | Source |
 | --- | --- | --- | --- |
@@ -61,6 +61,7 @@ Canon : 17 avril 1298 · 16h08 · révision 3768f7df68385207 · actualisation 20
 | 17 avr. 1298 · 15h49–15h54 | Visite du Grand Carrefour puis Académie | 8 visiteurs, PASS-TERR-039 franchi ; académie 48 ha, référentiel ×1 ; aucun cours. | C23 |
 | 17 avr. 1298 · 15h59 | Participation de Darius | Accès familial confirmé, Darius autorisé à enseigner occasionnellement ; coordination Varek à organiser. | C23 |
 | 17 avr. 1298 · 16h07–16h08 | Séparation des essais militaires | Uniquement Entraînement ; les trois autres parcelles exclues. Retour par 039 puis 020 vers Sauvage proposé, non engagé. | C23 |
+| 17 avr. 1298 · 16h08 | Audit REG-PASS-001 | 92 liaisons et 184 extrémités / zones cartographiées. Noyaux Sauvage et Terrain de jeu protégés et permanents ; aucun temps ni mana dépensé, aucune création/déplacement. | C23 · REG-PASS-001 |
 
 ## Journal des Liens
 | Date | Total | Événement | Source |

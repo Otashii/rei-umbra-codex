@@ -1,6 +1,6 @@
 # Historique des modifications
 
-Canon : 17 avril 1298 · 16h08 · révision 3768f7df68385207 · actualisation 2026-12-28T20:16:09+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 9f9883f17f1e38c0 · actualisation 2026-12-28T20:36:15+00:00. Lecture seule.
 
 | Date RP | Version | Événement | Type |
 | --- | --- | --- | --- |
@@ -22,6 +22,7 @@ Canon : 17 avril 1298 · 16h08 · révision 3768f7df68385207 · actualisation 20
 | 17 avril 1298 · 14h08 | 16 | Consolidation documentaire des formations, interface militaire et matrice des affectations/rangs ; premiers essais botaniques attestés, position des trois géants, continuité familiale. Aucun changement de solde. 11 dossiers, 332 lignes documentaires, 26 cadres kaelrathis à ventiler par corps (24 non nommés), 9 wyvernes 6C/3D ; aucune affectation inventée. | Canon + documentation |
 | 17 avril 1298 · 15h30 | 17 | BOT-COL-003 livré au carrefour (inventaire mixte 13 lignes), Umbra découvrent les aménagements, quatre commandes cartographiques et audit expérimental ajoutés. Temporalité ×25 stable sur modèles artificiels, ×50 matériel stable ; gravité matière stable aux paliers jusqu’à ×5, ×10 à répéter. Aucun sujet réel, aucun coefficient activé, aucun changement de géométrie ni solde 4 878. | Canon + registre |
 | 17 avril 1298 · 16h08 | 18 | Programmes expérimentaux automatisés conditionnels, notifications actives ; EXP-COMB-001 et PROTO-ENT-001 V3 préparés. Visite familiale du Grand Carrefour et de l’Académie ; Darius autorisé à enseigner, réserve alimentaire 6000 m², essais militaires exclusivement Entraînement. 7 commandes (4 formulations documentaires, 3 exactes). Aucune transformation ni changement de Liens. | Canon + protocoles |
+| 17 avril 1298 · 16h08 | 19 | Audit REG-PASS-001 C23-1608 : 89 passages territoriaux, 3 royaux, 184 XYZ, orientations/aires de réception, restrictions, raccordements et protections. Noyaux Sauvage Z184 et Jeu Z236 protégés. 0 modification physique, 0 chevauchement de zones, 72 occupées/169 libres. Coordonnées locales externes distinctes. Cartes 2D/3D et itinéraires actualisés. | Canon + cartographie |
 
 | Date RP | Registre militaire |
 | --- | --- |

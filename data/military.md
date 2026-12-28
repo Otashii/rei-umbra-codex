@@ -1,6 +1,6 @@
 # Registre militaire consolidé
 
-Canon : 17 avril 1298 · 16h08 · révision 3768f7df68385207 · actualisation 2026-12-28T20:16:09+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 9f9883f17f1e38c0 · actualisation 2026-12-28T20:36:15+00:00. Lecture seule.
 
 [Ventilation détaillée des armées, rôles, rangs et affectations](army-detail.md) · [JSON](army-detail.json)
 

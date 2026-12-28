@@ -1,6 +1,6 @@
 # Projets et chantiers
 
-Canon : 17 avril 1298 · 16h08 · révision 3768f7df68385207 · actualisation 2026-12-28T20:16:09+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 9f9883f17f1e38c0 · actualisation 2026-12-28T20:36:15+00:00. Lecture seule.
 
 | Projet | État | Responsables | Résultats / obstacles | Échéance |
 | --- | --- | --- | --- | --- |
@@ -101,5 +101,6 @@ Canon : 17 avril 1298 · 16h08 · révision 3768f7df68385207 · actualisation 20
 | Tournoi des officiers | Projet non activé | Rei / Varek | Arène spéciale envisagée, catégories/règles et invitation Ilyra à étudier ; aucun chantier ni invitation. | Non attesté |
 | Programme pédagogique de Darius | À organiser | Darius / Varek | Participation occasionnelle acceptée 15h59, compatible avec obligations à Auréliane ; aucun cours. | Non attesté |
 | Reconstitution de batailles historiques | En étude | Cassian / Darius / Varek | Simulations possibles, données attestées distinctes des hypothèses, aucun scénario lancé. | Non attesté |
+| REG-PASS-001 · Audit complet | Terminé | Autorité / Rei | 92 liaisons, 184 seuils et zones ; noyaux centraux protégés. Toutes les cotes antérieures conservées, aucune création ou translation. | Non attesté |
 
 

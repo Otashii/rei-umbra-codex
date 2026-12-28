@@ -1,38 +1,41 @@
 # Briefing MJ
 
-Canon : 17 avril 1298 · 16h08 · révision 3768f7df68385207 · actualisation 2026-12-28T20:16:09+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 9f9883f17f1e38c0 · actualisation 2026-12-28T20:36:15+00:00. Lecture seule.
 
 (HRP : briefing documentaire, lecture seule. Ne pas exécuter automatiquement. Ne pas faire progresser le RP.)
-**17 avril 1298 · 16h08 · édition 18**
+**17 avril 1298 · 16h08 · édition 19**
 Souverain : Rei Umbra · Reine : Serya Vael’Shir · Lieu : Nécropole · Parcelle Entraînement · Académie militaire (devant le passage de retour).
-Source principale : Chapitre 23 · 17 avril 1298, 15h30–16h08 ; relevé militaire : 17 avril 1298 · 16h08.
+Source principale : Chapitre 23 · 17 avril 1298 16h08, addendum REG-PASS-001 ; relevé militaire : 17 avril 1298 · 16h08.
 
 ## Situation actuelle
 - **Liens actifs : 4878.** Solde canonique ; ne pas additionner morts nommés, cohortes de provenance et fiches historiques. Source : 17 avril 1298 · 16h08
 - **Mana personnel : 285 mana.** Maximum 285 Source : 17 avril 1298 · 16h08
 - **Soleil noir — réserve : 197.1 unités.** Affectées 100 ; libres 97.1. Affectation ≠ extraction. Source : 17 avril 1298 · 16h08
 - **Soleil noir — alimentation native autorisée : Non.** Source : 17 avril 1298 · 16h08
-- **Territoire : 40000 km².** 4 parcelles répertoriées. Source : Chapitre 23 · 17 avril 1298, 15h30–16h08
+- **Territoire : 40000 km².** 4 parcelles répertoriées. Source : Chapitre 23 · 17 avril 1298 16h08, addendum REG-PASS-001
 - **Portails royaux actifs : 3.** Auréliane, Confins de Noire-Ronce, Nhar-Kel Source : 17 avril 1298 · 16h08
-- **Passages territoriaux actifs : 89.** 0 entrée(s) réservée(s) répertoriée(s), non additionnées aux actifs. Source : C23 13h00–14h02 · PROJ-TERR-001 V3
+- **Passages territoriaux actifs : 89.** 0 entrée(s) réservée(s) répertoriée(s), non additionnées aux actifs. Source : C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)
+- **Extrémités et zones de réception protégées : 184.** 181 NEC et 3 externes en repères indépendants ; 0 chevauchement de zones. Source : C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)
+- **PASS-TERR-020 — Parcelle Sauvage : 100000, 0, 184 m (NEC XYZ).** Noyau permanent rayon 100 m, couronne surveillée 250 m, exclu du renouvellement. Source : C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)
+- **PASS-TERR-021 — Terrain de jeu : 200000, 0, 236 m (NEC XYZ).** Noyau permanent rayon 100 m, couronne surveillée 250 m, exclu du renouvellement. Source : C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)
 - **Routes territoriales cotées (global) : Non communiqué.** V3 : cinq axes principaux cotés, total territorial non communiqué. Dernier total 12h26 avant travaux : 1503187 m. Source : C23 13h00–14h02 · PROJ-TERR-001 V3 ; totaux historiques 12h26 (avant refonte), nouveaux totaux NON COMMUNIQUÉS.
 - **Galeries techniques territoriales (global) : Non communiqué.** Source : C23 13h00–14h02 · PROJ-TERR-001 V3 ; derniers totaux 12h26 antérieurs à V3 ; nouveaux métrés non communiqués.
 - **Conduites territoriales (global) : Non communiqué.** Source : C23 13h00–14h02 · PROJ-TERR-001 V3 ; derniers totaux 12h26 antérieurs à V3 ; nouveaux métrés non communiqués.
 - **Eau réellement stockée (dernier relevé) : 60 m³.** Capacité nominale réseau relevé : 60000 m³, pas un stock réel. Source : 17 avril 1298 09h29–09h33
 - **Banque de semences — stock : Non communiqué.** Quantité bancaire non attestée ; BOT-COL-003 livré au carrefour 15h05, réception/inventaire par Issen à confirmer. Lots originaux à conserver. Source : C23 11h18–11h46
 - **Collecteurs intelligents : 1384.** 877.76 m³ de capacité nominale ; volume réellement rempli non déduit. Source : C23 11h56–12h12
-- **Recensement des consciences : 100 %.** Classification exhaustive : Non ; nouveaux éveils confirmés : 0. Source : Chapitre 23 · 17 avril 1298, 15h30–16h08
+- **Recensement des consciences : 100 %.** Classification exhaustive : Non ; nouveaux éveils confirmés : 0. Source : Chapitre 23 · 17 avril 1298 16h08, addendum REG-PASS-001
 
 ## Derniers événements attestés
-- 17 avr. 1298 · 15h33 — **Programmes expérimentaux étendus**. Deux programmes étendus ; PROTO-ENT-001 et EXP-COMB-001 préparés, aucun combattant engagé. · C23
 - 17 avr. 1298 · 15h35–15h37 — **Notifications et protocole V3**. Notifications de validations/anomalies actives, Varek C et Draeven S, enseignement volontaire réciproque préparé. · C23
 - 17 avr. 1298 · 15h45 — **Réserve alimentaire**. 6 000 m² couverts (6 entrepôts), stocks et capacité massique inconnus. · C23
 - 17 avr. 1298 · 15h49–15h54 — **Visite du Grand Carrefour puis Académie**. 8 visiteurs, PASS-TERR-039 franchi ; académie 48 ha, référentiel ×1 ; aucun cours. · C23
 - 17 avr. 1298 · 15h59 — **Participation de Darius**. Accès familial confirmé, Darius autorisé à enseigner occasionnellement ; coordination Varek à organiser. · C23
 - 17 avr. 1298 · 16h07–16h08 — **Séparation des essais militaires**. Uniquement Entraînement ; les trois autres parcelles exclues. Retour par 039 puis 020 vers Sauvage proposé, non engagé. · C23
+- 17 avr. 1298 · 16h08 — **Audit REG-PASS-001**. 92 liaisons et 184 extrémités / zones cartographiées. Noyaux Sauvage et Terrain de jeu protégés et permanents ; aucun temps ni mana dépensé, aucune création/déplacement. · C23 · REG-PASS-001
 
 ## Dossiers ouverts : état, responsabilités et obstacles
-97 projets recensés ; 74 non clôturés au sens documentaire. Statuts : Terminé 22, À lancer 5, En cours 52, Actif 10, Suspendu 1, En attente 1, Exécuté · suivi 1, Préparation active 1, En préparation 1, Projet non activé 1, À organiser 1, En étude 1.
+98 projets recensés ; 74 non clôturés au sens documentaire. Statuts : Terminé 23, À lancer 5, En cours 52, Actif 10, Suspendu 1, En attente 1, Exécuté · suivi 1, Préparation active 1, En préparation 1, Projet non activé 1, À organiser 1, En étude 1.
 
 ### Échéances encore ouvertes
 - **Premier essai territorial déchets** — Six essais réussis · Trent · échéance RP : 17 avril 1298 · vers 12h20. Échantillons intacts ; longues distances, volumes, liquides, dangereux à valider. · C23 12h26–12h42
@@ -85,12 +88,13 @@ Source principale : Chapitre 23 · 17 avril 1298, 15h30–16h08 ; relevé milita
 - **Total 4 878** : Mouvements, positions et identités des cohortes non intégralement renseignés ; solde souverain confirmé mais somme des fiches historiques non équivalente. · latest_state
 
 ## Révision récente et conventions
-- 17 avril 1298 · 16h08 · v18 · Canon + protocoles : Programmes expérimentaux automatisés conditionnels, notifications actives ; EXP-COMB-001 et PROTO-ENT-001 V3 préparés. Visite familiale du Grand Carrefour et de l’Académie ; Darius autorisé à enseigner, réserve alimentaire 6000 m², essais militaires exclusivement Entraînement. 7 commandes (4 formulations documentaires, 3 exactes). Aucune transformation ni changement de Liens.
+- 17 avril 1298 · 16h08 · v19 · Canon + cartographie : Audit REG-PASS-001 C23-1608 : 89 passages territoriaux, 3 royaux, 184 XYZ, orientations/aires de réception, restrictions, raccordements et protections. Noyaux Sauvage Z184 et Jeu Z236 protégés. 0 modification physique, 0 chevauchement de zones, 72 occupées/169 libres. Coordonnées locales externes distinctes. Cartes 2D/3D et itinéraires actualisés.
 - Rang distinct du grade ; ne jamais déduire une identité d’un total.
 - Les événements du joueur ne sont actifs qu’après validation MJ.
 - Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.
 - Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif.
 - Essais militaires uniquement dans la parcelle Entraînement, pas dans les parcelles Citadelle, Sauvage et Terrain de jeu ; circulation et résidence des unités permises selon accès.
+- Les coordonnées de seuils de référentiels différents ne sont ni comparables ni reliées par une distance physique. Les protections ne modifient pas les permissions ni le gabarit ; aucune maîtrise territoriale extérieure.
 - Lecture documentaire partielle : les jalons ne couvrent pas toutes les scènes, les listes ci-dessus sont des sélections.
 - Un état expérimental, une prévisualisation, une affectation nominale et une validation effective ne sont pas interchangeables.
 - Aucune consigne d’action, aucune progression narrative, aucun tirage et aucun secret MJ non joué ne sont inclus.
@@ -99,6 +103,7 @@ Source principale : Chapitre 23 · 17 avril 1298, 15h30–16h08 ; relevé milita
 ## Registres ciblés
 - [État canonique](/data/canon.md)
 - [Atlas](/data/atlas.md)
+- [Portails et passages](/data/passages.md)
 - [Armées](/data/military.md)
 - [Liens](/data/links-index.md)
 - [Énergie](/data/energy.md)

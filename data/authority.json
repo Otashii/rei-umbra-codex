@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "3768f7df68385207",
-  "codex_version": "18",
-  "updated_at_utc": "2026-12-28T20:16:09+00:00",
+  "revision": "9f9883f17f1e38c0",
+  "codex_version": "19",
+  "updated_at_utc": "2026-12-28T20:36:15+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": "CONSULTÉ ne signifie pas ACTIF. Les standards créés sans secteur désigné ne s’appliquent pas globalement.",
@@ -6369,6 +6369,31 @@
       "historical": false,
       "copy_text": "Autorité de Nécropole, intégration au protocole PROTO-ENT-001 d'un programme d'enseignement martial réciproque entre Varek de rang C et Draeven de rang S, adaptation progressive de l'intensité des affrontements, transmission des techniques maîtrisées, exploitation des compétences tactiques respectives et évaluation régulière de la progression individuelle, sans activation réelle.",
       "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-285",
+      "group": "Atlas dynamique et passages",
+      "name": "Audit cartographique intégral des portails et passages",
+      "status": "EXÉCUTÉ",
+      "detail": "92 liaisons, 184 seuils et zones sûres ; noyaux centraux Sauvage/Jeu protégés, sans transformation physique ni temps RP.",
+      "source": "C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)",
+      "category_ids": [
+        "10",
+        "11",
+        "16",
+        "18",
+        "19",
+        "21"
+      ],
+      "topics": [
+        "dimension",
+        "territoire",
+        "observation",
+        "securite"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, audit cartographique intégral de tous les passages territoriaux et portails interdimensionnels actifs, relevé pour chaque identifiant des coordonnées XYZ exactes des deux extrémités dans leur référentiel respectif, de l'altitude, de l'environnement immédiat, de l'orientation, des dimensions utiles, des restrictions d'accès et des voies de raccordement. Actualisation de l'Atlas dynamique et du registre des passages, sans création, déplacement ni modification physique.",
+      "copy_kind": "Originale"
     }
   ],
   "standards": [
@@ -6648,11 +6673,11 @@
       "type": "Protocole permanent",
       "status": "ACTIF / PROGRAMMÉ",
       "category": "Automatisation",
-      "source": "C22 R381",
+      "source": "C22 R381 ; C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)",
       "related_commands": [
         "AU-008"
       ],
-      "scope": "Hebdomadaire, évacuation H−2, contrôle, fermeture H0 1h et validation. Premier renouvellement attendu 23 avril.",
+      "scope": "H−2 entrées suspendues, sorties sûres. H0 vide intégral noyau inclus, surface/altitude/profondeur ; report si occupé. Fermeture 1h, noyau central 100 m et altitude du seuil exclus du remodelage, couronne 100–250 m adaptée ; réouverture après validation sol/eau/issue. Premier cycle 23 avril, heure inconnue.",
       "copy_text": "Autorité de Nécropole, application du standard de renouvellement hebdomadaire conditionnel du Terrain de jeu, évacuation et contrôle de présence deux heures avant, report si un occupant reste, fermeture durant une heure après validation, remise à plat et régénération cohérente du terrain, protections des occupants et infrastructures, réouverture après contrôle souverain.",
       "copy_kind": "Formulation réutilisable"
     },
@@ -6821,7 +6846,7 @@
       "related_commands": [
         "AU-065"
       ],
-      "scope": "Bidirectionnel permanent et illimité, entretien 0 ; seuil d’essai supprimé.",
+      "scope": "Bidirectionnel permanent et illimité, entretien 0 ; seuil d’essai supprimé. Audit 16h08 : ouverture 8×8 m, libre dans domaine hors résidence privée, protection des deux zones ; aucune modification physique.",
       "copy_text": "Autorité de nécropole, création d'un passage royal permanent entre la citadelle au carrefour des portails et le chalet de Nerys, ajout d'un panneau indiquant la destination devant chaque entrée du passage, aucune limite de franchissement",
       "copy_kind": "Originale"
     },
@@ -7453,11 +7478,12 @@
       "name": "Registre passages",
       "type": "Standard / registre permanent",
       "status": "ACTIF",
-      "scope": "89 passages actifs ; 3 destinations cognitives translatées, XYZ exacts non tous communiqués ; 241 emplacements du plan V2 restent candidats.",
+      "scope": "Actif ; 89 territoriaux + 3 interdimensionnels, 184 seuils et zones protégées (181 NEC, 3 repères indépendants) ; 0 chevauchement entre zones, 0 modification physique, 72 places occupées /169 libres. Autorisations inchangées.",
       "category": "Domaine",
-      "source": "C23 11h03–11h18",
+      "source": "C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)",
       "related_commands": [
-        "AU-226"
+        "AU-226",
+        "AU-285"
       ],
       "copy_text": "Autorité de Nécropole, création d'un registre dynamique intégral des passages territoriaux, identifiants, coordonnées des deux extrémités, dimensions, destinations, restrictions, capacité, état, temporalité, gravitation, historique et connexions aux réseaux routiers, intégration à l'Atlas dynamique et aux tables cartographiques.",
       "copy_kind": "Originale"
@@ -9150,6 +9176,10 @@
     {
       "title": "C23 15h35–15h37 · commande originale",
       "text": "Autorité de Nécropole, intégration au protocole PROTO-ENT-001 d'un programme d'enseignement martial réciproque entre Varek de rang C et Draeven de rang S, adaptation progressive de l'intensité des affrontements, transmission des techniques maîtrisées, exploitation des compétences tactiques respectives et évaluation régulière de la progression individuelle, sans activation réelle."
+    },
+    {
+      "title": "C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) · commande originale",
+      "text": "Autorité de Nécropole, audit cartographique intégral de tous les passages territoriaux et portails interdimensionnels actifs, relevé pour chaque identifiant des coordonnées XYZ exactes des deux extrémités dans leur référentiel respectif, de l'altitude, de l'environnement immédiat, de l'orientation, des dimensions utiles, des restrictions d'accès et des voies de raccordement. Actualisation de l'Atlas dynamique et du registre des passages, sans création, déplacement ni modification physique."
     }
   ],
   "magic_registry": {
@@ -9426,11 +9456,11 @@
       "type": "Protocole permanent",
       "status": "ACTIF / PROGRAMMÉ",
       "category": "Automatisation",
-      "source": "C22 R381",
+      "source": "C22 R381 ; C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)",
       "related_commands": [
         "AU-008"
       ],
-      "scope": "Hebdomadaire, évacuation H−2, contrôle, fermeture H0 1h et validation. Premier renouvellement attendu 23 avril.",
+      "scope": "H−2 entrées suspendues, sorties sûres. H0 vide intégral noyau inclus, surface/altitude/profondeur ; report si occupé. Fermeture 1h, noyau central 100 m et altitude du seuil exclus du remodelage, couronne 100–250 m adaptée ; réouverture après validation sol/eau/issue. Premier cycle 23 avril, heure inconnue.",
       "copy_text": "Autorité de Nécropole, application du standard de renouvellement hebdomadaire conditionnel du Terrain de jeu, évacuation et contrôle de présence deux heures avant, report si un occupant reste, fermeture durant une heure après validation, remise à plat et régénération cohérente du terrain, protections des occupants et infrastructures, réouverture après contrôle souverain.",
       "copy_kind": "Formulation réutilisable"
     },
@@ -9599,7 +9629,7 @@
       "related_commands": [
         "AU-065"
       ],
-      "scope": "Bidirectionnel permanent et illimité, entretien 0 ; seuil d’essai supprimé.",
+      "scope": "Bidirectionnel permanent et illimité, entretien 0 ; seuil d’essai supprimé. Audit 16h08 : ouverture 8×8 m, libre dans domaine hors résidence privée, protection des deux zones ; aucune modification physique.",
       "copy_text": "Autorité de nécropole, création d'un passage royal permanent entre la citadelle au carrefour des portails et le chalet de Nerys, ajout d'un panneau indiquant la destination devant chaque entrée du passage, aucune limite de franchissement",
       "copy_kind": "Originale"
     },
@@ -10231,11 +10261,12 @@
       "name": "Registre passages",
       "type": "Standard / registre permanent",
       "status": "ACTIF",
-      "scope": "89 passages actifs ; 3 destinations cognitives translatées, XYZ exacts non tous communiqués ; 241 emplacements du plan V2 restent candidats.",
+      "scope": "Actif ; 89 territoriaux + 3 interdimensionnels, 184 seuils et zones protégées (181 NEC, 3 repères indépendants) ; 0 chevauchement entre zones, 0 modification physique, 72 places occupées /169 libres. Autorisations inchangées.",
       "category": "Domaine",
-      "source": "C23 11h03–11h18",
+      "source": "C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)",
       "related_commands": [
-        "AU-226"
+        "AU-226",
+        "AU-285"
       ],
       "copy_text": "Autorité de Nécropole, création d'un registre dynamique intégral des passages territoriaux, identifiants, coordonnées des deux extrémités, dimensions, destinations, restrictions, capacité, état, temporalité, gravitation, historique et connexions aux réseaux routiers, intégration à l'Atlas dynamique et aux tables cartographiques.",
       "copy_kind": "Originale"

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "3768f7df68385207",
-  "codex_version": "18",
-  "updated_at_utc": "2026-12-28T20:16:09+00:00",
+  "revision": "9f9883f17f1e38c0",
+  "codex_version": "19",
+  "updated_at_utc": "2026-12-28T20:36:15+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
@@ -10,12 +10,13 @@
     "Les événements du joueur ne sont actifs qu’après validation MJ.",
     "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.",
     "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif.",
-    "Essais militaires uniquement dans la parcelle Entraînement, pas dans les parcelles Citadelle, Sauvage et Terrain de jeu ; circulation et résidence des unités permises selon accès."
+    "Essais militaires uniquement dans la parcelle Entraînement, pas dans les parcelles Citadelle, Sauvage et Terrain de jeu ; circulation et résidence des unités permises selon accès.",
+    "Les coordonnées de seuils de référentiels différents ne sont ni comparables ni reliées par une distance physique. Les protections ne modifient pas les permissions ni le gabarit ; aucune maîtrise territoriale extérieure."
   ],
   "sovereign": "Rei Umbra",
   "queen": "Serya Vael’Shir",
   "location": "Nécropole · Parcelle Entraînement · Académie militaire (devant le passage de retour)",
-  "source": "Chapitre 23 · 17 avril 1298, 15h30–16h08",
+  "source": "Chapitre 23 · 17 avril 1298 16h08, addendum REG-PASS-001",
   "military_updated_rp": "17 avril 1298 · 16h08",
   "facts": [
     {
@@ -50,7 +51,7 @@
       "label": "Territoire",
       "value": 40000,
       "unit": "km²",
-      "source": "Chapitre 23 · 17 avril 1298, 15h30–16h08",
+      "source": "Chapitre 23 · 17 avril 1298 16h08, addendum REG-PASS-001",
       "note": "4 parcelles répertoriées."
     },
     {
@@ -64,8 +65,29 @@
       "label": "Passages territoriaux actifs",
       "value": 89,
       "unit": null,
-      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "source": "C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)",
       "note": "0 entrée(s) réservée(s) répertoriée(s), non additionnées aux actifs."
+    },
+    {
+      "label": "Extrémités et zones de réception protégées",
+      "value": 184,
+      "unit": null,
+      "source": "C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)",
+      "note": "181 NEC et 3 externes en repères indépendants ; 0 chevauchement de zones."
+    },
+    {
+      "label": "PASS-TERR-020 — Parcelle Sauvage",
+      "value": "100000, 0, 184",
+      "unit": "m (NEC XYZ)",
+      "source": "C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)",
+      "note": "Noyau permanent rayon 100 m, couronne surveillée 250 m, exclu du renouvellement."
+    },
+    {
+      "label": "PASS-TERR-021 — Terrain de jeu",
+      "value": "200000, 0, 236",
+      "unit": "m (NEC XYZ)",
+      "source": "C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)",
+      "note": "Noyau permanent rayon 100 m, couronne surveillée 250 m, exclu du renouvellement."
     },
     {
       "label": "Routes territoriales cotées (global)",
@@ -113,17 +135,11 @@
       "label": "Recensement des consciences",
       "value": 100,
       "unit": "%",
-      "source": "Chapitre 23 · 17 avril 1298, 15h30–16h08",
+      "source": "Chapitre 23 · 17 avril 1298 16h08, addendum REG-PASS-001",
       "note": "Classification exhaustive : Non ; nouveaux éveils confirmés : 0."
     }
   ],
   "recent_events": [
-    {
-      "date_rp": "17 avr. 1298 · 15h33",
-      "title": "Programmes expérimentaux étendus",
-      "detail": "Deux programmes étendus ; PROTO-ENT-001 et EXP-COMB-001 préparés, aucun combattant engagé.",
-      "source": "C23"
-    },
     {
       "date_rp": "17 avr. 1298 · 15h35–15h37",
       "title": "Notifications et protocole V3",
@@ -153,10 +169,16 @@
       "title": "Séparation des essais militaires",
       "detail": "Uniquement Entraînement ; les trois autres parcelles exclues. Retour par 039 puis 020 vers Sauvage proposé, non engagé.",
       "source": "C23"
+    },
+    {
+      "date_rp": "17 avr. 1298 · 16h08",
+      "title": "Audit REG-PASS-001",
+      "detail": "92 liaisons et 184 extrémités / zones cartographiées. Noyaux Sauvage et Terrain de jeu protégés et permanents ; aucun temps ni mana dépensé, aucune création/déplacement.",
+      "source": "C23 · REG-PASS-001"
     }
   ],
   "projects_summary": {
-    "Terminé": 22,
+    "Terminé": 23,
     "À lancer": 5,
     "En cours": 52,
     "Actif": 10,
@@ -169,7 +191,7 @@
     "À organiser": 1,
     "En étude": 1
   },
-  "projects_total": 97,
+  "projects_total": 98,
   "open_project_count": 74,
   "recent_open_projects": [
     {
@@ -475,9 +497,9 @@
   ],
   "latest_change": {
     "date_rp": "17 avril 1298 · 16h08",
-    "version": "18",
-    "event": "Programmes expérimentaux automatisés conditionnels, notifications actives ; EXP-COMB-001 et PROTO-ENT-001 V3 préparés. Visite familiale du Grand Carrefour et de l’Académie ; Darius autorisé à enseigner, réserve alimentaire 6000 m², essais militaires exclusivement Entraînement. 7 commandes (4 formulations documentaires, 3 exactes). Aucune transformation ni changement de Liens.",
-    "type": "Canon + protocoles"
+    "version": "19",
+    "event": "Audit REG-PASS-001 C23-1608 : 89 passages territoriaux, 3 royaux, 184 XYZ, orientations/aires de réception, restrictions, raccordements et protections. Noyaux Sauvage Z184 et Jeu Z236 protégés. 0 modification physique, 0 chevauchement de zones, 72 occupées/169 libres. Coordonnées locales externes distinctes. Cartes 2D/3D et itinéraires actualisés.",
+    "type": "Canon + cartographie"
   },
   "limitations": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -485,6 +507,7 @@
     "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.",
     "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif.",
     "Essais militaires uniquement dans la parcelle Entraînement, pas dans les parcelles Citadelle, Sauvage et Terrain de jeu ; circulation et résidence des unités permises selon accès.",
+    "Les coordonnées de seuils de référentiels différents ne sont ni comparables ni reliées par une distance physique. Les protections ne modifient pas les permissions ni le gabarit ; aucune maîtrise territoriale extérieure.",
     "Lecture documentaire partielle : les jalons ne couvrent pas toutes les scènes, les listes ci-dessus sont des sélections.",
     "Un état expérimental, une prévisualisation, une affectation nominale et une validation effective ne sont pas interchangeables.",
     "Aucune consigne d’action, aucune progression narrative, aucun tirage et aucun secret MJ non joué ne sont inclus.",
@@ -498,6 +521,10 @@
     {
       "label": "Atlas",
       "path": "/data/atlas.md"
+    },
+    {
+      "label": "Portails et passages",
+      "path": "/data/passages.md"
     },
     {
       "label": "Armées",

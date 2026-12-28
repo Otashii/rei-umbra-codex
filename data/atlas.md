@@ -1,6 +1,6 @@
 # Atlas souverain
 
-Canon : 17 avril 1298 · 16h08 · révision 3768f7df68385207 · actualisation 2026-12-28T20:16:09+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 9f9883f17f1e38c0 · actualisation 2026-12-28T20:36:15+00:00. Lecture seule.
 
 ## Territoire
 | Parcelle | Centre X | Centre Y | Bornes X | Bornes Y | km² |
@@ -62,10 +62,10 @@ Canon : 17 avril 1298 · 16h08 · révision 3768f7df68385207 · actualisation 20
 | B | Esplanade primitive / cour royale | Enceinte, accès et cours | 0.0 | -222.0 | 420 | 240 | Non attesté | 0 | Entre les voies latérales |
 | B1 | Monument primitif | Enceinte, accès et cours | 0.0 | -222.0 | Ø 24 | — | 24.0 | 0 | Centre de la cour, socle circulaire |
 | C | Carrefour des portails | Enceinte, accès et cours | -380.0 | 0.0 | 180 | 152 | Non attesté | 0 | Axe de la porte ouest |
-| C1 | Auréliane | Enceinte, accès et cours | -440.0 | 40.0 | — | — | Non attesté | 0 | Interdimensionnel • point de franchissement |
-| C2 | Confins de Noire-Ronce | Enceinte, accès et cours | -380.0 | 40.0 | — | — | Non attesté | 0 | Interdimensionnel • point de franchissement |
-| C3 | Nhar-Kel | Enceinte, accès et cours | -320.0 | 40.0 | — | — | Non attesté | 0 | Interdimensionnel • point de franchissement |
-| C4 | Chalet Nerys | Enceinte, accès et cours | -380.0 | -45.0 | — | — | Non attesté | 0 | Territorial permanent • point de franchissement |
+| C1 | Auréliane | Enceinte, accès et cours | -440.0 | 40.0 | — | — | Non attesté | 0 | Interdimensionnel • point de franchissement · C1-A : seuil XYZ confirmé (ouverture 4 × 4 m, pas une surface au sol). |
+| C2 | Confins de Noire-Ronce | Enceinte, accès et cours | -380.0 | 40.0 | — | — | Non attesté | 0 | Interdimensionnel • point de franchissement · C2-A : seuil XYZ confirmé (ouverture 12 × 12 m, pas une surface au sol). |
+| C3 | Nhar-Kel | Enceinte, accès et cours | -320.0 | 40.0 | — | — | Non attesté | 0 | Interdimensionnel • point de franchissement · C3-A : seuil XYZ confirmé (ouverture 16 × 16 m, pas une surface au sol). |
+| C4 | Chalet Nerys | Enceinte, accès et cours | -380.0 | -45.0 | — | — | Non attesté | 0 | Territorial permanent • point de franchissement · PASS-TERR-001-A : seuil XYZ confirmé (ouverture 8 × 8 m, pas une surface au sol). |
 | D1 | Caserne ouest | Secteurs militaires et artisanaux | -430.0 | 330.0 | 240 | 108 | Non attesté | sol | Sud, cour D3 |
 | D2 | Caserne centrale | Secteurs militaires et artisanaux | -154.0 | 330.0 | 214 | 108 | Non attesté | sol | Sud, cour D3 |
 | D3 | Cour d’exercice | Secteurs militaires et artisanaux | -295.0 | 195.0 | 510 | 118 | Non attesté | sol | Par voie nord |
@@ -136,7 +136,7 @@ Canon : 17 avril 1298 · 16h08 · révision 3768f7df68385207 · actualisation 20
 | P3 | Pont en pierre | Route du chalet • points de franchissement | 12200.0 | 12600.0 | L 52 | l 5 | Non attesté | 482 | Axe de la route • PK 17571 m |
 | P4 | Pont en pierre | Route du chalet • points de franchissement | 14600.0 | 17200.0 | L 28 | l 5 | Non attesté | 743 | Axe de la route • PK 23152 m |
 | N | Chalet initial | Chalet • surfaces de plancher brutes | 18000.0 | 24000.0 | 12 | 10 | Non attesté | 1860 | Façade sud • deux niveaux de 120 m² Sanitaires STD-SAN-001 installés 09h29 ; 252 m² inchangés, confidentialité et mobilier préservés, eau chaude après validation locale. |
-| N0 | Passage permanent • sortie | Chalet • surfaces de plancher brutes | 18018.0 | 23978.0 | — | — | Non attesté | 1859 | Accès libre extérieur |
+| N0 | Passage permanent • sortie | Chalet • surfaces de plancher brutes | 18018.0 | 23978.0 | — | — | Non attesté | 1859 | Accès libre extérieur · PASS-TERR-001-B : seuil XYZ confirmé (ouverture 8 × 8 m, pas une surface au sol). |
 | N00 | Décroché du parvis | Chalet • surfaces de plancher brutes | 18000.0 | 23980.0 | — | — | Non attesté | 1859 | Fin de la chaussée |
 | N1 | Grand salon | Chalet • surfaces de plancher brutes | 17998.0 | 23998.0 | 8 | 6 | Non attesté | 1860 | Terrasse sud et cheminée |
 | N2 | Salle à manger | Chalet • surfaces de plancher brutes | 18004.0 | 23998.0 | 4 | 6 | Non attesté | 1860 | Entre salon et cuisine |
@@ -188,8 +188,8 @@ Canon : 17 avril 1298 · 16h08 · révision 3768f7df68385207 · actualisation 20
 | MIL-15 | Réserve méridionale | Parcelle Entraînement • secteurs | -87500 | -37500 | 25000 | 25000 | Non attesté | Non mesuré | Terrain naturel disponible ; 625 km² d’emprise brute incluant voies ; temporalité ×1, gravitation normale ; altitude et implantation individuelle des installations non communiquées. Aucun effectif affecté. |
 | MIL-16 | Logistique | Parcelle Entraînement • secteurs | -62500 | -37500 | 25000 | 25000 | Non attesté | Non mesuré | 12 entrepôts, 8 ateliers, espaces repos ; 625 km² d’emprise brute incluant voies ; temporalité ×1, gravitation normale ; altitude et implantation individuelle des installations non communiquées. Aucun effectif affecté. |
 | MIL-01-EXP-001 | Complexe d’expérimentation destructive | Parcelle Entraînement • complexe expérimental | -137500 | 37500 | Ø 6000 | — | 6000 | Non mesuré | Emprise 28,27 km² incluse dans MIL-01. Zone centrale Ø2000 m. Ouvrage fictif construit ; essais réels verrouillés avant validation, résistance maximale non attestée. Aucun vrai Lien impliqué. |
-| PASS-TERR-002-DEP | Arche de passage militaire | Enceinte, accès et cours | -440 | -45 | — | — | Non attesté | Non mesuré | PASS-TERR-002 ↔ MIL-12, ouverture utile 24 × 24 m (pas une emprise au sol attestée) ; ×1, 0 mana/h. |
-| PASS-TERR-002-DST | Sortie du passage militaire | Parcelle Entraînement • secteur Commandement | -62500 | -12500 | — | — | Non attesté | Non mesuré | PASS-TERR-002, MIL-12 Commandement ↔ Carrefour, ouverture utile 24 × 24 m ; ×1, 0 mana/h. |
+| PASS-TERR-002-DEP | Arche de passage militaire | Enceinte, accès et cours | -440 | -45 | — | — | Non attesté | 0 | PASS-TERR-002 ↔ MIL-12, ouverture utile 24 × 24 m (pas une emprise au sol attestée) ; ×1, 0 mana/h. · PASS-TERR-002-A : seuil XYZ confirmé (ouverture 24 × 24 m, pas une surface au sol). |
+| PASS-TERR-002-DST | Sortie du passage militaire | Parcelle Entraînement • secteur Commandement | -62500 | -12500 | — | — | Non attesté | 42 | PASS-TERR-002, MIL-12 Commandement ↔ Carrefour, ouverture utile 24 × 24 m ; ×1, 0 mana/h. · PASS-TERR-002-B : seuil XYZ confirmé (ouverture 24 × 24 m, pas une surface au sol). |
 | REL-01 | Massif occidental | Parcelle Entraînement • reliefs MIL-01 | -145000 | 38000 | 8000 | 12000 | Non attesté | Sommet 3200 m | Centre et dimensions attestés. Profil exact, altitude de base et coordonnées XYZ détaillées du sommet / fond non communiqués. |
 | REL-02 | Massif septentrional | Parcelle Entraînement • reliefs MIL-01 | -136000 | 46000 | 9000 | 6000 | Non attesté | Sommet 2650 m | Centre et dimensions attestés. Profil exact, altitude de base et coordonnées XYZ détaillées du sommet / fond non communiqués. |
 | REL-03 | Massif méridional | Parcelle Entraînement • reliefs MIL-01 | -137000 | 29000 | 10000 | 6000 | Non attesté | Sommet 1850 m | Centre et dimensions attestés. Profil exact, altitude de base et coordonnées XYZ détaillées du sommet / fond non communiqués. ; massif conducteur spécialisé à 10h38, non dupliqué. |
@@ -423,97 +423,97 @@ Surface brute : 246 km². Altitudes de base, points culminants XY, contours et c
 ## Passages territoriaux actifs
 | ID | Origine | Destination | Ouverture | État | Source |
 | --- | --- | --- | --- | --- | --- |
-| Passage initial | Carrefour des portails | Chalet Nerys | Non attesté | ACTIF | Non attesté |
-| PASS-TERR-002 | Carrefour des portails | MIL-12 Commandement | Non attesté | ACTIF | Non attesté |
-| PASS-TERR-003 | MIL-12-CAR-001 | MIL-01 Essais destructifs | [24, 24] | ACTIF | C23 10h06–10h14 |
-| PASS-TERR-004 | MIL-12-CAR-001 | MIL-02 Colosses | [80, 80] | ACTIF | C23 10h06–10h14 |
-| PASS-TERR-005 | MIL-12-CAR-001 | MIL-03 Combat aérien | [80, 80] | ACTIF | C23 10h06–10h14 |
-| PASS-TERR-006 | MIL-12-CAR-001 | MIL-04 Créatures terrestres | [24, 24] | ACTIF | C23 10h06–10h14 |
-| PASS-TERR-007 | MIL-12-CAR-001 | MIL-05 Corps de Magie | [24, 24] | ACTIF | C23 10h06–10h14 |
-| PASS-TERR-008 | MIL-12-CAR-001 | MIL-06 Armées historiques | [24, 24] | ACTIF | C23 10h06–10h14 |
-| PASS-TERR-009 | MIL-12-CAR-001 | MIL-07 Armée orque | [24, 24] | ACTIF | C23 10h06–10h14 |
-| PASS-TERR-010 | MIL-12-CAR-001 | MIL-08 Armée kaelrathie | [24, 24] | ACTIF | C23 10h06–10h14 |
-| PASS-TERR-011 | MIL-12-CAR-001 | MIL-09 Duels | [24, 24] | ACTIF | C23 10h06–10h14 |
-| PASS-TERR-012 | MIL-12-CAR-001 | MIL-10 Manœuvres communes | [24, 24] | ACTIF | C23 10h06–10h14 |
-| PASS-TERR-013 | MIL-12-CAR-001 | MIL-11 Petites formations | [24, 24] | ACTIF | C23 10h06–10h14 |
-| PASS-TERR-014 | MIL-12-CAR-001 | MIL-13 Réserve occidentale | [24, 24] | ACTIF | C23 10h06–10h14 |
-| PASS-TERR-015 | MIL-12-CAR-001 | MIL-14 Sièges et villes | [24, 24] | ACTIF | C23 10h06–10h14 |
-| PASS-TERR-016 | MIL-12-CAR-001 | MIL-15 Réserve méridionale | [24, 24] | ACTIF | C23 10h06–10h14 |
-| PASS-TERR-017 | MIL-12-CAR-001 | MIL-16 Logistique | [24, 24] | ACTIF | C23 10h06–10h14 |
-| PASS-TERR-018 | Carrefour de la Citadelle | CAR-TERR-001 | [24, 24] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-019 | CAR-TERR-001 | Parcelle Citadelle | [24, 24] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-020 | CAR-TERR-001 | Parcelle Sauvage | [24, 24] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-021 | CAR-TERR-001 | Terrain de jeu | [24, 24] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-022 | CAR-TERR-001 | Parcelle Entraînement | [24, 24] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-023 | CAR-TERR-001 | MIL-01 Essais destructifs | [80, 80] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-024 | CAR-TERR-001 | MIL-02 Colosses | [80, 80] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-025 | CAR-TERR-001 | MIL-03 Combat aérien | [80, 80] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-026 | CAR-TERR-001 | MIL-04 Créatures terrestres | [80, 80] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-027 | CAR-TERR-001 | MIL-05 Corps de Magie | [24, 24] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-028 | CAR-TERR-001 | MIL-06 Armées historiques | [24, 24] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-029 | CAR-TERR-001 | MIL-07 Armée orque | [24, 24] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-030 | CAR-TERR-001 | MIL-08 Armée kaelrathie | [24, 24] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-031 | CAR-TERR-001 | MIL-09 Duels | [24, 24] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-032 | CAR-TERR-001 | MIL-10 Manœuvres communes | [24, 24] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-033 | CAR-TERR-001 | MIL-11 Petites formations | [24, 24] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-034 | CAR-TERR-001 | MIL-12 Commandement | [24, 24] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-035 | CAR-TERR-001 | MIL-13 Réserve occidentale | [24, 24] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-036 | CAR-TERR-001 | MIL-14 Sièges et villes | [80, 80] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-037 | CAR-TERR-001 | MIL-15 Réserve méridionale | [24, 24] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-038 | CAR-TERR-001 | MIL-16 Logistique | [24, 24] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-039 | CAR-TERR-001 | Académie militaire | [24, 24] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-040 | CAR-TERR-001 | Complexe de production | [24, 24] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-041 | CAR-TERR-001 | Complexe de recherche magique | [24, 24] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-042 | CAR-TERR-001 | Complexe de destruction | [80, 80] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-043 | CAR-TERR-001 | Massif REL-01 | [80, 80] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-044 | CAR-TERR-001 | Massif REL-02 | [80, 80] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-045 | CAR-TERR-001 | Massif conducteur REL-03 | [24, 24] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-046 | CAR-TERR-001 | Canyon REL-04 | [24, 24] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-047 | CAR-TERR-001 | Plateau REL-05 | [24, 24] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-048 | CAR-TERR-001 | Centre cognitif | [24, 24] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-049 | CAR-TERR-001 | Centre de restauration initiale | [24, 24] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-050 | CAR-TERR-001 | Aire monumentale de restauration | [80, 80] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-051 | CAR-TERR-001 | Complexe botanique | [24, 24] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-052 | CAR-TERR-001 | Jardins d’Issen | [8, 8] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-053 | CAR-TERR-001 | Entrepôts alimentaires | [24, 24] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-054 | CAR-TERR-001 | Laboratoire biologique | [8, 8] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-055 | CAR-TERR-001 | Laboratoire spirituel | [8, 8] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-056 | CAR-TERR-001 | Périmètre du Sanctuaire des Soleils noirs | [8, 8] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-057 | CAR-TERR-001 | Périmètre du Chalet Nerys | [8, 8] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-058 | CAR-TERR-001 | Maison aethérienne I | [8, 8] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-059 | CAR-TERR-001 | Complexe de recyclage | [24, 24] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-060 | CAR-TERR-001 | Ateliers de la Citadelle | [24, 24] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-061 | CAR-TERR-001 | Casernes de la Citadelle | [24, 24] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-062 | CAR-TERR-001 | Aire des colosses de la Citadelle | [80, 80] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-063 | CAR-TERR-001 | Écuries de la Citadelle | [24, 24] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-064 | CAR-TERR-001 | HYD-001 | [8, 8] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-065 | CAR-TERR-001 | HYD-002 | [8, 8] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-066 | CAR-TERR-001 | HYD-003 | [8, 8] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-067 | CAR-TERR-001 | HYD-004 | [8, 8] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-068 | CAR-TERR-001 | HYD-005 | [8, 8] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-069 | CAR-TERR-001 | HYD-006 | [8, 8] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-070 | CAR-TERR-001 | HYD-007 | [8, 8] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-071 | CAR-TERR-001 | HYD-008 | [8, 8] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-072 | CAR-TERR-001 | HYD-009 | [8, 8] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-073 | CAR-TERR-001 | Installation hydraulique MIL-01 | [8, 8] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-074 | CAR-TERR-001 | Installation hydraulique MIL-02 | [8, 8] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-075 | CAR-TERR-001 | Installation hydraulique MIL-03 | [8, 8] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-076 | CAR-TERR-001 | Installation hydraulique MIL-04 | [8, 8] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-077 | CAR-TERR-001 | Installation hydraulique MIL-05 | [8, 8] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-078 | CAR-TERR-001 | Installation hydraulique MIL-06 | [8, 8] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-079 | CAR-TERR-001 | Installation hydraulique MIL-07 | [8, 8] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-080 | CAR-TERR-001 | Installation hydraulique MIL-08 | [8, 8] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-081 | CAR-TERR-001 | Installation hydraulique MIL-09 | [8, 8] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-082 | CAR-TERR-001 | Installation hydraulique MIL-10 | [8, 8] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-083 | CAR-TERR-001 | Installation hydraulique MIL-11 | [8, 8] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-084 | CAR-TERR-001 | Installation hydraulique MIL-12 | [8, 8] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-085 | CAR-TERR-001 | Installation hydraulique MIL-13 | [8, 8] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-086 | CAR-TERR-001 | Installation hydraulique MIL-14 | [8, 8] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-087 | CAR-TERR-001 | Installation hydraulique MIL-15 | [8, 8] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-088 | CAR-TERR-001 | Installation hydraulique MIL-16 | [8, 8] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
-| PASS-TERR-089 | CAR-TERR-001 | URG-001 | [8, 8] | ACTIF | C23 13h00–14h02 · PROJ-TERR-001 V3 |
+| PASS-TERR-001 | Carrefour des portails | Chalet Nerys | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-002 | Carrefour des portails | MIL-12 Commandement | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-003 | MIL-12-CAR-001 | MIL-01 Essais destructifs | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-004 | MIL-12-CAR-001 | MIL-02 Colosses | [80, 80] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-005 | MIL-12-CAR-001 | MIL-03 Combat aérien | [80, 80] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-006 | MIL-12-CAR-001 | MIL-04 Créatures terrestres | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-007 | MIL-12-CAR-001 | MIL-05 Corps de Magie | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-008 | MIL-12-CAR-001 | MIL-06 Armées historiques | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-009 | MIL-12-CAR-001 | MIL-07 Armée orque | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-010 | MIL-12-CAR-001 | MIL-08 Armée kaelrathie | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-011 | MIL-12-CAR-001 | MIL-09 Duels | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-012 | MIL-12-CAR-001 | MIL-10 Manœuvres communes | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-013 | MIL-12-CAR-001 | MIL-11 Petites formations | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-014 | MIL-12-CAR-001 | MIL-13 Réserve occidentale | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-015 | MIL-12-CAR-001 | MIL-14 Sièges et villes | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-016 | MIL-12-CAR-001 | MIL-15 Réserve méridionale | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-017 | MIL-12-CAR-001 | MIL-16 Logistique | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-018 | Carrefour de la Citadelle | CAR-TERR-001 | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-019 | CAR-TERR-001 | Parcelle Citadelle | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-020 | CAR-TERR-001 | Parcelle Sauvage | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-021 | CAR-TERR-001 | Terrain de jeu | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-022 | CAR-TERR-001 | Parcelle Entraînement | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-023 | CAR-TERR-001 | MIL-01 Essais destructifs | [80, 80] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-024 | CAR-TERR-001 | MIL-02 Colosses | [80, 80] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-025 | CAR-TERR-001 | MIL-03 Combat aérien | [80, 80] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-026 | CAR-TERR-001 | MIL-04 Créatures terrestres | [80, 80] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-027 | CAR-TERR-001 | MIL-05 Corps de Magie | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-028 | CAR-TERR-001 | MIL-06 Armées historiques | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-029 | CAR-TERR-001 | MIL-07 Armée orque | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-030 | CAR-TERR-001 | MIL-08 Armée kaelrathie | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-031 | CAR-TERR-001 | MIL-09 Duels | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-032 | CAR-TERR-001 | MIL-10 Manœuvres communes | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-033 | CAR-TERR-001 | MIL-11 Petites formations | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-034 | CAR-TERR-001 | MIL-12 Commandement | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-035 | CAR-TERR-001 | MIL-13 Réserve occidentale | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-036 | CAR-TERR-001 | MIL-14 Sièges et villes | [80, 80] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-037 | CAR-TERR-001 | MIL-15 Réserve méridionale | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-038 | CAR-TERR-001 | MIL-16 Logistique | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-039 | CAR-TERR-001 | Académie militaire | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-040 | CAR-TERR-001 | Complexe de production | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-041 | CAR-TERR-001 | Complexe de recherche magique | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-042 | CAR-TERR-001 | Complexe de destruction | [80, 80] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-043 | CAR-TERR-001 | Massif REL-01 | [80, 80] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-044 | CAR-TERR-001 | Massif REL-02 | [80, 80] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-045 | CAR-TERR-001 | Massif conducteur REL-03 | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-046 | CAR-TERR-001 | Canyon REL-04 | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-047 | CAR-TERR-001 | Plateau REL-05 | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-048 | CAR-TERR-001 | Centre cognitif | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-049 | CAR-TERR-001 | Centre de restauration initiale | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-050 | CAR-TERR-001 | Aire monumentale de restauration | [80, 80] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-051 | CAR-TERR-001 | Complexe botanique | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-052 | CAR-TERR-001 | Jardins d’Issen | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-053 | CAR-TERR-001 | Entrepôts alimentaires | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-054 | CAR-TERR-001 | Laboratoire biologique | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-055 | CAR-TERR-001 | Laboratoire spirituel | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-056 | CAR-TERR-001 | Périmètre du Sanctuaire des Soleils noirs | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-057 | CAR-TERR-001 | Périmètre du Chalet Nerys | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-058 | CAR-TERR-001 | Maison aethérienne I | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-059 | CAR-TERR-001 | Complexe de recyclage | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-060 | CAR-TERR-001 | Ateliers de la Citadelle | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-061 | CAR-TERR-001 | Casernes de la Citadelle | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-062 | CAR-TERR-001 | Aire des colosses de la Citadelle | [80, 80] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-063 | CAR-TERR-001 | Écuries de la Citadelle | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-064 | CAR-TERR-001 | HYD-001 | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-065 | CAR-TERR-001 | HYD-002 | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-066 | CAR-TERR-001 | HYD-003 | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-067 | CAR-TERR-001 | HYD-004 | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-068 | CAR-TERR-001 | HYD-005 | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-069 | CAR-TERR-001 | HYD-006 | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-070 | CAR-TERR-001 | HYD-007 | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-071 | CAR-TERR-001 | HYD-008 | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-072 | CAR-TERR-001 | HYD-009 | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-073 | CAR-TERR-001 | Installation hydraulique MIL-01 | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-074 | CAR-TERR-001 | Installation hydraulique MIL-02 | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-075 | CAR-TERR-001 | Installation hydraulique MIL-03 | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-076 | CAR-TERR-001 | Installation hydraulique MIL-04 | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-077 | CAR-TERR-001 | Installation hydraulique MIL-05 | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-078 | CAR-TERR-001 | Installation hydraulique MIL-06 | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-079 | CAR-TERR-001 | Installation hydraulique MIL-07 | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-080 | CAR-TERR-001 | Installation hydraulique MIL-08 | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-081 | CAR-TERR-001 | Installation hydraulique MIL-09 | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-082 | CAR-TERR-001 | Installation hydraulique MIL-10 | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-083 | CAR-TERR-001 | Installation hydraulique MIL-11 | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-084 | CAR-TERR-001 | Installation hydraulique MIL-12 | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-085 | CAR-TERR-001 | Installation hydraulique MIL-13 | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-086 | CAR-TERR-001 | Installation hydraulique MIL-14 | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-087 | CAR-TERR-001 | Installation hydraulique MIL-15 | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-088 | CAR-TERR-001 | Installation hydraulique MIL-16 | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
+| PASS-TERR-089 | CAR-TERR-001 | URG-001 | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
 
-La V3 cote les 241 places côté Grand Carrefour, dont 72 occupées, et 7 extrémités locales XY ; consulter master_plan_v3 et le registre JSON. Z non communiqué.
+L’audit 16h08 cote les 184 extrémités et zones de réception ; voir [passages.md](passages.md) et [passages.json](passages.json). Les 241 places (72 occupées, 169 libres) sont conservées. Les 7 extrémités XY de V3 restent historiques.
 
 ## Commande de consultation des mesures manquantes – non exécutée
 Autorité de Nécropole, consultation et export du référentiel topographique et hydrologique intégral des quatre parcelles, sans modification du territoire : pour chaque relief, massif, sommet, vallée, canyon, plateau, cours d’eau, lac, bassin et nappe, fournir ID stable, parcelle et secteur, limites XY métriques, points XYZ cotés et courbes de niveau, altitudes min/max et du terrain de base, coordonnées des sommets et fonds, tracé des rives et axes d’écoulement, sens, largeur, profondeur, profil longitudinal et débits lorsqu’attestés ; distinguer mesures exactes, approximations, lacunes et références historiques. Relever également les implantations, altitudes de base, hauteurs, niveaux et emprises des bâtiments, routes, ponts, galeries, conduites, passages et installations non encore cotés. Synchroniser ces relevés avec l’Atlas dynamique, sans construction, façonnage, changement de standard ou progression du temps RP ; fournir tableaux structurés et points de relevé exportables.
