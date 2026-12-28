@@ -1,0 +1,19 @@
+# Historique des modifications
+
+Canon : 17 avril 1298 · 08h49 · révision d60906fb0e9fef8c · actualisation 2026-12-28T14:18:08+00:00. Lecture seule.
+
+| Date RP | Version | Événement | Type |
+| --- | --- | --- | --- |
+| 17 avril 1298 · 08h43 | 01 | Atlas souverain v01 et recensement Autorité (aucune construction ajoutée). | Canon |
+| 17 avril 1298 · 08h43 | 02 | Ajout du registre des morts et armées ; regroupement documentaire. | Documentation |
+| 17 avril 1298 · 08h43 | 03 | Consolidation des matrices et exports de données ; pas de progression narrative. | Documentation |
+| 17 avril 1298 · 08h44 | 04 | Réorganisation territoriale validée : suppression seuil expérimental et reliefs témoins, conservation maison, mare naturalisée ; correction joueur des Orcs du Sanctuaire ; répertoire Authority et standards. | Canon + documentation |
+| 17 avril 1298 · 08h49 | 05 | PAL-CART-001 et STD-CART-001 ; DEL-CART-001 ; REG-PROJ-001 ; STD-TERR-002. Copie des vraies commandes dans Autorité. Préparation miroir GitHub. Banque des 47 visuels V15.1 et plan de masse historique. | Canon + documentation |
+
+| Date RP | Registre militaire |
+| --- | --- |
+| 17 avril 1298 · 08h43 | Initialisation de l’index : diagnostic et derniers états attestés. Décomptes partiels et sources historiques séparés. |
+| 17 avril 1298 · consolidation documentaire | Index Varkhen, matrice des métiers kaelrathis, V9.1 et annexe V10.2, rangs Drakûn/Rokkesh/Veshkar, 31 fouisseurs + 11 corrosifs, sous-unités Nhar-Kel et Dernier Seuil, lacunes à faire arbitrer par MJ. Aucun changement de canon joué. |
+| 17 avril 1298 · 08h44 | Correction joueur : 66 Orcs du Sanctuaire déjà affectés, retrait de la pseudo-formation sans affectation ; conservation de l’instantané historique V10.2 et des rangs. |
+
+

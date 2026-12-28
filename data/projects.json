@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "revision": "d60906fb0e9fef8c",
+  "codex_version": "5",
+  "updated_at_utc": "2026-12-28T14:18:08+00:00",
+  "date_rp": "17 avril 1298 · 08h49",
+  "mode": "lecture seule",
+  "rules": [
+    "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
+    "Les événements du joueur ne sont actifs qu’après validation MJ.",
+    "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis."
+  ],
+  "projects": [
+    {
+      "name": "Atlas dynamique",
+      "state": "Terminé",
+      "owners": "Rei / Autorité",
+      "result_and_blocker": "Créé 08h43 ; actualisé 08h44 et 08h45 (PAL-CART-001). Historique préservé.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Visite de l’observatoire",
+      "state": "À lancer",
+      "owners": "Saëlan / Caeldran",
+      "result_and_blocker": "Structure à +24 m, Ø48 m ; instruments et fonctionnement à vérifier.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Table cartographique souveraine",
+      "state": "Terminé",
+      "owners": "Rei / Trent / Caeldran",
+      "result_and_blocker": "PAL-CART-001 créée 08h45, table standard STD-CART-001 à 08h46 ; simulations seules, validation obligatoire.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Subdivisions territoriales",
+      "state": "En cours",
+      "owners": "Rei / Trent / Caeldran",
+      "result_and_blocker": "STD-TERR-002 permanent 08h49 ; 3 parcelles, 0 régions, 0 districts. Implantations non décidées.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Laboratoire botanique",
+      "state": "À lancer",
+      "owners": "Rei / Issen",
+      "result_and_blocker": "Étude ; graines et semences réelles, pollinisation et diversité.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Banque de semences",
+      "state": "À lancer",
+      "owners": "Issen",
+      "result_and_blocker": "Standard préservation enregistré ; emplacement à définir.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Végétalisation / reboisement",
+      "state": "À lancer",
+      "owners": "Issen / Serya / Mirelya",
+      "result_and_blocker": "Mirelya s’occupe des premières semences ; importations et désignation de zones à confirmer.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Entraînement à temporalité accélérée",
+      "state": "À lancer",
+      "owners": "Rei / Varek / Draeven / Maeris",
+      "result_and_blocker": "Zone non créée ; gravitation consultée seulement.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Zone d’essais destructifs",
+      "state": "À lancer",
+      "owners": "Rei",
+      "result_and_blocker": "Confinement et restauration à étudier ; installation non créée.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Délégation technique",
+      "state": "En cours",
+      "owners": "Rei / Trent / Caeldran",
+      "result_and_blocker": "DEL-CART-001 actif pour Trent et Caeldran : conception, annotation et simulation ; construction/façonnage exclus. Aucune délégation supplémentaire à Issen attestée.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Éclairage des rues",
+      "state": "En cours",
+      "owners": "Trent / Caeldran",
+      "result_and_blocker": "Premier modèle runique ; standard pas encore validé.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Aménagement urbain",
+      "state": "En cours",
+      "owners": "Trent / Caeldran",
+      "result_and_blocker": "Trent/Caeldran peuvent préparer les propositions cartographiques ; REG-PROJ-001 actif ; aucun quartier nouveau créé.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Diagnostic des consciences",
+      "state": "En cours",
+      "owners": "Autorité",
+      "result_and_blocker": "4 878 liens ; 20 du Dernier Seuil analysés. 4 conscients, 2 latents, 1 fragmentaire, 13 non détectables.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Laboratoire spirituel",
+      "state": "En cours",
+      "owners": "Halvek / Falko / Sept Cercles",
+      "result_and_blocker": "×10 ; ~92 h simulées à 08 h. Modèle Sarthak authentique indisponible.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Protection multicouche",
+      "state": "En cours",
+      "owners": "Spécialistes spirituels",
+      "result_and_blocker": "Piste à expérimenter ; modification des vrais liens sur validation seulement.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Sanctuaire des Soleils noirs",
+      "state": "En cours",
+      "owners": "Falko / Halvek",
+      "result_and_blocker": "1 socle actif, 1 expérimental à vide, 8 restants. 197,3 unités.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Conservation Soleil noir",
+      "state": "Échéance",
+      "owners": "Falko",
+      "result_and_blocker": "Essai prolongé attendu le 17 avril à 11 h 29 RP.",
+      "deadline_rp": "17 avril 1298 · 11h29"
+    },
+    {
+      "name": "Matrice énergétique",
+      "state": "En cours",
+      "owners": "Falko / Halvek",
+      "result_and_blocker": "Prototype testé sans charge, transfert réel non autorisé.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Agriculture témoin",
+      "state": "En cours",
+      "owners": "Issen / Drogash",
+      "result_and_blocker": "3 parcelles ×1, irrigation étudiée.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Comparaison des fruits",
+      "state": "En cours",
+      "owners": "Edric",
+      "result_and_blocker": "Expérience hors conservation permanente.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Forge et menuiserie",
+      "state": "En cours",
+      "owners": "Dhorim / Hadrik / Oruhn",
+      "result_and_blocker": "Outillage et premiers assemblages.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Dispositifs runiques et chamaniques",
+      "state": "En cours",
+      "owners": "Halvek / Sept Cercles",
+      "result_and_blocker": "Essais sur supports inertes.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Renforcement royal / Noire",
+      "state": "En cours",
+      "owners": "Mogra / Nargul / Falko",
+      "result_and_blocker": "Réseaux expérimentaux et compatibilité à étudier.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Huitième Cercle permanent",
+      "state": "En cours",
+      "owners": "Sept Cercles",
+      "result_and_blocker": "Étude des connexions et stabilité.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Bracelets de stockage du mana",
+      "state": "En cours",
+      "owners": "Falko / Halvek",
+      "result_and_blocker": "Concepts, aucun objet chargé.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Équipement de Dren",
+      "state": "En cours",
+      "owners": "Dren / Trent",
+      "result_and_blocker": "Supports de balises ; validation fonctionnelle restante.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Acides / substances corrosives",
+      "state": "En cours",
+      "owners": "Spécialistes concernés",
+      "result_and_blocker": "Comparaison des échantillons.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Grande ouverture des colosses",
+      "state": "À lancer",
+      "owners": "Trent / Caeldran",
+      "result_and_blocker": "Ouverture monumentale toujours à l’étude.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Recherche historique et religieuse",
+      "state": "En cours",
+      "owners": "Maeris / Caeldran / Saëlan",
+      "result_and_blocker": "Classement et préparation des recherches ; aucun dieu identifié.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Reconstruction de Nhar-Kel",
+      "state": "En cours",
+      "owners": "Maeris / Caeldran",
+      "result_and_blocker": "Reconnaissance prévue aujourd’hui.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Coordination contre le dragon",
+      "state": "À lancer",
+      "owners": "Varek / Draeven / Maeris",
+      "result_and_blocker": "Réunion à organiser ; état stratégique uniquement.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Entraînement conjoint",
+      "state": "En cours",
+      "owners": "Varek / Draeven",
+      "result_and_blocker": "Poursuivi sans incident spirituel.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Surveillance des Confins",
+      "state": "En cours",
+      "owners": "Voss / Edric",
+      "result_and_blocker": "Maintenue sans alerte nouvelle.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Plaque mobile de l’Enclume",
+      "state": "Terminé",
+      "owners": "Trent / Halvek",
+      "result_and_blocker": "Terminée, transit validé.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Registre dynamique des projets architecturaux et territoriaux",
+      "state": "Terminé",
+      "owners": "Rei / Trent / Caeldran",
+      "result_and_blocker": "REG-PROJ-001 actif, état de validation, métrés et versions synchronisés avec Atlas. Les projets physiques nécessitent toujours validation.",
+      "deadline_rp": null
+    }
+  ],
+  "registration": {
+    "id": "REG-PROJ-001",
+    "status": "ACTIF",
+    "fields": [
+      "Identifiant unique et nom",
+      "Auteur et responsables",
+      "XYZ",
+      "Plans, coupes, métrés",
+      "Quantités de matériaux",
+      "Contraintes structurelles",
+      "Intersections réseaux",
+      "Dépendances",
+      "Estimation des travaux",
+      "Historique versions",
+      "Validation souveraine",
+      "Avancement physique synchronisé avec Atlas"
+    ],
+    "source": "C23 08h46–08h48",
+    "note": "Projets existants référencés selon informations disponibles ; métrés inconnus à compléter. Aucune construction automatiquement exécutée."
+  },
+  "delegations": [
+    {
+      "id": "DEL-CART-001",
+      "beneficiaries": [
+        "Trent",
+        "Caeldran"
+      ],
+      "duration": "Permanente",
+      "status": "ACTIF",
+      "scope": "Tables cartographiques souveraines présentes et futures, restrictions confidentielles",
+      "allowed": [
+        "Consultation",
+        "Annotation",
+        "Conception",
+        "Simulation",
+        "Prévisualisation",
+        "Collaboration",
+        "Enregistrement des projets"
+      ],
+      "denied": [
+        "Construction souveraine",
+        "Façonnage territorial",
+        "Modification des standards",
+        "Transmission des permissions"
+      ],
+      "revocable": "Immédiate sur ordre royal",
+      "authentication": "Individuelle par signature spirituelle",
+      "approval_before_execution": "Validation souveraine obligatoire",
+      "source": "C23 08h46–08h48"
+    }
+  ]
+}

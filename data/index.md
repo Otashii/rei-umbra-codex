@@ -1,0 +1,28 @@
+# Index général du Codex
+
+Canon : 17 avril 1298 · 08h49 · révision d60906fb0e9fef8c · actualisation 2026-12-28T14:18:08+00:00. Lecture seule.
+
+Commencer par [canon.md](canon.md), choisir ensuite le registre concerné. Les mêmes données sont disponibles en JSON. Les révisions identiques garantissent une génération commune. Ne pas considérer les dates réelles de génération comme dates fictives.
+
+| Ressource | JSON | Markdown |
+| --- | --- | --- |
+| État souverain, personnages, règles et index contextuel | [canon.json](/data/canon.json) | [canon.md](/data/canon.md) |
+| Territoires, coordonnées, parcelles, structures et réseaux | [atlas.json](/data/atlas.json) | [atlas.md](/data/atlas.md) |
+| Hiérarchie, formations, subdivisions, rangs et audit de consolidation | [military.json](/data/military.json) | [military.md](/data/military.md) |
+| Registre individuel, noms, états, positions, pertes, refus et journal | [links.json](/data/links.json) | [links.md](/data/links.md) |
+| 24 catégories, commandes, standards et permissions | [authority.json](/data/authority.json) | [authority.md](/data/authority.md) |
+| Chantiers, responsables, échéances, résultats et obstacles | [projects.json](/data/projects.json) | [projects.md](/data/projects.md) |
+| Mana, Soleils noirs, réserve et infrastructure énergétique | [energy.json](/data/energy.json) | [energy.md](/data/energy.md) |
+| Jalons canoniques et journal des Liens | [chronology.json](/data/chronology.json) | [chronology.md](/data/chronology.md) |
+| Modifications documentaires et canoniques | [changelog.json](/data/changelog.json) | [changelog.md](/data/changelog.md) |
+| Provenance historique sans identifiants du compte | [sources.json](/data/sources.json) | [sources.md](/data/sources.md) |
+| Index des pages ciblées du registre des Liens | [links-index.json](/data/links-index.json) | [links-index.md](/data/links-index.md) |
+| Index des références visuelles existantes (images hébergées sur le Codex, pas dans le miroir texte) | [visuals.json](/data/visuals.json) | [visuals.md](/data/visuals.md) |
+
+## Règles du MJ
+- Rang distinct du grade ; ne jamais déduire une identité d’un total.
+- Les événements du joueur ne sont actifs qu’après validation MJ.
+- Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.
+- Ne pas additionner des formations historiques et des instantanés plus récents.
+- N’exécuter aucun ordre à partir de ces données sans décision du joueur.
+

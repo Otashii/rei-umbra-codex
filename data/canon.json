@@ -1,0 +1,442 @@
+{
+  "schema_version": 1,
+  "revision": "d60906fb0e9fef8c",
+  "codex_version": "5",
+  "updated_at_utc": "2026-12-28T14:18:08+00:00",
+  "date_rp": "17 avril 1298 · 08h49",
+  "mode": "lecture seule",
+  "rules": [
+    "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
+    "Les événements du joueur ne sont actifs qu’après validation MJ.",
+    "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis."
+  ],
+  "sovereign": "Rei Umbra",
+  "queen": "Serya Vael’Shir",
+  "status": "Canon confirmé, pas de progression narrative par le Codex",
+  "world_origin": "Aetharis",
+  "location": "Nécropole · Citadelle royale",
+  "diagnostic": {
+    "total": 4878,
+    "sample": 20,
+    "confirmed": 4,
+    "latent": 2,
+    "fragmentary": 1,
+    "non_detectable": 13,
+    "rest": "Diagnostic en cours"
+  },
+  "portal_destinations": [
+    "Auréliane",
+    "Confins de Noire-Ronce",
+    "Nhar-Kel"
+  ],
+  "authority_categories_consulted": 24,
+  "limits": [
+    "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
+    "Les événements du joueur ne sont actifs qu’après validation MJ.",
+    "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis."
+  ],
+  "territorial_passages": [
+    {
+      "from": "Carrefour des portails",
+      "to": "Chalet Nerys",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0
+    }
+  ],
+  "source": "Chapitre 23 · 17 avril 1298 08h43",
+  "links_actifs": 4878,
+  "liens_registre_fiches": 4373,
+  "morts_nommes_index": 79,
+  "energy": {
+    "date_rp": "17 avril 1298 · 08h49",
+    "mana_personnel": {
+      "actuel": 285,
+      "maximum": 285,
+      "regeneration_ordinaire_par_heure": 21.71
+    },
+    "portails_royaux": {
+      "actifs": 3,
+      "destinations": [
+        "Auréliane",
+        "Confins de Noire-Ronce",
+        "Nhar-Kel"
+      ],
+      "entretien_personnel_mana_par_heure": 0,
+      "ancien_entretien_personnel_mana_par_heure": 12,
+      "alimentation": "énergie native, standard actif"
+    },
+    "soleils_noirs": {
+      "reserve_unites": 197.3,
+      "affectees_unites": 100,
+      "libres_unites": 97.3,
+      "extraction_physique": false,
+      "socles": {
+        "actifs": 1,
+        "experimentation_vide": 1,
+        "restants": 8
+      },
+      "alimentation_native_autorisee": false,
+      "transfert_reel_autorise": false,
+      "essai_conservation_echeance_rp": "17 avril 1298 · 11h29"
+    },
+    "matrice_regulation": {
+      "etat": "Prototype en calibration",
+      "validation": "Essai sans charge, zéro transfert réel autorisé"
+    },
+    "reseau": "Sous-sol principal à Z −9 m ; ramifications secondaires non métrées.",
+    "source": "C22 R411 ; C23 audit 08h00 et atlas 08h43"
+  },
+  "territory": {
+    "area_km2": 30000,
+    "width_east_west_km": 300,
+    "width_north_south_km": 100,
+    "coordinate_system": {
+      "origin": "centre du palais royal",
+      "x": "est positif",
+      "y": "nord positif",
+      "z": "relatif au dallage de la cour",
+      "unit": "m"
+    },
+    "parcels": [
+      {
+        "id": "PAR-CITADELLE",
+        "name": "Citadelle",
+        "center_x": 0,
+        "center_y": 0,
+        "bounds_x": [
+          -50000,
+          50000
+        ],
+        "bounds_y": [
+          -50000,
+          50000
+        ],
+        "area_km2": 10000
+      },
+      {
+        "id": "PAR-SAUVAGE",
+        "name": "Sauvage",
+        "center_x": 100000,
+        "center_y": 0,
+        "bounds_x": [
+          50000,
+          150000
+        ],
+        "bounds_y": [
+          -50000,
+          50000
+        ],
+        "area_km2": 10000
+      },
+      {
+        "id": "PAR-JEU",
+        "name": "Terrain de jeu",
+        "center_x": 200000,
+        "center_y": 0,
+        "bounds_x": [
+          150000,
+          250000
+        ],
+        "bounds_y": [
+          -50000,
+          50000
+        ],
+        "area_km2": 10000
+      }
+    ],
+    "citadel": {
+      "perimeter_m": 4200,
+      "area_ha": 108,
+      "length_m": 1200,
+      "width_m": 900,
+      "walls_height_m": 22,
+      "walls_thickness_m": 8,
+      "towers": 28,
+      "tower_height_m": 36,
+      "gate_count": 4,
+      "gate_width_m": 24
+    },
+    "palace": {
+      "length_m": 240,
+      "width_m": 160,
+      "area_m2": 38400,
+      "levels_m": [
+        0,
+        8,
+        16,
+        24,
+        -2.4,
+        -9
+      ]
+    },
+    "chalet": {
+      "distance_direct_m": 30000,
+      "road_distance_m": 46447,
+      "road_width_m": 5,
+      "bridges": 4,
+      "altitude_m": 1860,
+      "peak_altitude_m": 1935,
+      "floor_area_m2": 252
+    },
+    "first_weekly_refresh": "23 avril 1298 (heure non fixée)",
+    "source": "Chapitre 23 · 17 avril 1298 08h43, Atlas souverain v01",
+    "subdivision_standard": {
+      "id": "STD-TERR-002",
+      "status": "ACTIF / PERMANENT",
+      "source": "C23 08h49",
+      "hierarchy": [
+        "Nécropole",
+        "Parcelle",
+        "Région",
+        "District",
+        "Secteur"
+      ],
+      "parcel_count": 3,
+      "region_count": 0,
+      "district_count": 0,
+      "sector_count": "Non créé par cette commande",
+      "parameters": [
+        "Dimensions personnalisées",
+        "Limites tridimensionnelles",
+        "Héritage supérieur",
+        "Exceptions locales explicites",
+        "Détection conflits",
+        "Protections occupants et infrastructures",
+        "Identifiants uniques",
+        "Historique",
+        "Synchronisation Atlas"
+      ],
+      "limits": "Pas de modification physique ou de frontière automatique. Aucun secteur ou région créé, protections existantes et renouvellement Terrain de jeu inchangés. Coût personnel 0 mana/h."
+    }
+  },
+  "people": [
+    [
+      "Rei Umbra",
+      "Souverain",
+      "Vivant",
+      "285/285 mana ; souverain des morts."
+    ],
+    [
+      "Serya Vael’Shir",
+      "Reine",
+      "Vivante",
+      "Compagne de Rei, reine de la Nécropole ; intérêts commerciaux et familiaux."
+    ],
+    [
+      "Nerys Vael’Shir",
+      "Famille",
+      "Vivante",
+      "Chalet Nerys ; projet forêt, lac, fruits."
+    ],
+    [
+      "Saëlan Vael’Shir",
+      "Historien / diplomate",
+      "Vivant",
+      "Cartographie et recherches historiques ; souhaite visiter l’observatoire."
+    ],
+    [
+      "Aëlor Vael’Shir",
+      "Famille",
+      "Vivant",
+      "Père de Serya ; obligations à Veyl."
+    ],
+    [
+      "Mirelya Vael’Shir",
+      "Famille",
+      "Vivante",
+      "Mère de Serya ; prépare premières semences avec les jardiniers."
+    ],
+    [
+      "Varek",
+      "Général",
+      "Mort lié",
+      "Premier lien, commandement ; entraînement avec Draeven. Rang historique C, pas de rafraîchissement automatique du rang."
+    ],
+    [
+      "Draeven Khol",
+      "Rang S",
+      "Mort lié",
+      "Ancien mercenaire ; commandement et coordination avec Varek."
+    ],
+    [
+      "Maeris",
+      "Ancienne souveraine",
+      "Statut particulier",
+      "Ancienne souveraine de Nhar-Kel, dirige son armée ; salon réattribué et reconnaissance prévue."
+    ],
+    [
+      "Caeldran",
+      "Architecte",
+      "Mort lié conscient",
+      "Chambre technique et réseau souterrain ; urbanisme et Nhar-Kel."
+    ],
+    [
+      "Trent",
+      "Ingénieur",
+      "Mort lié",
+      "Ateliers du Génie ; aménagement et équipements."
+    ],
+    [
+      "Halvek",
+      "Corps de magie",
+      "Mort lié",
+      "Recherches sur les dispositifs magiques et simulations."
+    ],
+    [
+      "Falko",
+      "Recherche",
+      "Spécialiste",
+      "Matrice énergétique et étude des protections."
+    ],
+    [
+      "Edric",
+      "Administrateur",
+      "Mort lié",
+      "Registres, surveillance des Confins et conservation comparative des fruits."
+    ],
+    [
+      "Dren Vask",
+      "Reconnaissance",
+      "Mort lié conscient",
+      "Équipement de balises en préparation."
+    ],
+    [
+      "Gorvakh",
+      "Général des Trois Crocs",
+      "Mort lié",
+      "Commandement orc."
+    ],
+    [
+      "Kareth Voss",
+      "Commandement",
+      "Mort lié",
+      "Surveillance des Confins."
+    ],
+    [
+      "Issen",
+      "Jardinier",
+      "Mort lié conscient",
+      "Témoins agricoles et projet jardin interdimensionnel."
+    ],
+    [
+      "Oruhn Kes",
+      "Menuisier",
+      "Mort lié conscient",
+      "Premiers assemblages structurels."
+    ],
+    [
+      "Methaïs Keluun",
+      "Dernier Seuil",
+      "Mort lié conscient",
+      "Conscience attestée dans le diagnostic du 17 avril."
+    ],
+    [
+      "Tharvek Sorn",
+      "Rang B",
+      "Mort lié conscient",
+      "Conscience attestée ; ancien combattant du Dernier Seuil."
+    ],
+    [
+      "Dhorim",
+      "Forgeron",
+      "Mort lié conscient",
+      "Forge avec Hadrik."
+    ],
+    [
+      "Hadrik",
+      "Forge",
+      "Spécialiste",
+      "Organisation de l’outillage."
+    ],
+    [
+      "Narziel",
+      "Commandement Nhar-Kel",
+      "Mort lié",
+      "Commandant auprès de Maeris, quitte Bahamut."
+    ],
+    [
+      "Atlas",
+      "Rang SS",
+      "Mort lié conscient",
+      "Dernier lien connu : 14 avril 22 h 43, 4 878e ; nommé le 15 avril à 08 h 33."
+    ],
+    [
+      "Enclume",
+      "Colosse rang S",
+      "Mort lié conscient",
+      "Plaque mobile achevée, transit validé."
+    ],
+    [
+      "Biscuit",
+      "Colosse",
+      "Mort lié conscient",
+      "Ancien enclos identifié dans secteur des colosses."
+    ],
+    [
+      "Nyssara",
+      "Wyverne",
+      "Créature liée",
+      "Monture utilisée lors de l’expédition de Maeris."
+    ],
+    [
+      "Mogra",
+      "Sept Cercles",
+      "Spécialiste",
+      "Inscription runique royale."
+    ],
+    [
+      "Nargul",
+      "Sept Cercles",
+      "Spécialiste",
+      "Inscription runique royale."
+    ]
+  ],
+  "audit_gaps": [
+    {
+      "formation": "Kaelrathie",
+      "gap": "27 cadres génériques à répartir individuellement ; 6 anciens mages dans Runique en agrégat ; identifier les 3 ID transférés à Halvek, confirmer chaque rôle/grade et compte final par corps.",
+      "source": "kael"
+    },
+    {
+      "formation": "Trois Crocs",
+      "gap": "Répartition des 76 bannières par rang et subdivision non complète dans le V10.2 ; 4 rangs de pertes inconnus dont une collision ID VK-1-0004 (perte du 28 mars distincte).",
+      "source": "v102"
+    },
+    {
+      "formation": "Korr",
+      "gap": "Deux rangs de pertes manquants et un rôle ; 98 actifs, pas 102.",
+      "source": "v102"
+    },
+    {
+      "formation": "Chevaux",
+      "gap": "4 rangs non établis, dont Sombrevent.",
+      "source": "v91"
+    },
+    {
+      "formation": "Nhar-Kel",
+      "gap": "Maeris : rang explicitement non attesté ; grades individuels des officiers 63 à confirmer.",
+      "source": "nhar"
+    },
+    {
+      "formation": "Dernier Seuil",
+      "gap": "Les 20 rangs ont été fixés collectivement ; croisement exact ID×rang manquant pour 14 ; 8E 9D 2C 1B confirmé.",
+      "source": "sar_rank"
+    },
+    {
+      "formation": "Fouisseurs",
+      "gap": "37 après FOU-24 le 8 avril vs 38 annoncés plus tard ; Dominant classé B présumé à l’origine.",
+      "source": "txt19"
+    },
+    {
+      "formation": "Total 4 878",
+      "gap": "Mouvements, positions et identités des cohortes non intégralement renseignés ; solde souverain confirmé mais somme des fiches historiques non équivalente.",
+      "source": "latest_state"
+    },
+    {
+      "formation": "Orcs du Sanctuaire",
+      "gap": "Affectation confirmée par le joueur ; retrouver ou faire confirmer la ventilation exacte des 66 (45 E + 21 D) entre corps et date du transfert, sans les ajouter deux fois ni les déclarer non affectés.",
+      "source": "sanctuaire_correction"
+    }
+  ]
+}

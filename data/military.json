@@ -1,0 +1,2692 @@
+{
+  "schema_version": 1,
+  "revision": "d60906fb0e9fef8c",
+  "codex_version": "5",
+  "updated_at_utc": "2026-12-28T14:18:08+00:00",
+  "date_rp": "17 avril 1298 · 08h49",
+  "mode": "lecture seule",
+  "rules": [
+    "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
+    "Les événements du joueur ne sont actifs qu’après validation MJ.",
+    "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis."
+  ],
+  "total": 4878,
+  "formations": [
+    {
+      "name": "Trois Crocs",
+      "head": "Gorvakh",
+      "second": "Kharzûg",
+      "count": 2544,
+      "date": "5 avril 1298",
+      "source": "crocs",
+      "units": [
+        [
+          "Commandement",
+          "Gorvakh",
+          1
+        ],
+        [
+          "Mur des Crocs",
+          "Drakûn / Hargol",
+          899
+        ],
+        [
+          "Lances de Fer",
+          "Rokkesh / Keldrak",
+          702
+        ],
+        [
+          "Griffes Nocturnes",
+          "Veshkar",
+          357
+        ],
+        [
+          "Avant-garde",
+          "Rhazgor",
+          355
+        ],
+        [
+          "Escadron monté",
+          "Veshkar",
+          24
+        ],
+        [
+          "Poing du Général",
+          "Ghorvek / Grendel",
+          199
+        ],
+        [
+          "Sept Cercles",
+          "Vor’Ghar",
+          7
+        ]
+      ],
+      "ranks": {},
+      "note": "2 544 confirmés le 5 avril. V9.1 + 1 137 Varkhen + 76 bannières + 38 recrues + 7 maîtres − 19 pertes = 2 544. Matrices des cohortes détaillées ; rangs exacts des 4 pertes et croisement rang/unité des bannières restent à confirmer par MJ. Les 66 Orcs du Sanctuaire ont déjà été affectés selon la correction explicite du joueur ; retirés des formations prétendument non affectées. Voir le registre de provenance. Le chiffre de 2 544 est un instantané au 5 avril, pas un total actuel réconcilié.",
+      "baseline_detail": [
+        {
+          "name": "Mur des Crocs",
+          "count": 422,
+          "ranks": {
+            "E": 256,
+            "D": 155,
+            "C": 11
+          },
+          "roles": {
+            "porte_bouclier": 317,
+            "leger": 31,
+            "lourd": 66,
+            "cadre": 6,
+            "choc": 2
+          },
+          "source": "v91",
+          "date": "2 février 1298"
+        },
+        {
+          "name": "Lances de Fer",
+          "count": 297,
+          "ranks": {
+            "E": 185,
+            "D": 102,
+            "C": 10
+          },
+          "roles": {
+            "lancier": 234,
+            "piquier": 41,
+            "leger": 17,
+            "cadre": 5
+          },
+          "source": "v91",
+          "date": "2 février 1298"
+        },
+        {
+          "name": "Griffes Nocturnes",
+          "count": 146,
+          "ranks": {
+            "E": 88,
+            "D": 49,
+            "C": 9
+          },
+          "roles": {
+            "archer": 82,
+            "arbaletrier": 28,
+            "cavalier_sans_monture": 6,
+            "eclaireur_cadre": 10,
+            "leger": 16,
+            "cadre": 4
+          },
+          "source": "v91",
+          "date": "2 février 1298"
+        },
+        {
+          "name": "Poing du Général",
+          "count": 54,
+          "ranks": {
+            "D": 17,
+            "C": 19,
+            "E": 13,
+            "B": 5
+          },
+          "roles": {
+            "lourd": 30,
+            "chaman": 19,
+            "geant": 4,
+            "commandant": 1
+          },
+          "source": "v91",
+          "date": "2 février 1298"
+        },
+        {
+          "name": "Commandement",
+          "count": 1,
+          "ranks": {
+            "B": 1
+          },
+          "roles": {
+            "Gorvakh": 1
+          },
+          "source": "v91",
+          "date": "2 février 1298"
+        },
+        {
+          "name": "Avant-garde de Rhazgor",
+          "count": 361,
+          "ranks": {
+            "E": 264,
+            "D": 96,
+            "B": 1
+          },
+          "roles": {
+            "porte_bouclier": 180,
+            "lancier": 90,
+            "piquier": 30,
+            "archer": 60,
+            "capitaine avant-garde": 1
+          },
+          "source": "v91",
+          "date": "2 février 1298"
+        },
+        {
+          "name": "Escadron monté",
+          "count": 24,
+          "ranks": {
+            "C": 4,
+            "D": 20
+          },
+          "roles": {
+            "cavalier_sans_monture": 12,
+            "monture_de_cavalier": 12
+          },
+          "source": "v91",
+          "date": "2 février 1298"
+        }
+      ],
+      "varkhen_detail": [
+        {
+          "name": "Mur des Crocs",
+          "count": 445,
+          "ranks": {
+            "E": 335,
+            "D": 106,
+            "C": 4
+          },
+          "specialties": [
+            {
+              "name": "Cadres militaires",
+              "ranks": {
+                "D": 8,
+                "E": 5,
+                "C": 2
+              },
+              "count": 15
+            },
+            {
+              "name": "Guerriers lourds",
+              "ranks": {
+                "D": 18,
+                "E": 10,
+                "C": 2
+              },
+              "count": 30
+            },
+            {
+              "name": "Haches",
+              "ranks": {
+                "E": 67,
+                "D": 23
+              },
+              "count": 90
+            },
+            {
+              "name": "Porte-boucliers",
+              "ranks": {
+                "E": 253,
+                "D": 57
+              },
+              "count": 310
+            }
+          ],
+          "source": "varkhen",
+          "date": "4 février 1298"
+        },
+        {
+          "name": "Lances de Fer",
+          "count": 373,
+          "ranks": {
+            "E": 310,
+            "D": 63
+          },
+          "specialties": [
+            {
+              "name": "Cadres militaires",
+              "ranks": {
+                "E": 5,
+                "D": 5
+              },
+              "count": 10
+            },
+            {
+              "name": "Haches",
+              "ranks": {
+                "E": 12,
+                "D": 3
+              },
+              "count": 15
+            },
+            {
+              "name": "Lanciers",
+              "ranks": {
+                "E": 235,
+                "D": 40
+              },
+              "count": 275
+            },
+            {
+              "name": "Piquiers",
+              "ranks": {
+                "D": 15,
+                "E": 58
+              },
+              "count": 73
+            }
+          ],
+          "source": "varkhen",
+          "date": "4 février 1298"
+        },
+        {
+          "name": "Griffes Nocturnes",
+          "count": 190,
+          "ranks": {
+            "E": 152,
+            "D": 38
+          },
+          "specialties": [
+            {
+              "name": "Archers",
+              "ranks": {
+                "E": 102,
+                "D": 22
+              },
+              "count": 124
+            },
+            {
+              "name": "Cadres militaires",
+              "ranks": {
+                "D": 4,
+                "E": 4
+              },
+              "count": 8
+            },
+            {
+              "name": "Haches",
+              "ranks": {
+                "E": 14,
+                "D": 2
+              },
+              "count": 16
+            },
+            {
+              "name": "Éclaireurs",
+              "ranks": {
+                "E": 32,
+                "D": 10
+              },
+              "count": 42
+            }
+          ],
+          "source": "varkhen",
+          "date": "4 février 1298"
+        },
+        {
+          "name": "Poing du Général",
+          "count": 129,
+          "ranks": {
+            "D": 58,
+            "E": 56,
+            "C": 15
+          },
+          "specialties": [
+            {
+              "name": "Cadres militaires",
+              "ranks": {
+                "C": 2,
+                "E": 3,
+                "D": 3
+              },
+              "count": 8
+            },
+            {
+              "name": "Chamans",
+              "ranks": {
+                "D": 31,
+                "C": 10
+              },
+              "count": 41
+            },
+            {
+              "name": "Guerriers lourds",
+              "ranks": {
+                "E": 14,
+                "C": 2,
+                "D": 15
+              },
+              "count": 31
+            },
+            {
+              "name": "Haches",
+              "ranks": {
+                "D": 9,
+                "E": 39,
+                "C": 1
+              },
+              "count": 49
+            }
+          ],
+          "source": "varkhen",
+          "date": "4 février 1298"
+        }
+      ],
+      "recruitment_detail": [
+        {
+          "name": "Bannières noire et rouge",
+          "count": 76,
+          "ranks": {
+            "E": 44,
+            "D": 27,
+            "C": 5
+          },
+          "units": {
+            "Mur des Crocs": 27,
+            "Lances de Fer": 21,
+            "Griffes Nocturnes": 15,
+            "Poing du Général": 13
+          },
+          "source": "v102",
+          "note": "Croisement rang × unité non conservé ; 6 conscients affectés, Grendel inclus dans 13 au Poing."
+        },
+        {
+          "name": "Sanctuaire, 38",
+          "count": 38,
+          "ranks": {
+            "E": 32,
+            "D": 6
+          },
+          "units": {
+            "Mur des Crocs": 10,
+            "Lances de Fer": 16,
+            "Griffes Nocturnes": 8,
+            "Poing du Général": 4
+          },
+          "specialties": [
+            {
+              "name": "Mur / boucliers",
+              "ranks": {
+                "E": 9,
+                "D": 1
+              },
+              "count": 10
+            },
+            {
+              "name": "Lances / lanciers",
+              "ranks": {
+                "E": 8
+              },
+              "count": 8
+            },
+            {
+              "name": "Lances / piquiers",
+              "ranks": {
+                "E": 3
+              },
+              "count": 3
+            },
+            {
+              "name": "Lances / haches",
+              "ranks": {
+                "E": 5
+              },
+              "count": 5
+            },
+            {
+              "name": "Griffes / archers",
+              "ranks": {
+                "E": 7,
+                "D": 1
+              },
+              "count": 8
+            },
+            {
+              "name": "Poing / chamans",
+              "ranks": {
+                "D": 4
+              },
+              "count": 4
+            }
+          ],
+          "source": "v102"
+        },
+        {
+          "name": "Sept Cercles",
+          "count": 7,
+          "ranks": {
+            "C": 6,
+            "A": 1
+          },
+          "source": "v102",
+          "note": "Autorité spéciale, inclus dans les Trois Crocs."
+        }
+      ],
+      "losses_detail": [
+        {
+          "name": "Mur des Crocs",
+          "count": 5,
+          "ranks": {
+            "E": 4
+          },
+          "remainder": 1
+        },
+        {
+          "name": "Lances de Fer",
+          "count": 5,
+          "ranks": {
+            "E": 2,
+            "D": 2
+          },
+          "remainder": 1
+        },
+        {
+          "name": "Griffes Nocturnes",
+          "count": 2,
+          "ranks": {
+            "E": 1,
+            "D": 1
+          },
+          "remainder": 0
+        },
+        {
+          "name": "Avant-garde de Rhazgor",
+          "count": 6,
+          "ranks": {
+            "E": 2,
+            "D": 2
+          },
+          "remainder": 2
+        },
+        {
+          "name": "Poing du Général",
+          "count": 1,
+          "ranks": {
+            "E": 1
+          },
+          "remainder": 0
+        }
+      ],
+      "rank_reconciliation": {
+        "pre_pertes": {
+          "E": 1735,
+          "D": 737,
+          "C": 83,
+          "B": 7,
+          "A": 1
+        },
+        "pertes_connu": {
+          "E": 10,
+          "D": 5
+        },
+        "pertes_rang_a_confirmer": 4,
+        "total": 2544
+      }
+    },
+    {
+      "name": "Armée kaelrathie",
+      "head": "Kareth Voss",
+      "second": "Borsan Mereth",
+      "count": 1723,
+      "date": "14 avril 1298",
+      "source": "c21",
+      "units": [
+        [
+          "Rempart",
+          "Mavren Isk",
+          631
+        ],
+        [
+          "Lances",
+          "Rastan Olvek",
+          627
+        ],
+        [
+          "Projection",
+          "Sovan Damar",
+          355
+        ],
+        [
+          "Génie",
+          "Hadrik Pell",
+          69
+        ],
+        [
+          "Runique",
+          "Falko Ried",
+          13
+        ],
+        [
+          "Cadres à ventiler par corps",
+          "Cadres comptés séparément ; répartition à confirmer",
+          27
+        ],
+        [
+          "État-major",
+          "Cadres comptés séparément ; répartition à confirmer",
+          1
+        ]
+      ],
+      "ranks": {
+        "E": 1402,
+        "D": 289,
+        "C": 28,
+        "B": 4
+      },
+      "note": "1 723 = 1 609 + 114 ; 21 consciences. Matrice des métiers et rangs complète ; section générique de 27 cadres à ventiler et identité exacte des 3 mages transférés à confirmer. Les 3 mages hors armée sont déjà déduits.",
+      "specialties": [
+        {
+          "name": "Arbaletriers",
+          "ranks": {
+            "E": 14,
+            "D": 4
+          },
+          "count": 18
+        },
+        {
+          "name": "Arbalétrier",
+          "ranks": {
+            "E": 193,
+            "D": 33
+          },
+          "count": 226
+        },
+        {
+          "name": "Boucliers",
+          "ranks": {
+            "E": 29,
+            "D": 13
+          },
+          "count": 42
+        },
+        {
+          "name": "Cavalier",
+          "ranks": {
+            "E": 57,
+            "D": 18
+          },
+          "count": 75
+        },
+        {
+          "name": "Commandant · Officier",
+          "ranks": {
+            "B": 2
+          },
+          "count": 2
+        },
+        {
+          "name": "Commandant · Opérateur runique",
+          "ranks": {
+            "B": 1
+          },
+          "count": 1
+        },
+        {
+          "name": "Escorte à bouclier",
+          "ranks": {
+            "E": 22,
+            "D": 3
+          },
+          "count": 25
+        },
+        {
+          "name": "Fantassin à bouclier",
+          "ranks": {
+            "E": 467,
+            "D": 56
+          },
+          "count": 523
+        },
+        {
+          "name": "Garde lourd",
+          "ranks": {
+            "D": 25,
+            "C": 3
+          },
+          "count": 28
+        },
+        {
+          "name": "Gardes",
+          "ranks": {
+            "D": 9,
+            "C": 4
+          },
+          "count": 13
+        },
+        {
+          "name": "Général · Général Kareth Voss",
+          "ranks": {
+            "B": 1
+          },
+          "count": 1
+        },
+        {
+          "name": "Lancier",
+          "ranks": {
+            "E": 360,
+            "D": 42
+          },
+          "count": 402
+        },
+        {
+          "name": "Lanciers",
+          "ranks": {
+            "E": 20,
+            "D": 15
+          },
+          "count": 35
+        },
+        {
+          "name": "Officier",
+          "ranks": {
+            "D": 12,
+            "C": 11
+          },
+          "count": 23
+        },
+        {
+          "name": "Opérateur runique",
+          "ranks": {
+            "C": 6
+          },
+          "count": 6
+        },
+        {
+          "name": "Piquier",
+          "ranks": {
+            "E": 167,
+            "D": 23
+          },
+          "count": 190
+        },
+        {
+          "name": "Sapeur",
+          "ranks": {
+            "E": 44,
+            "D": 24
+          },
+          "count": 68
+        },
+        {
+          "name": "Sous-officier",
+          "ranks": {
+            "D": 4
+          },
+          "count": 4
+        },
+        {
+          "name": "Éclaireur",
+          "ranks": {
+            "E": 29,
+            "D": 6
+          },
+          "count": 35
+        },
+        {
+          "name": "Mages runiques historiques (après transfert de 3 au Corps de Magie)",
+          "ranks": {
+            "D": 2,
+            "C": 4
+          },
+          "count": 6
+        }
+      ],
+      "subdivisions_detail": [
+        {
+          "name": "Cadres à ventiler par corps",
+          "ranks": {
+            "D": 16,
+            "C": 11
+          },
+          "count": 27
+        },
+        {
+          "name": "Génie",
+          "ranks": {
+            "E": 44,
+            "D": 24,
+            "B": 1
+          },
+          "count": 69
+        },
+        {
+          "name": "Lances",
+          "ranks": {
+            "E": 547,
+            "D": 80
+          },
+          "count": 627
+        },
+        {
+          "name": "Projection",
+          "ranks": {
+            "E": 293,
+            "D": 61,
+            "B": 1
+          },
+          "count": 355
+        },
+        {
+          "name": "Rempart",
+          "ranks": {
+            "E": 518,
+            "D": 106,
+            "C": 7
+          },
+          "count": 631
+        },
+        {
+          "name": "Runique",
+          "ranks": {
+            "C": 10,
+            "B": 1,
+            "D": 2
+          },
+          "count": 13
+        },
+        {
+          "name": "État-major",
+          "ranks": {
+            "B": 1
+          },
+          "count": 1
+        }
+      ],
+      "subdivisions_basis": "Matrice rôle → corps selon l’ordre officiel ; cadres génériques (23 officiers + 4 sous-officiers) restent à distribuer individuellement, six mages historiques ventilés par rang sans ID de transfert. Totaux par corps = plancher documenté, non ventilation définitive."
+    },
+    {
+      "name": "Armée de Nhar-Kel",
+      "head": "Maeris",
+      "second": "Narziel",
+      "count": 65,
+      "date": "14 avril 1298",
+      "source": "nhar",
+      "units": [
+        [
+          "Boucliers",
+          "Non attribué",
+          20
+        ],
+        [
+          "Lanciers",
+          "Non attribué",
+          14
+        ],
+        [
+          "Archers",
+          "Non attribué",
+          12
+        ],
+        [
+          "Combattants magiques",
+          "Non attribué",
+          4
+        ],
+        [
+          "Cavaliers",
+          "Non attribué",
+          5
+        ],
+        [
+          "Montures",
+          "Liens distincts",
+          5
+        ],
+        [
+          "Grandes créatures",
+          "Non attribué",
+          3
+        ]
+      ],
+      "ranks": {
+        "E": 13,
+        "D": 32,
+        "C": 15,
+        "B": 4,
+        "À confirmer": 1
+      },
+      "note": "65 : 63 anciens (13 E,32 D,14 C,4 B), Narziel C et Maeris (rang non fixé). Maeris générale ; Narziel commandant. Officiers subalternes non désignés. Aucune réorganisation supplémentaire jouée.",
+      "subdivisions_detail": [
+        {
+          "name": "Archers",
+          "ranks": {
+            "E": 5,
+            "D": 6,
+            "C": 1
+          },
+          "count": 12
+        },
+        {
+          "name": "Boucliers",
+          "ranks": {
+            "E": 4,
+            "D": 12,
+            "C": 4
+          },
+          "count": 20
+        },
+        {
+          "name": "Cavaliers",
+          "ranks": {
+            "D": 2,
+            "C": 3
+          },
+          "count": 5
+        },
+        {
+          "name": "Combattants magiques",
+          "ranks": {
+            "C": 2,
+            "B": 2
+          },
+          "count": 4
+        },
+        {
+          "name": "Grandes créatures",
+          "ranks": {
+            "C": 1,
+            "B": 2
+          },
+          "count": 3
+        },
+        {
+          "name": "Lanciers",
+          "ranks": {
+            "E": 4,
+            "D": 8,
+            "C": 2
+          },
+          "count": 14
+        },
+        {
+          "name": "Montures",
+          "ranks": {
+            "D": 4,
+            "C": 1
+          },
+          "count": 5
+        },
+        {
+          "name": "Commandement Narziel",
+          "count": 1,
+          "ranks": {
+            "C": 1
+          }
+        },
+        {
+          "name": "Commandement Maeris",
+          "count": 1,
+          "ranks": {},
+          "note": "Rang explicitement NON ATTESTÉ par MJ le 14 avril 13h38."
+        }
+      ]
+    },
+    {
+      "name": "Formations historiques",
+      "head": "Varek",
+      "second": "Arven Korr",
+      "count": 396,
+      "date": "1 avril 1298",
+      "source": "v11",
+      "units": [
+        [
+          "Korr",
+          "Arven Korr",
+          98
+        ],
+        [
+          "Garrik",
+          "Garrik Vorn",
+          90
+        ],
+        [
+          "Garde du Seuil",
+          "Vaelor Thane",
+          24
+        ],
+        [
+          "Bahamut",
+          "Bahamut",
+          5
+        ],
+        [
+          "Roc",
+          "Sergent Gris",
+          6
+        ],
+        [
+          "Bestiale",
+          "Non attesté",
+          28
+        ],
+        [
+          "Prédateurs de Fenrir",
+          "Fenrir",
+          15
+        ],
+        [
+          "Corps de Magie",
+          "Halvek",
+          4
+        ],
+        [
+          "Varek",
+          "Général",
+          1
+        ],
+        [
+          "Dren",
+          "Dren Vask",
+          40
+        ],
+        [
+          "Reptiliens",
+          "Godzilla",
+          62
+        ],
+        [
+          "Cendres",
+          "Kaerun",
+          15
+        ],
+        [
+          "Kayzel",
+          "Monture",
+          1
+        ],
+        [
+          "Chevaux",
+          "Montures",
+          4
+        ],
+        [
+          "Edric et Trent",
+          "Administration",
+          2
+        ],
+        [
+          "Nyssara",
+          "Wyverne",
+          1
+        ]
+      ],
+      "ranks": {},
+      "note": "Instantané historique, ne pas sommer avec les chiffres actuels. Bahamut descend à 4 le 14 avril ; Corps de Magie accueille 3 Kaelrathis ; autres changements à rapprocher. Les matrices historiques de toutes les formations sont réintégrées avec corrections ultérieures sourcées.",
+      "subdivisions_detail": [
+        {
+          "name": "Korr",
+          "count": 102,
+          "ranks": {
+            "F": 10,
+            "E": 56,
+            "D": 29,
+            "C": 7
+          },
+          "description": "39 porte-boucliers, 23 lanciers, 16 masses, 12 haches, 11 choc, Korr",
+          "source": "v91",
+          "date": "2 février 1298",
+          "specialties": [
+            {
+              "name": "porte-boucliers",
+              "count": 39,
+              "ranks": {
+                "F": 4,
+                "E": 23,
+                "D": 10,
+                "C": 2
+              }
+            },
+            {
+              "name": "lanciers",
+              "count": 23,
+              "ranks": {
+                "F": 3,
+                "E": 14,
+                "D": 5,
+                "C": 1
+              }
+            },
+            {
+              "name": "masses",
+              "count": 16,
+              "ranks": {
+                "F": 1,
+                "E": 7,
+                "D": 6,
+                "C": 2
+              }
+            },
+            {
+              "name": "haches",
+              "count": 12,
+              "ranks": {
+                "F": 1,
+                "E": 6,
+                "D": 4,
+                "C": 1
+              }
+            },
+            {
+              "name": "choc",
+              "count": 11,
+              "ranks": {
+                "F": 1,
+                "E": 6,
+                "D": 4
+              }
+            },
+            {
+              "name": "Korr, chef",
+              "count": 1,
+              "ranks": {
+                "C": 1
+              }
+            }
+          ],
+          "current_count": 98,
+          "correction": "4 pertes : deux E, deux rangs non documentés ; aucun nouveau rang inventé."
+        },
+        {
+          "name": "Garrik",
+          "count": 90,
+          "ranks": {
+            "F": 27,
+            "E": 48,
+            "D": 12,
+            "C": 3
+          },
+          "description": "24 archers, 8 arbalétriers, 17 éclaireurs, 10 traqueurs, 19 polyvalents, 11 sentinelles, Garrik",
+          "source": "v91",
+          "date": "2 février 1298",
+          "specialties": [
+            {
+              "name": "archers",
+              "count": 24,
+              "ranks": {
+                "F": 8,
+                "E": 11,
+                "D": 4,
+                "C": 1
+              }
+            },
+            {
+              "name": "arbalétriers",
+              "count": 8,
+              "ranks": {
+                "F": 1,
+                "E": 4,
+                "D": 2,
+                "C": 1
+              }
+            },
+            {
+              "name": "éclaireurs",
+              "count": 17,
+              "ranks": {
+                "F": 6,
+                "E": 8,
+                "D": 3
+              }
+            },
+            {
+              "name": "traqueurs",
+              "count": 10,
+              "ranks": {
+                "F": 3,
+                "E": 6,
+                "D": 1
+              }
+            },
+            {
+              "name": "réservistes polyvalents",
+              "count": 19,
+              "ranks": {
+                "F": 6,
+                "E": 12,
+                "D": 1
+              }
+            },
+            {
+              "name": "sentinelles réserve",
+              "count": 11,
+              "ranks": {
+                "F": 3,
+                "E": 7,
+                "C": 1
+              }
+            },
+            {
+              "name": "Garrik, chef",
+              "count": 1,
+              "ranks": {
+                "D": 1
+              }
+            }
+          ]
+        },
+        {
+          "name": "Garde du Seuil",
+          "count": 24,
+          "ranks": {
+            "E": 14,
+            "D": 9,
+            "C": 1
+          },
+          "description": "Vaelor C, 9 gardes D, 14 gardes E",
+          "source": "v91",
+          "date": "2 février 1298"
+        },
+        {
+          "name": "Escouade Bahamut",
+          "count": 5,
+          "ranks": {
+            "C": 4,
+            "B": 1
+          },
+          "description": "Bahamut B, Narziel C, Belial C, Bastion C (un Meroval massif), Meroval agile C",
+          "source": "v91",
+          "date": "2 février 1298",
+          "current_count": 4,
+          "current_ranks": {
+            "B": 1,
+            "C": 3
+          },
+          "correction": "Narziel transféré le 14 avril à Nhar-Kel"
+        },
+        {
+          "name": "Section du Roc",
+          "count": 6,
+          "ranks": {
+            "E": 3,
+            "D": 3
+          },
+          "description": "Sergent Gris D, 2 autres D; 2 sentinelles E, 1 archer E",
+          "source": "v91",
+          "date": "2 février 1298"
+        },
+        {
+          "name": "Escouade bestiale",
+          "count": 28,
+          "ranks": {
+            "E": 12,
+            "D": 14,
+            "C": 2
+          },
+          "description": "2 boss C, 1 prédateur roche D, 10 quadrupèdes (3 D,7 E), 15 bipèdes (10 D, 5 E)",
+          "source": "v91",
+          "date": "2 février 1298",
+          "current_count": 27,
+          "correction": "BEST-BIP-E-03 détruit le 7 avril",
+          "current_ranks": {
+            "E": 11,
+            "D": 14,
+            "C": 2
+          },
+          "specialties": [
+            {
+              "name": "Boss",
+              "count": 2,
+              "ranks": {
+                "C": 2
+              }
+            },
+            {
+              "name": "Prédateur rocheux",
+              "count": 1,
+              "ranks": {
+                "D": 1
+              }
+            },
+            {
+              "name": "Quadrupèdes",
+              "count": 10,
+              "ranks": {
+                "D": 3,
+                "E": 7
+              }
+            },
+            {
+              "name": "Bipèdes survivants",
+              "count": 14,
+              "ranks": {
+                "D": 10,
+                "E": 4
+              }
+            }
+          ]
+        },
+        {
+          "name": "Prédateurs de Fenrir",
+          "count": 15,
+          "ranks": {
+            "E": 7,
+            "D": 5,
+            "C": 2,
+            "B": 1
+          },
+          "description": "Fenrir B, 2 C, 5 D, 7 E",
+          "source": "v91",
+          "date": "2 février 1298"
+        },
+        {
+          "name": "Corps de Magie",
+          "count": 4,
+          "ranks": {
+            "D": 3,
+            "C": 1
+          },
+          "description": "Halvek D haut, Orsenn Vale C, Erynd D, Varnek D",
+          "source": "v91",
+          "date": "2 février 1298",
+          "current_count": 7,
+          "current_ranks": {
+            "D": 4,
+            "C": 3
+          },
+          "correction": "Neyra, Esdrik, Ovelis transférés ; ne pas compter à nouveau dans Voss."
+        },
+        {
+          "name": "Varek",
+          "count": 1,
+          "ranks": {
+            "C": 1
+          },
+          "description": "Général Varek C",
+          "source": "v91",
+          "date": "2 février 1298"
+        },
+        {
+          "name": "Dren",
+          "count": 40,
+          "ranks": {
+            "F": 15,
+            "E": 21,
+            "D": 4
+          },
+          "description": "21 pillards, 10 anciens assaillants de Serya, 9 de Vieille-Borne",
+          "source": "v91",
+          "date": "2 février 1298",
+          "specialties": [
+            {
+              "name": "Pillards (Dren compris)",
+              "count": 21,
+              "ranks": {
+                "F": 2,
+                "E": 16,
+                "D": 3
+              }
+            },
+            {
+              "name": "Assaillants de Serya",
+              "count": 10,
+              "ranks": {
+                "F": 7,
+                "E": 3
+              }
+            },
+            {
+              "name": "Vieille-Borne",
+              "count": 9,
+              "ranks": {
+                "F": 6,
+                "E": 2,
+                "D": 1
+              }
+            }
+          ]
+        },
+        {
+          "name": "Unité reptilienne Godzilla",
+          "count": 62,
+          "ranks": {
+            "E": 23,
+            "D": 29,
+            "C": 9,
+            "B": 1
+          },
+          "description": "Godzilla B, 9 C, 29 D, 23 E",
+          "source": "v91",
+          "date": "2 février 1298"
+        },
+        {
+          "name": "Cendres",
+          "count": 15,
+          "ranks": {
+            "E": 8,
+            "D": 6,
+            "C": 1
+          },
+          "description": "Kaerun C et 14 combattants, dont 5 Drakéides en tout et 10 humains",
+          "source": "v91",
+          "date": "2 février 1298"
+        },
+        {
+          "name": "Kayzel",
+          "count": 1,
+          "ranks": {
+            "C": 1
+          },
+          "description": "Wyverne Kayzel C",
+          "source": "v91",
+          "date": "2 février 1298"
+        },
+        {
+          "name": "Chevaux historiques",
+          "count": 4,
+          "ranks": {
+            "NON ATTESTÉ": 4
+          },
+          "description": "4 chevaux indépendants",
+          "source": "v91",
+          "date": "2 février 1298"
+        },
+        {
+          "name": "Edric et Trent",
+          "count": 2,
+          "ranks": {
+            "D": 1,
+            "C": 1
+          },
+          "description": "Edric C, Trent D",
+          "source": "v91",
+          "date": "2 février 1298"
+        },
+        {
+          "name": "Nyssara",
+          "count": 1,
+          "ranks": {
+            "B": 1
+          },
+          "description": "Wyverne dominante Nyssara, rang B confirmé",
+          "source": "v91",
+          "date": "2 février 1298"
+        }
+      ]
+    },
+    {
+      "name": "Fouisseurs",
+      "head": "Dominant",
+      "second": "Non attesté",
+      "count": 38,
+      "date": "14 avril 1298",
+      "source": "c21",
+      "units": [],
+      "ranks": {
+        "B présumé historique": 1,
+        "C": 3,
+        "D": 15,
+        "E": 19
+      },
+      "note": "38 annoncés le 14 avril ; historique 38 avant perte FOU-24 le 8 avril (37 après : 1 B présumé, 3 C,15 D,18 E). Contradiction ultérieure du MJ non résolue ; aucun remplacement attesté. À faire réconcilier."
+    },
+    {
+      "name": "Anciens combattants du Dernier Seuil",
+      "head": "Non attribué",
+      "second": "Non attribué",
+      "count": 20,
+      "date": "17 avril 1298",
+      "source": "c23",
+      "units": [],
+      "ranks": {
+        "E": 8,
+        "D": 9,
+        "C": 2,
+        "B": 1
+      },
+      "note": "4 conscients, 2 latents, 1 fragmentaire, 13 non détectables ; aucune unité permanente attestée.",
+      "subdivisions_detail": [
+        {
+          "name": "Infanterie supérieure",
+          "ranks": {
+            "E": 5,
+            "D": 3
+          },
+          "count": 8
+        },
+        {
+          "name": "Cuirassés supérieurs",
+          "ranks": {
+            "D": 2,
+            "C": 1
+          },
+          "count": 3
+        },
+        {
+          "name": "Infanterie inférieure",
+          "ranks": {
+            "E": 3,
+            "D": 3
+          },
+          "count": 6
+        },
+        {
+          "name": "Cuirassés inférieurs",
+          "ranks": {
+            "D": 1,
+            "C": 1,
+            "B": 1
+          },
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "Corrosifs des Confins",
+      "head": "Non attribué",
+      "second": "Non attribué",
+      "count": 11,
+      "date": "14 avril 1298",
+      "source": "c21",
+      "units": [],
+      "ranks": {
+        "C": 3,
+        "D": 5,
+        "E": 3
+      },
+      "note": "Liés et rappelés ; aucune formation permanente attestée. Ne pas ajouter aux fouisseurs.",
+      "subdivisions_detail": [
+        {
+          "name": "Arthropode corrosif",
+          "ranks": {
+            "C": 3,
+            "D": 5,
+            "E": 3
+          },
+          "count": 11
+        }
+      ]
+    },
+    {
+      "name": "Bahamut",
+      "head": "Bahamut",
+      "second": "Non attesté",
+      "count": 4,
+      "date": "14 avril 1298",
+      "source": "nhar",
+      "units": [],
+      "ranks": {
+        "B": 1,
+        "C": 3
+      },
+      "note": "Narziel transféré à l’Armée de Nhar-Kel. Bahamut, Belial, Bastion et Meroval agile."
+    },
+    {
+      "name": "Wyvernes cartographes",
+      "head": "Edric",
+      "second": "Non attesté",
+      "count": 9,
+      "date": "14 avril 1298",
+      "source": "c21",
+      "units": [],
+      "ranks": {},
+      "note": "Formation temporaire, aucun double comptage avec unités permanentes."
+    }
+  ],
+  "hierarchy": [
+    [
+      "Rei Umbra",
+      "Souverain",
+      null,
+      "Vivant · pas un Lien"
+    ],
+    [
+      "Cassian Umbra",
+      "Général des armées",
+      "Rei Umbra",
+      "Vivant · pas un Lien"
+    ],
+    [
+      "Darius Umbra",
+      "Général en second",
+      "Cassian Umbra",
+      "Vivant · pas un Lien"
+    ],
+    [
+      "Varek",
+      "Général de la Nécropole",
+      "Darius Umbra",
+      "Mort lié C"
+    ],
+    [
+      "Arven Korr",
+      "Second de Varek",
+      "Varek",
+      "Mort lié C"
+    ],
+    [
+      "Gorvakh",
+      "Trois Crocs",
+      "Varek",
+      "B"
+    ],
+    [
+      "Kareth Voss",
+      "Armée kaelrathie",
+      "Varek",
+      "B"
+    ],
+    [
+      "Borsan Mereth",
+      "Second de Voss",
+      "Kareth Voss",
+      "C"
+    ],
+    [
+      "Maeris",
+      "Armée de Nhar-Kel",
+      "Rei Umbra",
+      "Délégation propre confirmée"
+    ],
+    [
+      "Narziel",
+      "Commandant Nhar-Kel",
+      "Maeris",
+      "C très haut"
+    ],
+    [
+      "Vor’Ghar",
+      "Sept Cercles",
+      "Rei / Cassian / Darius / Varek",
+      "A · exception à la chaîne orque"
+    ],
+    [
+      "Dren Vask",
+      "Reconnaissance",
+      "Haut commandement",
+      "D haut"
+    ],
+    [
+      "Halvek Sarren",
+      "Corps de Magie",
+      "Haut commandement",
+      "D haut"
+    ],
+    [
+      "Serya Vael’Shir",
+      "Reine",
+      null,
+      "Vivante, titre royal ; aucun commandement militaire transmis par ce titre"
+    ]
+  ],
+  "cohortes_provenance": [
+    {
+      "name": "Orcs du Sanctuaire des Crânes — affectés",
+      "count": 66,
+      "ranks": {
+        "E": 45,
+        "D": 21
+      },
+      "state": "AFFECTÉS — correction joueur",
+      "historical_state": "Au 1 avril V10.2 : 66 signalés sans affectation ; ne représente plus la situation actuelle",
+      "source": "sanctuaire_correction",
+      "subgroups": [
+        {
+          "name": "24 de la cohorte 28 (hors 4 maîtres C)",
+          "count": 24,
+          "ranks": {
+            "E": 17,
+            "D": 7
+          },
+          "specialities": [
+            {
+              "role": "Boucliers",
+              "E": 8,
+              "D": 1
+            },
+            {
+              "role": "Lanciers",
+              "E": 5
+            },
+            {
+              "role": "Haches",
+              "E": 3,
+              "D": 1
+            },
+            {
+              "role": "Archers",
+              "E": 1
+            },
+            {
+              "role": "Chamans",
+              "D": 2
+            },
+            {
+              "role": "Cadre",
+              "D": 1
+            },
+            {
+              "role": "Guerriers lourds",
+              "D": 2
+            }
+          ]
+        },
+        {
+          "name": "42 de la cohorte 45 (hors 2 maîtres C et Vor’Ghar A)",
+          "count": 42,
+          "ranks": {
+            "E": 28,
+            "D": 14
+          }
+        }
+      ],
+      "note": "Cohorte historique de provenance uniquement, pas une formation militaire autonome ni un nouveau recrutement. Le joueur confirme leur affectation. Aucun ordre détaillant la ventilation actuelle des 66 par corps n’a été retrouvé dans les TXT : ne pas les additionner aux 2 544 historiques sans réconcilier la date et les transferts. Les 55 Orcs de TXT11/12 sont une autre cohorte, déjà incorporée à la base historique."
+    }
+  ],
+  "named": [
+    {
+      "name": "Varek",
+      "rank": "C",
+      "grade": "Général de la Nécropole",
+      "army": "Haut commandement",
+      "unit": "Commandement",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Arven Korr",
+      "rank": "C",
+      "grade": "Général en second",
+      "army": "Formations historiques",
+      "unit": "Korr",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Garrik Vorn",
+      "rank": "D",
+      "grade": "Lieutenant",
+      "army": "Formations historiques",
+      "unit": "Garrik",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Dren Vask",
+      "rank": "D haut",
+      "grade": "Chef de reconnaissance",
+      "army": "Formations historiques",
+      "unit": "Dren",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Halvek Sarren",
+      "rank": "D haut",
+      "grade": "Directeur",
+      "army": "Corps de Magie",
+      "unit": "Direction",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Orsenn Vale",
+      "rank": "C",
+      "grade": "Second",
+      "army": "Corps de Magie",
+      "unit": "Corps de Magie",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Erynd Vhal",
+      "rank": "D",
+      "grade": "Mage",
+      "army": "Corps de Magie",
+      "unit": "Corps de Magie",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Maelor Trent",
+      "rank": "D",
+      "grade": "Ingénieur",
+      "army": "Administration et ateliers",
+      "unit": "Ateliers",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Edric Varnek",
+      "rank": "C",
+      "grade": "Administrateur",
+      "army": "Administration et ateliers",
+      "unit": "Administration",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Kaerun Vhaldris",
+      "rank": "C",
+      "grade": "Sergent",
+      "army": "Formations historiques",
+      "unit": "Cendres",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Vaelor Thane",
+      "rank": "C haut",
+      "grade": "Commandant",
+      "army": "Formations historiques",
+      "unit": "Garde du Seuil",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Caeldran",
+      "rank": "B",
+      "grade": "Architecte",
+      "army": "Administration et ateliers",
+      "unit": "Ouvrages et Portails",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Maeris",
+      "rank": "Non attesté",
+      "grade": "Générale",
+      "army": "Armée de Nhar-Kel",
+      "unit": "Commandement",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Narziel (Vharos)",
+      "rank": "C très haut",
+      "grade": "Commandant",
+      "army": "Armée de Nhar-Kel",
+      "unit": "Commandement",
+      "detail": "Transféré de Bahamut ; pas de nouveau Lien.",
+      "id": "",
+      "source": "nhar",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Gorvakh",
+      "rank": "B",
+      "grade": "Commandant général",
+      "army": "Trois Crocs",
+      "unit": "Commandement",
+      "detail": "",
+      "id": "TC-0512",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Kharzûg",
+      "rank": "B",
+      "grade": "Adjoint opérations",
+      "army": "Trois Crocs",
+      "unit": "État-major",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Rhazgor",
+      "rank": "B",
+      "grade": "Commandant",
+      "army": "Trois Crocs",
+      "unit": "Avant-garde",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Varkhen",
+      "rank": "C",
+      "grade": "Commandant",
+      "army": "Trois Crocs",
+      "unit": "Réserve mobile",
+      "detail": "",
+      "id": "VK-3-0208",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Drakûn",
+      "rank": "C",
+      "grade": "Officier",
+      "army": "Trois Crocs",
+      "unit": "Mur des Crocs",
+      "detail": "",
+      "id": "",
+      "source": "txt09",
+      "date": "TXT 09–11 · identification et éveil confirmés",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Rokkesh",
+      "rank": "D",
+      "grade": "Officier",
+      "army": "Trois Crocs",
+      "unit": "Lances de Fer",
+      "detail": "",
+      "id": "",
+      "source": "txt09",
+      "date": "TXT 09–11 · identification et éveil confirmés",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Veshkar",
+      "rank": "C",
+      "grade": "Officier",
+      "army": "Trois Crocs",
+      "unit": "Griffes Nocturnes / escadron monté",
+      "detail": "",
+      "id": "",
+      "source": "txt09",
+      "date": "TXT 09–11 · identification et éveil confirmés",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Hargol",
+      "rank": "D",
+      "grade": "Adjoint",
+      "army": "Trois Crocs",
+      "unit": "Mur des Crocs",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Urgasha",
+      "rank": "D",
+      "grade": "Chef de section",
+      "army": "Trois Crocs",
+      "unit": "Mur des Crocs",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Ghorvek",
+      "rank": "C",
+      "grade": "Responsable du choc",
+      "army": "Trois Crocs",
+      "unit": "Poing du Général",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Keldrak",
+      "rank": "C",
+      "grade": "Adjoint",
+      "army": "Trois Crocs",
+      "unit": "Lances de Fer",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Grendel",
+      "rank": "C",
+      "grade": "Responsable chamans",
+      "army": "Trois Crocs",
+      "unit": "Poing du Général",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Morgha",
+      "rank": "C",
+      "grade": "Conseillère rituelle",
+      "army": "Trois Crocs",
+      "unit": "Poing du Général",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Drazka",
+      "rank": "C",
+      "grade": "Liaison",
+      "army": "Trois Crocs",
+      "unit": "Grendel / Sept Cercles",
+      "detail": "",
+      "id": "VK-1-0540",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Vor’Ghar",
+      "rank": "A",
+      "grade": "Maître des Cercles",
+      "army": "Sept Cercles",
+      "unit": "Grands rituels",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Nargul",
+      "rank": "C",
+      "grade": "Maître de cercle",
+      "army": "Sept Cercles",
+      "unit": "Synchronisation",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Mogra",
+      "rank": "C",
+      "grade": "Maîtresse de cercle",
+      "army": "Sept Cercles",
+      "unit": "Renforcement",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Tharok",
+      "rank": "C",
+      "grade": "Maître de cercle",
+      "army": "Sept Cercles",
+      "unit": "Foudre",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Zharok",
+      "rank": "C",
+      "grade": "Maître de cercle",
+      "army": "Sept Cercles",
+      "unit": "Barrières",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Vezra",
+      "rank": "C",
+      "grade": "Maître de cercle",
+      "army": "Sept Cercles",
+      "unit": "Entraves",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Drogash",
+      "rank": "C",
+      "grade": "Maître de cercle",
+      "army": "Sept Cercles",
+      "unit": "Terre",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Kareth Voss",
+      "rank": "B",
+      "grade": "Général",
+      "army": "Armée kaelrathie",
+      "unit": "État-major",
+      "detail": "",
+      "id": "KV-VOSS",
+      "source": "c21",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Borsan Mereth",
+      "rank": "C",
+      "grade": "Second",
+      "army": "Armée kaelrathie",
+      "unit": "État-major",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Hadrik Pell",
+      "rank": "B",
+      "grade": "Commandant",
+      "army": "Armée kaelrathie",
+      "unit": "Génie",
+      "detail": "",
+      "id": "KV-0792",
+      "source": "c21",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Sovan Damar",
+      "rank": "B",
+      "grade": "Commandant",
+      "army": "Armée kaelrathie",
+      "unit": "Projection",
+      "detail": "",
+      "id": "KV-0793",
+      "source": "c21",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Falko Ried",
+      "rank": "B",
+      "grade": "Commandant",
+      "army": "Armée kaelrathie",
+      "unit": "Runique",
+      "detail": "",
+      "id": "KV-0774",
+      "source": "c21",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Rastan Olvek",
+      "rank": "C",
+      "grade": "Commandant",
+      "army": "Armée kaelrathie",
+      "unit": "Lances",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Mavren Isk",
+      "rank": "D",
+      "grade": "Commandant",
+      "army": "Armée kaelrathie",
+      "unit": "Rempart",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Edda Cromm",
+      "rank": "C",
+      "grade": "Non attesté",
+      "army": "Armée kaelrathie",
+      "unit": "Rempart",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Maïssé Irven",
+      "rank": "C",
+      "grade": "Officière de formation",
+      "army": "Armée kaelrathie",
+      "unit": "Formation",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Julek Tor",
+      "rank": "D",
+      "grade": "Non attesté",
+      "army": "Armée kaelrathie",
+      "unit": "Infanterie ; ancien sous-officier",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Ilan Kestr",
+      "rank": "D",
+      "grade": "Non attesté",
+      "army": "Armée kaelrathie",
+      "unit": "Lances",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Béris Tolk",
+      "rank": "D",
+      "grade": "Non attesté",
+      "army": "Armée kaelrathie",
+      "unit": "Projection",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Orric Senn",
+      "rank": "D",
+      "grade": "Non attesté",
+      "army": "Armée kaelrathie",
+      "unit": "Projection",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Pavo Rant",
+      "rank": "D",
+      "grade": "Responsable technique",
+      "army": "Armée kaelrathie",
+      "unit": "Génie",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Saska Mior",
+      "rank": "D",
+      "grade": "Non attesté",
+      "army": "Armée kaelrathie",
+      "unit": "Lances",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Gaïda Holst",
+      "rank": "E",
+      "grade": "Non attesté",
+      "army": "Armée kaelrathie",
+      "unit": "Rempart",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Lenzo Bratt",
+      "rank": "E",
+      "grade": "Non attesté",
+      "army": "Armée kaelrathie",
+      "unit": "Rempart",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Tress Emon",
+      "rank": "E",
+      "grade": "Non attesté",
+      "army": "Armée kaelrathie",
+      "unit": "Lances",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Umber Fis",
+      "rank": "E",
+      "grade": "Non attesté",
+      "army": "Armée kaelrathie",
+      "unit": "Projection",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Kosh Narel",
+      "rank": "E",
+      "grade": "Non attesté",
+      "army": "Armée kaelrathie",
+      "unit": "Projection",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Tilo Rhys",
+      "rank": "E",
+      "grade": "Tireur spécial de Rei",
+      "army": "Armée kaelrathie",
+      "unit": "Projection",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Neyra Uth",
+      "rank": "C",
+      "grade": "Spécialiste",
+      "army": "Corps de Magie",
+      "unit": "Protections runiques",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Esdrik Saol",
+      "rank": "C",
+      "grade": "Spécialiste",
+      "army": "Corps de Magie",
+      "unit": "Circuits runiques",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Ovelis Caëm",
+      "rank": "D",
+      "grade": "Spécialiste",
+      "army": "Corps de Magie",
+      "unit": "Dispositifs runiques",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Draeven Khol",
+      "rank": "S",
+      "grade": "Combattant d’élite",
+      "army": "Haut commandement",
+      "unit": "Indépendant",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Tharev Keldran",
+      "rank": "D",
+      "grade": "Non attribué",
+      "army": "Sans affectation permanente",
+      "unit": "Visite autorisée auprès de Voss",
+      "detail": "",
+      "id": "",
+      "source": "named",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Dhorim Barvek",
+      "rank": "C",
+      "grade": "Non attribué",
+      "army": "Sans affectation permanente",
+      "unit": "Forge / ateliers",
+      "detail": "Forge organisée avec Hadrik au 17 avril ; aucune promotion militaire automatiquement attribuée.",
+      "id": "",
+      "source": "c23",
+      "date": "17 avril",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Tharvek Sorn",
+      "rank": "B",
+      "grade": "Non attribué",
+      "army": "Dernier Seuil",
+      "unit": "Sans affectation permanente",
+      "detail": "Ancien officier de protection.",
+      "id": "SAR-DS-019",
+      "source": "c21",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Methaïs Keluun",
+      "rank": "C",
+      "grade": "Non attribué",
+      "army": "Dernier Seuil",
+      "unit": "Sans affectation permanente",
+      "detail": "Ancienne cheffe cuirassée.",
+      "id": "SAR-DS-010",
+      "source": "c21",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Oruhn Kes",
+      "rank": "D",
+      "grade": "Non attribué",
+      "army": "Dernier Seuil",
+      "unit": "Menuiserie",
+      "detail": "Premiers assemblages structurels au 17 avril ; unité permanente à confirmer.",
+      "id": "SAR-DS-015",
+      "source": "c23",
+      "date": "17 avril",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Issen",
+      "rank": "E",
+      "grade": "Non attribué",
+      "army": "Dernier Seuil",
+      "unit": "Agriculture",
+      "detail": "Parcelles témoins ; affectation permanente à confirmer.",
+      "id": "SAR-DS-003",
+      "source": "c23",
+      "date": "17 avril",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Biscuit",
+      "rank": "A",
+      "grade": "Aucun grade",
+      "army": "Indépendant",
+      "unit": "Gardien",
+      "detail": "Conscience personnelle attestée.",
+      "id": "GTR-001",
+      "source": "c21",
+      "date": "TXT 21 · 14 avril 1298",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "L’Enclume de Khar-Dem",
+      "rank": "S",
+      "grade": "Aucun grade",
+      "army": "Indépendant",
+      "unit": "Colosse",
+      "detail": "Plaque mobile achevée ; déplacement libre convenu.",
+      "id": "",
+      "source": "c23",
+      "date": "17 avril",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Atlas",
+      "rank": "SS",
+      "grade": "Non attribué",
+      "army": "Indépendant",
+      "unit": "Colosse",
+      "detail": "4 878e Lien, 14 avril 22h43 ; nommé le 15 avril.",
+      "id": "",
+      "source": "atlas",
+      "date": "14–15 avril",
+      "conscience": "Confirmée"
+    },
+    {
+      "name": "Bahamut",
+      "rank": "B",
+      "grade": "Non attribué",
+      "army": "Formations historiques",
+      "unit": "Escouade Bahamut",
+      "detail": "Dernier rang attesté dans les sources historiques ; conscience non déduite.",
+      "id": "",
+      "source": "v11",
+      "date": "1 avril 1298",
+      "conscience": "Non renseignée"
+    },
+    {
+      "name": "Belial",
+      "rank": "C inférieur",
+      "grade": "Non attribué",
+      "army": "Formations historiques",
+      "unit": "Escouade Bahamut",
+      "detail": "Dernier rang attesté dans les sources historiques ; conscience non déduite.",
+      "id": "",
+      "source": "v11",
+      "date": "1 avril 1298",
+      "conscience": "Non renseignée"
+    },
+    {
+      "name": "Bastion",
+      "rank": "C",
+      "grade": "Non attribué",
+      "army": "Formations historiques",
+      "unit": "Escouade Bahamut",
+      "detail": "Dernier rang attesté dans les sources historiques ; conscience non déduite.",
+      "id": "",
+      "source": "v11",
+      "date": "1 avril 1298",
+      "conscience": "Non renseignée"
+    },
+    {
+      "name": "Meroval agile",
+      "rank": "C",
+      "grade": "Non attribué",
+      "army": "Formations historiques",
+      "unit": "Escouade Bahamut",
+      "detail": "Dernier rang attesté dans les sources historiques ; conscience non déduite.",
+      "id": "",
+      "source": "v11",
+      "date": "1 avril 1298",
+      "conscience": "Non renseignée"
+    },
+    {
+      "name": "Godzilla",
+      "rank": "B",
+      "grade": "Non attribué",
+      "army": "Formations historiques",
+      "unit": "Formation reptilienne",
+      "detail": "Dernier rang attesté dans les sources historiques ; conscience non déduite.",
+      "id": "",
+      "source": "v11",
+      "date": "1 avril 1298",
+      "conscience": "Non renseignée"
+    },
+    {
+      "name": "Fenrir",
+      "rank": "B",
+      "grade": "Non attribué",
+      "army": "Formations historiques",
+      "unit": "Prédateurs osseux",
+      "detail": "Dernier rang attesté dans les sources historiques ; conscience non déduite.",
+      "id": "",
+      "source": "v11",
+      "date": "1 avril 1298",
+      "conscience": "Non renseignée"
+    },
+    {
+      "name": "Kayzel",
+      "rank": "C",
+      "grade": "Non attribué",
+      "army": "Formations historiques",
+      "unit": "Reconnaissance",
+      "detail": "Dernier rang attesté dans les sources historiques ; conscience non déduite.",
+      "id": "",
+      "source": "v11",
+      "date": "1 avril 1298",
+      "conscience": "Non renseignée"
+    },
+    {
+      "name": "Nyssara",
+      "rank": "B",
+      "grade": "Non attribué",
+      "army": "Formations historiques",
+      "unit": "Monture",
+      "detail": "Dernier rang attesté dans les sources historiques ; conscience non déduite.",
+      "id": "",
+      "source": "v11",
+      "date": "1 avril 1298",
+      "conscience": "Non renseignée"
+    },
+    {
+      "name": "Sombrevent",
+      "rank": "Non attesté",
+      "grade": "Non attribué",
+      "army": "Formations historiques",
+      "unit": "Monture",
+      "detail": "Dernier rang attesté dans les sources historiques ; conscience non déduite.",
+      "id": "",
+      "source": "v11",
+      "date": "1 avril 1298",
+      "conscience": "Non renseignée"
+    },
+    {
+      "name": "Sergent Gris",
+      "rank": "D",
+      "grade": "Non attribué",
+      "army": "Formations historiques",
+      "unit": "Section du Roc",
+      "detail": "Dernier rang attesté dans les sources historiques ; conscience non déduite.",
+      "id": "",
+      "source": "v11",
+      "date": "1 avril 1298",
+      "conscience": "Non renseignée"
+    }
+  ],
+  "sources": {
+    "voss": "AUDIT_LIENS_VOSS_ET_AFFECTATIONS_09_04_1298_21H55.txt — 9 avril 1298 21h55",
+    "v11": "ETAT_NECROPOLE_01_AVRIL_1298_20H32_V11_REGISTRE_MAITRE_AUDITE.pdf — 1 avril 1298 20h32",
+    "named": "Antiseche_Morts_Conscients_Rei_Umbra.pdf — jusqu’au chapitre 21",
+    "c21": "RP chapitre 21 — 14 avril 1298, inventaire consciences et affectations",
+    "nhar": "RP chapitre 21 — 14 avril 1298 13h38, création Armée Nhar-Kel",
+    "kael": "RP chapitre 20 — 10 avril 1298 10h43, création des cinq corps",
+    "c23": "RP chapitre 23 — 17 avril 1298 08h00, diagnostic des consciences",
+    "atlas": "RP chapitre 21 — 14 avril 1298 22h43, Lien Atlas",
+    "cohort": "RP chapitre 21 — 13 avril 1298 21h34, Lien cohorte Dernier Seuil",
+    "latest": "RP chapitre 23 — 17 avril 1298 08h43, atlas souverain",
+    "crocs": "RP chapitre 18 — 5 avril 1298, 2 544 Trois Crocs",
+    "v91": "V9.1 — état validé du 2 février 1298 09h19 (JSON)",
+    "v102": "V10.2 — 1 avril 1298, 20h32, annexe formations historiques, pages 3–9 et A1–A4",
+    "varkhen": "Registre affectations Varkhen du 4 février 1298 08h35 (JSON individuel, 1158 corps)",
+    "txt09": "TXT 09–11, lignes 137723–138327 : rangs de Drakûn, Veshkar, Rokkesh",
+    "txt12": "TXT 12–13, lignes 64010–64130 : affectations des bannières",
+    "txt19": "TXT 16–19, chapitre 19, lignes 178368, 178968–179098, 203168 et 204461 : pertes et cohortes des Confins",
+    "sar_rank": "Chapitre 21, 13 avril 1298, 21h31 : registre des 20 dépouilles du Dernier Seuil",
+    "tilo": "Chapitre 20, 10 avril 1298, 10h45 : transfert de Tilo vers Projection",
+    "latest_state": "Chapitre 23, 17 avril 1298 08h43 : dernier état souverain",
+    "sanctuaire_correction": "Correction explicite du joueur du 28 décembre 2026 ; RP au 17 avril 1298 08h44. Audit chapitre 21, 14 avril 14h32 : liste des 35 non-affectés ne comprend pas les Orcs du Sanctuaire. État antérieur V10.2/V11 du 1 avril."
+  },
+  "audit_gaps": [
+    {
+      "formation": "Kaelrathie",
+      "gap": "27 cadres génériques à répartir individuellement ; 6 anciens mages dans Runique en agrégat ; identifier les 3 ID transférés à Halvek, confirmer chaque rôle/grade et compte final par corps.",
+      "source": "kael"
+    },
+    {
+      "formation": "Trois Crocs",
+      "gap": "Répartition des 76 bannières par rang et subdivision non complète dans le V10.2 ; 4 rangs de pertes inconnus dont une collision ID VK-1-0004 (perte du 28 mars distincte).",
+      "source": "v102"
+    },
+    {
+      "formation": "Korr",
+      "gap": "Deux rangs de pertes manquants et un rôle ; 98 actifs, pas 102.",
+      "source": "v102"
+    },
+    {
+      "formation": "Chevaux",
+      "gap": "4 rangs non établis, dont Sombrevent.",
+      "source": "v91"
+    },
+    {
+      "formation": "Nhar-Kel",
+      "gap": "Maeris : rang explicitement non attesté ; grades individuels des officiers 63 à confirmer.",
+      "source": "nhar"
+    },
+    {
+      "formation": "Dernier Seuil",
+      "gap": "Les 20 rangs ont été fixés collectivement ; croisement exact ID×rang manquant pour 14 ; 8E 9D 2C 1B confirmé.",
+      "source": "sar_rank"
+    },
+    {
+      "formation": "Fouisseurs",
+      "gap": "37 après FOU-24 le 8 avril vs 38 annoncés plus tard ; Dominant classé B présumé à l’origine.",
+      "source": "txt19"
+    },
+    {
+      "formation": "Total 4 878",
+      "gap": "Mouvements, positions et identités des cohortes non intégralement renseignés ; solde souverain confirmé mais somme des fiches historiques non équivalente.",
+      "source": "latest_state"
+    },
+    {
+      "formation": "Orcs du Sanctuaire",
+      "gap": "Affectation confirmée par le joueur ; retrouver ou faire confirmer la ventilation exacte des 66 (45 E + 21 D) entre corps et date du transfert, sans les ajouter deux fois ni les déclarer non affectés.",
+      "source": "sanctuaire_correction"
+    }
+  ],
+  "mj_prompt": "(HRP : audit de consolidation canonique, sans avancer le temps, sans créer de Lien, modifier une affectation ni inventer d’historique. Consulte le registre du Codex et les TXT. Pour les données réellement absentes, procède à une consultation de l’Autorité de Nécropole / diagnostic des Liens et établis les rangs de référence actuels, en distinguant rang de puissance et grade. Réconcilie les 4 878 Liens actifs par armée → corps → subdivision → rôle → rang → espèce → affectation individuelle, avec ID existants, chefs, seconds, pertes et transferts. Ventile les 1 723 Kaelrathis, les 76 bannières, les 66 Orcs du Sanctuaire déjà affectés (45 E et 21 D ; provenance seule) et les quatre pertes orques de rang manquant ; précise les deux pertes de Korr, Maeris, les 4 chevaux, les 20 SAR-DS et le bilan des fouisseurs (37/38). Vérifie les totaux de chaque ligne et somme générale, sans compter deux fois les montures, réserves, transferts et morts nommés. Fournis une réponse structurée en tableaux Markdown ou JSON avec date RP et corrections explicites.)",
+  "records_path": "/data/links.json",
+  "note": "Les matrices historisées et planchers par corps ne sont pas des affectations arbitraires. Les 27 cadres kaelrathis génériques sont compris dans les 1 723 ; ne pas les additionner ailleurs."
+}

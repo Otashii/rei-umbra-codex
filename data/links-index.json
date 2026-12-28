@@ -1,0 +1,383 @@
+{
+  "schema_version": 1,
+  "revision": "d60906fb0e9fef8c",
+  "codex_version": "5",
+  "updated_at_utc": "2026-12-28T14:18:08+00:00",
+  "date_rp": "17 avril 1298 · 08h49",
+  "mode": "lecture seule",
+  "rules": [
+    "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
+    "Les événements du joueur ne sont actifs qu’après validation MJ.",
+    "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis."
+  ],
+  "pages": [
+    {
+      "group": "Armée de Nhar-Kel",
+      "count": 63,
+      "first_id": "MAE-RC-001",
+      "last_id": "MAE-RC-063",
+      "path": "/data/links/pages/3acc9daa44-01.json"
+    },
+    {
+      "group": "Armée kaelrathie",
+      "count": 100,
+      "first_id": "KI-001",
+      "last_id": "KN-049",
+      "path": "/data/links/pages/36112ef176-01.json"
+    },
+    {
+      "group": "Armée kaelrathie",
+      "count": 100,
+      "first_id": "KN-050",
+      "last_id": "KV-0094",
+      "path": "/data/links/pages/36112ef176-02.json"
+    },
+    {
+      "group": "Armée kaelrathie",
+      "count": 100,
+      "first_id": "KV-0095",
+      "last_id": "KV-0195",
+      "path": "/data/links/pages/36112ef176-03.json"
+    },
+    {
+      "group": "Armée kaelrathie",
+      "count": 100,
+      "first_id": "KV-0196",
+      "last_id": "KV-0299",
+      "path": "/data/links/pages/36112ef176-04.json"
+    },
+    {
+      "group": "Armée kaelrathie",
+      "count": 100,
+      "first_id": "KV-0300",
+      "last_id": "KV-0401",
+      "path": "/data/links/pages/36112ef176-05.json"
+    },
+    {
+      "group": "Armée kaelrathie",
+      "count": 100,
+      "first_id": "KV-0402",
+      "last_id": "KV-0503",
+      "path": "/data/links/pages/36112ef176-06.json"
+    },
+    {
+      "group": "Armée kaelrathie",
+      "count": 100,
+      "first_id": "KV-0504",
+      "last_id": "KV-0605",
+      "path": "/data/links/pages/36112ef176-07.json"
+    },
+    {
+      "group": "Armée kaelrathie",
+      "count": 100,
+      "first_id": "KV-0606",
+      "last_id": "KV-0708",
+      "path": "/data/links/pages/36112ef176-08.json"
+    },
+    {
+      "group": "Armée kaelrathie",
+      "count": 100,
+      "first_id": "KV-0709",
+      "last_id": "KV-0815",
+      "path": "/data/links/pages/36112ef176-09.json"
+    },
+    {
+      "group": "Armée kaelrathie",
+      "count": 100,
+      "first_id": "KV-0816",
+      "last_id": "KV-0918",
+      "path": "/data/links/pages/36112ef176-10.json"
+    },
+    {
+      "group": "Armée kaelrathie",
+      "count": 100,
+      "first_id": "KV-0919",
+      "last_id": "KV-1020",
+      "path": "/data/links/pages/36112ef176-11.json"
+    },
+    {
+      "group": "Armée kaelrathie",
+      "count": 100,
+      "first_id": "KV-1021",
+      "last_id": "KV-1122",
+      "path": "/data/links/pages/36112ef176-12.json"
+    },
+    {
+      "group": "Armée kaelrathie",
+      "count": 100,
+      "first_id": "KV-1123",
+      "last_id": "KV-1227",
+      "path": "/data/links/pages/36112ef176-13.json"
+    },
+    {
+      "group": "Armée kaelrathie",
+      "count": 100,
+      "first_id": "KV-1228",
+      "last_id": "KV-1332",
+      "path": "/data/links/pages/36112ef176-14.json"
+    },
+    {
+      "group": "Armée kaelrathie",
+      "count": 100,
+      "first_id": "KV-1333",
+      "last_id": "KV-1437",
+      "path": "/data/links/pages/36112ef176-15.json"
+    },
+    {
+      "group": "Armée kaelrathie",
+      "count": 100,
+      "first_id": "KV-1438",
+      "last_id": "KV-1541",
+      "path": "/data/links/pages/36112ef176-16.json"
+    },
+    {
+      "group": "Armée kaelrathie",
+      "count": 100,
+      "first_id": "KV-1542",
+      "last_id": "KV-1641",
+      "path": "/data/links/pages/36112ef176-17.json"
+    },
+    {
+      "group": "Armée kaelrathie",
+      "count": 17,
+      "first_id": "KV-1642",
+      "last_id": "KV-VOSS",
+      "path": "/data/links/pages/36112ef176-18.json"
+    },
+    {
+      "group": "Aucun Lien",
+      "count": 76,
+      "first_id": "FOU-11",
+      "last_id": "VK-3-0180",
+      "path": "/data/links/pages/1a28915688-01.json"
+    },
+    {
+      "group": "Corrosifs des Confins",
+      "count": 11,
+      "first_id": "COR-01",
+      "last_id": "COR-11",
+      "path": "/data/links/pages/6ed1912c82-01.json"
+    },
+    {
+      "group": "Créatures liées",
+      "count": 2,
+      "first_id": "WNR-001",
+      "last_id": "WNR-002",
+      "path": "/data/links/pages/3691ae7163-01.json"
+    },
+    {
+      "group": "Dernier Seuil",
+      "count": 20,
+      "first_id": "SAR-DS-001",
+      "last_id": "SAR-DS-020",
+      "path": "/data/links/pages/4b13597585-01.json"
+    },
+    {
+      "group": "Formations historiques",
+      "count": 1,
+      "first_id": "BEST-BIP-E-03",
+      "last_id": "BEST-BIP-E-03",
+      "path": "/data/links/pages/c2331f3a6a-01.json"
+    },
+    {
+      "group": "Fouisseurs",
+      "count": 31,
+      "first_id": "FOU-09",
+      "last_id": "FOU-40",
+      "path": "/data/links/pages/8778ece806-01.json"
+    },
+    {
+      "group": "Indépendant",
+      "count": 1,
+      "first_id": "GTR-001",
+      "last_id": "GTR-001",
+      "path": "/data/links/pages/497e35c8b1-01.json"
+    },
+    {
+      "group": "Kaelrath / sanctuaire",
+      "count": 9,
+      "first_id": "KI-054",
+      "last_id": "KN-062",
+      "path": "/data/links/pages/d06b7c03fc-01.json"
+    },
+    {
+      "group": "Trois Crocs",
+      "count": 100,
+      "first_id": "C01",
+      "last_id": "ORC-CAMP2-0178",
+      "path": "/data/links/pages/3c9d1b735c-01.json"
+    },
+    {
+      "group": "Trois Crocs",
+      "count": 100,
+      "first_id": "ORC-CAMP2-0179",
+      "last_id": "ORC-CAMP2-0280",
+      "path": "/data/links/pages/3c9d1b735c-02.json"
+    },
+    {
+      "group": "Trois Crocs",
+      "count": 100,
+      "first_id": "ORC-CAMP2-0281",
+      "last_id": "ORC-NW3-0033",
+      "path": "/data/links/pages/3c9d1b735c-03.json"
+    },
+    {
+      "group": "Trois Crocs",
+      "count": 100,
+      "first_id": "ORC-NW3-0034",
+      "last_id": "ORC-RC2-0045",
+      "path": "/data/links/pages/3c9d1b735c-04.json"
+    },
+    {
+      "group": "Trois Crocs",
+      "count": 100,
+      "first_id": "ORC-RC2-0046",
+      "last_id": "ORC-VOID2-0026",
+      "path": "/data/links/pages/3c9d1b735c-05.json"
+    },
+    {
+      "group": "Trois Crocs",
+      "count": 100,
+      "first_id": "ORC-VOID2-0027",
+      "last_id": "ORC-WEST-0025",
+      "path": "/data/links/pages/3c9d1b735c-06.json"
+    },
+    {
+      "group": "Trois Crocs",
+      "count": 100,
+      "first_id": "ORC-WEST-0026",
+      "last_id": "ORC-WEST-0133",
+      "path": "/data/links/pages/3c9d1b735c-07.json"
+    },
+    {
+      "group": "Trois Crocs",
+      "count": 100,
+      "first_id": "ORC-WEST-0134",
+      "last_id": "TC-0003",
+      "path": "/data/links/pages/3c9d1b735c-08.json"
+    },
+    {
+      "group": "Trois Crocs",
+      "count": 100,
+      "first_id": "TC-0004",
+      "last_id": "TC-0104",
+      "path": "/data/links/pages/3c9d1b735c-09.json"
+    },
+    {
+      "group": "Trois Crocs",
+      "count": 100,
+      "first_id": "TC-0105",
+      "last_id": "TC-0205",
+      "path": "/data/links/pages/3c9d1b735c-10.json"
+    },
+    {
+      "group": "Trois Crocs",
+      "count": 100,
+      "first_id": "TC-0206",
+      "last_id": "TC-0305",
+      "path": "/data/links/pages/3c9d1b735c-11.json"
+    },
+    {
+      "group": "Trois Crocs",
+      "count": 100,
+      "first_id": "TC-0306",
+      "last_id": "TC-0406",
+      "path": "/data/links/pages/3c9d1b735c-12.json"
+    },
+    {
+      "group": "Trois Crocs",
+      "count": 100,
+      "first_id": "TC-0407",
+      "last_id": "TC-0507",
+      "path": "/data/links/pages/3c9d1b735c-13.json"
+    },
+    {
+      "group": "Trois Crocs",
+      "count": 100,
+      "first_id": "TC-0508",
+      "last_id": "VK-1-0097",
+      "path": "/data/links/pages/3c9d1b735c-14.json"
+    },
+    {
+      "group": "Trois Crocs",
+      "count": 100,
+      "first_id": "VK-1-0098",
+      "last_id": "VK-1-0198",
+      "path": "/data/links/pages/3c9d1b735c-15.json"
+    },
+    {
+      "group": "Trois Crocs",
+      "count": 100,
+      "first_id": "VK-1-0199",
+      "last_id": "VK-1-0299",
+      "path": "/data/links/pages/3c9d1b735c-16.json"
+    },
+    {
+      "group": "Trois Crocs",
+      "count": 100,
+      "first_id": "VK-1-0300",
+      "last_id": "VK-1-0400",
+      "path": "/data/links/pages/3c9d1b735c-17.json"
+    },
+    {
+      "group": "Trois Crocs",
+      "count": 100,
+      "first_id": "VK-1-0401",
+      "last_id": "VK-1-0500",
+      "path": "/data/links/pages/3c9d1b735c-18.json"
+    },
+    {
+      "group": "Trois Crocs",
+      "count": 100,
+      "first_id": "VK-1-0501",
+      "last_id": "VK-1-0604",
+      "path": "/data/links/pages/3c9d1b735c-19.json"
+    },
+    {
+      "group": "Trois Crocs",
+      "count": 100,
+      "first_id": "VK-1-0605",
+      "last_id": "VK-2-0067",
+      "path": "/data/links/pages/3c9d1b735c-20.json"
+    },
+    {
+      "group": "Trois Crocs",
+      "count": 100,
+      "first_id": "VK-2-0068",
+      "last_id": "VK-2-0169",
+      "path": "/data/links/pages/3c9d1b735c-21.json"
+    },
+    {
+      "group": "Trois Crocs",
+      "count": 100,
+      "first_id": "VK-2-0170",
+      "last_id": "VK-2-0271",
+      "path": "/data/links/pages/3c9d1b735c-22.json"
+    },
+    {
+      "group": "Trois Crocs",
+      "count": 100,
+      "first_id": "VK-2-0272",
+      "last_id": "VK-3-0064",
+      "path": "/data/links/pages/3c9d1b735c-23.json"
+    },
+    {
+      "group": "Trois Crocs",
+      "count": 100,
+      "first_id": "VK-3-0065",
+      "last_id": "VK-3-0164",
+      "path": "/data/links/pages/3c9d1b735c-24.json"
+    },
+    {
+      "group": "Trois Crocs",
+      "count": 42,
+      "first_id": "VK-3-0165",
+      "last_id": "VK-3-0208",
+      "path": "/data/links/pages/3c9d1b735c-25.json"
+    }
+  ],
+  "record_count": 4373,
+  "total_active": 4878,
+  "source": "Registre des Liens, regroupement par armée / provenance, pages de 100 ID maximum. Pour les totaux consulter military.md.",
+  "instructions": "Lire uniquement la page dont la plage d’identifiants correspond. Les plages sont lexicales, distinguer les groupes. Les fiches historiques non actives ne doivent pas être additionnées au total."
+}

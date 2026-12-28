@@ -1,0 +1,199 @@
+# Atlas souverain
+
+Canon : 17 avril 1298 · 08h49 · révision d60906fb0e9fef8c · actualisation 2026-12-28T14:18:08+00:00. Lecture seule.
+
+## Territoire
+| Parcelle | Centre X | Centre Y | Bornes X | Bornes Y | km² |
+| --- | --- | --- | --- | --- | --- |
+| Citadelle | 0 | 0 | [-50000, 50000] | [-50000, 50000] | 10000 |
+| Sauvage | 100000 | 0 | [50000, 150000] | [-50000, 50000] | 10000 |
+| Terrain de jeu | 200000 | 0 | [150000, 250000] | [-50000, 50000] | 10000 |
+
+## Inventaire métrique
+| ID | Structure | Secteur | X | Y | ΔX | ΔY | Diamètre | Z / niveau | Fonction |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| F | Grande enceinte | Enceinte, accès et cours | 0.0 | 0.0 | 1200 | 900 | Non attesté | sol | 4 portes cardinales entre les tours |
+| Z | Exclusion géologique de la citadelle | Enceinte, accès et cours | 0.0 | 0.0 | 1240 | 940 | Non attesté | toute profondeur protégée | Fondations, circuits et souterrains inclus |
+| G1 | Porte nord | Enceinte, accès et cours | 0.0 | 446.0 | 24 | 8 | Non attesté | sol | Passage utile 24 m |
+| G2 | Porte sud | Enceinte, accès et cours | 0.0 | -446.0 | 24 | 8 | Non attesté | sol | Passage utile 24 m |
+| G3 | Porte ouest | Enceinte, accès et cours | -596.0 | 0.0 | 8 | 24 | Non attesté | sol | Passage utile 24 m |
+| G4 | Porte est | Enceinte, accès et cours | 596.0 | 0.0 | 8 | 24 | Non attesté | sol | Passage utile 24 m |
+| T01 | Tour de flanquement | Enceinte, accès et cours | -590.0 | 440.0 | 20 | 20 | Non attesté | +36 m au sommet | Chemin de ronde |
+| T02 | Tour de flanquement | Enceinte, accès et cours | -420.0 | 440.0 | 20 | 20 | Non attesté | +36 m au sommet | Chemin de ronde |
+| T03 | Tour de flanquement | Enceinte, accès et cours | -250.0 | 440.0 | 20 | 20 | Non attesté | +36 m au sommet | Chemin de ronde |
+| T04 | Tour de flanquement | Enceinte, accès et cours | -80.0 | 440.0 | 20 | 20 | Non attesté | +36 m au sommet | Chemin de ronde |
+| T05 | Tour de flanquement | Enceinte, accès et cours | 80.0 | 440.0 | 20 | 20 | Non attesté | +36 m au sommet | Chemin de ronde |
+| T06 | Tour de flanquement | Enceinte, accès et cours | 250.0 | 440.0 | 20 | 20 | Non attesté | +36 m au sommet | Chemin de ronde |
+| T07 | Tour de flanquement | Enceinte, accès et cours | 420.0 | 440.0 | 20 | 20 | Non attesté | +36 m au sommet | Chemin de ronde |
+| T08 | Tour de flanquement | Enceinte, accès et cours | 590.0 | 440.0 | 20 | 20 | Non attesté | +36 m au sommet | Chemin de ronde |
+| T09 | Tour de flanquement | Enceinte, accès et cours | -590.0 | -440.0 | 20 | 20 | Non attesté | +36 m au sommet | Chemin de ronde |
+| T10 | Tour de flanquement | Enceinte, accès et cours | -420.0 | -440.0 | 20 | 20 | Non attesté | +36 m au sommet | Chemin de ronde |
+| T11 | Tour de flanquement | Enceinte, accès et cours | -250.0 | -440.0 | 20 | 20 | Non attesté | +36 m au sommet | Chemin de ronde |
+| T12 | Tour de flanquement | Enceinte, accès et cours | -80.0 | -440.0 | 20 | 20 | Non attesté | +36 m au sommet | Chemin de ronde |
+| T13 | Tour de flanquement | Enceinte, accès et cours | 80.0 | -440.0 | 20 | 20 | Non attesté | +36 m au sommet | Chemin de ronde |
+| T14 | Tour de flanquement | Enceinte, accès et cours | 250.0 | -440.0 | 20 | 20 | Non attesté | +36 m au sommet | Chemin de ronde |
+| T15 | Tour de flanquement | Enceinte, accès et cours | 420.0 | -440.0 | 20 | 20 | Non attesté | +36 m au sommet | Chemin de ronde |
+| T16 | Tour de flanquement | Enceinte, accès et cours | 590.0 | -440.0 | 20 | 20 | Non attesté | +36 m au sommet | Chemin de ronde |
+| T17 | Tour de flanquement | Enceinte, accès et cours | -590.0 | -310.0 | 20 | 20 | Non attesté | +36 m au sommet | Chemin de ronde |
+| T18 | Tour de flanquement | Enceinte, accès et cours | -590.0 | -180.0 | 20 | 20 | Non attesté | +36 m au sommet | Chemin de ronde |
+| T19 | Tour de flanquement | Enceinte, accès et cours | -590.0 | -50.0 | 20 | 20 | Non attesté | +36 m au sommet | Chemin de ronde |
+| T20 | Tour de flanquement | Enceinte, accès et cours | -590.0 | 50.0 | 20 | 20 | Non attesté | +36 m au sommet | Chemin de ronde |
+| T21 | Tour de flanquement | Enceinte, accès et cours | -590.0 | 180.0 | 20 | 20 | Non attesté | +36 m au sommet | Chemin de ronde |
+| T22 | Tour de flanquement | Enceinte, accès et cours | -590.0 | 310.0 | 20 | 20 | Non attesté | +36 m au sommet | Chemin de ronde |
+| T23 | Tour de flanquement | Enceinte, accès et cours | 590.0 | -310.0 | 20 | 20 | Non attesté | +36 m au sommet | Chemin de ronde |
+| T24 | Tour de flanquement | Enceinte, accès et cours | 590.0 | -180.0 | 20 | 20 | Non attesté | +36 m au sommet | Chemin de ronde |
+| T25 | Tour de flanquement | Enceinte, accès et cours | 590.0 | -50.0 | 20 | 20 | Non attesté | +36 m au sommet | Chemin de ronde |
+| T26 | Tour de flanquement | Enceinte, accès et cours | 590.0 | 50.0 | 20 | 20 | Non attesté | +36 m au sommet | Chemin de ronde |
+| T27 | Tour de flanquement | Enceinte, accès et cours | 590.0 | 180.0 | 20 | 20 | Non attesté | +36 m au sommet | Chemin de ronde |
+| T28 | Tour de flanquement | Enceinte, accès et cours | 590.0 | 310.0 | 20 | 20 | Non attesté | +36 m au sommet | Chemin de ronde |
+| V1 | Voie pavée | Enceinte, accès et cours | 0.0 | 110.0 | 460 | 20 | Non attesté | sol | Chaussée mesurée par tronçon, intersections incluses |
+| V2 | Voie pavée | Enceinte, accès et cours | 0.0 | -366.0 | 460 | 20 | Non attesté | sol | Chaussée mesurée par tronçon, intersections incluses |
+| V3 | Voie pavée | Enceinte, accès et cours | -230.0 | -128.0 | 20 | 496 | Non attesté | sol | Chaussée mesurée par tronçon, intersections incluses |
+| V4 | Voie pavée | Enceinte, accès et cours | 230.0 | -128.0 | 20 | 496 | Non attesté | sol | Chaussée mesurée par tronçon, intersections incluses |
+| V5 | Voie pavée | Enceinte, accès et cours | 0.0 | 278.0 | 24 | 336 | Non attesté | sol | Chaussée mesurée par tronçon, intersections incluses |
+| V6 | Voie pavée | Enceinte, accès et cours | 0.0 | -406.0 | 24 | 80 | Non attesté | sol | Chaussée mesurée par tronçon, intersections incluses |
+| V7 | Voie pavée | Enceinte, accès et cours | -413.0 | 0.0 | 366 | 24 | Non attesté | sol | Chaussée mesurée par tronçon, intersections incluses |
+| V8 | Voie pavée | Enceinte, accès et cours | 413.0 | 0.0 | 366 | 24 | Non attesté | sol | Chaussée mesurée par tronçon, intersections incluses |
+| V9 | Voie pavée | Enceinte, accès et cours | 0.0 | -91.0 | 24 | 22 | Non attesté | sol | Chaussée mesurée par tronçon, intersections incluses |
+| V10 | Voie pavée | Enceinte, accès et cours | 0.0 | -354.0 | 24 | 24 | Non attesté | sol | Chaussée mesurée par tronçon, intersections incluses |
+| V11 | Voie pavée | Enceinte, accès et cours | 0.0 | 95.0 | 24 | 30 | Non attesté | sol | Chaussée mesurée par tronçon, intersections incluses |
+| A | Palais royal | Enceinte, accès et cours | 0.0 | 0.0 | 240 | 160 | Non attesté | 0 | Grandes portes au sud |
+| B | Esplanade primitive / cour royale | Enceinte, accès et cours | 0.0 | -222.0 | 420 | 240 | Non attesté | 0 | Entre les voies latérales |
+| B1 | Monument primitif | Enceinte, accès et cours | 0.0 | -222.0 | Ø 24 | — | 24.0 | 0 | Centre de la cour, socle circulaire |
+| C | Carrefour des portails | Enceinte, accès et cours | -380.0 | 0.0 | 180 | 152 | Non attesté | 0 | Axe de la porte ouest |
+| C1 | Auréliane | Enceinte, accès et cours | -440.0 | 40.0 | — | — | Non attesté | 0 | Interdimensionnel • point de franchissement |
+| C2 | Confins de Noire-Ronce | Enceinte, accès et cours | -380.0 | 40.0 | — | — | Non attesté | 0 | Interdimensionnel • point de franchissement |
+| C3 | Nhar-Kel | Enceinte, accès et cours | -320.0 | 40.0 | — | — | Non attesté | 0 | Interdimensionnel • point de franchissement |
+| C4 | Chalet Nerys | Enceinte, accès et cours | -380.0 | -45.0 | — | — | Non attesté | 0 | Territorial permanent • point de franchissement |
+| D1 | Caserne ouest | Secteurs militaires et artisanaux | -430.0 | 330.0 | 240 | 108 | Non attesté | sol | Sud, cour D3 |
+| D2 | Caserne centrale | Secteurs militaires et artisanaux | -154.0 | 330.0 | 214 | 108 | Non attesté | sol | Sud, cour D3 |
+| D3 | Cour d’exercice | Secteurs militaires et artisanaux | -295.0 | 195.0 | 510 | 118 | Non attesté | sol | Par voie nord |
+| E | Restauration des colosses | Secteurs militaires et artisanaux | 316.0 | 267.0 | 472 | 244 | Non attesté | sol | Voie nord, ouverture géante en projet |
+| E1 | Ancien enclos de Biscuit | Secteurs militaires et artisanaux | 450.0 | 315.0 | 144 | 92 | Non attesté | sol | Inclus dans E |
+| F1 | Dépôt de pierre | Secteurs militaires et artisanaux | -470.0 | -175.0 | 148 | 116 | Non attesté | sol | Cour de service |
+| F2 | Dépôt de bois | Secteurs militaires et artisanaux | -310.0 | -175.0 | 128 | 116 | Non attesté | sol | Cour de service |
+| F3 | Écuries | Secteurs militaires et artisanaux | -403.0 | -316.0 | 294 | 104 | Non attesté | sol | Nord, cour de service |
+| H1 | Forge • Dhorim et Hadrik | Secteurs militaires et artisanaux | 335.0 | -133.0 | 154 | 100 | Non attesté | sol | Ouest, voie latérale |
+| H2 | Menuiserie • Oruhn | Secteurs militaires et artisanaux | 491.0 | -133.0 | 126 | 100 | Non attesté | sol | Sud, cour des ateliers |
+| H3 | Ateliers du Génie | Secteurs militaires et artisanaux | 405.0 | -288.0 | 292 | 130 | Non attesté | sol | Nord, cour des ateliers |
+| H4 | Ateliers de magie | Secteurs militaires et artisanaux | 418.0 | 57.0 | 250 | 62 | Non attesté | sol | Sud, voie est |
+| A1 | Salle des deux trônes | Palais • niveau de la cour | 0.0 | 2.0 | 72 | 88 | Non attesté | 0 | Sud, vestibule A2 |
+| A2 | Vestibule royal | Palais • niveau de la cour | 0.0 | -62.0 | 72 | 28 | Non attesté | 0 | Grandes portes, axe sud |
+| A3 | Quartiers de commandement | Palais • niveau de la cour | -80.0 | -25.0 | 64 | 78 | Non attesté | 0 | Galerie ouest |
+| A4 | Bibliothèque | Palais • niveau de la cour | -80.0 | 48.0 | 64 | 44 | Non attesté | 0 | Galerie ouest |
+| A5 | Archives | Palais • niveau de la cour | -16.0 | 63.0 | 52 | 22 | Non attesté | 0 | Galerie nord |
+| A6 | Salle aux niches | Palais • niveau de la cour | 76.0 | 36.0 | 52 | 64 | Non attesté | 0 | Ancienne galerie orientale |
+| A7 | Galerie de l’aile orientale | Palais • niveau de la cour | 43.0 | 0.0 | 10 | 140 | Non attesté | 0 | Salles de l’est et escalier ancien |
+| A8 | Galerie ouest | Palais • niveau de la cour | -42.0 | 0.0 | 10 | 140 | Non attesté | 0 | Accès à A3 et A4 |
+| A9 | Escalier résidentiel | Palais • niveau de la cour | 82.0 | -46.0 | 24 | 32 | Non attesté | 0 | Dégagement sud-est |
+| R0 | Appartements royaux | Palais • niveaux supérieurs | -50.0 | 25.0 | 120 | 80 | Non attesté | 8 | Galerie privée au sud |
+| R1 | Chambre royale | Palais • niveaux supérieurs | -83.0 | 39.0 | 54 | 52 | Non attesté | 8 | Salon attenant |
+| R2 | Salon privé | Palais • niveaux supérieurs | -23.0 | 39.0 | 66 | 52 | Non attesté | 8 | Depuis la galerie privée |
+| R3 | Garde-robe | Palais • niveaux supérieurs | -83.0 | -1.0 | 54 | 28 | Non attesté | 8 | Chambre |
+| R4 | Réserve | Palais • niveaux supérieurs | -23.0 | -1.0 | 66 | 28 | Non attesté | 8 | Salon |
+| R5 | Chambres d’invités | Palais • niveaux supérieurs | 65.0 | 27.0 | 82 | 76 | Non attesté | 8 | Desserte distincte |
+| R6 | Galerie privée | Palais • niveaux supérieurs | -23.0 | -32.0 | 174 | 16 | Non attesté | 8 | Escalier sud-est |
+| M1 | Ancienne galerie privée | Palais • niveaux supérieurs | 0.0 | 23.0 | 196 | 18 | Non attesté | 16 | Escalier de la galerie haute |
+| M2 | Salon de Maeris | Palais • niveaux supérieurs | -68.0 | 51.0 | 60 | 38 | Non attesté | 16 | Fenêtres nord |
+| M3 | Pièces hautes sans attribution | Palais • niveaux supérieurs | 32.0 | 51.0 | 128 | 38 | Non attesté | 16 | Galerie privée |
+| O1 | Ancien observatoire | Palais • niveaux supérieurs | 83.0 | 48.0 | Ø 48 | — | 48.0 | 24 | Nord-est, accès haut à vérifier |
+| S1 | Galerie technique nord | Sous-sols, desserte et circuits | 0.0 | 45.0 | 180 | 6 | Non attesté | -2,4 | Depuis le palier oriental |
+| S2 | Galerie technique ouest | Sous-sols, desserte et circuits | -90.0 | -2.5 | 6 | 95 | Non attesté | -2,4 | Raccord à S1 et S3 |
+| S3 | Galerie de maintenance sud | Sous-sols, desserte et circuits | -5.0 | -50.0 | 170 | 6 | Non attesté | -2,4 | Raccord à S2 et S4 |
+| S4 | Galerie technique est | Sous-sols, desserte et circuits | 80.0 | -2.5 | 6 | 95 | Non attesté | -2,4 | Raccord à S1 et S3 |
+| S5 | Chambre de Caeldran | Sous-sols, desserte et circuits | 105.0 | 45.0 | 22 | 26 | Non attesté | -2,4 | Porte noire à l’ouest |
+| S6 | Palier derrière le pilier | Sous-sols, desserte et circuits | 91.0 | 45.0 | 6 | 5 | Non attesté | -2,4 | Virage à droite vers l’est |
+| S7 | Porte noire | Sous-sols, desserte et circuits | 94.0 | 45.0 | — | 4 | Non attesté | -2,4 | Hauteur voisine de 4 m, trois logements |
+| S8 | Ancien escalier | Sous-sols, desserte et circuits | 90.0 | 42.4 | 2,4 | 4,8 | Non attesté | 0 à −2,4 | 12 marches vers le nord, puis à droite |
+| S9 | Réseau de Caeldran | Sous-sols, desserte et circuits | -5.0 | -2.5 | 180 | 105 | Non attesté | -9 | Enveloppe du réseau principal, sous les galeries |
+| L | Complexe alimentaire | Extérieurs • parcelle Citadelle | -900.0 | 0.0 | 200 | 100 | Non attesté | 0 | Cour à l’est vers la porte ouest |
+| I | Ensemble des trois témoins et bassin | Extérieurs • parcelle Citadelle | -900.0 | 650.0 | 220 | 140 | Non attesté | 2 | Témoins ×1, accès sud |
+| S | Sanctuaire des Soleils noirs | Extérieurs • parcelle Citadelle | 2400.0 | -1800.0 | Ø 60 | — | 60.0 | 12 | Accès ouest, protection distincte |
+| J | Laboratoire de simulation spirituelle | Extérieurs • parcelle Citadelle | 1200.0 | 900.0 | 84 | 60 | Non attesté | 8 | Accès sud, rapport ×10 |
+| K | Laboratoire biologique | Extérieurs • parcelle Citadelle | -1500.0 | 1000.0 | 72 | 48 | Non attesté | 5 | Accès sud, domaine ×1 |
+| U | Sanctuaire spirituel souverain | Extérieurs • parcelle Citadelle | -2400.0 | 1800.0 | Ø 40 | — | 40.0 | 14 | Indépendant, chambre vide |
+| L1 | Céréales et farines | Réserves alimentaires • affectations | -960.0 | 35.0 | 50 | 20 | Non attesté | 0 | Quai vers la cour centrale |
+| L2 | Fruits et légumes | Réserves alimentaires • affectations | -900.0 | 35.0 | 50 | 20 | Non attesté | 0 | Quai vers la cour centrale |
+| L3 | Viandes et poissons | Réserves alimentaires • affectations | -840.0 | 35.0 | 50 | 20 | Non attesté | 0 | Quai vers la cour centrale |
+| L4 | Laitages | Réserves alimentaires • affectations | -960.0 | -35.0 | 50 | 20 | Non attesté | 0 | Quai vers la cour centrale |
+| L5 | Pains et pâtisseries | Réserves alimentaires • affectations | -900.0 | -35.0 | 50 | 20 | Non attesté | 0 | Quai vers la cour centrale |
+| L6 | Boissons et huiles | Réserves alimentaires • affectations | -840.0 | -35.0 | 50 | 20 | Non attesté | 0 | Quai vers la cour centrale |
+| L7 | Administration | Réserves alimentaires • affectations | -992.0 | 0.0 | 10 | 32 | Non attesté | 0 | Ouest de la cour |
+| L8 | Cour de chargement | Réserves alimentaires • affectations | -900.0 | 0.0 | 170 | 40 | Non attesté | 0 | Axe de la porte ouest |
+| S0 | Protection géologique | Sanctuaire des Soleils noirs | 2400.0 | -1800.0 | Ø 200 | — | 200.0 | 12 | Périmètre réservé, distinct de l’enclos |
+| S01 | Socle actif | Sanctuaire des Soleils noirs | 2388.0 | -1800.0 | Ø 12 | — | 12.0 | 12 | Premier Soleil • 197,3 unités |
+| S02 | Composants du socle expérimental | Sanctuaire des Soleils noirs | 2412.0 | -1800.0 | Ø 12 | — | 12.0 | 12 | Implantation d’essai, à vide |
+| S03 | Matrice de régulation | Sanctuaire des Soleils noirs | 2400.0 | -1788.0 | 4 | 3 | Non attesté | 12 | Prototype sans transfert |
+| I1 | Témoin 1 | Jardins, témoins et maison | -966.0 | 672.0 | 54 | 76 | Non attesté | 2 | Issen • ×1 |
+| I2 | Témoin 2 | Jardins, témoins et maison | -900.0 | 672.0 | 54 | 76 | Non attesté | 2 | Issen • ×1 |
+| I3 | Témoin 3 | Jardins, témoins et maison | -834.0 | 672.0 | 54 | 76 | Non attesté | 2 | Issen • ×1 |
+| I4 | Bassin expérimental | Jardins, témoins et maison | -900.0 | 607.0 | 80 | 30 | Non attesté | 2 | Au sud des témoins |
+| X3 | Mare naturalisée | Jardins, témoins et maison | -1120.0 | -895.0 | — | — | Non attesté | non remesuré | Intégrée au réseau hydrologique local. Ancien centre indicatif, nouvelle forme des berges et cote non mesurées. |
+| X5 | Maison aethérienne I | Jardins, témoins et maison | -1150.0 | -964.0 | 10 | 8 | Non attesté | -6 | Plain-pied, entrée sud ; conservée, coordonnées inchangées après naturalisation du secteur. |
+| P1 | Pont en pierre | Route du chalet • points de franchissement | 3500.0 | 4100.0 | L 36 | l 5 | Non attesté | 128 | Axe de la route • PK 5168 m |
+| P2 | Pont en pierre | Route du chalet • points de franchissement | 7500.0 | 9100.0 | L 84 | l 5 | Non attesté | 310 | Axe de la route • PK 11698 m |
+| P3 | Pont en pierre | Route du chalet • points de franchissement | 12200.0 | 12600.0 | L 52 | l 5 | Non attesté | 482 | Axe de la route • PK 17571 m |
+| P4 | Pont en pierre | Route du chalet • points de franchissement | 14600.0 | 17200.0 | L 28 | l 5 | Non attesté | 743 | Axe de la route • PK 23152 m |
+| N | Chalet initial | Chalet • surfaces de plancher brutes | 18000.0 | 24000.0 | 12 | 10 | Non attesté | 1860 | Façade sud • deux niveaux de 120 m² |
+| N0 | Passage permanent • sortie | Chalet • surfaces de plancher brutes | 18018.0 | 23978.0 | — | — | Non attesté | 1859 | Accès libre extérieur |
+| N00 | Décroché du parvis | Chalet • surfaces de plancher brutes | 18000.0 | 23980.0 | — | — | Non attesté | 1859 | Fin de la chaussée |
+| N1 | Grand salon | Chalet • surfaces de plancher brutes | 17998.0 | 23998.0 | 8 | 6 | Non attesté | 1860 | Terrasse sud et cheminée |
+| N2 | Salle à manger | Chalet • surfaces de plancher brutes | 18004.0 | 23998.0 | 4 | 6 | Non attesté | 1860 | Entre salon et cuisine |
+| N3 | Cuisine | Chalet • surfaces de plancher brutes | 18004.0 | 24003.0 | 4 | 4 | Non attesté | 1860 | Accès direct à N4 |
+| N4 | Garde- manger | Chalet • surfaces de plancher brutes | 18007.5 | 24003.0 | 3 | 4 | Non attesté | 1860 | Extension est, conservation active |
+| N5 | Bains | Chalet • surfaces de plancher brutes | 17995.5 | 24003.0 | 3 | 4 | Non attesté | 1860 | Accès intérieur |
+| N6 | Bois et rangements | Chalet • surfaces de plancher brutes | 17998.5 | 24003.0 | 3 | 4 | Non attesté | 1860 | Réserve de bois sec |
+| N7 | Terrasse | Chalet • surfaces de plancher brutes | 17998.0 | 23994.3 | 8 | 1,4 | Non attesté | 1860 | Extérieur, hors plancher clos |
+| N8 | Chambre principale | Chalet • surfaces de plancher brutes | 17997.0 | 23997.0 | 6 | 4 | Non attesté | 1863,4 | Balcon sud |
+| N9 | Chambre 2 | Chalet • surfaces de plancher brutes | 18003.0 | 23997.0 | 6 | 4 | Non attesté | 1863,4 | Palier |
+| N10 | Chambre 3 | Chalet • surfaces de plancher brutes | 17996.0 | 24003.0 | 4 | 4 | Non attesté | 1863,4 | Palier |
+| N11 | Chambre 4 | Chalet • surfaces de plancher brutes | 18004.0 | 24003.0 | 4 | 4 | Non attesté | 1863,4 | Palier |
+| N12 | Eau | Chalet • surfaces de plancher brutes | 17999.0 | 24003.0 | 2 | 4 | Non attesté | 1863,4 | Salle d’eau |
+| N13 | Balcon | Chalet • surfaces de plancher brutes | 17997.0 | 23994.3 | 6 | 1,4 | Non attesté | 1863,4 | Extérieur, hors plancher clos |
+| J1 | Lien ordinaire | Installations isolées • détail des volumes | 1180.0 | 915.0 | 34 | 22 | Non attesté | 8 | Modèle artificiel, sans conscience |
+| J2 | Lien renforcé | Installations isolées • détail des volumes | 1220.0 | 915.0 | 34 | 22 | Non attesté | 8 | Modèle artificiel, sans conscience |
+| J3 | Lien protégé | Installations isolées • détail des volumes | 1180.0 | 885.0 | 34 | 22 | Non attesté | 8 | Modèle artificiel, sans conscience |
+| J4 | Ancrage partiel | Installations isolées • détail des volumes | 1220.0 | 885.0 | 34 | 22 | Non attesté | 8 | Modèle artificiel, sans conscience |
+| J5 | Mesures et génération | Installations isolées • détail des volumes | 1200.0 | 900.0 | 84 | 8 | Non attesté | 8 | Galerie transversale |
+| K1 | Observation et relevés | Installations isolées • détail des volumes | -1500.0 | 1014.0 | 68 | 16 | Non attesté | 5 | Accès par la galerie transversale |
+| K2 | Étude des tissus | Installations isolées • détail des volumes | -1500.0 | 990.0 | 68 | 24 | Non attesté | 5 | Recherche non invasive |
+| U1 | Chambre vide | Installations isolées • détail des volumes | -2400.0 | 1800.0 | Ø 24 | — | 24.0 | 14 | Accueil spirituel souverain |
+| PAL-CART-001 | Salle cartographique souveraine | Palais • niveaux supérieurs | 65 | -35 | 30 | 24 | Non attesté | 16 | Salle existante aménagée aile orientale du deuxième étage. 720 m² ; table 12 × 8 × 1,10 m, pierre noire native ; énergie native, entretien personnel 0. Coordonnées internes précises de la table non mesurées. Aucun agrandissement du palais. |
+
+## Route du chalet
+| X départ | Y départ | X arrivée | Y arrivée |
+| --- | --- | --- | --- |
+| 0.0 | 0.0 | 450.0 | 0.0 |
+| 1.0 | 0.0 | 800.0 | 350.0 |
+| 2.0 | 650.0 | 1550.0 | 1342.0 |
+| 3.0 | 1200.0 | 2000.0 | 2053.0 |
+| 4.0 | 3500.0 | 4100.0 | 5168.0 |
+| 5.0 | 6000.0 | 6200.0 | 8433.0 |
+| 6.0 | 7500.0 | 9100.0 | 11698.0 |
+| 7.0 | 9850.0 | 11100.0 | 14783.0 |
+| 8.0 | 12200.0 | 12600.0 | 17571.0 |
+| 9.0 | 12400.0 | 15200.0 | 20179.0 |
+| 10.0 | 14600.0 | 17200.0 | 23152.0 |
+| 11.0 | 18200.0 | 18400.0 | 26947.0 |
+| 12.0 | 15100.0 | 19300.0 | 30175.0 |
+| 13.0 | 19600.0 | 20400.0 | 34807.0 |
+| 14.0 | 15700.0 | 21400.0 | 38834.0 |
+| 15.0 | 19500.0 | 22500.0 | 42790.0 |
+| 16.0 | 17100.0 | 23300.0 | 45319.0 |
+| 17.0 | 18000.0 | 23980.0 | 46447.0 |
+
+
+## Modifications et historique
+| Date | ID | État | Détail |
+| --- | --- | --- | --- |
+| 17 avril 1298 · 08h44 | X1 | SUPPRIMÉ | Colline nivelée |
+| 17 avril 1298 · 08h44 | X2 | SUPPRIMÉ | Dépression comblée |
+| 17 avril 1298 · 08h44 | X3 | NATURALISÉE | Mare intégrée au réseau local, berges naturelles, métrés à actualiser |
+| 17 avril 1298 · 08h44 | X4 | INTÉGRÉ | Terre fertile intégrée aux sols environnants |
+| 17 avril 1298 · 08h44 | X5 | CONSERVÉ | Maison et coordonnées inchangées |
+| 17 avril 1298 · 08h44 | X6 | SUPPRIMÉ | Seuil expérimental vers chalet supprimé |
+| 17 avril 1298 · 08h44 | X | DÉSAFFECTÉ | Secteur réintégré au territoire naturel |
+| 17 avril 1298 · 08h45 | PAL-CART-001 | AMÉNAGÉ | Salle existante +16 m, centre (65,−35), 30×24 m, 720 m². Table de 12×8×1,10 m ; aucun agrandissement. |
+
+
+[Plan original PDF historique](/atlas-original.pdf) · [Plan de masse PNG historique](/citadelle-original.png)

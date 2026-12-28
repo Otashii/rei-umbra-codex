@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "revision": "d60906fb0e9fef8c",
+  "codex_version": "5",
+  "updated_at_utc": "2026-12-28T14:18:08+00:00",
+  "date_rp": "17 avril 1298 · 08h49",
+  "mode": "lecture seule",
+  "rules": [
+    "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
+    "Les événements du joueur ne sont actifs qu’après validation MJ.",
+    "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis."
+  ],
+  "mana_personnel": {
+    "actuel": 285,
+    "maximum": 285,
+    "regeneration_ordinaire_par_heure": 21.71
+  },
+  "portails_royaux": {
+    "actifs": 3,
+    "destinations": [
+      "Auréliane",
+      "Confins de Noire-Ronce",
+      "Nhar-Kel"
+    ],
+    "entretien_personnel_mana_par_heure": 0,
+    "ancien_entretien_personnel_mana_par_heure": 12,
+    "alimentation": "énergie native, standard actif"
+  },
+  "soleils_noirs": {
+    "reserve_unites": 197.3,
+    "affectees_unites": 100,
+    "libres_unites": 97.3,
+    "extraction_physique": false,
+    "socles": {
+      "actifs": 1,
+      "experimentation_vide": 1,
+      "restants": 8
+    },
+    "alimentation_native_autorisee": false,
+    "transfert_reel_autorise": false,
+    "essai_conservation_echeance_rp": "17 avril 1298 · 11h29"
+  },
+  "matrice_regulation": {
+    "etat": "Prototype en calibration",
+    "validation": "Essai sans charge, zéro transfert réel autorisé"
+  },
+  "reseau": "Sous-sol principal à Z −9 m ; ramifications secondaires non métrées.",
+  "source": "C22 R411 ; C23 audit 08h00 et atlas 08h43"
+}

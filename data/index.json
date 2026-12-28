@@ -1,13 +1,132 @@
 {
   "schema_version": 1,
-  "kind": "external-read-test",
-  "project": "Rei Umbra Codex",
-  "test_id": "REI-UMBRA-HTTP-01",
-  "verification_marker": "NECROPOLE-CF139BFF",
-  "canonical_revision": "a6cf3d9e0c2bea50",
-  "date_rp": "17 avril 1298 · 08h44",
-  "format": "JSON",
-  "status": "test_only",
-  "resources": [],
-  "note": "Index de test. Aucune donnée individuelle, aucune information personnelle, aucun secret MJ. Les registres seront ajoutés seulement après validation de la lecture et autorisation explicite."
+  "revision": "d60906fb0e9fef8c",
+  "codex_version": "5",
+  "updated_at_utc": "2026-12-28T14:18:08+00:00",
+  "date_rp": "17 avril 1298 · 08h49",
+  "mode": "lecture seule",
+  "rules": [
+    "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
+    "Les événements du joueur ne sont actifs qu’après validation MJ.",
+    "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis."
+  ],
+  "title": "Codex de Rei Umbra — données canoniques",
+  "status": "canonical",
+  "resources": [
+    {
+      "resource": "canon",
+      "description": "État souverain, personnages, règles et index contextuel",
+      "json": "/data/canon.json",
+      "markdown": "/data/canon.md",
+      "revision": "d60906fb0e9fef8c",
+      "date_rp": "17 avril 1298 · 08h49",
+      "updated_at_utc": "2026-12-28T14:18:08+00:00"
+    },
+    {
+      "resource": "atlas",
+      "description": "Territoires, coordonnées, parcelles, structures et réseaux",
+      "json": "/data/atlas.json",
+      "markdown": "/data/atlas.md",
+      "revision": "d60906fb0e9fef8c",
+      "date_rp": "17 avril 1298 · 08h49",
+      "updated_at_utc": "2026-12-28T14:18:08+00:00"
+    },
+    {
+      "resource": "military",
+      "description": "Hiérarchie, formations, subdivisions, rangs et audit de consolidation",
+      "json": "/data/military.json",
+      "markdown": "/data/military.md",
+      "revision": "d60906fb0e9fef8c",
+      "date_rp": "17 avril 1298 · 08h49",
+      "updated_at_utc": "2026-12-28T14:18:08+00:00"
+    },
+    {
+      "resource": "links",
+      "description": "Registre individuel, noms, états, positions, pertes, refus et journal",
+      "json": "/data/links.json",
+      "markdown": "/data/links.md",
+      "revision": "d60906fb0e9fef8c",
+      "date_rp": "17 avril 1298 · 08h49",
+      "updated_at_utc": "2026-12-28T14:18:08+00:00"
+    },
+    {
+      "resource": "authority",
+      "description": "24 catégories, commandes, standards et permissions",
+      "json": "/data/authority.json",
+      "markdown": "/data/authority.md",
+      "revision": "d60906fb0e9fef8c",
+      "date_rp": "17 avril 1298 · 08h49",
+      "updated_at_utc": "2026-12-28T14:18:08+00:00"
+    },
+    {
+      "resource": "projects",
+      "description": "Chantiers, responsables, échéances, résultats et obstacles",
+      "json": "/data/projects.json",
+      "markdown": "/data/projects.md",
+      "revision": "d60906fb0e9fef8c",
+      "date_rp": "17 avril 1298 · 08h49",
+      "updated_at_utc": "2026-12-28T14:18:08+00:00"
+    },
+    {
+      "resource": "energy",
+      "description": "Mana, Soleils noirs, réserve et infrastructure énergétique",
+      "json": "/data/energy.json",
+      "markdown": "/data/energy.md",
+      "revision": "d60906fb0e9fef8c",
+      "date_rp": "17 avril 1298 · 08h49",
+      "updated_at_utc": "2026-12-28T14:18:08+00:00"
+    },
+    {
+      "resource": "chronology",
+      "description": "Jalons canoniques et journal des Liens",
+      "json": "/data/chronology.json",
+      "markdown": "/data/chronology.md",
+      "revision": "d60906fb0e9fef8c",
+      "date_rp": "17 avril 1298 · 08h49",
+      "updated_at_utc": "2026-12-28T14:18:08+00:00"
+    },
+    {
+      "resource": "changelog",
+      "description": "Modifications documentaires et canoniques",
+      "json": "/data/changelog.json",
+      "markdown": "/data/changelog.md",
+      "revision": "d60906fb0e9fef8c",
+      "date_rp": "17 avril 1298 · 08h49",
+      "updated_at_utc": "2026-12-28T14:18:08+00:00"
+    },
+    {
+      "resource": "sources",
+      "description": "Provenance historique sans identifiants du compte",
+      "json": "/data/sources.json",
+      "markdown": "/data/sources.md",
+      "revision": "d60906fb0e9fef8c",
+      "date_rp": "17 avril 1298 · 08h49",
+      "updated_at_utc": "2026-12-28T14:18:08+00:00"
+    },
+    {
+      "resource": "links-index",
+      "description": "Index des pages ciblées du registre des Liens",
+      "json": "/data/links-index.json",
+      "markdown": "/data/links-index.md",
+      "revision": "d60906fb0e9fef8c",
+      "date_rp": "17 avril 1298 · 08h49",
+      "updated_at_utc": "2026-12-28T14:18:08+00:00"
+    },
+    {
+      "resource": "visuals",
+      "description": "Index des références visuelles existantes (images hébergées sur le Codex, pas dans le miroir texte)",
+      "json": "/data/visuals.json",
+      "markdown": "/data/visuals.md",
+      "revision": "d60906fb0e9fef8c",
+      "date_rp": "17 avril 1298 · 08h49",
+      "updated_at_utc": "2026-12-28T14:18:08+00:00"
+    }
+  ],
+  "navigation": {
+    "relative_paths": "Résoudre les chemins /data/... depuis la racine du site ou depuis la racine du dépôt GitHub raw (branche main).",
+    "read_guide": "Consulter les fichiers ciblés uniquement. Ne pas lire toutes les fiches de Liens pour un simple effectif ; utiliser military.md ou les pages du registre par groupe.",
+    "source_unique": "Exports dérivés des deux registres canoniques du Codex, jamais modifiés séparément dans le miroir."
+  },
+  "usage": "GET HTTP direct, sans JavaScript. Les documents explicitement historiques ne doivent jamais être traités comme état actuel. Toutes ces ressources sont générées depuis data.json et military.json au moment de publier le même site.",
+  "notes": "L’index des Liens et les morts nommés se recoupent ; ne pas sommer. Les identifiants personnels et secrets MJ sont exclus."
 }

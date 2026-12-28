@@ -1,0 +1,344 @@
+# Registre militaire consolidé
+
+Canon : 17 avril 1298 · 08h49 · révision d60906fb0e9fef8c · actualisation 2026-12-28T14:18:08+00:00. Lecture seule.
+
+## Chaîne hiérarchique
+| Nom | Fonction | Autorité | Rang / statut |
+| --- | --- | --- | --- |
+| Rei Umbra | Souverain | Non attesté | Vivant · pas un Lien |
+| Cassian Umbra | Général des armées | Rei Umbra | Vivant · pas un Lien |
+| Darius Umbra | Général en second | Cassian Umbra | Vivant · pas un Lien |
+| Varek | Général de la Nécropole | Darius Umbra | Mort lié C |
+| Arven Korr | Second de Varek | Varek | Mort lié C |
+| Gorvakh | Trois Crocs | Varek | B |
+| Kareth Voss | Armée kaelrathie | Varek | B |
+| Borsan Mereth | Second de Voss | Kareth Voss | C |
+| Maeris | Armée de Nhar-Kel | Rei Umbra | Délégation propre confirmée |
+| Narziel | Commandant Nhar-Kel | Maeris | C très haut |
+| Vor’Ghar | Sept Cercles | Rei / Cassian / Darius / Varek | A · exception à la chaîne orque |
+| Dren Vask | Reconnaissance | Haut commandement | D haut |
+| Halvek Sarren | Corps de Magie | Haut commandement | D haut |
+| Serya Vael’Shir | Reine | Non attesté | Vivante, titre royal ; aucun commandement militaire transmis par ce titre |
+
+## Trois Crocs — 2544 (5 avril 1298)
+Chef : Gorvakh ; second : Kharzûg. 2 544 confirmés le 5 avril. V9.1 + 1 137 Varkhen + 76 bannières + 38 recrues + 7 maîtres − 19 pertes = 2 544. Matrices des cohortes détaillées ; rangs exacts des 4 pertes et croisement rang/unité des bannières restent à confirmer par MJ. Les 66 Orcs du Sanctuaire ont déjà été affectés selon la correction explicite du joueur ; retirés des formations prétendument non affectées. Voir le registre de provenance. Le chiffre de 2 544 est un instantané au 5 avril, pas un total actuel réconcilié.
+
+Rangs : Non ventilé.
+
+| Subdivision | Responsable | Effectif / plancher |
+| --- | --- | --- |
+| Commandement | Gorvakh | 1 |
+| Mur des Crocs | Drakûn / Hargol | 899 |
+| Lances de Fer | Rokkesh / Keldrak | 702 |
+| Griffes Nocturnes | Veshkar | 357 |
+| Avant-garde | Rhazgor | 355 |
+| Escadron monté | Veshkar | 24 |
+| Poing du Général | Ghorvek / Grendel | 199 |
+| Sept Cercles | Vor’Ghar | 7 |
+
+### Base V9.1
+| Subdivision / métier | Effectif | Rangs | Date / remarque |
+| --- | --- | --- | --- |
+| Mur des Crocs | 422 | E=256, D=155, C=11 | 2 février 1298 |
+| Lances de Fer | 297 | E=185, D=102, C=10 | 2 février 1298 |
+| Griffes Nocturnes | 146 | E=88, D=49, C=9 | 2 février 1298 |
+| Poing du Général | 54 | D=17, C=19, E=13, B=5 | 2 février 1298 |
+| Commandement | 1 | B=1 | 2 février 1298 |
+| Avant-garde de Rhazgor | 361 | E=264, D=96, B=1 | 2 février 1298 |
+| Escadron monté | 24 | C=4, D=20 | 2 février 1298 |
+
+### Apports Varkhen
+| Subdivision / métier | Effectif | Rangs | Date / remarque |
+| --- | --- | --- | --- |
+| Mur des Crocs | 445 | E=335, D=106, C=4 | 4 février 1298 |
+| Lances de Fer | 373 | E=310, D=63 | 4 février 1298 |
+| Griffes Nocturnes | 190 | E=152, D=38 | 4 février 1298 |
+| Poing du Général | 129 | D=58, E=56, C=15 | 4 février 1298 |
+
+### Mur des Crocs — détail
+| Subdivision / métier | Effectif | Rangs | Date / remarque |
+| --- | --- | --- | --- |
+| Cadres militaires | 15 | D=8, E=5, C=2 |  |
+| Guerriers lourds | 30 | D=18, E=10, C=2 |  |
+| Haches | 90 | E=67, D=23 |  |
+| Porte-boucliers | 310 | E=253, D=57 |  |
+
+### Lances de Fer — détail
+| Subdivision / métier | Effectif | Rangs | Date / remarque |
+| --- | --- | --- | --- |
+| Cadres militaires | 10 | E=5, D=5 |  |
+| Haches | 15 | E=12, D=3 |  |
+| Lanciers | 275 | E=235, D=40 |  |
+| Piquiers | 73 | D=15, E=58 |  |
+
+### Griffes Nocturnes — détail
+| Subdivision / métier | Effectif | Rangs | Date / remarque |
+| --- | --- | --- | --- |
+| Archers | 124 | E=102, D=22 |  |
+| Cadres militaires | 8 | D=4, E=4 |  |
+| Haches | 16 | E=14, D=2 |  |
+| Éclaireurs | 42 | E=32, D=10 |  |
+
+### Poing du Général — détail
+| Subdivision / métier | Effectif | Rangs | Date / remarque |
+| --- | --- | --- | --- |
+| Cadres militaires | 8 | C=2, E=3, D=3 |  |
+| Chamans | 41 | D=31, C=10 |  |
+| Guerriers lourds | 31 | E=14, C=2, D=15 |  |
+| Haches | 49 | D=9, E=39, C=1 |  |
+
+### Recrutements
+| Subdivision / métier | Effectif | Rangs | Date / remarque |
+| --- | --- | --- | --- |
+| Bannières noire et rouge | 76 | E=44, D=27, C=5 | Croisement rang × unité non conservé ; 6 conscients affectés, Grendel inclus dans 13 au Poing. |
+| Sanctuaire, 38 | 38 | E=32, D=6 |  |
+| Sept Cercles | 7 | C=6, A=1 | Autorité spéciale, inclus dans les Trois Crocs. |
+
+### Sanctuaire, 38 — détail
+| Subdivision / métier | Effectif | Rangs | Date / remarque |
+| --- | --- | --- | --- |
+| Mur / boucliers | 10 | E=9, D=1 |  |
+| Lances / lanciers | 8 | E=8 |  |
+| Lances / piquiers | 3 | E=3 |  |
+| Lances / haches | 5 | E=5 |  |
+| Griffes / archers | 8 | E=7, D=1 |  |
+| Poing / chamans | 4 | D=4 |  |
+
+### Pertes
+| Subdivision / métier | Effectif | Rangs | Date / remarque |
+| --- | --- | --- | --- |
+| Mur des Crocs | 5 | E=4 |  |
+| Lances de Fer | 5 | E=2, D=2 |  |
+| Griffes Nocturnes | 2 | E=1, D=1 |  |
+| Avant-garde de Rhazgor | 6 | E=2, D=2 |  |
+| Poing du Général | 1 | E=1 |  |
+
+Réconciliation : {"pertes_connu":{"D":5,"E":10},"pertes_rang_a_confirmer":4,"pre_pertes":{"A":1,"B":7,"C":83,"D":737,"E":1735},"total":2544}
+
+## Armée kaelrathie — 1723 (14 avril 1298)
+Chef : Kareth Voss ; second : Borsan Mereth. 1 723 = 1 609 + 114 ; 21 consciences. Matrice des métiers et rangs complète ; section générique de 27 cadres à ventiler et identité exacte des 3 mages transférés à confirmer. Les 3 mages hors armée sont déjà déduits.
+
+Rangs : E=1402, D=289, C=28, B=4.
+
+| Subdivision | Responsable | Effectif / plancher |
+| --- | --- | --- |
+| Rempart | Mavren Isk | 631 |
+| Lances | Rastan Olvek | 627 |
+| Projection | Sovan Damar | 355 |
+| Génie | Hadrik Pell | 69 |
+| Runique | Falko Ried | 13 |
+| Cadres à ventiler par corps | Cadres comptés séparément ; répartition à confirmer | 27 |
+| État-major | Cadres comptés séparément ; répartition à confirmer | 1 |
+
+### Subdivision × rang
+| Subdivision / métier | Effectif | Rangs | Date / remarque |
+| --- | --- | --- | --- |
+| Cadres à ventiler par corps | 27 | D=16, C=11 |  |
+| Génie | 69 | E=44, D=24, B=1 |  |
+| Lances | 627 | E=547, D=80 |  |
+| Projection | 355 | E=293, D=61, B=1 |  |
+| Rempart | 631 | E=518, D=106, C=7 |  |
+| Runique | 13 | C=10, B=1, D=2 |  |
+| État-major | 1 | B=1 |  |
+
+### Spécialité × rang
+| Subdivision / métier | Effectif | Rangs | Date / remarque |
+| --- | --- | --- | --- |
+| Arbaletriers | 18 | E=14, D=4 |  |
+| Arbalétrier | 226 | E=193, D=33 |  |
+| Boucliers | 42 | E=29, D=13 |  |
+| Cavalier | 75 | E=57, D=18 |  |
+| Commandant · Officier | 2 | B=2 |  |
+| Commandant · Opérateur runique | 1 | B=1 |  |
+| Escorte à bouclier | 25 | E=22, D=3 |  |
+| Fantassin à bouclier | 523 | E=467, D=56 |  |
+| Garde lourd | 28 | D=25, C=3 |  |
+| Gardes | 13 | D=9, C=4 |  |
+| Général · Général Kareth Voss | 1 | B=1 |  |
+| Lancier | 402 | E=360, D=42 |  |
+| Lanciers | 35 | E=20, D=15 |  |
+| Officier | 23 | D=12, C=11 |  |
+| Opérateur runique | 6 | C=6 |  |
+| Piquier | 190 | E=167, D=23 |  |
+| Sapeur | 68 | E=44, D=24 |  |
+| Sous-officier | 4 | D=4 |  |
+| Éclaireur | 35 | E=29, D=6 |  |
+| Mages runiques historiques (après transfert de 3 au Corps de Magie) | 6 | D=2, C=4 |  |
+
+Matrice rôle → corps selon l’ordre officiel ; cadres génériques (23 officiers + 4 sous-officiers) restent à distribuer individuellement, six mages historiques ventilés par rang sans ID de transfert. Totaux par corps = plancher documenté, non ventilation définitive.
+
+## Armée de Nhar-Kel — 65 (14 avril 1298)
+Chef : Maeris ; second : Narziel. 65 : 63 anciens (13 E,32 D,14 C,4 B), Narziel C et Maeris (rang non fixé). Maeris générale ; Narziel commandant. Officiers subalternes non désignés. Aucune réorganisation supplémentaire jouée.
+
+Rangs : E=13, D=32, C=15, B=4, À confirmer=1.
+
+| Subdivision | Responsable | Effectif / plancher |
+| --- | --- | --- |
+| Boucliers | Non attribué | 20 |
+| Lanciers | Non attribué | 14 |
+| Archers | Non attribué | 12 |
+| Combattants magiques | Non attribué | 4 |
+| Cavaliers | Non attribué | 5 |
+| Montures | Liens distincts | 5 |
+| Grandes créatures | Non attribué | 3 |
+
+### Subdivision × rang
+| Subdivision / métier | Effectif | Rangs | Date / remarque |
+| --- | --- | --- | --- |
+| Archers | 12 | E=5, D=6, C=1 |  |
+| Boucliers | 20 | E=4, D=12, C=4 |  |
+| Cavaliers | 5 | D=2, C=3 |  |
+| Combattants magiques | 4 | C=2, B=2 |  |
+| Grandes créatures | 3 | C=1, B=2 |  |
+| Lanciers | 14 | E=4, D=8, C=2 |  |
+| Montures | 5 | D=4, C=1 |  |
+| Commandement Narziel | 1 | C=1 |  |
+| Commandement Maeris | 1 | Non ventilé | Rang explicitement NON ATTESTÉ par MJ le 14 avril 13h38. |
+
+## Formations historiques — 396 (1 avril 1298)
+Chef : Varek ; second : Arven Korr. Instantané historique, ne pas sommer avec les chiffres actuels. Bahamut descend à 4 le 14 avril ; Corps de Magie accueille 3 Kaelrathis ; autres changements à rapprocher. Les matrices historiques de toutes les formations sont réintégrées avec corrections ultérieures sourcées.
+
+Rangs : Non ventilé.
+
+| Subdivision | Responsable | Effectif / plancher |
+| --- | --- | --- |
+| Korr | Arven Korr | 98 |
+| Garrik | Garrik Vorn | 90 |
+| Garde du Seuil | Vaelor Thane | 24 |
+| Bahamut | Bahamut | 5 |
+| Roc | Sergent Gris | 6 |
+| Bestiale | Non attesté | 28 |
+| Prédateurs de Fenrir | Fenrir | 15 |
+| Corps de Magie | Halvek | 4 |
+| Varek | Général | 1 |
+| Dren | Dren Vask | 40 |
+| Reptiliens | Godzilla | 62 |
+| Cendres | Kaerun | 15 |
+| Kayzel | Monture | 1 |
+| Chevaux | Montures | 4 |
+| Edric et Trent | Administration | 2 |
+| Nyssara | Wyverne | 1 |
+
+### Subdivision × rang
+| Subdivision / métier | Effectif | Rangs | Date / remarque |
+| --- | --- | --- | --- |
+| Korr | 102 | F=10, E=56, D=29, C=7 | 4 pertes : deux E, deux rangs non documentés ; aucun nouveau rang inventé. |
+| Garrik | 90 | F=27, E=48, D=12, C=3 | 2 février 1298 |
+| Garde du Seuil | 24 | E=14, D=9, C=1 | 2 février 1298 |
+| Escouade Bahamut | 5 | C=4, B=1 | Narziel transféré le 14 avril à Nhar-Kel |
+| Section du Roc | 6 | E=3, D=3 | 2 février 1298 |
+| Escouade bestiale | 28 | E=12, D=14, C=2 | BEST-BIP-E-03 détruit le 7 avril |
+| Prédateurs de Fenrir | 15 | E=7, D=5, C=2, B=1 | 2 février 1298 |
+| Corps de Magie | 4 | D=3, C=1 | Neyra, Esdrik, Ovelis transférés ; ne pas compter à nouveau dans Voss. |
+| Varek | 1 | C=1 | 2 février 1298 |
+| Dren | 40 | F=15, E=21, D=4 | 2 février 1298 |
+| Unité reptilienne Godzilla | 62 | E=23, D=29, C=9, B=1 | 2 février 1298 |
+| Cendres | 15 | E=8, D=6, C=1 | 2 février 1298 |
+| Kayzel | 1 | C=1 | 2 février 1298 |
+| Chevaux historiques | 4 | NON ATTESTÉ=4 | 2 février 1298 |
+| Edric et Trent | 2 | D=1, C=1 | 2 février 1298 |
+| Nyssara | 1 | B=1 | 2 février 1298 |
+
+### Korr — détail
+| Subdivision / métier | Effectif | Rangs | Date / remarque |
+| --- | --- | --- | --- |
+| porte-boucliers | 39 | F=4, E=23, D=10, C=2 |  |
+| lanciers | 23 | F=3, E=14, D=5, C=1 |  |
+| masses | 16 | F=1, E=7, D=6, C=2 |  |
+| haches | 12 | F=1, E=6, D=4, C=1 |  |
+| choc | 11 | F=1, E=6, D=4 |  |
+| Korr, chef | 1 | C=1 |  |
+
+### Garrik — détail
+| Subdivision / métier | Effectif | Rangs | Date / remarque |
+| --- | --- | --- | --- |
+| archers | 24 | F=8, E=11, D=4, C=1 |  |
+| arbalétriers | 8 | F=1, E=4, D=2, C=1 |  |
+| éclaireurs | 17 | F=6, E=8, D=3 |  |
+| traqueurs | 10 | F=3, E=6, D=1 |  |
+| réservistes polyvalents | 19 | F=6, E=12, D=1 |  |
+| sentinelles réserve | 11 | F=3, E=7, C=1 |  |
+| Garrik, chef | 1 | D=1 |  |
+
+### Escouade bestiale — détail
+| Subdivision / métier | Effectif | Rangs | Date / remarque |
+| --- | --- | --- | --- |
+| Boss | 2 | C=2 |  |
+| Prédateur rocheux | 1 | D=1 |  |
+| Quadrupèdes | 10 | D=3, E=7 |  |
+| Bipèdes survivants | 14 | D=10, E=4 |  |
+
+### Dren — détail
+| Subdivision / métier | Effectif | Rangs | Date / remarque |
+| --- | --- | --- | --- |
+| Pillards (Dren compris) | 21 | F=2, E=16, D=3 |  |
+| Assaillants de Serya | 10 | F=7, E=3 |  |
+| Vieille-Borne | 9 | F=6, E=2, D=1 |  |
+
+## Fouisseurs — 38 (14 avril 1298)
+Chef : Dominant ; second : Non attesté. 38 annoncés le 14 avril ; historique 38 avant perte FOU-24 le 8 avril (37 après : 1 B présumé, 3 C,15 D,18 E). Contradiction ultérieure du MJ non résolue ; aucun remplacement attesté. À faire réconcilier.
+
+Rangs : B présumé historique=1, C=3, D=15, E=19.
+
+## Anciens combattants du Dernier Seuil — 20 (17 avril 1298)
+Chef : Non attribué ; second : Non attribué. 4 conscients, 2 latents, 1 fragmentaire, 13 non détectables ; aucune unité permanente attestée.
+
+Rangs : E=8, D=9, C=2, B=1.
+
+### Subdivision × rang
+| Subdivision / métier | Effectif | Rangs | Date / remarque |
+| --- | --- | --- | --- |
+| Infanterie supérieure | 8 | E=5, D=3 |  |
+| Cuirassés supérieurs | 3 | D=2, C=1 |  |
+| Infanterie inférieure | 6 | E=3, D=3 |  |
+| Cuirassés inférieurs | 3 | D=1, C=1, B=1 |  |
+
+## Corrosifs des Confins — 11 (14 avril 1298)
+Chef : Non attribué ; second : Non attribué. Liés et rappelés ; aucune formation permanente attestée. Ne pas ajouter aux fouisseurs.
+
+Rangs : C=3, D=5, E=3.
+
+### Subdivision × rang
+| Subdivision / métier | Effectif | Rangs | Date / remarque |
+| --- | --- | --- | --- |
+| Arthropode corrosif | 11 | C=3, D=5, E=3 |  |
+
+## Bahamut — 4 (14 avril 1298)
+Chef : Bahamut ; second : Non attesté. Narziel transféré à l’Armée de Nhar-Kel. Bahamut, Belial, Bastion et Meroval agile.
+
+Rangs : B=1, C=3.
+
+## Wyvernes cartographes — 9 (14 avril 1298)
+Chef : Edric ; second : Non attesté. Formation temporaire, aucun double comptage avec unités permanentes.
+
+Rangs : Non ventilé.
+
+## Cohortes de provenance non additionnables
+| Nom | Effectif | Rangs | État | Note |
+| --- | --- | --- | --- | --- |
+| Orcs du Sanctuaire des Crânes — affectés | 66 | E=45, D=21 | AFFECTÉS — correction joueur | Cohorte historique de provenance uniquement, pas une formation militaire autonome ni un nouveau recrutement. Le joueur confirme leur affectation. Aucun ordre détaillant la ventilation actuelle des 66 par corps n’a été retrouvé dans les TXT : ne pas les additionner aux 2 544 historiques sans réconcilier la date et les transferts. Les 55 Orcs de TXT11/12 sont une autre cohorte, déjà incorporée à la base historique. |
+
+
+| Subdivision / métier | Effectif | Rangs | Date / remarque |
+| --- | --- | --- | --- |
+| 24 de la cohorte 28 (hors 4 maîtres C) | 24 | E=17, D=7 |  |
+| 42 de la cohorte 45 (hors 2 maîtres C et Vor’Ghar A) | 42 | E=28, D=14 |  |
+
+
+## Points à arbitrer par le MJ
+| Formation | Point |
+| --- | --- |
+| Kaelrathie | 27 cadres génériques à répartir individuellement ; 6 anciens mages dans Runique en agrégat ; identifier les 3 ID transférés à Halvek, confirmer chaque rôle/grade et compte final par corps. |
+| Trois Crocs | Répartition des 76 bannières par rang et subdivision non complète dans le V10.2 ; 4 rangs de pertes inconnus dont une collision ID VK-1-0004 (perte du 28 mars distincte). |
+| Korr | Deux rangs de pertes manquants et un rôle ; 98 actifs, pas 102. |
+| Chevaux | 4 rangs non établis, dont Sombrevent. |
+| Nhar-Kel | Maeris : rang explicitement non attesté ; grades individuels des officiers 63 à confirmer. |
+| Dernier Seuil | Les 20 rangs ont été fixés collectivement ; croisement exact ID×rang manquant pour 14 ; 8E 9D 2C 1B confirmé. |
+| Fouisseurs | 37 après FOU-24 le 8 avril vs 38 annoncés plus tard ; Dominant classé B présumé à l’origine. |
+| Total 4 878 | Mouvements, positions et identités des cohortes non intégralement renseignés ; solde souverain confirmé mais somme des fiches historiques non équivalente. |
+| Orcs du Sanctuaire | Affectation confirmée par le joueur ; retrouver ou faire confirmer la ventilation exacte des 66 (45 E + 21 D) entre corps et date du transfert, sans les ajouter deux fois ni les déclarer non affectés. |
+
+
+## Commande HRP de consolidation (non exécutée)
+(HRP : audit de consolidation canonique, sans avancer le temps, sans créer de Lien, modifier une affectation ni inventer d’historique. Consulte le registre du Codex et les TXT. Pour les données réellement absentes, procède à une consultation de l’Autorité de Nécropole / diagnostic des Liens et établis les rangs de référence actuels, en distinguant rang de puissance et grade. Réconcilie les 4 878 Liens actifs par armée → corps → subdivision → rôle → rang → espèce → affectation individuelle, avec ID existants, chefs, seconds, pertes et transferts. Ventile les 1 723 Kaelrathis, les 76 bannières, les 66 Orcs du Sanctuaire déjà affectés (45 E et 21 D ; provenance seule) et les quatre pertes orques de rang manquant ; précise les deux pertes de Korr, Maeris, les 4 chevaux, les 20 SAR-DS et le bilan des fouisseurs (37/38). Vérifie les totaux de chaque ligne et somme générale, sans compter deux fois les montures, réserves, transferts et morts nommés. Fournis une réponse structurée en tableaux Markdown ou JSON avec date RP et corrections explicites.)
+

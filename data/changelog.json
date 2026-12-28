@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "revision": "d60906fb0e9fef8c",
+  "codex_version": "5",
+  "updated_at_utc": "2026-12-28T14:18:08+00:00",
+  "date_rp": "17 avril 1298 · 08h49",
+  "mode": "lecture seule",
+  "rules": [
+    "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
+    "Les événements du joueur ne sont actifs qu’après validation MJ.",
+    "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis."
+  ],
+  "changes": [
+    {
+      "date_rp": "17 avril 1298 · 08h43",
+      "version": "01",
+      "event": "Atlas souverain v01 et recensement Autorité (aucune construction ajoutée).",
+      "type": "Canon"
+    },
+    {
+      "date_rp": "17 avril 1298 · 08h43",
+      "version": "02",
+      "event": "Ajout du registre des morts et armées ; regroupement documentaire.",
+      "type": "Documentation"
+    },
+    {
+      "date_rp": "17 avril 1298 · 08h43",
+      "version": "03",
+      "event": "Consolidation des matrices et exports de données ; pas de progression narrative.",
+      "type": "Documentation"
+    },
+    {
+      "date_rp": "17 avril 1298 · 08h44",
+      "version": "04",
+      "event": "Réorganisation territoriale validée : suppression seuil expérimental et reliefs témoins, conservation maison, mare naturalisée ; correction joueur des Orcs du Sanctuaire ; répertoire Authority et standards.",
+      "type": "Canon + documentation"
+    },
+    {
+      "date_rp": "17 avril 1298 · 08h49",
+      "version": "05",
+      "event": "PAL-CART-001 et STD-CART-001 ; DEL-CART-001 ; REG-PROJ-001 ; STD-TERR-002. Copie des vraies commandes dans Autorité. Préparation miroir GitHub. Banque des 47 visuels V15.1 et plan de masse historique.",
+      "type": "Canon + documentation"
+    }
+  ],
+  "military_updates": [
+    [
+      "17 avril 1298 · 08h43",
+      "Initialisation de l’index : diagnostic et derniers états attestés. Décomptes partiels et sources historiques séparés."
+    ],
+    [
+      "17 avril 1298 · consolidation documentaire",
+      "Index Varkhen, matrice des métiers kaelrathis, V9.1 et annexe V10.2, rangs Drakûn/Rokkesh/Veshkar, 31 fouisseurs + 11 corrosifs, sous-unités Nhar-Kel et Dernier Seuil, lacunes à faire arbitrer par MJ. Aucun changement de canon joué."
+    ],
+    [
+      "17 avril 1298 · 08h44",
+      "Correction joueur : 66 Orcs du Sanctuaire déjà affectés, retrait de la pseudo-formation sans affectation ; conservation de l’instantané historique V10.2 et des rangs."
+    ]
+  ]
+}

@@ -1,0 +1,40 @@
+# Chronologie
+
+Canon : 17 avril 1298 · 08h49 · révision d60906fb0e9fef8c · actualisation 2026-12-28T14:18:08+00:00. Lecture seule.
+
+| Date | Événement | Résultat | Source |
+| --- | --- | --- | --- |
+| 18 déc. 1297 | Embuscade de Serya | Quatre gardes veylis perdus. | V16.1 – historique |
+| 26 déc. 1297 | Sauvetage de Nerys / conscience de Dren | Événements distincts : Nerys ignore initialement l’identité du sauveur. | V16.1 – historique |
+| 21 janv. 1298 | Révélation familiale | Nerys puis famille Vael’Shir visitent la Nécropole ; 323 liens à 21 h 55. | V16.1 – historique |
+| 29 janv. 1298 | Éveil royal | Maximum personnel passe de 107 à 285 mana. | V16.1 – historique |
+| 31 janv. 1298 | Trois Crocs | 916 liens à 17 h 12 ; chiffre historique, non actuel. | V16.1 – historique |
+| 14 avr. 1298 · 13 h 34 | Transfert des liens de Maeris | 63 anciens liens existants transférés, 4 814 à 4 877. | C22 audit historique |
+| 14 avr. 1298 · 22 h 43 | Atlas | Rang SS, 4 878e lien ; conscience confirmée après restauration. | C21 |
+| 15 avr. 1298 · 08 h 33 | Nom Atlas | Nom choisi, proposé par Serya. | C21 |
+| 16 avr. 1298 · 22 h 27 | Plan dynamique | Standard Plan de la Nécropole ; cotes détaillées non transcrites avant nouveau relevé. | C22 |
+| 17 avr. 1298 · 08 h 00 | Audit nocturne | 4 878 liens ; Soleil noir 197,3 ; diagnostic et essais spirituels en cours. | C23 |
+| 17 avr. 1298 · 08 h 43 | Atlas souverain v01 | Enceinte 1 200 × 900 m ; palais 240 × 160 m ; 24 catégories consultées. Nouvelle fixation MJ, sans construction. | C23 |
+| 17 avr. 1298 · 08h44 | Naturalisation du secteur expérimental | X1/X2/X6 supprimés, X3 naturalisée, X4 intégré, X5 préservée, X désaffecté. Passage Carrefour–Chalet conservé. | C23 · réorganisation territoriale |
+| 17 avr. 1298 · 08h45 | Salle cartographique souveraine | PAL-CART-001 aménagée au +16 m, 30×24 m ; table 12×8 m. | C23 |
+| 17 avr. 1298 · 08h46 | Standard de table cartographique | STD-CART-001 enregistré ; aucune table supplémentaire. | C23 |
+| 17 avr. 1298 · 08h48 | Délégation et registre de projets | DEL-CART-001 actif pour Trent/Caeldran, REG-PROJ-001 actif. | C23 |
+| 17 avr. 1298 · 08h49 | Standard de subdivisions territoriales | STD-TERR-002 actif ; 0 régions, 0 districts, aucune subdivision créée. | C23 |
+
+## Journal des Liens
+| Date | Total | Événement | Source |
+| --- | --- | --- | --- |
+| 1 avril · 20h32 | 3133 | Registre maître V11 : solde audité. | v11 |
+| 5 avril · 16h27 | 3134 | Dernier état avant Voss cité ; nouveau mouvement distinct. | crocs |
+| 7 avril · 20h21 | 3140 | Perte BEST-BIP-E-03. | txt19 |
+| 7 avril · 20h37 | 3182 | 31 fouisseurs + 11 corrosifs liés. | txt19 |
+| 8 avril · 19h25 | 3180 | Solde ; FOU-24 détruit. | txt19 |
+| 9 avril · avant rituel | 3180 | Solde consolidé préexistant avant recrutement Voss. | voss |
+| 9 avril · 21h55 | 4789 | +1 609 Liens de Voss (1 188 + 322 + 99), 51 refus. | voss |
+| 13 avril · avant cohorte | 4793 | Solde avant le Dernier Seuil ; mouvements intermédiaires à rapprocher. | cohort |
+| 13 avril · 21h34 | 4813 | +20 Liens ; 30 tentatives, coût 52. | cohort |
+| 14 avril · 13h34 | 4877 | +63 anciens Liens reconnectés depuis 4 814, pas de nouveau Lien lors de la seule création d’armée. | nhar |
+| 14 avril · 22h43 | 4878 | +1 Atlas SS. | atlas |
+| 17 avril · 08h43 | 4878 | Solde actuel confirmé ; aucune nouvelle perte ou création annoncée. | latest |
+
+
