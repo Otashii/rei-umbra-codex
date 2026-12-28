@@ -1,6 +1,6 @@
 # Index général du Codex
 
-Canon : 17 avril 1298 · 16h08 · révision c8c881559f24122b · actualisation 2026-12-28T21:22:10+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 0189eb712988cfb2 · actualisation 2026-12-28T22:45:49+00:00. Lecture seule.
 
 Commencer par [briefing.md](briefing.md) pour le résumé ciblé, puis [canon.md](canon.md), choisir ensuite le registre concerné. Les mêmes données sont disponibles en JSON. Les révisions identiques garantissent une génération commune. GitHub raw main peut être mis en cache : vérifier la révision de l’index et du fichier ciblé ; si elles divergent, lire dans un même commit GitHub figé. Ne pas considérer les dates réelles de génération comme dates fictives.
 
@@ -32,6 +32,11 @@ Commencer par [briefing.md](briefing.md) pour le résumé ciblé, puis [canon.md
 | Ventilation complète documentée par formation, rang, grade et affectation | [army-detail.json](/data/army-detail.json) | [army-detail.md](/data/army-detail.md) |
 | REG-PASS-001 : 92 liaisons et 184 extrémités XYZ, zones protégées, restrictions et raccordements | [passages.json](/data/passages.json) | [passages.md](/data/passages.md) |
 | Mémoire du monde : revue historique, lacunes et consultations HRP (hors canon actif) | [memory-review.json](/data/memory-review.json) | [memory-review.md](/data/memory-review.md) |
+| REG-ENV-001 : grille, inventaire, 442 fiches, protections des réceptions, ponts et limites | [environment.json](/data/environment.json) | [environment.md](/data/environment.md) |
+| REG-ENV-001 : catalogue complet, emprises et profils — Entraînement | [environment-m.json](/data/environment-m.json) | [environment-m.md](/data/environment-m.md) |
+| REG-ENV-001 : catalogue complet, emprises et profils — Citadelle | [environment-c.json](/data/environment-c.json) | [environment-c.md](/data/environment-c.md) |
+| REG-ENV-001 : catalogue complet, emprises et profils — Sauvage | [environment-s.json](/data/environment-s.json) | [environment-s.md](/data/environment-s.md) |
+| REG-ENV-001 : catalogue complet, emprises et profils — Terrain de jeu | [environment-j01.json](/data/environment-j01.json) | [environment-j01.md](/data/environment-j01.md) |
 
 ## Règles du MJ
 - Rang distinct du grade ; ne jamais déduire une identité d’un total.

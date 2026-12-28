@@ -1,6 +1,6 @@
 # Atlas souverain
 
-Canon : 17 avril 1298 · 16h08 · révision c8c881559f24122b · actualisation 2026-12-28T21:22:10+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 0189eb712988cfb2 · actualisation 2026-12-28T22:45:49+00:00. Lecture seule.
 
 ## Territoire
 | Parcelle | Centre X | Centre Y | Bornes X | Bornes Y | km² |
@@ -128,8 +128,8 @@ Canon : 17 avril 1298 · 16h08 · révision c8c881559f24122b · actualisation 20
 | I1 | Témoin 1 | Jardins, témoins et maison | -966.0 | 672.0 | 54 | 76 | Non attesté | 2 | Issen • ×1 |
 | I2 | Témoin 2 | Jardins, témoins et maison | -900.0 | 672.0 | 54 | 76 | Non attesté | 2 | Issen • ×1 |
 | I3 | Témoin 3 | Jardins, témoins et maison | -834.0 | 672.0 | 54 | 76 | Non attesté | 2 | Issen • ×1 |
-| I4 | Bassin expérimental | Jardins, témoins et maison | -900.0 | 607.0 | 80 | 30 | Non attesté | 2 | Au sud des témoins |
-| X3 | Mare naturalisée | Jardins, témoins et maison | -1120.0 | -895.0 | — | — | Non attesté | non remesuré | Intégrée au réseau hydrologique local. Ancien centre indicatif, nouvelle forme des berges et cote non mesurées. |
+| I4 | Bassin expérimental | Jardins, témoins et maison | -900.0 | 607.0 | 80 | 30 | Non attesté | 2 | Au sud des témoins ; eau mesurée à Z +1,8 m, fond −0,7 m, profondeur 2,5 m. Le niveau d’implantation historique +2 m reste distinct. |
+| X3 | Mare naturalisée | Jardins, témoins et maison | -1120.0 | -895.0 | — | — | Non attesté | -6 | Mare naturalisée remesurée : surface à −6 m, fond −9,9 m, profondeur 3,9 m, emprise polygonale 299,67 m² (REG-ENV-001). Ancienne implantation XY conservée. |
 | X5 | Maison aethérienne I | Jardins, témoins et maison | -1150.0 | -964.0 | 10 | 8 | Non attesté | -6 | Plain-pied, entrée sud ; conservée, coordonnées inchangées après naturalisation du secteur. Sanitaires intégrés 09h29, surface 80 m² inchangée. |
 | P1 | Pont en pierre | Route du chalet • points de franchissement | 3500.0 | 4100.0 | L 36 | l 5 | Non attesté | 128 | Axe de la route • PK 5168 m |
 | P2 | Pont en pierre | Route du chalet • points de franchissement | 7500.0 | 9100.0 | L 84 | l 5 | Non attesté | 310 | Axe de la route • PK 11698 m |
@@ -316,6 +316,10 @@ Canon : 17 avril 1298 · 16h08 · révision c8c881559f24122b · actualisation 20
 | 17 avril 1298 · 13h47 | OUV-MON-001 | EN SERVICE | X1300 Y−1400, voies Z−8/−22, drainage redondant |
 | 17 avril 1298 · 13h47 | CAR-TERR-001 | RÉORGANISÉ | 240 positions périphériques cotées, 71 occupées + centre. 169 libres. |
 | 17 avril 1298 · 13h47 | DIST-01..10 | ORGANISÉS | Limites métrées individuelles non publiées |
+| 17 avril 1298 · 16h08 | REG-ENV-001 | RELEVÉ | 442 fiches et grille 100 m ; aucune modification physique. |
+| 17 avril 1298 · 16h08 | X3 | REMESURÉ | XY historiques confirmés ; miroir −6 m, fond −9,9 m. |
+| 17 avril 1298 · 16h08 | I4 | REMESURÉ | Miroir +1,8 m, fond −0,7 m, niveau structurel +2 m inchangé. |
+| 17 avril 1298 · 16h08 | PAR-JEU | J01 | Cycle actuel J01, noyau protégé permanent ; futur renouvellement non exécuté. |
 
 
 [Plan original PDF historique](/atlas-original.pdf) · [Plan de masse PNG historique](/citadelle-original.png)
@@ -365,17 +369,20 @@ Banque (incluse dans 48 ha) : {"area_ha":2,"center_x":-1300,"center_y":1250,"com
 Les axes V3 principaux sont attestés à 13h26 ; géométrie XY dans master_plan_v3.axes. Le total de domaine post-refonte est non communiqué ; derniers totaux 12h26 historiques. Les axes et réseaux secondaires restent à mesurer.
 
 ## Relief et hydrologie naturelle
-Reliefs MIL-01 façonnés et cotés (5 emprises, sommets/profondeur/plateau). Relief territorial et hydrologie naturelle sans relevé XY/Z complet communiqué.
+REG-ENV-001 : modèle de terrain commun à 100 m, 442 fiches, courbes à 50 m et relevés individuels. Microreliefs et étude de fondations non établis.
 
 | Repère | Altitude / coordonnées attestées |
 | --- | --- |
 | Référence Citadelle | 0 |
 | Chalet Nerys | {"altitude_m":1860,"x_m":18000,"y_m":24000} |
-| Sommet | 1935 m, XY non communiqué |
+| Sommet | 1935 m, XY [18400, 25200] |
 
-Les cours d’eau et lacs existent ; coordonnées et profils individuels non communiqués. Le bassin I4 et le repère historique de la mare X3 sont dans le registre des structures.
+23 cours d’eau (14 rivières, 9 fleuves), 46 lacs, X3 et I4, 28 nappes ; axes et emprises cotés, débits instantanés seulement, durabilité inconnue.
 
-Les 5 relevés de MIL-01 sont attestés ; forme des pentes, base, contours et eau illustratifs, pas un modèle topographique exhaustif. Les fragments d’eau en pointillés ne sont pas des tracés mesurés.
+Terrain interpolé à partir de la grille attestée 100 m ; les vues d’ensemble peuvent sous-échantillonner explicitement. Les structures, ponts, passages et seuils cotés priment sur la maille. Les volumes architecturaux incomplets ne sont pas inventés.
+
+## REG-ENV-001 · relevé territorial à 16h08
+[Inventaire et sécurité des passages](environment.md) · [Données JSON](environment.json). Les quatre fichiers de parcelles contiennent toutes les 442 fiches complètes. Géométrie lourde disponible sur le Site via l’index.
 
 ## Parcelle Entraînement — PAR-004
 | ID | Secteur | X | Y | Largeur | Longueur | Superficie | État | Installations |
@@ -412,13 +419,13 @@ Passage territorial : {"direction":"Bidirectionnelle","distance_km_approx":63.3,
 ## Relevés métriques de MIL-01 (10h14)
 | ID | Nom | Centre X m | Centre Y m | Largeur m | Longueur m | Sommet m | Profondeur maximale m | Altitude plateau m | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| REL-01 | Massif occidental | -145000 | 38000 | 8000 | 12000 | 3200 | Non attesté | Non attesté | C23 10h06–10h14 |
-| REL-02 | Massif septentrional | -136000 | 46000 | 9000 | 6000 | 2650 | Non attesté | Non attesté | C23 10h06–10h14 |
-| REL-03 | Massif méridional | -137000 | 29000 | 10000 | 6000 | 1850 | Non attesté | Non attesté | C23 10h06–10h14 |
-| REL-04 | Canyon expérimental | -129000 | 39000 | 2000 | 8000 | Non attesté | 480 | Non attesté | C23 10h06–10h14 |
-| REL-05 | Plateau rocheux | -129000 | 30000 | 4000 | 5000 | Non attesté | Non attesté | 720 | C23 10h06–10h14 |
+| REL-01 | Massif occidental | -145000 | 38000 | 8000 | 12000 | 3200 | Non attesté | Non attesté | C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique) |
+| REL-02 | Massif septentrional | -136000 | 46000 | 9000 | 6000 | 2650 | Non attesté | Non attesté | C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique) |
+| REL-03 | Massif méridional | -137000 | 29000 | 10000 | 6000 | 1850 | Non attesté | Non attesté | C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique) |
+| REL-04 | Canyon expérimental | -129000 | 39000 | 2000 | 8000 | Non attesté | 480 | Non attesté | C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique) |
+| REL-05 | Plateau rocheux | -129000 | 30000 | 4000 | 5000 | Non attesté | Non attesté | 720 | C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique) |
 
-Surface brute : 246 km². Altitudes de base, points culminants XY, contours et courbes de niveau non communiqués. Les pentes et l’eau schématiques ne constituent pas des cotations.
+Surface brute : 246 km². Relevés enrichis par REG-ENV-001 ; voir environment.md.
 
 ## Passages territoriaux actifs
 | ID | Origine | Destination | Ouverture | État | Source |
@@ -515,8 +522,8 @@ Surface brute : 246 km². Altitudes de base, points culminants XY, contours et c
 
 L’audit 16h08 cote les 184 extrémités et zones de réception ; voir [passages.md](passages.md) et [passages.json](passages.json). Les 241 places (72 occupées, 169 libres) sont conservées. Les 7 extrémités XY de V3 restent historiques.
 
-## Commande de consultation des mesures manquantes – non exécutée
-Autorité de Nécropole, consultation et export du référentiel topographique et hydrologique intégral des quatre parcelles, sans modification du territoire : pour chaque relief, massif, sommet, vallée, canyon, plateau, cours d’eau, lac, bassin et nappe, fournir ID stable, parcelle et secteur, limites XY métriques, points XYZ cotés et courbes de niveau, altitudes min/max et du terrain de base, coordonnées des sommets et fonds, tracé des rives et axes d’écoulement, sens, largeur, profondeur, profil longitudinal et débits lorsqu’attestés ; distinguer mesures exactes, approximations, lacunes et références historiques. Relever également les implantations, altitudes de base, hauteurs, niveaux et emprises des bâtiments, routes, ponts, galeries, conduites, passages et installations non encore cotés. Synchroniser ces relevés avec l’Atlas dynamique, sans construction, façonnage, changement de standard ou progression du temps RP ; fournir tableaux structurés et points de relevé exportables.
+## Commande de consultation complémentaire – non exécutée
+Autorité de Nécropole, relevé architectural tridimensionnel intégral de toutes les infrastructures existantes, coordonnées XYZ, emprises polygonales, hauteurs, fondations, étages, sous-sols, volumes intérieurs, ouvertures, accès, raccordements, galeries, conduites, ouvrages routiers et distances de sécurité, synchronisation avec REG-ENV-001, REG-PASS-001 et l'Atlas dynamique, sans modification physique.
 
 ## Audit géométrique — 17 avril 1298 · 13h47
 CORR-0002 V3 exécutée ; MJ atteste 0 conflit résiduel aux 8 sites déplacés. Jonction A5/A8 légitime ; volumes des réseaux secondaires et gabarits non intégralement cotés.

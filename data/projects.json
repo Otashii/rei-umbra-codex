@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "c8c881559f24122b",
-  "codex_version": "20",
-  "updated_at_utc": "2026-12-28T21:22:10+00:00",
+  "revision": "0189eb712988cfb2",
+  "codex_version": "21",
+  "updated_at_utc": "2026-12-28T22:45:49+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
@@ -613,7 +613,7 @@
       "name": "REG-ENV-001",
       "state": "Actif",
       "owners": "Autorité",
-      "result_and_blocker": "Acquisition progressive topographie, géologie, hydrologie et contraintes.",
+      "result_and_blocker": "Relevé des quatre parcelles achevé à 16h08 : 442 fiches, grille 100 m, courbes 50 m, 181 seuils vérifiés. Acquisition fine/variations saisonnières, débit durable et portance restent ouvertes.",
       "deadline_rp": null
     },
     {

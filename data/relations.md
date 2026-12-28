@@ -1,6 +1,6 @@
 # Graphe relationnel documentaire
 
-Canon : 17 avril 1298 · 16h08 · révision c8c881559f24122b · actualisation 2026-12-28T21:22:10+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 0189eb712988cfb2 · actualisation 2026-12-28T22:45:49+00:00. Lecture seule.
 
 Les identifiants REL-DOC sont des clés du Codex, pas des identifiants magiques. Un lien relationnel n’implique ni affection, ni autorité, ni conscience, ni alliance juridique. Les relations historiques ne sont pas automatiquement actuelles. La chaîne militaire découle du registre military.json, pas de la parenté. Correction explicite C23 15h41 : Elenya n’est pas la mère de Nerys (appellations annulées).
 | ID | Acteur | Relation | Acteur | État | Détail | Source |

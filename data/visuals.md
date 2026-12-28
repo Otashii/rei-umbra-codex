@@ -1,6 +1,6 @@
 # Banque des références visuelles
 
-Canon : 17 avril 1298 · 16h08 · révision c8c881559f24122b · actualisation 2026-12-28T21:22:10+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 0189eb712988cfb2 · actualisation 2026-12-28T22:45:49+00:00. Lecture seule.
 
 47 références de l’archive officielle, plus le plan de masse historique. Tharvek Sorn exclu : portrait non validé. Les illustrations ne remplacent pas le canon textuel. Aucun nouveau visuel généré.
 
@@ -54,5 +54,6 @@ Canon : 17 avril 1298 · 16h08 · révision c8c881559f24122b · actualisation 20
 | VIS-046 | Nyssara | Créatures | Référence archivée | Nyssara.png | Visuel de l’archive V15.1 ; ne détermine pas les statistiques ou l’état actuel. |
 | VIS-047 | L’Enclume de Khar-Dem | Créatures | Référence archivée | Enclume_de_Khar_Dem.png | L’Enclume est distincte d’Atlas. |
 | VIS-048 | Citadelle de la Nécropole — plan de masse | Cartes & lieux | Plan historique 08h43 | Citadelle_17-04-1298.png | Le plan interactif actualisé prime pour les nouveaux métrés. |
+| VIS-049 | Carte environnementale de la Nécropole · REG-ENV-001 | Cartes & lieux | Carte canonique MJ · 16h08 | Atlas_reliefs_1608.png | Carte de référence fournie par le MJ, conversion WebP du PNG original. Les coordonnées, emprises et profils du registre priment sur la représentation visuelle. |
 
 Les visuels ne sont pas une source de statistiques. Images disponibles dans la galerie du site interactif.

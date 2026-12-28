@@ -1,38 +1,39 @@
 # Briefing MJ
 
-Canon : 17 avril 1298 · 16h08 · révision c8c881559f24122b · actualisation 2026-12-28T21:22:10+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 0189eb712988cfb2 · actualisation 2026-12-28T22:45:49+00:00. Lecture seule.
 
 (HRP : briefing documentaire, lecture seule. Ne pas exécuter automatiquement. Ne pas faire progresser le RP.)
-**17 avril 1298 · 16h08 · édition 20**
+**17 avril 1298 · 16h08 · édition 21**
 Souverain : Rei Umbra · Reine : Serya Vael’Shir · Lieu : Nécropole · Parcelle Entraînement · Académie militaire (devant le passage de retour).
-Source principale : Chapitre 23 · 17 avril 1298 16h08, addendum REG-PASS-001 ; relevé militaire : 17 avril 1298 · 16h08.
+Source principale : Chapitre 23 · 17 avril 1298 16h08, REG-PASS-001 et REG-ENV-001 ; relevé militaire : 17 avril 1298 · 16h08.
 
 ## Situation actuelle
 - **Liens actifs : 4878.** Solde canonique ; ne pas additionner morts nommés, cohortes de provenance et fiches historiques. Source : 17 avril 1298 · 16h08
 - **Mana personnel : 285 mana.** Maximum 285 Source : 17 avril 1298 · 16h08
 - **Soleil noir — réserve : 197.1 unités.** Affectées 100 ; libres 97.1. Affectation ≠ extraction. Source : 17 avril 1298 · 16h08
 - **Soleil noir — alimentation native autorisée : Non.** Source : 17 avril 1298 · 16h08
-- **Territoire : 40000 km².** 4 parcelles répertoriées. Source : Chapitre 23 · 17 avril 1298 16h08, addendum REG-PASS-001
+- **Territoire : 40000 km².** 4 parcelles répertoriées. Source : Chapitre 23 · 17 avril 1298 16h08, REG-PASS-001 et REG-ENV-001
 - **Portails royaux actifs : 3.** Auréliane, Confins de Noire-Ronce, Nhar-Kel Source : 17 avril 1298 · 16h08
 - **Passages territoriaux actifs : 89.** 0 entrée(s) réservée(s) répertoriée(s), non additionnées aux actifs. Source : C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)
 - **Extrémités et zones de réception protégées : 184.** 181 NEC et 3 externes en repères indépendants ; 0 chevauchement de zones. Source : C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)
 - **PASS-TERR-020 — Parcelle Sauvage : 100000, 0, 184 m (NEC XYZ).** Noyau permanent rayon 100 m, couronne surveillée 250 m, exclu du renouvellement. Source : C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)
 - **PASS-TERR-021 — Terrain de jeu : 200000, 0, 236 m (NEC XYZ).** Noyau permanent rayon 100 m, couronne surveillée 250 m, exclu du renouvellement. Source : C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)
+- **REG-ENV-001 — relevé environnemental : 442 fiches.** 4005001 points de terrain à 100 m ; 27962 tracés à 50 m ; 181 réceptions internes sans intersection signalée. Terrain de jeu cycle J01, noyau inchangé. Voir environment.md. Source : C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)
 - **Routes territoriales cotées (global) : Non communiqué.** V3 : cinq axes principaux cotés, total territorial non communiqué. Dernier total 12h26 avant travaux : 1503187 m. Source : C23 13h00–14h02 · PROJ-TERR-001 V3 ; totaux historiques 12h26 (avant refonte), nouveaux totaux NON COMMUNIQUÉS.
 - **Galeries techniques territoriales (global) : Non communiqué.** Source : C23 13h00–14h02 · PROJ-TERR-001 V3 ; derniers totaux 12h26 antérieurs à V3 ; nouveaux métrés non communiqués.
 - **Conduites territoriales (global) : Non communiqué.** Source : C23 13h00–14h02 · PROJ-TERR-001 V3 ; derniers totaux 12h26 antérieurs à V3 ; nouveaux métrés non communiqués.
 - **Eau réellement stockée (dernier relevé) : 60 m³.** Capacité nominale réseau relevé : 60000 m³, pas un stock réel. Source : 17 avril 1298 09h29–09h33
 - **Banque de semences — stock : Non communiqué.** Quantité bancaire non attestée ; BOT-COL-003 livré au carrefour 15h05, réception/inventaire par Issen à confirmer. Lots originaux à conserver. Source : C23 11h18–11h46
 - **Collecteurs intelligents : 1384.** 877.76 m³ de capacité nominale ; volume réellement rempli non déduit. Source : C23 11h56–12h12
-- **Recensement des consciences : 100 %.** Classification exhaustive : Non ; nouveaux éveils confirmés : 0. Source : Chapitre 23 · 17 avril 1298 16h08, addendum REG-PASS-001
+- **Recensement des consciences : 100 %.** Classification exhaustive : Non ; nouveaux éveils confirmés : 0. Source : Chapitre 23 · 17 avril 1298 16h08, REG-PASS-001 et REG-ENV-001
 
 ## Derniers événements attestés
-- 17 avr. 1298 · 15h35–15h37 — **Notifications et protocole V3**. Notifications de validations/anomalies actives, Varek C et Draeven S, enseignement volontaire réciproque préparé. · C23
 - 17 avr. 1298 · 15h45 — **Réserve alimentaire**. 6 000 m² couverts (6 entrepôts), stocks et capacité massique inconnus. · C23
 - 17 avr. 1298 · 15h49–15h54 — **Visite du Grand Carrefour puis Académie**. 8 visiteurs, PASS-TERR-039 franchi ; académie 48 ha, référentiel ×1 ; aucun cours. · C23
 - 17 avr. 1298 · 15h59 — **Participation de Darius**. Accès familial confirmé, Darius autorisé à enseigner occasionnellement ; coordination Varek à organiser. · C23
 - 17 avr. 1298 · 16h07–16h08 — **Séparation des essais militaires**. Uniquement Entraînement ; les trois autres parcelles exclues. Retour par 039 puis 020 vers Sauvage proposé, non engagé. · C23
 - 17 avr. 1298 · 16h08 — **Audit REG-PASS-001**. 92 liaisons et 184 extrémités / zones cartographiées. Noyaux Sauvage et Terrain de jeu protégés et permanents ; aucun temps ni mana dépensé, aucune création/déplacement. · C23 · REG-PASS-001
+- 17 avr. 1298 · 16h08 — **Relevé REG-ENV-001**. 4 005 001 points de terrain, 442 fiches environnementales, 27 962 courbes de 50 m. Aucun déplacement, mana ni temps RP ; 181 réceptions intérieures contrôlées. · C23 · REG-ENV-001
 
 ## Dossiers ouverts : état, responsabilités et obstacles
 98 projets recensés ; 74 non clôturés au sens documentaire. Statuts : Terminé 23, À lancer 5, En cours 52, Actif 10, Suspendu 1, En attente 1, Exécuté · suivi 1, Préparation active 1, En préparation 1, Projet non activé 1, À organiser 1, En étude 1.
@@ -88,7 +89,7 @@ Source principale : Chapitre 23 · 17 avril 1298 16h08, addendum REG-PASS-001 ; 
 - **Total 4 878** : Mouvements, positions et identités des cohortes non intégralement renseignés ; solde souverain confirmé mais somme des fiches historiques non équivalente. · latest_state
 
 ## Révision récente et conventions
-- 17 avril 1298 · 16h08 · v20 · Documentation uniquement : Annexe Mémoire du monde : 16 fiches historiques sourcées, lacunes et consultations MJ, distinctes du canon actif. Révision purement documentaire, aucun changement de Liens, rangs, mana, constructions, affectations, coordonnées ni heure RP.
+- 17 avril 1298 · 16h08 · v21 · Relevé canonique documentaire MJ : REG-ENV-001 C23-1608-TOPO-01 : relevé terminé, 442 fiches, 4 005 001 points de maille 100 m, 27 962 courbes, 181 réceptions sans intersection signalée ; exactitude des infrastructures et protections permanentes préservée, temps/mana/4 878 Liens inchangés.
 - Rang distinct du grade ; ne jamais déduire une identité d’un total.
 - Les événements du joueur ne sont actifs qu’après validation MJ.
 - Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.
@@ -106,6 +107,7 @@ Source principale : Chapitre 23 · 17 avril 1298 16h08, addendum REG-PASS-001 ; 
 ## Registres ciblés
 - [État canonique](/data/canon.md)
 - [Atlas](/data/atlas.md)
+- [Environnement REG-ENV-001](/data/environment.md)
 - [Portails et passages](/data/passages.md)
 - [Armées](/data/military.md)
 - [Liens](/data/links-index.md)

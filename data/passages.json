@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "c8c881559f24122b",
-  "codex_version": "20",
-  "updated_at_utc": "2026-12-28T21:22:10+00:00",
+  "revision": "0189eb712988cfb2",
+  "codex_version": "21",
+  "updated_at_utc": "2026-12-28T22:45:49+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
@@ -127,7 +127,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Atlas C / N0"
+        "source_z": "Atlas C / N0",
+        "environment_audit": {
+          "nearest_water_id": "I4",
+          "horizontal_distance_to_bank_m": 797.6,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -165,7 +171,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Atlas C / N0"
+        "source_z": "Atlas C / N0",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-04",
+          "horizontal_distance_to_bank_m": 6213.54,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "note": "Audit 16h08 : deux seuils XYZ et zones sûres attestés. Libre depuis le domaine. Résidence privée exclue.",
       "access": "Libre depuis le domaine. Résidence privée exclue.",
@@ -240,7 +252,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Atlas C / N0"
+        "source_z": "Atlas C / N0",
+        "environment_audit": {
+          "nearest_water_id": "I4",
+          "horizontal_distance_to_bank_m": 763.0,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -278,7 +296,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-04B",
+          "horizontal_distance_to_bank_m": 15883.08,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "note": "Audit 16h08 : deux seuils XYZ et zones sûres attestés. Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -364,7 +388,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-04B",
+          "horizontal_distance_to_bank_m": 15827.62,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -402,7 +432,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-01B",
+          "horizontal_distance_to_bank_m": 10541.86,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "Destinations dans zones d’accueil sécurisées, XYZ précis des arches non communiqués.",
       "access": "Accès militaire autorisé hors confinement. Verrouillage entrant pendant les tirs et essais. Sortie sûre prioritaire.",
@@ -483,7 +519,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-04B",
+          "horizontal_distance_to_bank_m": 15915.4,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -521,7 +563,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-M-01",
+          "horizontal_distance_to_bank_m": 5338.65,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "Destinations dans zones d’accueil sécurisées, XYZ précis des arches non communiqués.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -602,7 +650,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-04B",
+          "horizontal_distance_to_bank_m": 15851.55,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -640,7 +694,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-M-02",
+          "horizontal_distance_to_bank_m": 11645.3,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "Destinations dans zones d’accueil sécurisées, XYZ précis des arches non communiqués.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -721,7 +781,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-04B",
+          "horizontal_distance_to_bank_m": 15988.62,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -759,7 +825,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-02B",
+          "horizontal_distance_to_bank_m": 9047.47,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "Destinations dans zones d’accueil sécurisées, XYZ précis des arches non communiqués.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -840,7 +912,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-04B",
+          "horizontal_distance_to_bank_m": 16007.14,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -878,7 +956,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-01B",
+          "horizontal_distance_to_bank_m": 16627.66,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "Destinations dans zones d’accueil sécurisées, XYZ précis des arches non communiqués.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -959,7 +1043,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-04B",
+          "horizontal_distance_to_bank_m": 16014.89,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -997,7 +1087,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-03A",
+          "horizontal_distance_to_bank_m": 8966.65,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "Destinations dans zones d’accueil sécurisées, XYZ précis des arches non communiqués.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -1078,7 +1174,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-04B",
+          "horizontal_distance_to_bank_m": 16011.22,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -1116,7 +1218,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-04B",
+          "horizontal_distance_to_bank_m": 17610.17,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "Destinations dans zones d’accueil sécurisées, XYZ précis des arches non communiqués.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -1197,7 +1305,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-04B",
+          "horizontal_distance_to_bank_m": 15996.42,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -1235,7 +1349,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-02B",
+          "horizontal_distance_to_bank_m": 14167.84,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "Destinations dans zones d’accueil sécurisées, XYZ précis des arches non communiqués.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -1316,7 +1436,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-04B",
+          "horizontal_distance_to_bank_m": 15971.7,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -1354,7 +1480,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-M-03",
+          "horizontal_distance_to_bank_m": 8249.64,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "Destinations dans zones d’accueil sécurisées, XYZ précis des arches non communiqués.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -1435,7 +1567,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-04B",
+          "horizontal_distance_to_bank_m": 15939.24,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -1473,7 +1611,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-M-03",
+          "horizontal_distance_to_bank_m": 11807.97,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "Destinations dans zones d’accueil sécurisées, XYZ précis des arches non communiqués.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -1554,7 +1698,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-04B",
+          "horizontal_distance_to_bank_m": 15777.89,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -1592,7 +1742,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-M-04",
+          "horizontal_distance_to_bank_m": 4614.07,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "Destinations dans zones d’accueil sécurisées, XYZ précis des arches non communiqués.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -1673,7 +1829,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-04B",
+          "horizontal_distance_to_bank_m": 15759.15,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -1711,7 +1873,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-03B",
+          "horizontal_distance_to_bank_m": 14064.99,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "Destinations dans zones d’accueil sécurisées, XYZ précis des arches non communiqués.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -1792,7 +1960,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-04B",
+          "horizontal_distance_to_bank_m": 15751.27,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -1830,7 +2004,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-04A",
+          "horizontal_distance_to_bank_m": 14072.59,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "Destinations dans zones d’accueil sécurisées, XYZ précis des arches non communiqués.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -1911,7 +2091,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-04B",
+          "horizontal_distance_to_bank_m": 15755.0,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -1949,7 +2135,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-M-04",
+          "horizontal_distance_to_bank_m": 18248.59,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "Destinations dans zones d’accueil sécurisées, XYZ précis des arches non communiqués.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -2030,7 +2222,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-04B",
+          "horizontal_distance_to_bank_m": 15776.4,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -2068,7 +2266,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-M-04",
+          "horizontal_distance_to_bank_m": 28759.8,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "Destinations dans zones d’accueil sécurisées, XYZ précis des arches non communiqués.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -2161,7 +2365,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Atlas C / N0"
+        "source_z": "Atlas C / N0",
+        "environment_audit": {
+          "nearest_water_id": "I4",
+          "horizontal_distance_to_bank_m": 835.09,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -2199,7 +2409,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 3089.08,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "Centre CAR-TERR-001 conservé ; ouverture 24×24.",
       "access": "Circulation interne. Chaque destination conserve ses permissions.",
@@ -2279,7 +2495,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2482.1,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -2317,7 +2539,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2048.02,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Parcelle Citadelle.",
       "access": "Circulation interne. Aucun essai militaire.",
@@ -2398,7 +2626,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2515.74,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -2440,7 +2674,13 @@
         "ancrage_central": true,
         "noyau_protege_rayon_m": 100,
         "tampon_exterieur_rayon_m": 250,
-        "exclusion_renouvellement": true
+        "exclusion_renouvellement": true,
+        "environment_audit": {
+          "nearest_water_id": "LAC-S-04B",
+          "horizontal_distance_to_bank_m": 8858.9,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Parcelle Sauvage.",
       "access": "Circulation autorisée dans le domaine. Faune prioritaire hors accueil. Aucun essai militaire.",
@@ -2521,7 +2761,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2621.54,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -2563,7 +2809,13 @@
         "ancrage_central": true,
         "noyau_protege_rayon_m": 100,
         "tampon_exterieur_rayon_m": 250,
-        "exclusion_renouvellement": true
+        "exclusion_renouvellement": true,
+        "environment_audit": {
+          "nearest_water_id": "LAC-J01-05B",
+          "horizontal_distance_to_bank_m": 5994.6,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Terrain de jeu.",
       "access": "Loisirs. Entrées suspendues dès H−2, sorties possibles jusqu’à évacuation. Fermeture intégrale à vide. Aucun essai militaire.",
@@ -2644,7 +2896,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2519.04,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -2682,7 +2940,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-03A",
+          "horizontal_distance_to_bank_m": 17810.84,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Parcelle Entraînement.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -2763,7 +3027,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 3538.6,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -2801,7 +3071,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-01B",
+          "horizontal_distance_to_bank_m": 10339.5,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination MIL-01 Essais destructifs.",
       "access": "Accès militaire autorisé hors confinement. Verrouillage entrant pendant les tirs et essais. Sortie sûre prioritaire.",
@@ -2882,7 +3158,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 3467.35,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -2920,7 +3202,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-M-01",
+          "horizontal_distance_to_bank_m": 5658.18,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination MIL-02 Colosses.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -3001,7 +3289,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 3532.2,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -3039,7 +3333,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-M-02",
+          "horizontal_distance_to_bank_m": 11444.79,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination MIL-03 Combat aérien.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -3120,7 +3420,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 3400.25,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -3158,7 +3464,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-02B",
+          "horizontal_distance_to_bank_m": 9172.88,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination MIL-04 Créatures terrestres.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -3239,7 +3551,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 3827.83,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -3277,7 +3595,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-01B",
+          "horizontal_distance_to_bank_m": 16483.23,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination MIL-05 Corps de Magie.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -3358,7 +3682,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 3620.44,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -3396,7 +3726,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-03A",
+          "horizontal_distance_to_bank_m": 9099.73,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination MIL-06 Armées historiques.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -3477,7 +3813,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 3684.32,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -3515,7 +3857,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-04B",
+          "horizontal_distance_to_bank_m": 17483.36,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination MIL-07 Armée orque.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -3596,7 +3944,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 3834.88,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -3634,7 +3988,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-02B",
+          "horizontal_distance_to_bank_m": 14255.51,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination MIL-08 Armée kaelrathie.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -3715,7 +4075,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 3838.52,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -3753,7 +4119,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-M-03",
+          "horizontal_distance_to_bank_m": 7988.25,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination MIL-09 Duels.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -3834,7 +4206,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 3689.08,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -3872,7 +4250,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-M-03",
+          "horizontal_distance_to_bank_m": 12071.99,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination MIL-10 Manœuvres communes.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -3953,7 +4337,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 3577.6,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -3991,7 +4381,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-M-04",
+          "horizontal_distance_to_bank_m": 4499.68,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination MIL-11 Petites formations.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -4072,7 +4468,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 3838.78,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -4110,7 +4512,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-04B",
+          "horizontal_distance_to_bank_m": 15821.31,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination MIL-12 Commandement.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -4191,7 +4599,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 3654.85,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -4229,7 +4643,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-03B",
+          "horizontal_distance_to_bank_m": 14021.77,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination MIL-13 Réserve occidentale.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -4310,7 +4730,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 3187.76,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -4348,7 +4774,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-04A",
+          "horizontal_distance_to_bank_m": 13891.27,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination MIL-14 Sièges et villes.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -4429,7 +4861,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 3526.44,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -4467,7 +4905,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-M-04",
+          "horizontal_distance_to_bank_m": 18394.22,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination MIL-15 Réserve méridionale.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -4548,7 +4992,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 3684.3,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -4586,7 +5036,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-M-04",
+          "horizontal_distance_to_bank_m": 28975.88,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination MIL-16 Logistique.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -4663,7 +5119,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 3618.51,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -4701,7 +5163,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-04B",
+          "horizontal_distance_to_bank_m": 16010.89,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Académie militaire.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -4778,7 +5246,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 3579.54,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -4816,7 +5290,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-M-04",
+          "horizontal_distance_to_bank_m": 21859.26,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Complexe de production.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -4893,7 +5373,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 3467.84,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -4931,7 +5417,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-01B",
+          "horizontal_distance_to_bank_m": 8193.04,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Complexe de recherche magique.",
       "access": "Droits militaires en vigueur. Accueil à ×1. Aucun accès automatique aux exercices ou salles réglementées.",
@@ -5008,7 +5500,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 3356.55,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -5046,7 +5544,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-M-01",
+          "horizontal_distance_to_bank_m": 16969.75,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Complexe de destruction.",
       "access": "Accès militaire autorisé hors confinement. Verrouillage entrant pendant les tirs et essais. Sortie sûre prioritaire.",
@@ -5123,7 +5627,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 3082.64,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -5161,7 +5671,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-M-01",
+          "horizontal_distance_to_bank_m": 20673.29,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Massif REL-01.",
       "access": "Accès militaire autorisé hors confinement. Verrouillage entrant pendant les tirs et essais. Sortie sûre prioritaire.",
@@ -5238,7 +5754,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 3255.24,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -5276,7 +5798,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-M-01",
+          "horizontal_distance_to_bank_m": 17196.12,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Massif REL-02.",
       "access": "Accès militaire autorisé hors confinement. Verrouillage entrant pendant les tirs et essais. Sortie sûre prioritaire.",
@@ -5353,7 +5881,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 3635.8,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -5391,7 +5925,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-01B",
+          "horizontal_distance_to_bank_m": 15431.04,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Massif conducteur REL-03.",
       "access": "Accès militaire autorisé hors confinement. Verrouillage entrant pendant les tirs et essais. Sortie sûre prioritaire.",
@@ -5468,7 +6008,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 3538.07,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -5506,7 +6052,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-M-01",
+          "horizontal_distance_to_bank_m": 10565.67,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Canyon REL-04.",
       "access": "Accès militaire autorisé hors confinement. Verrouillage entrant pendant les tirs et essais. Sortie sûre prioritaire.",
@@ -5583,7 +6135,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 3576.34,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -5621,7 +6179,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-M-01",
+          "horizontal_distance_to_bank_m": 10385.59,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Plateau REL-05.",
       "access": "Accès militaire autorisé hors confinement. Verrouillage entrant pendant les tirs et essais. Sortie sûre prioritaire.",
@@ -5705,7 +6269,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 3279.2,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -5743,7 +6313,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "I4",
+          "horizontal_distance_to_bank_m": 1587.09,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Centre cognitif. Extrémité locale XY cotée ; Z non communiqué.",
       "access": "Accueil COG selon délégations. Soins et espaces privés protégés. Aucun Rappel déclenché.",
@@ -5820,7 +6396,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 3200.74,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -5858,7 +6440,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "I4",
+          "horizontal_distance_to_bank_m": 2760.0,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Centre de restauration initiale. Extrémité locale XY cotée ; Z non communiqué.",
       "access": "Accueil COG selon délégations. Soins et espaces privés protégés. Aucun Rappel déclenché.",
@@ -5935,7 +6523,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2846.88,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -5973,7 +6567,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "X3",
+          "horizontal_distance_to_bank_m": 2586.58,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Aire monumentale de restauration. Extrémité locale XY cotée ; Z non communiqué. Parvis latéral à 400m de l’axe monumental.",
       "access": "Accueil COG selon délégations. Soins et espaces privés protégés. Aucun Rappel déclenché.",
@@ -6043,7 +6643,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2997.36,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -6081,7 +6687,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "I4",
+          "horizontal_distance_to_bank_m": 594.71,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Complexe botanique.",
       "access": "Accueil botanique. Quarantaine, témoins et banque sous contrôle d’Issen.",
@@ -6158,7 +6770,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2793.79,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -6196,7 +6814,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "I4",
+          "horizontal_distance_to_bank_m": 75.39,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Jardins d’Issen.",
       "access": "Accueil botanique. Quarantaine, témoins et banque sous contrôle d’Issen.",
@@ -6280,7 +6904,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2819.99,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -6318,7 +6948,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "I4",
+          "horizontal_distance_to_bank_m": 343.28,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Entrepôts alimentaires. Extrémité locale XY cotée ; Z non communiqué.",
       "access": "Réception logistique. Accès aux stocks selon habilitation.",
@@ -6388,7 +7024,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2967.97,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -6426,7 +7068,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "I4",
+          "horizontal_distance_to_bank_m": 636.42,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Laboratoire biologique.",
       "access": "Parvis de recherche. Accès aux salles réservé aux habilités. Reste à ×1.",
@@ -6503,7 +7151,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2257.48,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -6541,7 +7195,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "I4",
+          "horizontal_distance_to_bank_m": 2025.17,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Laboratoire spirituel.",
       "access": "Parvis de recherche. Accès aux salles réservé aux habilités. Reste à ×1.",
@@ -6618,7 +7278,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2347.54,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -6656,7 +7322,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "X3",
+          "horizontal_distance_to_bank_m": 3596.32,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Périmètre du Sanctuaire des Soleils noirs.",
       "access": "Périmètre seulement. Aucun droit sur le sanctuaire, les socles ou les réserves.",
@@ -6733,7 +7405,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2386.39,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -6771,7 +7449,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-04",
+          "horizontal_distance_to_bank_m": 6177.7,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Périmètre du Chalet Nerys.",
       "access": "Accès extérieur uniquement. Confidentialité résidentielle maintenue.",
@@ -6848,7 +7532,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2244.27,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -6886,7 +7576,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "X3",
+          "horizontal_distance_to_bank_m": 80.09,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Maison aethérienne I.",
       "access": "Accès extérieur uniquement. Confidentialité résidentielle maintenue.",
@@ -6970,7 +7666,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 3012.59,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -7008,7 +7710,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "X3",
+          "horizontal_distance_to_bank_m": 2559.0,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Complexe de recyclage. Extrémité locale XY cotée ; Z non communiqué.",
       "access": "Accueil logistique propre. Zones de confinement exclues.",
@@ -7078,7 +7786,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2559.66,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -7116,7 +7830,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "I4",
+          "horizontal_distance_to_bank_m": 1453.37,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Ateliers de la Citadelle.",
       "access": "Accès selon affectation ou autorisation. Priorité aux unités en mouvement.",
@@ -7193,7 +7913,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2496.15,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -7231,7 +7957,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "I4",
+          "horizontal_distance_to_bank_m": 554.23,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Casernes de la Citadelle.",
       "access": "Accès selon affectation ou autorisation. Priorité aux unités en mouvement.",
@@ -7308,7 +8040,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2648.28,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -7346,7 +8084,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "I4",
+          "horizontal_distance_to_bank_m": 1269.31,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Aire des colosses de la Citadelle.",
       "access": "Accès selon affectation ou autorisation. Priorité aux unités en mouvement.",
@@ -7423,7 +8167,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2679.8,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -7461,7 +8211,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "X3",
+          "horizontal_distance_to_bank_m": 944.25,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Écuries de la Citadelle.",
       "access": "Accès selon affectation ou autorisation. Priorité aux unités en mouvement.",
@@ -7538,7 +8294,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2370.22,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -7576,7 +8338,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "I4",
+          "horizontal_distance_to_bank_m": 870.07,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination HYD-001.",
       "access": "Personnel technique habilité. Aucun débouché dans une cuve, une conduite ou un circuit.",
@@ -7653,7 +8421,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2232.54,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -7691,7 +8465,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "I4",
+          "horizontal_distance_to_bank_m": 1169.92,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination HYD-002.",
       "access": "Personnel technique habilité. Aucun débouché dans une cuve, une conduite ou un circuit.",
@@ -7768,7 +8548,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2394.24,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -7806,7 +8592,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "I4",
+          "horizontal_distance_to_bank_m": 2365.55,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination HYD-003.",
       "access": "Personnel technique habilité. Aucun débouché dans une cuve, une conduite ou un circuit.",
@@ -7883,7 +8675,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2368.44,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -7921,7 +8719,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "I4",
+          "horizontal_distance_to_bank_m": 1168.45,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination HYD-004.",
       "access": "Personnel technique habilité. Aucun débouché dans une cuve, une conduite ou un circuit.",
@@ -7998,7 +8802,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2222.14,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -8036,7 +8846,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "I4",
+          "horizontal_distance_to_bank_m": 1292.6,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination HYD-005.",
       "access": "Personnel technique habilité. Aucun débouché dans une cuve, une conduite ou un circuit.",
@@ -8113,7 +8929,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2419.54,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -8151,7 +8973,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "X3",
+          "horizontal_distance_to_bank_m": 2022.74,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination HYD-006.",
       "access": "Personnel technique habilité. Aucun débouché dans une cuve, une conduite ou un circuit.",
@@ -8235,7 +9063,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 3193.03,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -8273,7 +9107,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "X3",
+          "horizontal_distance_to_bank_m": 2094.61,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination HYD-007. Extrémité locale XY cotée ; Z non communiqué.",
       "access": "Personnel technique habilité. Aucun débouché dans une cuve, une conduite ou un circuit.",
@@ -8343,7 +9183,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2213.07,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -8381,7 +9227,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "X3",
+          "horizontal_distance_to_bank_m": 2909.88,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination HYD-008.",
       "access": "Personnel technique habilité. Aucun débouché dans une cuve, une conduite ou un circuit.",
@@ -8458,7 +9310,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2446.02,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -8496,7 +9354,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-04",
+          "horizontal_distance_to_bank_m": 6375.09,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination HYD-009.",
       "access": "Personnel technique habilité. Aucun débouché dans une cuve, une conduite ou un circuit.",
@@ -8573,7 +9437,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2291.82,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -8611,7 +9481,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-01B",
+          "horizontal_distance_to_bank_m": 9906.58,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Installation hydraulique MIL-01.",
       "access": "Personnel technique habilité. Aucun débouché dans une cuve, une conduite ou un circuit.",
@@ -8688,7 +9564,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2221.17,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -8726,7 +9608,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-M-01",
+          "horizontal_distance_to_bank_m": 6347.32,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Installation hydraulique MIL-02.",
       "access": "Personnel technique habilité. Aucun débouché dans une cuve, une conduite ou un circuit.",
@@ -8803,7 +9691,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2435.18,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -8841,7 +9735,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-M-02",
+          "horizontal_distance_to_bank_m": 11027.69,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Installation hydraulique MIL-03.",
       "access": "Personnel technique habilité. Aucun débouché dans une cuve, une conduite ou un circuit.",
@@ -8918,7 +9818,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2297.6,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -8956,7 +9862,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-02B",
+          "horizontal_distance_to_bank_m": 9467.06,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Installation hydraulique MIL-04.",
       "access": "Personnel technique habilité. Aucun débouché dans une cuve, une conduite ou un circuit.",
@@ -9033,7 +9945,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2211.05,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -9071,7 +9989,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-01B",
+          "horizontal_distance_to_bank_m": 16186.94,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Installation hydraulique MIL-05.",
       "access": "Personnel technique habilité. Aucun débouché dans une cuve, une conduite ou un circuit.",
@@ -9148,7 +10072,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2296.96,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -9186,7 +10116,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-03A",
+          "horizontal_distance_to_bank_m": 9414.51,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Installation hydraulique MIL-06.",
       "access": "Personnel technique habilité. Aucun débouché dans une cuve, une conduite ou un circuit.",
@@ -9263,7 +10199,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2202.8,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -9301,7 +10243,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-04B",
+          "horizontal_distance_to_bank_m": 17226.98,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Installation hydraulique MIL-07.",
       "access": "Personnel technique habilité. Aucun débouché dans une cuve, une conduite ou un circuit.",
@@ -9378,7 +10326,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2447.32,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -9416,7 +10370,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-02B",
+          "horizontal_distance_to_bank_m": 14466.84,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Installation hydraulique MIL-08.",
       "access": "Personnel technique habilité. Aucun débouché dans une cuve, une conduite ou un circuit.",
@@ -9493,7 +10453,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2297.71,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -9531,7 +10497,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-M-03",
+          "horizontal_distance_to_bank_m": 7433.94,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Installation hydraulique MIL-09.",
       "access": "Personnel technique habilité. Aucun débouché dans une cuve, une conduite ou un circuit.",
@@ -9608,7 +10580,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2196.47,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -9646,7 +10624,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-M-03",
+          "horizontal_distance_to_bank_m": 12647.3,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Installation hydraulique MIL-10.",
       "access": "Personnel technique habilité. Aucun débouché dans une cuve, une conduite ou un circuit.",
@@ -9723,7 +10707,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2299.86,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -9761,7 +10751,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-M-04",
+          "horizontal_distance_to_bank_m": 4229.8,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Installation hydraulique MIL-11.",
       "access": "Personnel technique habilité. Aucun débouché dans une cuve, une conduite ou un circuit.",
@@ -9838,7 +10834,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2192.07,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -9876,7 +10878,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-04B",
+          "horizontal_distance_to_bank_m": 17710.97,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Installation hydraulique MIL-12.",
       "access": "Personnel technique habilité. Aucun débouché dans une cuve, une conduite ou un circuit.",
@@ -9953,7 +10961,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2451.15,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -9991,7 +11005,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-03B",
+          "horizontal_distance_to_bank_m": 13953.12,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Installation hydraulique MIL-13.",
       "access": "Personnel technique habilité. Aucun débouché dans une cuve, une conduite ou un circuit.",
@@ -10068,7 +11088,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2303.39,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -10106,7 +11132,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "LAC-M-04A",
+          "horizontal_distance_to_bank_m": 13517.81,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Installation hydraulique MIL-14.",
       "access": "Personnel technique habilité. Aucun débouché dans une cuve, une conduite ou un circuit.",
@@ -10183,7 +11215,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2189.62,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -10221,7 +11259,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-M-04",
+          "horizontal_distance_to_bank_m": 18723.0,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Installation hydraulique MIL-15.",
       "access": "Personnel technique habilité. Aucun débouché dans une cuve, une conduite ou un circuit.",
@@ -10298,7 +11342,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 2308.31,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -10336,7 +11386,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-M-04",
+          "horizontal_distance_to_bank_m": 29448.23,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Installation hydraulique MIL-16.",
       "access": "Personnel technique habilité. Aucun débouché dans une cuve, une conduite ou un circuit.",
@@ -10423,7 +11479,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "RIV-C-01",
+          "horizontal_distance_to_bank_m": 3017.75,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NEC",
@@ -10461,7 +11523,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Relevé MJ • 16 h 08"
+        "source_z": "Relevé MJ • 16 h 08",
+        "environment_audit": {
+          "nearest_water_id": "X3",
+          "horizontal_distance_to_bank_m": 4235.39,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination URG-001 • accès contrôlé. Extrémité locale XY cotée ; Z non communiqué. Accès restreint, pas accès direct chambres.",
       "historical_access": "Restreint",
@@ -10520,7 +11588,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Atlas C / N0"
+        "source_z": "Atlas C / N0",
+        "environment_audit": {
+          "nearest_water_id": "I4",
+          "horizontal_distance_to_bank_m": 693.62,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "AUR",
@@ -10631,7 +11705,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Atlas C / N0"
+        "source_z": "Atlas C / N0",
+        "environment_audit": {
+          "nearest_water_id": "I4",
+          "horizontal_distance_to_bank_m": 731.51,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "CON",
@@ -10742,7 +11822,13 @@
           ]
         ],
         "protection": "Réservation territoriale et contrôle avant transit",
-        "source_z": "Atlas C / N0"
+        "source_z": "Atlas C / N0",
+        "environment_audit": {
+          "nearest_water_id": "I4",
+          "horizontal_distance_to_bank_m": 772.21,
+          "intersections": [],
+          "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)"
+        }
       },
       "B": {
         "repere": "NHK",

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "c8c881559f24122b",
-  "codex_version": "20",
-  "updated_at_utc": "2026-12-28T21:22:10+00:00",
+  "revision": "0189eb712988cfb2",
+  "codex_version": "21",
+  "updated_at_utc": "2026-12-28T22:45:49+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
@@ -133,6 +133,12 @@
       "version": "20",
       "event": "Annexe Mémoire du monde : 16 fiches historiques sourcées, lacunes et consultations MJ, distinctes du canon actif. Révision purement documentaire, aucun changement de Liens, rangs, mana, constructions, affectations, coordonnées ni heure RP.",
       "type": "Documentation uniquement"
+    },
+    {
+      "date_rp": "17 avril 1298 · 16h08",
+      "version": "21",
+      "event": "REG-ENV-001 C23-1608-TOPO-01 : relevé terminé, 442 fiches, 4 005 001 points de maille 100 m, 27 962 courbes, 181 réceptions sans intersection signalée ; exactitude des infrastructures et protections permanentes préservée, temps/mana/4 878 Liens inchangés.",
+      "type": "Relevé canonique documentaire MJ"
     }
   ],
   "military_updates": [

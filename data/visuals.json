@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "c8c881559f24122b",
-  "codex_version": "20",
-  "updated_at_utc": "2026-12-28T21:22:10+00:00",
+  "revision": "0189eb712988cfb2",
+  "codex_version": "21",
+  "updated_at_utc": "2026-12-28T22:45:49+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
@@ -1289,6 +1289,20 @@
         "image": "/citadelle-original.png",
         "thumbnail": "/citadelle-original.png",
         "atlas_structure_id": "F"
+      },
+      {
+        "id": "VIS-049",
+        "title": "Carte environnementale de la Nécropole · REG-ENV-001",
+        "category": "Cartes & lieux",
+        "status": "Carte canonique MJ · 16h08",
+        "note": "Carte de référence fournie par le MJ, conversion WebP du PNG original. Les coordonnées, emprises et profils du registre priment sur la représentation visuelle.",
+        "source": "C23 REG-ENV-001 · Atlas_reliefs_1608.png",
+        "source_filename": "Atlas_reliefs_1608.png",
+        "subjects": [],
+        "linked_named_records": [],
+        "image": "/env-reliefs-1608.webp",
+        "thumbnail": "/env-reliefs-1608-thumb.webp",
+        "image_sha256": "f097b9cefd7dea8aa327f63dcb64986ea61f8fedee110fff8302f0705fc0038d"
       }
     ]
   },

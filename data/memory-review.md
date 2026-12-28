@@ -1,6 +1,6 @@
 # Mémoire documentaire du monde
 
-Canon : 17 avril 1298 · 16h08 · révision c8c881559f24122b · actualisation 2026-12-28T21:22:10+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 0189eb712988cfb2 · actualisation 2026-12-28T22:45:49+00:00. Lecture seule.
 
 **REVUE DOCUMENTAIRE, PAS UN ORDRE NI UN ÉTAT RP ACTUEL.**
 
@@ -116,14 +116,14 @@ Couverture : Balayage ciblé des archives locales C01–19 et C22 ; lecture de p
 - **Comparaison :** M contient les individus, D la forge ; piste historique spécifique non structurée.
 - **Consultation proposée (ne pas exécuter automatiquement) :** HRP — Demander leur accord pour recueillir les récits indépendants des trois témoins de Khar-Dem, puis classer avec Saëlan et Caeldran ce qui est corroboré et ce qui reste incertain. Aucun ordre militaire.
 
-## MEM-DOC-013 · Topographie des quatre parcelles — relevé interrompu
+## MEM-DOC-013 · Topographie des quatre parcelles — relevé achevé
 
-- **Statut :** Lacune à consulter · P1 · 17 avril 1298 · 16h08, ordre suivant l'audit des passages
-- **Constatation :** Dernier ordre joueur : relevé topographique, géologique et hydrologique intégral des quatre parcelles. Réponse MJ visible vide. Les 184 zones de réception protégées sont attestées indépendamment.
-- **Limite :** Ne déduire aucun relief, altitude, courbe de niveau, profondeur ou réseau depuis une illustration. Aucun résultat nouveau attesté.
-- **Source :** C23 16h07–16h08, REG-PASS-001 et ordre suivant ; REFONTE_AUDIT
-- **Comparaison :** Lacune déjà reconnue dans l'audit, pas une nouvelle donnée. Politique des essais militaires par parcelle déjà correcte dans D.
-- **Consultation proposée (ne pas exécuter automatiquement) :** HRP — Reprendre uniquement le relevé topographique, géologique et hydrologique documentaire interrompu. Fournir un registre machine lisible des caractéristiques attestées, coordonnées et incertitudes, référentiels, date et provenance. Sans modification physique.
+- **Statut :** Résolu par MJ · P1 · 17 avril 1298 · 16h08, ordre suivant l'audit des passages
+- **Constatation :** Reprise de la génération et livraison du REG-ENV-001 : 4 005 001 points, 442 fiches, 27 962 courbes et 181 contrôles intérieurs.
+- **Limite :** Restent à attester : microreliefs et étude des fondations, débits durables, teneurs/réserves de gisements, variations saisonnières et relevé architectural intégral.
+- **Source :** C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)
+- **Comparaison :** Réponse complète à la demande interrompue ; ne pas présenter le relevé de 100 m comme un modèle de fondations.
+- **Consultation proposée (ne pas exécuter automatiquement) :** HRP — Consulter uniquement les débits durables des nappes, les variations saisonnières et les valeurs de teneur/réserves lorsque réellement attestées, sans extraction ni modification physique.
 
 ## MEM-DOC-014 · Balises personnelles — inventaire historique et compléments
 

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "c8c881559f24122b",
-  "codex_version": "20",
-  "updated_at_utc": "2026-12-28T21:22:10+00:00",
+  "revision": "0189eb712988cfb2",
+  "codex_version": "21",
+  "updated_at_utc": "2026-12-28T22:45:49+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
@@ -180,16 +180,25 @@
       },
       {
         "id": "MEM-DOC-013",
-        "title": "Topographie des quatre parcelles — relevé interrompu",
+        "title": "Topographie des quatre parcelles — relevé achevé",
         "category": "Atlas et territoire",
-        "status": "Lacune à consulter",
+        "status": "Résolu par MJ",
         "priority": 1,
         "date_rp": "17 avril 1298 · 16h08, ordre suivant l'audit des passages",
-        "finding": "Dernier ordre joueur : relevé topographique, géologique et hydrologique intégral des quatre parcelles. Réponse MJ visible vide. Les 184 zones de réception protégées sont attestées indépendamment.",
-        "limit": "Ne déduire aucun relief, altitude, courbe de niveau, profondeur ou réseau depuis une illustration. Aucun résultat nouveau attesté.",
-        "source": "C23 16h07–16h08, REG-PASS-001 et ordre suivant ; REFONTE_AUDIT",
-        "comparison": "Lacune déjà reconnue dans l'audit, pas une nouvelle donnée. Politique des essais militaires par parcelle déjà correcte dans D.",
-        "proposal": "HRP — Reprendre uniquement le relevé topographique, géologique et hydrologique documentaire interrompu. Fournir un registre machine lisible des caractéristiques attestées, coordonnées et incertitudes, référentiels, date et provenance. Sans modification physique."
+        "finding": "Reprise de la génération et livraison du REG-ENV-001 : 4 005 001 points, 442 fiches, 27 962 courbes et 181 contrôles intérieurs.",
+        "limit": "Restent à attester : microreliefs et étude des fondations, débits durables, teneurs/réserves de gisements, variations saisonnières et relevé architectural intégral.",
+        "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)",
+        "comparison": "Réponse complète à la demande interrompue ; ne pas présenter le relevé de 100 m comme un modèle de fondations.",
+        "proposal": "HRP — Consulter uniquement les débits durables des nappes, les variations saisonnières et les valeurs de teneur/réserves lorsque réellement attestées, sans extraction ni modification physique.",
+        "historical_review": {
+          "title": "Topographie des quatre parcelles — relevé interrompu",
+          "status": "Lacune à consulter",
+          "finding": "Dernier ordre joueur : relevé topographique, géologique et hydrologique intégral des quatre parcelles. Réponse MJ visible vide. Les 184 zones de réception protégées sont attestées indépendamment.",
+          "limit": "Ne déduire aucun relief, altitude, courbe de niveau, profondeur ou réseau depuis une illustration. Aucun résultat nouveau attesté.",
+          "source": "C23 16h07–16h08, REG-PASS-001 et ordre suivant ; REFONTE_AUDIT",
+          "comparison": "Lacune déjà reconnue dans l'audit, pas une nouvelle donnée. Politique des essais militaires par parcelle déjà correcte dans D.",
+          "proposal": "HRP — Reprendre uniquement le relevé topographique, géologique et hydrologique documentaire interrompu. Fournir un registre machine lisible des caractéristiques attestées, coordonnées et incertitudes, référentiels, date et provenance. Sans modification physique."
+        }
       },
       {
         "id": "MEM-DOC-014",

@@ -1,6 +1,6 @@
 # Historique des modifications
 
-Canon : 17 avril 1298 · 16h08 · révision c8c881559f24122b · actualisation 2026-12-28T21:22:10+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 0189eb712988cfb2 · actualisation 2026-12-28T22:45:49+00:00. Lecture seule.
 
 | Date RP | Version | Événement | Type |
 | --- | --- | --- | --- |
@@ -24,6 +24,7 @@ Canon : 17 avril 1298 · 16h08 · révision c8c881559f24122b · actualisation 20
 | 17 avril 1298 · 16h08 | 18 | Programmes expérimentaux automatisés conditionnels, notifications actives ; EXP-COMB-001 et PROTO-ENT-001 V3 préparés. Visite familiale du Grand Carrefour et de l’Académie ; Darius autorisé à enseigner, réserve alimentaire 6000 m², essais militaires exclusivement Entraînement. 7 commandes (4 formulations documentaires, 3 exactes). Aucune transformation ni changement de Liens. | Canon + protocoles |
 | 17 avril 1298 · 16h08 | 19 | Audit REG-PASS-001 C23-1608 : 89 passages territoriaux, 3 royaux, 184 XYZ, orientations/aires de réception, restrictions, raccordements et protections. Noyaux Sauvage Z184 et Jeu Z236 protégés. 0 modification physique, 0 chevauchement de zones, 72 occupées/169 libres. Coordonnées locales externes distinctes. Cartes 2D/3D et itinéraires actualisés. | Canon + cartographie |
 | 17 avril 1298 · 16h08 | 20 | Annexe Mémoire du monde : 16 fiches historiques sourcées, lacunes et consultations MJ, distinctes du canon actif. Révision purement documentaire, aucun changement de Liens, rangs, mana, constructions, affectations, coordonnées ni heure RP. | Documentation uniquement |
+| 17 avril 1298 · 16h08 | 21 | REG-ENV-001 C23-1608-TOPO-01 : relevé terminé, 442 fiches, 4 005 001 points de maille 100 m, 27 962 courbes, 181 réceptions sans intersection signalée ; exactitude des infrastructures et protections permanentes préservée, temps/mana/4 878 Liens inchangés. | Relevé canonique documentaire MJ |
 
 | Date RP | Registre militaire |
 | --- | --- |

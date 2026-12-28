@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "c8c881559f24122b",
-  "codex_version": "20",
-  "updated_at_utc": "2026-12-28T21:22:10+00:00",
+  "revision": "0189eb712988cfb2",
+  "codex_version": "21",
+  "updated_at_utc": "2026-12-28T22:45:49+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
@@ -16,7 +16,7 @@
   "sovereign": "Rei Umbra",
   "queen": "Serya Vael’Shir",
   "location": "Nécropole · Parcelle Entraînement · Académie militaire (devant le passage de retour)",
-  "source": "Chapitre 23 · 17 avril 1298 16h08, addendum REG-PASS-001",
+  "source": "Chapitre 23 · 17 avril 1298 16h08, REG-PASS-001 et REG-ENV-001",
   "military_updated_rp": "17 avril 1298 · 16h08",
   "facts": [
     {
@@ -51,7 +51,7 @@
       "label": "Territoire",
       "value": 40000,
       "unit": "km²",
-      "source": "Chapitre 23 · 17 avril 1298 16h08, addendum REG-PASS-001",
+      "source": "Chapitre 23 · 17 avril 1298 16h08, REG-PASS-001 et REG-ENV-001",
       "note": "4 parcelles répertoriées."
     },
     {
@@ -88,6 +88,13 @@
       "unit": "m (NEC XYZ)",
       "source": "C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608)",
       "note": "Noyau permanent rayon 100 m, couronne surveillée 250 m, exclu du renouvellement."
+    },
+    {
+      "label": "REG-ENV-001 — relevé environnemental",
+      "value": 442,
+      "unit": "fiches",
+      "source": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique)",
+      "note": "4005001 points de terrain à 100 m ; 27962 tracés à 50 m ; 181 réceptions internes sans intersection signalée. Terrain de jeu cycle J01, noyau inchangé. Voir environment.md."
     },
     {
       "label": "Routes territoriales cotées (global)",
@@ -135,17 +142,11 @@
       "label": "Recensement des consciences",
       "value": 100,
       "unit": "%",
-      "source": "Chapitre 23 · 17 avril 1298 16h08, addendum REG-PASS-001",
+      "source": "Chapitre 23 · 17 avril 1298 16h08, REG-PASS-001 et REG-ENV-001",
       "note": "Classification exhaustive : Non ; nouveaux éveils confirmés : 0."
     }
   ],
   "recent_events": [
-    {
-      "date_rp": "17 avr. 1298 · 15h35–15h37",
-      "title": "Notifications et protocole V3",
-      "detail": "Notifications de validations/anomalies actives, Varek C et Draeven S, enseignement volontaire réciproque préparé.",
-      "source": "C23"
-    },
     {
       "date_rp": "17 avr. 1298 · 15h45",
       "title": "Réserve alimentaire",
@@ -175,6 +176,12 @@
       "title": "Audit REG-PASS-001",
       "detail": "92 liaisons et 184 extrémités / zones cartographiées. Noyaux Sauvage et Terrain de jeu protégés et permanents ; aucun temps ni mana dépensé, aucune création/déplacement.",
       "source": "C23 · REG-PASS-001"
+    },
+    {
+      "date_rp": "17 avr. 1298 · 16h08",
+      "title": "Relevé REG-ENV-001",
+      "detail": "4 005 001 points de terrain, 442 fiches environnementales, 27 962 courbes de 50 m. Aucun déplacement, mana ni temps RP ; 181 réceptions intérieures contrôlées.",
+      "source": "C23 · REG-ENV-001"
     }
   ],
   "projects_summary": {
@@ -502,9 +509,9 @@
   },
   "latest_change": {
     "date_rp": "17 avril 1298 · 16h08",
-    "version": "20",
-    "event": "Annexe Mémoire du monde : 16 fiches historiques sourcées, lacunes et consultations MJ, distinctes du canon actif. Révision purement documentaire, aucun changement de Liens, rangs, mana, constructions, affectations, coordonnées ni heure RP.",
-    "type": "Documentation uniquement"
+    "version": "21",
+    "event": "REG-ENV-001 C23-1608-TOPO-01 : relevé terminé, 442 fiches, 4 005 001 points de maille 100 m, 27 962 courbes, 181 réceptions sans intersection signalée ; exactitude des infrastructures et protections permanentes préservée, temps/mana/4 878 Liens inchangés.",
+    "type": "Relevé canonique documentaire MJ"
   },
   "limitations": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -526,6 +533,10 @@
     {
       "label": "Atlas",
       "path": "/data/atlas.md"
+    },
+    {
+      "label": "Environnement REG-ENV-001",
+      "path": "/data/environment.md"
     },
     {
       "label": "Portails et passages",
