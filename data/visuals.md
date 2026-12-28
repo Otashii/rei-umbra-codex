@@ -1,6 +1,6 @@
 # Banque des références visuelles
 
-Canon : 17 avril 1298 · 12h12 · révision 0d3c136f6fc70320 · actualisation 2026-12-28T17:00:00+00:00. Lecture seule.
+Canon : 17 avril 1298 · 13h00 · révision e0cb8b5d2acd4181 · actualisation 2026-12-28T17:36:55+00:00. Lecture seule.
 
 47 références de l’archive officielle, plus le plan de masse historique. Tharvek Sorn exclu : portrait non validé. Les illustrations ne remplacent pas le canon textuel. Aucun nouveau visuel généré.
 

@@ -1,6 +1,6 @@
 # Logistique et ressources
 
-Canon : 17 avril 1298 · 12h12 · révision 0d3c136f6fc70320 · actualisation 2026-12-28T17:00:00+00:00. Lecture seule.
+Canon : 17 avril 1298 · 13h00 · révision e0cb8b5d2acd4181 · actualisation 2026-12-28T17:36:55+00:00. Lecture seule.
 
 | ID | Nom | État | Quantité | Unité | Notes | Source |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10,15 +10,16 @@ Canon : 17 avril 1298 · 12h12 · révision 0d3c136f6fc70320 · actualisation 20
 | BOT-COL-001 | Collecte botanique | Réception et installation témoin | Non attesté | quantité en inventaire | Inventaire en cours, ne pas annoncer stock nul ou inventer quantités. Pommiers adultes en attente d’accord propriétaires. | C23 11h31–11h46 |
 | EXP-BIO-EXPORT-001 | Compatibilité biologique externe | ACTIF · premiers prélèvements reçus, attente spécimens fruitiers et essais | 6 | groupes réservés | Premiers végétaux témoins installés ; aucun fruit exporté ni résultat d’export validé. | C23 11h31–11h46 |
 | STD-COL-DEC-001 | Collecteurs intelligents | Déploiement exécuté | 1384 | collecteurs | 877,76 m³ capacité totale nominale ; remplissage réel non communiqué ; XYZ individuels non publiés. | C23 11h56–12h12 |
-| BOT-COL-002 | Approvisionnement familial Vael’shir | Demande transmise | Non attesté | Non attesté | Demande, pas inventaire ni acquisition effective ; privilégier prélèvements sauvages et approvisionnement familial. | C23 11h56–12h12 |
+| BOT-COL-002 | Approvisionnement familial Vael’shir | Attente déplacement à Veyl | Non attesté | Non attesté | Aucune demande envoyée ; canal de communication précédemment inventé par le MJ et explicitement corrigé. Aucune acquisition attestée. | C23 12h26–12h42 |
+| STD-REEMP-001 | Priorité au réemploi des matières importées | ACTIF | Non attesté | Non attesté | Priorité intégrité et réemploi des composants importés ; REG-MAT-001 avant recyclage, traçabilité, pas d’inventaire réel ajouté. | C23 12h26–12h42 |
 
 
 ## Réseau et stocks
 | Ressource | Valeur |
 | --- | --- |
-| Routes (m) | 1501587 |
-| Galeries (m) | 1149060 |
-| Conduites (m) | 4031760 |
+| Routes (m) | 1503187 |
+| Galeries (m) | 1150510 |
+| Conduites (m) | 4033860 |
 | Eau stockée dernier relevé (m³) | 60 |
 | Eau capacité nominale (m³) | 60000 |
 | Mana personnel | {"actuel":285,"maximum":285,"regeneration_ordinaire_par_heure":21.71} |
@@ -58,4 +59,4 @@ Canon : 17 avril 1298 · 12h12 · révision 0d3c136f6fc70320 · actualisation 20
 | Sécurisé | 112 | 200 | 22.4 |
 | Monumental | 80 | 5000 | 400.0 |
 
-Les groupes des complexes militaires spécialisés sont distincts des groupes communs. Coordonnées et modèles individuels enregistrés en RP mais non exportés ; ne pas inventer attribution ou XYZ. Remplissage réel non communiqué.
+Les groupes des complexes militaires spécialisés sont distincts des groupes communs. Coordonnées et modèles individuels enregistrés en RP mais non exportés ; ne pas inventer attribution ou XYZ. Remplissage réel non communiqué. Les 192 collecteurs du complexe cognitif translatés de X−200m ; compte inchangé, CORR-0001-D.

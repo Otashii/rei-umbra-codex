@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "0d3c136f6fc70320",
-  "codex_version": "13",
-  "updated_at_utc": "2026-12-28T17:00:00+00:00",
-  "date_rp": "17 avril 1298 · 12h12",
+  "revision": "e0cb8b5d2acd4181",
+  "codex_version": "14",
+  "updated_at_utc": "2026-12-28T17:36:55+00:00",
+  "date_rp": "17 avril 1298 · 13h00",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -87,6 +87,12 @@
       "date_rp": "17 avril 1298 · 12h12",
       "version": "13",
       "event": "1384 collecteurs, 877,76m³ nominal ; URG-001 proposé, PASS089 réservé inactif, 88 actifs. EXP-SOL-REST/RAP-URG sans transfert réel ; BOT-COL-002 demandé. Fiches bâtiments, itinéraires et restauration.",
+      "type": "Canon + documentation"
+    },
+    {
+      "date_rp": "17 avril 1298 · 13h00",
+      "version": "14",
+      "event": "URG-001 construit, 89 passages, 192 ha du complexe cognitif translatés, registre corrections et anti-collision, six tests déchets, quatre prototypes à vide, attente Veyl. Refonte générale non exécutée. Graphe relationnel, bestiaire, diplomatie et briefing MJ ; ergonomie harmonisée. Plan directeur V2 simulé, REG-ENV/CART actifs, jonction A5/A8 confirmée ; 8 implantations, 10 districts, 241 places candidats, aucun déplacement réel supplémentaire.",
       "type": "Canon + documentation"
     }
   ],

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "0d3c136f6fc70320",
-  "codex_version": "13",
-  "updated_at_utc": "2026-12-28T17:00:00+00:00",
-  "date_rp": "17 avril 1298 · 12h12",
+  "revision": "e0cb8b5d2acd4181",
+  "codex_version": "14",
+  "updated_at_utc": "2026-12-28T17:36:55+00:00",
+  "date_rp": "17 avril 1298 · 13h00",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -47,8 +47,8 @@
         "name": "Grand Carrefour territorial",
         "state": "Construit / actif",
         "owner": "Rei / Autorité",
-        "source": "C23 11h03–11h18",
-        "note": "CAR-TERR-001 241 emplacements, 71 ouverts ; 88 passages territoriaux au total."
+        "source": "C23 12h26–12h42",
+        "note": "89 passages dans le domaine ; 72 au Grand Carrefour."
       },
       {
         "id": "JRN-005",
@@ -90,57 +90,66 @@
         "id": "JRN-009",
         "type": "Contrôle métrique",
         "name": "Intersection apparente COG-MON-001 / HYD-002",
-        "state": "À arbitrer",
+        "state": "Corrigé",
         "owner": "Autorité / Caeldran",
-        "source": "C23 11h03 et 09h23",
-        "note": "Le MJ indique que l’implantation définitive évite les hydriques existants, mais l’emprise XY de COG-MON-001 (X −3600 à −2000, Y +100 à +700) recouvre HYD-002 (centre −2100,+400, 100×80 m). Conserver les deux métrés source, demander arbitrage de niveaux/implantation ; ne pas déplacer automatiquement."
+        "source": "C23 12h26–12h42",
+        "note": "CORR-0001 : complexe intégral + collecteurs et destinations translatés X−200 m ; écart 50m."
       },
       {
         "id": "JRN-010",
         "type": "Contrôle métrique",
         "name": "Archives A5 / galerie ouest A8",
-        "state": "À arbitrer",
+        "state": "Jonction fonctionnelle confirmée",
         "owner": "Caeldran / Autorité",
-        "source": "C23 08h43",
-        "note": "Archives A5 X −42 à +10 Y +52 à +74 ; galerie ouest A8 X −47 à −37 Y −70 à +70. Intersection X −42 à −37, Y +52 à +70, 5×18m. Peut être jonction volontaire."
+        "source": "C23 12h42–13h00 · PROJ-TERR-001 V2",
+        "note": "90 m² de jonction d’accès, aucune collision ni modification."
       },
       {
         "id": "JRN-011",
         "type": "Échéance indicative",
         "name": "Premier essai territorial déchets",
-        "state": "Préparation",
+        "state": "Six essais réussis",
         "owner": "Trent",
         "deadline_rp": "17 avril 1298 · vers 12h20",
-        "source": "C23 11h46–11h56",
-        "note": "Estimation, pas garantie."
+        "source": "C23 12h26–12h42",
+        "note": "Échantillons intacts ; longues distances, volumes, liquides, dangereux à valider."
       },
       {
         "id": "JRN-012",
         "type": "Projet",
         "name": "Réserve d’urgence indépendante",
-        "state": "Étude / prévisualisation",
+        "state": "Sanctuaire construit",
         "owner": "Halvek / Falko",
-        "source": "C23 11h56–12h12",
-        "note": "Ne pas déplacer les 100 réservés avant validation."
+        "source": "C23 12h26–12h42",
+        "note": "URG-001 vide, quatre prototypes assemblés à vide ; attente calibration et autorisation."
       },
       {
         "id": "JRN-013",
         "type": "Mission",
         "name": "Approvisionnement familial BOT-COL-002",
-        "state": "Demande transmise",
+        "state": "En attente du déplacement",
         "owner": "Serya / Issen",
-        "source": "C23 11h56–12h12",
-        "note": "Aucune réception confirmée."
+        "source": "C23 12h26–12h42",
+        "note": "Aucune demande envoyée ; Rei et Serya doivent aller à Veyl."
       },
       {
         "id": "JRN-014",
         "type": "Échéance indicative",
         "name": "Gravitation ×10 premier cycle",
-        "state": "En cours",
+        "state": "Premier cycle stable",
         "owner": "Halvek / Trent",
         "deadline_rp": "17 avril 1298 · vers 12h30",
-        "source": "C23 11h46–11h56",
-        "note": "Estimation, pas validation."
+        "source": "C23 12h26–12h42",
+        "note": "Répétition nécessaire, pas validation complète."
+      },
+      {
+        "id": "JRN-015",
+        "type": "Décision",
+        "name": "PROJ-TERR-001 · Plan directeur V2",
+        "state": "Attente validation souveraine",
+        "owner": "Rei / Autorité / Caeldran / Trent",
+        "source": "C23 12h42–13h00 · PROJ-TERR-001 V2",
+        "note": "16 études lancées, 8 déplacements candidats, portance/drainage et réseaux à confirmer. Aucune construction."
       }
     ]
   },
@@ -383,6 +392,24 @@
       "17 avr. 1298 · 12h12",
       "Collecteurs et réserve d’urgence",
       "1384 collecteurs, 877,76m³ nominal ; étude URG-001 et demande Vael’shir.",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 12h26",
+      "Réserve urgente et premiers tests",
+      "URG-001 construit et vide, PASS089 actif ; STD-REEMP / STD-BOT-PAT actifs.",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 12h42",
+      "Correction cartographique intégrale",
+      "Complexe cognitif translaté X−200m ; 50m HYD-002 ; standard anti-collision actif ; six tests transfert intacts.",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 13h00",
+      "Plan directeur V2 (simulation)",
+      "16 études lancées, 8 implantations candidates, 241 emplacements candidats du Carrefour ; A5/A8 jonction confirmée. Aucun travail exécuté.",
       "C23"
     ]
   ]

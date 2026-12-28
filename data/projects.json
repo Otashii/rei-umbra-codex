@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "0d3c136f6fc70320",
-  "codex_version": "13",
-  "updated_at_utc": "2026-12-28T17:00:00+00:00",
-  "date_rp": "17 avril 1298 · 12h12",
+  "revision": "e0cb8b5d2acd4181",
+  "codex_version": "14",
+  "updated_at_utc": "2026-12-28T17:36:55+00:00",
+  "date_rp": "17 avril 1298 · 13h00",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -428,7 +428,7 @@
       "name": "EXP-GRAV-001",
       "state": "En cours",
       "owners": "Trent / Halvek",
-      "result_and_blocker": "Essais matériels initiaux stables ×0, ×0,25, ×0,5, ×1,5, ×2 ; ×3 préparation. Aucune validation complète.",
+      "result_and_blocker": "Premier cycle matériel ×10 stable, répétition nécessaire.",
       "deadline_rp": null
     },
     {
@@ -463,7 +463,7 @@
       "name": "PROJ-COG-001",
       "state": "Terminé",
       "owners": "Saëlan / Maeris / Caeldran",
-      "result_and_blocker": "192 ha construits et étendus ; premier Rappel à COG-ACC ou COG-MON.",
+      "result_and_blocker": "192 ha construits puis translatés X−200m ; capacités, fonctions, 192 collecteurs et passages préservés ; raccordements à remesurer.",
       "deadline_rp": null
     },
     {
@@ -484,7 +484,7 @@
       "name": "PROJ-CAR-TERR-001",
       "state": "Terminé",
       "owners": "Autorité",
-      "result_and_blocker": "Construit 314,16ha. 71 nouveaux passages, 88 au total, 170 libres.",
+      "result_and_blocker": "314,16 ha, 72 ouverts, 89 passages au total, 169 libres.",
       "deadline_rp": null
     },
     {
@@ -533,7 +533,7 @@
       "name": "EXP-DEC-TRANS-001",
       "state": "En cours",
       "owners": "Trent",
-      "result_and_blocker": "4 stations expérimentales internes, pas de généralisation.",
+      "result_and_blocker": "Six échantillons inertes transférés intacts ; extension générale non autorisée.",
       "deadline_rp": null
     },
     {
@@ -552,16 +552,16 @@
     },
     {
       "name": "PROJ-URG-001",
-      "state": "Proposé",
+      "state": "En cours",
       "owners": "Halvek / Falko",
-      "result_and_blocker": "Capacités cibles 100/200, pas de stockage actuel.",
+      "result_and_blocker": "Quatre prototypes vides, capacités cibles 100/200 non validées.",
       "deadline_rp": null
     },
     {
       "name": "PROJ-URG-SAN-001",
-      "state": "Proposé",
+      "state": "Terminé",
       "owners": "Halvek / Caeldran",
-      "result_and_blocker": "URG-001 1,2ha proposé ; PASS089 réservé inactif.",
+      "result_and_blocker": "URG-001 construit, 1,2 ha, PASS089 actif et restreint ; 0 mana.",
       "deadline_rp": null
     },
     {
@@ -573,54 +573,76 @@
     },
     {
       "name": "BOT-COL-002",
-      "state": "En cours",
+      "state": "En attente",
       "owners": "Serya / Issen",
-      "result_and_blocker": "Demande transmise Vael’shir, en attente.",
+      "result_and_blocker": "Aucune demande envoyée ; déplacement Rei/Serya à Veyl nécessaire.",
+      "deadline_rp": null
+    },
+    {
+      "name": "EXP-URG-ACC-001",
+      "state": "En cours",
+      "owners": "Halvek / Falko / Sept Cercles",
+      "result_and_blocker": "Quatre prototypes à vide ; calibration et autorisation avant 0,1 mana.",
+      "deadline_rp": null
+    },
+    {
+      "name": "AUD-CART-001",
+      "state": "Exécuté · suivi",
+      "owners": "Caeldran / Trent / Autorité",
+      "result_and_blocker": "Conflit COG corrigé, autres métrés incomplets.",
+      "deadline_rp": null
+    },
+    {
+      "name": "REG-CART-CORR-001",
+      "state": "Actif",
+      "owners": "Autorité",
+      "result_and_blocker": "Historique corrections permanent.",
+      "deadline_rp": null
+    },
+    {
+      "name": "PROJ-TERR-001",
+      "state": "Proposé",
+      "owners": "Rei / Autorité / Trent / Caeldran",
+      "result_and_blocker": "Plan directeur V2, 16 procédures acceptées, aucune exécution physique ; 8 implantations candidates et 10 districts proposés.",
+      "deadline_rp": null
+    },
+    {
+      "name": "REG-ENV-001",
+      "state": "Actif",
+      "owners": "Autorité",
+      "result_and_blocker": "Acquisition progressive topographie, géologie, hydrologie et contraintes.",
+      "deadline_rp": null
+    },
+    {
+      "name": "REG-CART-001",
+      "state": "Actif",
+      "owners": "Autorité / Caeldran",
+      "result_and_blocker": "Consolidation métrique, jonction A5/A8 confirmée, fondations à recenser.",
+      "deadline_rp": null
+    },
+    {
+      "name": "PROJ-PAYS-001",
+      "state": "Proposé",
+      "owners": "Autorité / Issen",
+      "result_and_blocker": "Paysage simulé ; stocks végétaux et études requis.",
+      "deadline_rp": null
+    },
+    {
+      "name": "PROJ-MIL-001",
+      "state": "En cours",
+      "owners": "Varek / Autorité",
+      "result_and_blocker": "Audit initial terminé, MIL-13/15 étude comparative pour Nhar-Kel ; aucune affectation.",
+      "deadline_rp": null
+    },
+    {
+      "name": "OUV-MON-001",
+      "state": "Proposé",
+      "owners": "Trent / Caeldran",
+      "result_and_blocker": "Passage inférieur V2, portance et drainage à valider.",
       "deadline_rp": null
     }
   ],
-  "proposals": [
-    {
-      "id": "PROJ-URG-SAN-001",
-      "proposed_structure_id": "URG-001",
-      "name": "Sanctuaire de réserve d’urgence",
-      "state": "PRÉVISUALISATION · NON CONSTRUIT",
-      "status": "PRÉVISUALISATION · NON CONSTRUIT",
-      "x": 2400,
-      "y": -3200,
-      "dx": 120,
-      "dy": 100,
-      "area_ha": 1.2,
-      "levels_m": [
-        0,
-        -8,
-        -18,
-        -26
-      ],
-      "levels_note": "RDC, deux sous-sols, fondations ; cotes proposées",
-      "distance_from_soleils_m": 1400,
-      "owners": "Halvek / Falko / Vor’Ghar",
-      "source": "C23 11h56–12h12",
-      "installations": {
-        "Chambres énergétiques": 2,
-        "Emplacements accumulateurs": 20,
-        "Matrices redondantes": 2,
-        "Chambres expérimentales": 4,
-        "Postes surveillance": 2,
-        "Enceintes protectrices": 3,
-        "Salle contrôle": 1,
-        "Atelier maintenance": 1,
-        "Réception territoriale": 1
-      },
-      "estimated_connections": {
-        "road_m": 1600,
-        "gallery_m": 1450,
-        "pipe_m": 2100,
-        "reserved_passage": "PASS-TERR-089"
-      },
-      "note": "Estimation, aucun raccordement ou bâtiment construit. Aucun conflit XY identifié dans le relevé coté, Z et réseaux enterrés incomplets."
-    }
-  ],
+  "proposals": [],
   "registration": {
     "id": "REG-PROJ-001",
     "status": "ACTIF",

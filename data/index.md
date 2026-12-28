@@ -1,8 +1,8 @@
 # Index général du Codex
 
-Canon : 17 avril 1298 · 12h12 · révision 0d3c136f6fc70320 · actualisation 2026-12-28T17:00:00+00:00. Lecture seule.
+Canon : 17 avril 1298 · 13h00 · révision e0cb8b5d2acd4181 · actualisation 2026-12-28T17:36:55+00:00. Lecture seule.
 
-Commencer par [canon.md](canon.md), choisir ensuite le registre concerné. Les mêmes données sont disponibles en JSON. Les révisions identiques garantissent une génération commune. GitHub raw main peut être mis en cache : vérifier la révision de l’index et du fichier ciblé ; si elles divergent, lire dans un même commit GitHub figé. Ne pas considérer les dates réelles de génération comme dates fictives.
+Commencer par [briefing.md](briefing.md) pour le résumé ciblé, puis [canon.md](canon.md), choisir ensuite le registre concerné. Les mêmes données sont disponibles en JSON. Les révisions identiques garantissent une génération commune. GitHub raw main peut être mis en cache : vérifier la révision de l’index et du fichier ciblé ; si elles divergent, lire dans un même commit GitHub figé. Ne pas considérer les dates réelles de génération comme dates fictives.
 
 | Ressource | JSON | Markdown |
 | --- | --- | --- |
@@ -25,6 +25,10 @@ Commencer par [canon.md](canon.md), choisir ensuite le registre concerné. Les m
 | Stocks, réseaux et dépendances logistiques | [logistics.json](/data/logistics.json) | [logistics.md](/data/logistics.md) |
 | Atlas interdimensionnel, passages, peuples et diplomatie | [worlds.json](/data/worlds.json) | [worlds.md](/data/worlds.md) |
 | Journal souverain, obligations, échéances et décisions | [journal.json](/data/journal.json) | [journal.md](/data/journal.md) |
+| Relations documentées et chaînes hiérarchiques | [relations.json](/data/relations.json) | [relations.md](/data/relations.md) |
+| Espèces, origines, individus et morphologies attestées | [bestiary.json](/data/bestiary.json) | [bestiary.md](/data/bestiary.md) |
+| Dossiers diplomatiques et engagements connus | [diplomacy.json](/data/diplomacy.json) | [diplomacy.md](/data/diplomacy.md) |
+| Briefing MJ compact, faits récents, échéances et questions ouvertes | [briefing.json](/data/briefing.json) | [briefing.md](/data/briefing.md) |
 
 ## Règles du MJ
 - Rang distinct du grade ; ne jamais déduire une identité d’un total.

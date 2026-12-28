@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "0d3c136f6fc70320",
-  "codex_version": "13",
-  "updated_at_utc": "2026-12-28T17:00:00+00:00",
-  "date_rp": "17 avril 1298 · 12h12",
+  "revision": "e0cb8b5d2acd4181",
+  "codex_version": "14",
+  "updated_at_utc": "2026-12-28T17:36:55+00:00",
+  "date_rp": "17 avril 1298 · 13h00",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -68,10 +68,18 @@
       {
         "id": "BOT-COL-002",
         "name": "Approvisionnement familial Vael’shir",
-        "state": "Demande transmise",
+        "state": "Attente déplacement à Veyl",
         "quantity": null,
-        "source": "C23 11h56–12h12",
-        "notes": "Demande, pas inventaire ni acquisition effective ; privilégier prélèvements sauvages et approvisionnement familial."
+        "source": "C23 12h26–12h42",
+        "notes": "Aucune demande envoyée ; canal de communication précédemment inventé par le MJ et explicitement corrigé. Aucune acquisition attestée."
+      },
+      {
+        "id": "STD-REEMP-001",
+        "name": "Priorité au réemploi des matières importées",
+        "state": "ACTIF",
+        "quantity": null,
+        "source": "C23 12h26–12h42",
+        "notes": "Priorité intégrité et réemploi des composants importés ; REG-MAT-001 avant recyclage, traçabilité, pas d’inventaire réel ajouté."
       }
     ]
   },
@@ -227,10 +235,12 @@
         "Montagneux": "Herbacées et végétaux stabilisant talus"
       },
       "scope": "Parcelle Citadelle et route Chalet, 10 axes individuellement cotés",
-      "territorial_total_length_m": 1501587,
+      "territorial_total_length_m": 1503187,
       "military_extension_m": 1342400,
       "cognitive_extension_m": 9600,
-      "hub_recycling_extension_m": 86400
+      "hub_recycling_extension_m": 86400,
+      "emergency_extension_m": 1600,
+      "latest_note": "Total relevé 12h26 ; après déplacement cognitif 12h42, nouveaux métrés locaux en cours, ne pas inventer delta."
     },
     "water": {
       "id": "HYD-001",
@@ -497,14 +507,17 @@
       "total_pipe_length_m": 67960,
       "mountain_network_note": "Réseau local indépendant ; aucune galerie de 46 km jusqu’au Chalet Nerys.",
       "scope": "Citadelle et réseau montagneux local, 9 ouvrages / 6 circuits",
-      "territorial_total_gallery_m": 1149060,
-      "territorial_total_conduites_m": 4031760,
+      "territorial_total_gallery_m": 1150510,
+      "territorial_total_conduites_m": 4033860,
       "territorial_total_installations": 25,
       "military_extension_note": "Réseau militaire 1094,8 km galeries, 3878,6 km conduites ; nouveau centre cognitif 7,2 km et 20,4 km. Tracés individuels non communiqués.",
       "cognitive_gallery_extension_m": 7200,
       "cognitive_pipe_extension_m": 20400,
       "hub_recycling_gallery_extension_m": 28600,
-      "hub_recycling_pipe_extension_m": 64800
+      "hub_recycling_pipe_extension_m": 64800,
+      "emergency_gallery_extension_m": 1450,
+      "emergency_pipe_extension_m": 2100,
+      "latest_note": "Total relevé 12h26 ; raccordements cognitifs adaptés 12h42, relevé non finalisé."
     },
     "botanical": {
       "id": "BOT-COL-001",
@@ -565,15 +578,65 @@
       },
       "experiment": {
         "id": "EXP-DEC-TRANS-001",
-        "state": "Transport mécanique fonctionnel sur inertes, premier territorial en préparation",
-        "source": "C23 11h56–12h12",
+        "state": "Six essais territoriaux d’inertes réussis",
+        "source": "C23 12h26–12h42",
         "stations": {
           "DEC-EXP-01": "Transport mécanique",
           "DEC-EXP-02": "Conduits",
           "DEC-EXP-03": "Transfert territorial",
           "DEC-EXP-04": "Masse et intégrité"
         },
-        "note": "Dans DEC-001, aucune extension ni généralisation validée."
+        "note": "Longue distance, grosses charges, liquides et dangereux restent à valider. Aucune généralisation des 1 384 collecteurs, vivants/corps/Liens exclus.",
+        "tests": [
+          {
+            "id": "001",
+            "matter": "Métal",
+            "initial_kg": 1,
+            "final_kg": 1,
+            "result": "Réussi · aucune altération détectée"
+          },
+          {
+            "id": "002",
+            "matter": "Métal",
+            "initial_kg": 5,
+            "final_kg": 5,
+            "result": "Réussi · aucune altération détectée"
+          },
+          {
+            "id": "003",
+            "matter": "Bois sec",
+            "initial_kg": 2,
+            "final_kg": 2,
+            "result": "Réussi · aucune altération détectée"
+          },
+          {
+            "id": "004",
+            "matter": "Céramique",
+            "initial_kg": 3,
+            "final_kg": 3,
+            "result": "Réussi · aucune altération détectée"
+          },
+          {
+            "id": "005",
+            "matter": "Verre",
+            "initial_kg": 1,
+            "final_kg": 1,
+            "result": "Réussi · aucune altération détectée"
+          },
+          {
+            "id": "006",
+            "matter": "Matières mélangées",
+            "initial_kg": 10,
+            "final_kg": 10,
+            "result": "Réussi · aucune altération détectée"
+          }
+        ]
+      },
+      "reuse_standard": {
+        "id": "STD-REEMP-001",
+        "state": "ACTIF",
+        "source": "C23 12h26",
+        "note": "Priorité intégrité et réemploi des composants importés ; REG-MAT-001 avant recyclage, traçabilité, pas d’inventaire réel ajouté."
       }
     },
     "collectors": {
@@ -737,13 +800,13 @@
         }
       ],
       "source": "C23 11h56–12h12",
-      "note": "Les groupes des complexes militaires spécialisés sont distincts des groupes communs. Coordonnées et modèles individuels enregistrés en RP mais non exportés ; ne pas inventer attribution ou XYZ. Remplissage réel non communiqué."
+      "note": "Les groupes des complexes militaires spécialisés sont distincts des groupes communs. Coordonnées et modèles individuels enregistrés en RP mais non exportés ; ne pas inventer attribution ou XYZ. Remplissage réel non communiqué. Les 192 collecteurs du complexe cognitif translatés de X−200m ; compte inchangé, CORR-0001-D."
     },
     "botanical_family": {
       "id": "BOT-COL-002",
-      "state": "DEMANDE TRANSMISE / réception en attente",
+      "state": "EN ATTENTE DU DÉPLACEMENT REI ET SERYA À VEYL",
       "owner": "Serya / famille Vael’shir / Issen",
-      "source": "C23 11h56–12h12",
+      "source": "C23 12h26",
       "requested": [
         "Pommes",
         "Poires",
@@ -760,11 +823,11 @@
         "Plantes aromatiques et médicinales",
         "Substrats biologiques"
       ],
-      "note": "Demande, pas inventaire ni acquisition effective ; privilégier prélèvements sauvages et approvisionnement familial."
+      "note": "Aucune demande envoyée ; canal de communication précédemment inventé par le MJ et explicitement corrigé. Aucune acquisition attestée."
     }
   },
   "energy": {
-    "date_rp": "17 avril 1298 · 12h12",
+    "date_rp": "17 avril 1298 · 13h00",
     "mana_personnel": {
       "actuel": 285,
       "maximum": 285,
@@ -831,7 +894,7 @@
       "source": "C23 11h31–11h46"
     },
     "reseau": "Sous-sol principal à Z −9 m ; ramifications secondaires non métrées.",
-    "source": "C22 R411 ; C23 audit 08h00 et atlas 08h43 ; C23 09h09 : route/lampadaires et botanique 0 mana/h ; C23 09h29 réseau hydrique et galeries 0 mana/h ; C23 11h29–11h46 ; C23 11h56–12h12",
+    "source": "C22 R411 ; C23 audit 08h00 et atlas 08h43 ; C23 09h09 : route/lampadaires et botanique 0 mana/h ; C23 09h29 réseau hydrique et galeries 0 mana/h ; C23 11h29–11h46 ; C23 11h56–12h12 ; C23 12h26–12h42 ; C23 12h42–13h00 · PROJ-TERR-001 V2",
     "eclairage_routier": {
       "standard": "STD-LUM-001",
       "source": "Énergie native exclusivement",
@@ -852,7 +915,7 @@
       "all_links": 4878,
       "estimated_cost_mana": 58,
       "reserved": 100,
-      "source": "C23 11h56–12h12",
+      "source": "C23 12h26–12h42",
       "note": "100 restent réservés dans Soleil I, aucune consommation réelle ni nouveau Rappel.",
       "simulation_costs": [
         {
@@ -891,8 +954,8 @@
     },
     "independent_emergency_reserve": {
       "id": "PROJ-URG-001",
-      "state": "ÉTUDE FAVORABLE / NON CONSTRUIT NON ALIMENTÉ",
-      "source": "C23 11h56–12h12",
+      "state": "URG-001 construit, quatre prototypes assemblés à vide ; aucune charge",
+      "source": "C23 12h26–12h42",
       "method": "Runo-cristallin proposé, non validé",
       "target_initial_mana": 100,
       "target_extended_mana": 200,
@@ -901,7 +964,52 @@
       "optional_accumulators": 10,
       "matrices": 2,
       "actual_mana": 0,
-      "note": "Objectifs, pas capacité mesurée. Alimentation volontaire par Rei ; entretien natif seulement, aucune création ni recharge automatique ; réserve Soleil I 100 conservée jusqu’à validation/transition."
+      "note": "100/200 objectifs non validés ; quatre prototypes à vide. Aucune recharge native, aucun prélèvement. Réserve Soleil I 100 conservée. Matrices à calibrer.",
+      "experiment_id": "EXP-URG-ACC-001",
+      "prototypes": [
+        {
+          "id": "ACC-EXP-01",
+          "composition": "Support runique natif",
+          "state": "Assemblé à vide"
+        },
+        {
+          "id": "ACC-EXP-02",
+          "composition": "Cristal natif",
+          "state": "Assemblé à vide"
+        },
+        {
+          "id": "ACC-EXP-03",
+          "composition": "Cristal et réseau runique",
+          "state": "Assemblé à vide"
+        },
+        {
+          "id": "ACC-EXP-04",
+          "composition": "Structure multicouche",
+          "state": "Assemblé à vide"
+        }
+      ],
+      "phases": [
+        {
+          "charge_target_mana": 0.1,
+          "status": "Autorisation nécessaire"
+        },
+        {
+          "charge_target_mana": 1,
+          "status": "En attente"
+        },
+        {
+          "charge_target_mana": 5,
+          "status": "En attente"
+        },
+        {
+          "charge_target_mana": 10,
+          "status": "En attente"
+        },
+        {
+          "charge_target_mana": 100,
+          "status": "En attente"
+        }
+      ]
     }
   },
   "material_registry": {

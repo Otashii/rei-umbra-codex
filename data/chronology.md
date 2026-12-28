@@ -1,6 +1,6 @@
 # Chronologie
 
-Canon : 17 avril 1298 · 12h12 · révision 0d3c136f6fc70320 · actualisation 2026-12-28T17:00:00+00:00. Lecture seule.
+Canon : 17 avril 1298 · 13h00 · révision e0cb8b5d2acd4181 · actualisation 2026-12-28T17:36:55+00:00. Lecture seule.
 
 | Date | Événement | Résultat | Source |
 | --- | --- | --- | --- |
@@ -44,6 +44,9 @@ Canon : 17 avril 1298 · 12h12 · révision 0d3c136f6fc70320 · actualisation 20
 | 17 avr. 1298 · 11h46 | Transfert aller-retour et restauration | Soleil I 197,1, II vide ; 100 urgence intactes. Restauration accélérée suspendue. | C23 |
 | 17 avr. 1298 · 11h56 | Restitution royale, collecte | Programme restitution et Rappel simulé, collecteurs déployés. | C23 |
 | 17 avr. 1298 · 12h12 | Collecteurs et réserve d’urgence | 1384 collecteurs, 877,76m³ nominal ; étude URG-001 et demande Vael’shir. | C23 |
+| 17 avr. 1298 · 12h26 | Réserve urgente et premiers tests | URG-001 construit et vide, PASS089 actif ; STD-REEMP / STD-BOT-PAT actifs. | C23 |
+| 17 avr. 1298 · 12h42 | Correction cartographique intégrale | Complexe cognitif translaté X−200m ; 50m HYD-002 ; standard anti-collision actif ; six tests transfert intacts. | C23 |
+| 17 avr. 1298 · 13h00 | Plan directeur V2 (simulation) | 16 études lancées, 8 implantations candidates, 241 emplacements candidats du Carrefour ; A5/A8 jonction confirmée. Aucun travail exécuté. | C23 |
 
 ## Journal des Liens
 | Date | Total | Événement | Source |

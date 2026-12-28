@@ -1,6 +1,6 @@
 # Atlas souverain
 
-Canon : 17 avril 1298 · 12h12 · révision 0d3c136f6fc70320 · actualisation 2026-12-28T17:00:00+00:00. Lecture seule.
+Canon : 17 avril 1298 · 13h00 · révision e0cb8b5d2acd4181 · actualisation 2026-12-28T17:36:55+00:00. Lecture seule.
 
 ## Territoire
 | Parcelle | Centre X | Centre Y | Bornes X | Bornes Y | km² |
@@ -199,11 +199,12 @@ Canon : 17 avril 1298 · 12h12 · révision 0d3c136f6fc70320 · actualisation 20
 | MIL-12-ACAD-001 | Académie militaire | Parcelle Entraînement • MIL-12 | -62500 | -11700 | 800 | 600 | Non attesté | Non mesuré | 48 ha construits ; Varek / Caeldran. C23 10h38. |
 | MIL-16-PROD-001 | Complexe de production et ingénierie | Parcelle Entraînement • MIL-16 | -62500 | -37500 | 1200 | 800 | Non attesté | Non mesuré | 96 ha construits ; Trent / Dhorim / Hadrik / Oruhn. C23 10h38. |
 | MIL-05-ARCANA-001 | Complexe de recherche magique | Parcelle Entraînement • MIL-05 | -137500 | 12500 | 2000 | 1500 | Non attesté | Non mesuré | 300 ha construits ; Halvek / Vor’Ghar / Sept Cercles. C23 10h38. |
-| COG-001 | Centre cognitif | Extérieurs • Centre cognitif et restauration | -2400 | 1000 | 800 | 600 | Non attesté | Non mesuré | 48 ha ; coordonnées définitives construites, C23 10h52–11h03. |
-| COG-ACC-001 | Accueil et restauration initiale | Extérieurs • Centre cognitif et restauration | -3200 | 1000 | 800 | 600 | Non attesté | Non mesuré | 48 ha ; coordonnées définitives construites, C23 10h52–11h03. |
-| COG-MON-001 | Accueil monumental | Extérieurs • Centre cognitif et restauration | -2800 | 400 | 1600 | 600 | Non attesté | Non mesuré | 96 ha ; coordonnées définitives construites, C23 10h52–11h03. Le MJ indique que l’implantation définitive évite les hydriques existants, mais l’emprise XY de COG-MON-001 (X −3600 à −2000, Y +100 à +700) recouvre HYD-002 (centre −2100,+400, 100×80 m). Conserver les deux métrés source, demander arbitrage de niveaux/implantation ; ne pas déplacer automatiquement. |
+| COG-001 | Centre cognitif | Extérieurs • Centre cognitif et restauration | -2600 | 1000 | 800 | 600 | Non attesté | Non mesuré | 48 ha ; implanté 11h03, déplacé de 200m vers l’ouest avec tout le complexe (CORR-0001, 12h42). Fonction, dimensions et capacités inchangées. |
+| COG-ACC-001 | Accueil et restauration initiale | Extérieurs • Centre cognitif et restauration | -3400 | 1000 | 800 | 600 | Non attesté | Non mesuré | 48 ha ; implanté 11h03, déplacé de 200m vers l’ouest avec tout le complexe (CORR-0001, 12h42). Fonction, dimensions et capacités inchangées. |
+| COG-MON-001 | Accueil monumental | Extérieurs • Centre cognitif et restauration | -3000 | 400 | 1600 | 600 | Non attesté | Non mesuré | 96 ha ; implanté 11h03, déplacé de 200m vers l’ouest avec tout le complexe (CORR-0001, 12h42). Fonction, dimensions et capacités inchangées. |
 | CAR-TERR-001 | Grand Carrefour territorial | Extérieurs • parcelle Citadelle | 3500 | 0 | Ø2000 | Ø2000 | 2000 | Non mesuré | Construit 314,16 ha ; 241 emplacements dont 71 utilisés, 170 libres. 4 anneaux, 8 axes radiaux, 16 postes surveillance, 8 tables et 8 zones logistiques. C23 11h18. |
 | DEC-001 | Complexe de recyclage | Extérieurs • parcelle Citadelle | -3200 | -2400 | 800 | 600 | Non attesté | Non mesuré | Construit 48 ha, 50 installations. 4 stations expérimentales supplémentaires à l’intérieur sans agrandissement (11h46). |
+| URG-001 | Sanctuaire de réserve d’urgence | Extérieurs • parcelle Citadelle | 2400 | -3200 | 120 | 100 | Non attesté | 3 niveaux ; profondeur maximale 26 m | 1,2 ha, 3 niveaux, profondeur maximale 26 m ; 20 places d’accumulateurs vides, 2 matrices à calibrer, passage restreint actif, 0 mana. C23 12h26. |
 
 ## Route du chalet
 | X départ | Y départ | X arrivée | Y arrivée |
@@ -293,6 +294,16 @@ Canon : 17 avril 1298 · 12h12 · révision 0d3c136f6fc70320 · actualisation 20
 | 17 avril 1298 · 12h12 | REG-COL-DEC-001 | DÉPLOYÉ | 1384 collecteurs, 877,76m³ nominal, coordonnées individuelles non exportées. |
 | 17 avril 1298 · 12h12 | PROJ-URG-SAN-001 | PROPOSÉ | URG-001 120×100m, X2400 Y−3200 ; non construit, raccordements estimés seulement. |
 | 17 avril 1298 · 12h12 | PASS-TERR-089 | RÉSERVÉ INACTIF | Vers futur sanctuaire d’urgence ; ne pas compter dans 88 actifs. |
+| 17 avril 1298 · 12h26 | URG-001 | CONSTRUIT | 120×100 m, X2400 Y−3200, 3 niveaux, profondeur maximale 26 m ; vide. |
+| 17 avril 1298 · 12h26 | PASS-TERR-089 | ACTIF | 8×8m, restreint, réception extérieure X2400 Y−3270. |
+| 17 avril 1298 · 12h42 | CORR-0001-A | EXÉCUTÉE | COG-001 · X -2400 → -2600 |
+| 17 avril 1298 · 12h42 | CORR-0001-B | EXÉCUTÉE | COG-ACC-001 · X -3200 → -3400 |
+| 17 avril 1298 · 12h42 | CORR-0001-C | EXÉCUTÉE | COG-MON-001 · X -2800 → -3000 |
+| 17 avril 1298 · 12h42 | CORR-0001-D | EXÉCUTÉE | 192 collecteurs associés · -200 |
+| 17 avril 1298 · 12h42 | CORR-0001-E | EXÉCUTÉE | PASS-TERR-048/049/050 (destinations) · -200 |
+| 17 avril 1298 · 12h42 | CORR-0001-F | Adaptation locale ; relevé en cours | Raccordements techniques · Métrés en cours |
+| 17 avril 1298 · 13h00 | REG-CART-001 | ACTIF | A5/A8 jonction 90m² confirmée ; COG écart HYD 50m. |
+| 17 avril 1298 · 13h00 | PROJ-TERR-001 | SIMULATION UNIQUEMENT | V2 : 8 centres candidats, 10 districts proposés, 241 places candidates. Ne pas écraser implantations actuelles. |
 
 
 [Plan original PDF historique](/atlas-original.pdf) · [Plan de masse PNG historique](/citadelle-original.png)
@@ -383,9 +394,9 @@ Les 16 secteurs totalisent 10 000 km², routes et emprises incluses. Tous ×1 et
 
 | Réseaux | Ajout militaire (m) | Total domaine (m) |
 | --- | --- | --- |
-| Routes | 1342400 | 1501587 |
-| Galeries | 1094800 | 1149060 |
-| Conduites | 3878600 | 4031760 |
+| Routes | 1342400 | 1503187 |
+| Galeries | 1094800 | 1150510 |
+| Conduites | 3878600 | 4033860 |
 
 25 installations hydriques dont 16 militaires indépendantes. Les capacités des ouvrages militaires et tracés individuels ne sont pas communiqués.
 
@@ -493,34 +504,72 @@ Surface brute : 246 km². Altitudes de base, points culminants XY, contours et c
 | PASS-TERR-086 | CAR-TERR-001 | Installation hydraulique MIL-14 | [8, 8] | ACTIF | C23 11h03–11h18 |
 | PASS-TERR-087 | CAR-TERR-001 | Installation hydraulique MIL-15 | [8, 8] | ACTIF | C23 11h03–11h18 |
 | PASS-TERR-088 | CAR-TERR-001 | Installation hydraulique MIL-16 | [8, 8] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-089 | CAR-TERR-001 | URG-001 | [8, 8] | ACTIF | C23 12h26 |
 
 Les coordonnées exactes des nouvelles arches individuelles ne sont pas communiquées.
-
-## Projets et prévisualisations (NON CONSTRUITS)
-| ID | Nom | État | X proposé | Y proposé | Dimensions proposées | Responsables | Détails |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| PROJ-URG-SAN-001 | Sanctuaire de réserve d’urgence | PRÉVISUALISATION · NON CONSTRUIT | 2400 | -3200 | 120 × 100 m | Halvek / Falko / Vor’Ghar | {"area_ha":1.2,"distance_from_soleils_m":1400,"dx":120,"dy":100,"estimated_connections":{"gallery_m":1450,"pipe_m":2100,"reserved_passage":"PASS-TERR-089","road_m":1600},"id":"PROJ-URG-SAN-001","installations":{"Atelier maintenance":1,"Chambres expérimentales":4,"Chambres énergétiques":2,"Emplacements accumulateurs":20,"Enceintes protectrices":3,"Matrices redondantes":2,"Postes surveillance":2,"Réception territoriale":1,"Salle contrôle":1},"levels_m":[0,-8,-18,-26],"levels_note":"RDC, deux sous-sols, fondations ; cotes proposées","name":"Sanctuaire de réserve d’urgence","note":"Estimation, aucun raccordement ou bâtiment construit. Aucun conflit XY identifié dans le relevé coté, Z et réseaux enterrés incomplets.","owners":"Halvek / Falko / Vor’Ghar","proposed_structure_id":"URG-001","source":"C23 11h56–12h12","state":"PRÉVISUALISATION · NON CONSTRUIT","status":"PRÉVISUALISATION · NON CONSTRUIT","x":2400,"y":-3200} |
-
 
 ## Commande de consultation des mesures manquantes – non exécutée
 Autorité de Nécropole, consultation et export du référentiel topographique et hydrologique intégral des quatre parcelles, sans modification du territoire : pour chaque relief, massif, sommet, vallée, canyon, plateau, cours d’eau, lac, bassin et nappe, fournir ID stable, parcelle et secteur, limites XY métriques, points XYZ cotés et courbes de niveau, altitudes min/max et du terrain de base, coordonnées des sommets et fonds, tracé des rives et axes d’écoulement, sens, largeur, profondeur, profil longitudinal et débits lorsqu’attestés ; distinguer mesures exactes, approximations, lacunes et références historiques. Relever également les implantations, altitudes de base, hauteurs, niveaux et emprises des bâtiments, routes, ponts, galeries, conduites, passages et installations non encore cotés. Synchroniser ces relevés avec l’Atlas dynamique, sans construction, façonnage, changement de standard ou progression du temps RP ; fournir tableaux structurés et points de relevé exportables.
 
-## Audit géométrique — 17 avril 1298 · 12h12
-191 entrées cartographiques à 12h12, emprises bâties inchangées depuis 11h18 ; proposition URG-001 distincte. Audit des emprises indépendantes cotées ; tracés et altitudes inconnus non vérifiables.
+## Audit géométrique — 17 avril 1298 · 13h00
+192 entrées actuelles. Conflit COG/HYD corrigé ; A5/A8 jonction fonctionnelle confirmée. Audit architectural et environnemental actif (REG-CART-001 / REG-ENV-001), vérifications 3D restantes.
 | ID | Structures | État | Intersection m² | Source | Détail |
 | --- | --- | --- | --- | --- | --- |
-| GEO-001 | COG-MON-001, HYD-002 | CHEVAUCHEMENT XY · À ARBITRER | 8000 | C23 11h03 (coordonnées définitives) ; C23 09h23 (HYD-002) | COG-MON X −3600 à −2000, Y +100 à +700 ; réserve HYD-002 X −2150 à −2050, Y +360 à +440 entièrement incluse. Le MJ disait éviter les ouvrages ; altitude non cotée, collision 3D non démontrée. |
-| GEO-002 | A5, A8 | INTERSECTION AU MÊME NIVEAU · À VÉRIFIER | 90 | C23 Atlas souverain 08h43 ; niveau Z0 | Archives A5 X −42 à +10 Y +52 à +74 ; galerie ouest A8 X −47 à −37 Y −70 à +70. Intersection X −42 à −37, Y +52 à +70, 5×18m. Peut être jonction volontaire. |
+| GEO-001 | COG-MON-001, HYD-002 | CORRIGÉ · DISTANCE MINIMALE 50 m | 0 | C23 12h42–13h00 · PROJ-TERR-001 V2 | COG-MON X −3800 à −2200, Y +100 à +700 ; HYD-002 X −2150 à −2050. Ancien chevauchement de 8 000 m² supprimé par translation intégrale du complexe cognitif ; dégagement 50 m. |
+| GEO-002 | A5, A8 | CONFIRMÉ · JONCTION FONCTIONNELLE | 90 | C23 12h42–13h00 · PROJ-TERR-001 V2 | MJ 13h00 : intersection Archives A5 / galerie ouest A8 = jonction d’accès de 90 m². Ne pas additionner deux fois ; aucun déplacement. |
 
 
 - BOT-001 contient banque BOT-001-BAN 2ha ; pas un doublon.
 - Centres identiques secteur MIL-01 et MIL-01-EXP-001, MIL-05 et MIL-05-ARCANA-001, MIL-12 et MIL-12-CAR-001, MIL-16 et MIL-16-PROD-001 : secteurs incluent complexes ; point de passage n’est pas bâtiment.
 - Enceinte et palais, cour et monument, complexes et salles internes, galeries techniques jointives, niveaux différents (N3/N11) : chevauchements de fonction ou de niveau non assimilables à fusion.
 - CAR-TERR-001 et DEC-001 ne recouvrent aucun bâtiment indépendant coté dans l’état actuel.
-- URG-001 proposé X2400 Y−3200, 120×100m, 1,4km du sanctuaire existant ; projection XY sans intersection avec autres emprises indépendantes cotées. Proposition uniquement, pas de construction.
-Les centres militaires ou de réception des portails ne sont pas les XYZ des arches ; hauteurs, tracés de conduites et détails internes incomplets. Ne pas déplacer ni fusionner automatiquement.
+- URG-001 construit, aucun conflit identifié lors AUD-CART-001.
+Métrés individuels manquants et croisements réseaux souterrains / dégagements Grand Carrefour à vérifier. Aucun autre déplacement arbitraire. Standard STD-CART-COLL-001 actif.
 
-Commande de consultation (non exécutée) : Autorité de Nécropole, consultation et audit de cohérence géométrique de l’Atlas dynamique sans exécution : vérifier les emprises XYZ réellement construites de COG-MON-001 et HYD-002, actuellement superposées sur 8 000 m² en XY malgré la correction précédente ; vérifier Archives A5 et galerie ouest A8 au niveau Z0, intersection de 90 m². Distinguer jonction, niveau différent, inclusion volontaire et collision réelle ; fournir plans, cotes et propositions de correction sans déplacement ni construction, avec conservation des identifiants et historique.
+Commande de consultation (non exécutée) : Autorité de Nécropole, consultation de REG-CART-001 et REG-ENV-001 : restitution des métrés de raccordements post-CORR-0001, cotes des arches et zones de retournement, tracés techniques, portance et drainage du passage inférieur proposé OUV-MON-001, préservation des imbrications fonctionnelles et contrôle du plan V2, sans travaux.
+
+## Plan directeur PROJ-TERR-001 V2 — SIMULATION UNIQUEMENT
+mètres. X est, Y nord, Z relatif à la cour. Toutes les coordonnées V1 et V2 sont candidates. Aucun changement de Liens, de pouvoir ou de réserve.
+**Aucune construction ni déplacement autorisé.** C23 12h42–13h00 · PROJ-TERR-001 V2
+| ID | Actuel XY m | V1 candidate XY m | V2 candidate XY m | Dimensions m | Validation |
+| --- | --- | --- | --- | --- | --- |
+| COG-ACC-001 | [-3400,1000] | [-3700,300] | [-3700,300] | [800,600] | REQUISE |
+| COG-001 | [-2600,1000] | [-2900,300] | [-2900,300] | [800,600] | REQUISE |
+| COG-MON-001 | [-3000,400] | [-3300,-300] | [-3300,-300] | [1600,600] | REQUISE |
+| L | [-900,0] | [-900,960] | [-900,960] | [200,100] | REQUISE |
+| F1 | [-470,-175] | [900,-200] | [900,-200] | [148,116] | REQUIS • patrimoine et inventaire |
+| F2 | [-310,-175] | [1100,-200] | [1100,-200] | [128,116] | REQUIS • patrimoine et inventaire |
+| DEC-001 | [-3200,-2400] | [1200,-1900] | [1200,-2300] | [800,600] | REQUISE |
+| HYD-007 | [-1800,-1600] | [500,-1900] | [500,-2300] | [160,120] | REQUISE |
+
+| District candidat | Fonction | Orientation | État |
+| --- | --- | --- | --- |
+| DIST-01 | Citadelle royale | Centre | PRÉVISUALISÉ · NON CRÉÉ |
+| DIST-02 | Agriculture et botanique | Nord-ouest | PRÉVISUALISÉ · NON CRÉÉ |
+| DIST-03 | Recherche et enseignement | Nord-est | PRÉVISUALISÉ · NON CRÉÉ |
+| DIST-04 | Accueil et restauration | Ouest | PRÉVISUALISÉ · NON CRÉÉ |
+| DIST-05 | Transports territoriaux | Est | PRÉVISUALISÉ · NON CRÉÉ |
+| DIST-06 | Habitations et cultures | Sud | PRÉVISUALISÉ · NON CRÉÉ |
+| DIST-07 | Artisanat et ingénierie | Sud-est | PRÉVISUALISÉ · NON CRÉÉ |
+| DIST-08 | Traitement environnemental | Sud périphérique | PRÉVISUALISÉ · NON CRÉÉ |
+| DIST-09 | Jardins et espaces récréatifs | Sud-ouest | PRÉVISUALISÉ · NON CRÉÉ |
+| DIST-10 | Parcs et domaine montagneux | Nord | PRÉVISUALISÉ · NON CRÉÉ |
+
+
+Grand Carrefour : 241 places candidates, centre inclus ; 240 coordonnées périphériques dans atlas.json, pas de nouveaux passages actifs.
+| Anneau | Rayon (m) | Positions d’étude |
+| --- | --- | --- |
+| 1 | 450 | 16 |
+| 2 | 600 | 32 |
+| 3 | 750 | 64 |
+| 4 | 900 | 128 |
+
+
+Axes V2 (projection XY) : {"boulevard_exterieur":[[-720,-540],[720,-540],[720,540],[-720,540],[-720,-540]],"desserte_fret":{"embranchement":[[1200,-1900],[1200,-2000]],"largeur":12,"ligne":[[1300,0],[1300,-1900],[500,-1900],[500,-2240]],"passage_bas":{"croisement_xyz":[1300,-1400,-22],"limites_y":[-1800,-1000],"profondeur_relative":14,"verification":["portance sous charge colossale","drainage et crue","gabarit et raccordements verticaux","conflits en sous-sol"]}},"est":[[600,0],[2500,0]],"ouest":[[-600,0],[-2500,0]],"unite":"m, projection XY, avant corrections de profil","voie_monumentale":{"largeur_utile":100,"longueur_plane":6815.882,"segments":[{"angle_degres":[180,270],"centre":[-2500,-600],"rayon":800},[[-2500,-1400],[1901.177,-1400]],{"angle_degres":[-90,-45],"centre":[1901.177,-920],"rayon":480},[[2240.589,-1259.411],[2792.893,-707.107]]]}}
+
+Passage inférieur projeté : {"depth_m":14,"ground_Z_m":-8,"groundwater_observed_Z_m":-30,"horizontal_length_m":800,"id":"OUV-MON-001","lower_road_Z_m":-22,"note":"Sondage ponctuel, aucune validation portance / hautes eaux / réseaux.","state":"SOLUTION PROPOSÉE · NON CONSTRUITE","x":1300,"y":-1400}
+
+Contraintes : {"COG":"Déplacement solidaire des trois ensembles et dépendances, 192 ha, maintien de STD-RAP-ACC-001 et des délais de restauration ordinaires","energie":"Aucun transfert. Réseaux royaux et sanctuaires isolés.","hydraulique":"Six circuits séparés. HYD-009 indépendant. Raccordements nouveaux testés avant dépose. Aucune potabilité déduite.","militaire":"16 secteurs conservés. Comparaison demandée pour Nhar-Kel, aucune affectation. Aucun changement de temps ou de gravité.","passages":"Conserver les identifiants et restrictions, comparer l’ouverture réelle au gabarit individuel, aucun franchissement imposé.","suite":"Valider les études de charge, les réseaux et les accès, puis soumettre au souverain. Aucune autorisation de travaux.","vegetation":"Témoins ×1 et mare préservés, aucune plantation nouvelle."}
 
 ## Réseau hydrique territorial — construit
 **12 000 m³/j et 60 000 m³ nominaux ; 60 m³ stockés au dernier relevé. Débits durables et coordonnées individuelles non communiqués.**
@@ -558,9 +607,6 @@ Galeries : {"additional_access":"Intersections","central_passage_width_m":2.6,"c
 Raccordements : {"Casernes":"Réalisé","Chalet Nerys":"Réalisé","Complexe botanique":"Réalisé","Entrepôts alimentaires":"Réalisé","Forges et ateliers":"Réalisé","Jardins d’Issen":"Réalisé","Laboratoire biologique":"Réalisé","Laboratoire spirituel":"Réalisé","Maison aethérienne I":"Réalisé","Palais royal":"Réalisé","Sanctuaires":"Raccordement périphérique sécurisé","Écuries":"Réalisé"}
 
 Sanitaires : {"automatic_connection":"Proposition routes, eau, énergie, assainissement ; validation souveraine obligatoire.","equipment":["Eau chaude/froide","Lavabo","Baignoire","Douche","Toilettes hydrauliques","Évier","Prévention brûlures/fuites","Restauration native"],"existing_adaptations":{"Appartements résidentiels du palais":"Adaptations compatibles ; salles historiques/archives/salon Maeris préservés","Chalet Nerys":"252 m² inchangés ; équipements installés, mobilier, garde-manger et confidentialité préservés","Maison aethérienne I":"80 m² inchangés"},"hot_water_note":"Disponible après validation locale potabilité et évacuation","id":"STD-SAN-001","public_buildings_created":false,"public_standards":{"STD-PUB-001":"Bains publics","STD-PUB-002":"Lavoirs","STD-PUB-003":"Sanitaires collectifs","STD-PUB-004":"Fontaines publiques"},"source":"C23 09h23–09h29","status":"ACTIF / INSTANCIÉ"}
-
-## Passages réservés et inactifs — ne pas additionner aux actifs
-[{"from":"CAR-TERR-001","id":"PASS-TERR-089","note":"Pas de passage ouvert ni construction.","source":"C23 11h56–12h12","status":"RÉSERVÉ / INACTIF","to":"URG-001"}]
 
 ## Référentiel restauration naturelle
 | Catégorie | Durée |

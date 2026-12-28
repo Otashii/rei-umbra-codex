@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "0d3c136f6fc70320",
-  "codex_version": "13",
-  "updated_at_utc": "2026-12-28T17:00:00+00:00",
-  "date_rp": "17 avril 1298 · 12h12",
+  "revision": "e0cb8b5d2acd4181",
+  "codex_version": "14",
+  "updated_at_utc": "2026-12-28T17:36:55+00:00",
+  "date_rp": "17 avril 1298 · 13h00",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",

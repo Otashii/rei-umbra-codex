@@ -1,0 +1,519 @@
+{
+  "schema_version": 1,
+  "revision": "e0cb8b5d2acd4181",
+  "codex_version": "14",
+  "updated_at_utc": "2026-12-28T17:36:55+00:00",
+  "date_rp": "17 avril 1298 · 13h00",
+  "mode": "lecture seule",
+  "rules": [
+    "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
+    "Les événements du joueur ne sont actifs qu’après validation MJ.",
+    "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis."
+  ],
+  "sovereign": "Rei Umbra",
+  "queen": "Serya Vael’Shir",
+  "location": "Nécropole · Citadelle royale",
+  "source": "Chapitre 23 · 17 avril 1298 12h12–13h00",
+  "military_updated_rp": "17 avril 1298 · 13h00",
+  "facts": [
+    {
+      "label": "Liens actifs",
+      "value": 4878,
+      "unit": null,
+      "source": "17 avril 1298 · 13h00",
+      "note": "Solde canonique ; ne pas additionner morts nommés, cohortes de provenance et fiches historiques."
+    },
+    {
+      "label": "Mana personnel",
+      "value": 285,
+      "unit": "mana",
+      "source": "17 avril 1298 · 13h00",
+      "note": "Maximum 285"
+    },
+    {
+      "label": "Soleil noir — réserve",
+      "value": 197.1,
+      "unit": "unités",
+      "source": "17 avril 1298 · 13h00",
+      "note": "Affectées 100 ; libres 97.1. Affectation ≠ extraction."
+    },
+    {
+      "label": "Soleil noir — alimentation native autorisée",
+      "value": false,
+      "unit": null,
+      "source": "17 avril 1298 · 13h00",
+      "note": null
+    },
+    {
+      "label": "Territoire",
+      "value": 40000,
+      "unit": "km²",
+      "source": "Chapitre 23 · 17 avril 1298 12h12–13h00",
+      "note": "4 parcelles répertoriées."
+    },
+    {
+      "label": "Portails royaux actifs",
+      "value": 3,
+      "unit": null,
+      "source": "17 avril 1298 · 13h00",
+      "note": "Auréliane, Confins de Noire-Ronce, Nhar-Kel"
+    },
+    {
+      "label": "Passages territoriaux actifs",
+      "value": 89,
+      "unit": null,
+      "source": "C23 12h26–12h42",
+      "note": "0 entrée(s) réservée(s) répertoriée(s), non additionnées aux actifs."
+    },
+    {
+      "label": "Routes territoriales cotées (global)",
+      "value": 1503187,
+      "unit": "m",
+      "source": "C23 09h09–09h19 ; longueurs exactes, métrés individuels intersections/ouvrages/lampadaires en consolidation ; coordonnées XYZ des tracés nouveaux non communiquées. ; C23 10h38–11h03 ; C23 11h18",
+      "note": "Tracés individuels non attestés : consulter l’Atlas."
+    },
+    {
+      "label": "Galeries techniques territoriales (global)",
+      "value": 1150510,
+      "unit": "m",
+      "source": "C23 09h19–09h33 : 9 installations et 6 circuits construits ; longueurs globales des galeries/conduites confirmées, coordonnées individuelles non communiquées.",
+      "note": null
+    },
+    {
+      "label": "Conduites territoriales (global)",
+      "value": 4033860,
+      "unit": "m",
+      "source": "C23 09h19–09h33 : 9 installations et 6 circuits construits ; longueurs globales des galeries/conduites confirmées, coordonnées individuelles non communiquées.",
+      "note": null
+    },
+    {
+      "label": "Eau réellement stockée (dernier relevé)",
+      "value": 60,
+      "unit": "m³",
+      "source": "17 avril 1298 09h29–09h33",
+      "note": "Capacité nominale réseau relevé : 60000 m³, pas un stock réel."
+    },
+    {
+      "label": "Banque de semences — stock",
+      "value": null,
+      "unit": null,
+      "source": "C23 11h18–11h46",
+      "note": "Premiers lots reçus et inventaire en cours, quantité bancaire non attestée."
+    },
+    {
+      "label": "Collecteurs intelligents",
+      "value": 1384,
+      "unit": null,
+      "source": "C23 11h56–12h12",
+      "note": "877.76 m³ de capacité nominale ; volume réellement rempli non déduit."
+    },
+    {
+      "label": "Recensement des consciences",
+      "value": 100,
+      "unit": "%",
+      "source": "Chapitre 23 · 17 avril 1298 12h12–13h00",
+      "note": "Classification exhaustive : Non ; nouveaux éveils confirmés : 0."
+    }
+  ],
+  "recent_events": [
+    {
+      "date_rp": "17 avr. 1298 · 11h46",
+      "title": "Transfert aller-retour et restauration",
+      "detail": "Soleil I 197,1, II vide ; 100 urgence intactes. Restauration accélérée suspendue.",
+      "source": "C23"
+    },
+    {
+      "date_rp": "17 avr. 1298 · 11h56",
+      "title": "Restitution royale, collecte",
+      "detail": "Programme restitution et Rappel simulé, collecteurs déployés.",
+      "source": "C23"
+    },
+    {
+      "date_rp": "17 avr. 1298 · 12h12",
+      "title": "Collecteurs et réserve d’urgence",
+      "detail": "1384 collecteurs, 877,76m³ nominal ; étude URG-001 et demande Vael’shir.",
+      "source": "C23"
+    },
+    {
+      "date_rp": "17 avr. 1298 · 12h26",
+      "title": "Réserve urgente et premiers tests",
+      "detail": "URG-001 construit et vide, PASS089 actif ; STD-REEMP / STD-BOT-PAT actifs.",
+      "source": "C23"
+    },
+    {
+      "date_rp": "17 avr. 1298 · 12h42",
+      "title": "Correction cartographique intégrale",
+      "detail": "Complexe cognitif translaté X−200m ; 50m HYD-002 ; standard anti-collision actif ; six tests transfert intacts.",
+      "source": "C23"
+    },
+    {
+      "date_rp": "17 avr. 1298 · 13h00",
+      "title": "Plan directeur V2 (simulation)",
+      "detail": "16 études lancées, 8 implantations candidates, 241 emplacements candidats du Carrefour ; A5/A8 jonction confirmée. Aucun travail exécuté.",
+      "source": "C23"
+    }
+  ],
+  "projects_summary": {
+    "Terminé": 19,
+    "À lancer": 5,
+    "En cours": 50,
+    "Actif": 10,
+    "Suspendu": 1,
+    "En attente": 1,
+    "Exécuté · suivi": 1,
+    "Proposé": 3
+  },
+  "projects_total": 90,
+  "open_project_count": 70,
+  "recent_open_projects": [
+    {
+      "name": "EXP-URG-ACC-001",
+      "state": "En cours",
+      "owner": "Halvek / Falko / Sept Cercles",
+      "note": "Quatre prototypes à vide ; calibration et autorisation avant 0,1 mana."
+    },
+    {
+      "name": "REG-CART-CORR-001",
+      "state": "Actif",
+      "owner": "Autorité",
+      "note": "Historique corrections permanent."
+    },
+    {
+      "name": "PROJ-TERR-001",
+      "state": "Proposé",
+      "owner": "Rei / Autorité / Trent / Caeldran",
+      "note": "Plan directeur V2, 16 procédures acceptées, aucune exécution physique ; 8 implantations candidates et 10 districts proposés."
+    },
+    {
+      "name": "REG-ENV-001",
+      "state": "Actif",
+      "owner": "Autorité",
+      "note": "Acquisition progressive topographie, géologie, hydrologie et contraintes."
+    },
+    {
+      "name": "REG-CART-001",
+      "state": "Actif",
+      "owner": "Autorité / Caeldran",
+      "note": "Consolidation métrique, jonction A5/A8 confirmée, fondations à recenser."
+    },
+    {
+      "name": "PROJ-PAYS-001",
+      "state": "Proposé",
+      "owner": "Autorité / Issen",
+      "note": "Paysage simulé ; stocks végétaux et études requis."
+    },
+    {
+      "name": "PROJ-MIL-001",
+      "state": "En cours",
+      "owner": "Varek / Autorité",
+      "note": "Audit initial terminé, MIL-13/15 étude comparative pour Nhar-Kel ; aucune affectation."
+    },
+    {
+      "name": "OUV-MON-001",
+      "state": "Proposé",
+      "owner": "Trent / Caeldran",
+      "note": "Passage inférieur V2, portance et drainage à valider."
+    }
+  ],
+  "intrigues": [
+    {
+      "name": "Diagnostic des consciences",
+      "state": "En cours",
+      "owner": "Autorité",
+      "note": "4 878 recensés (100%), classification exhaustive non consolidée. 3 suivis prioritaires, PROTO-COG-001 généralisé, STD-COG-002 actif ; 0 nouvel éveil."
+    },
+    {
+      "name": "Recherche historique et religieuse",
+      "state": "En cours",
+      "owner": "Maeris / Caeldran / Saëlan",
+      "note": "Classement et préparation des recherches ; aucun dieu identifié."
+    },
+    {
+      "name": "Reconstruction de Nhar-Kel",
+      "state": "En cours",
+      "owner": "Maeris / Caeldran",
+      "note": "Reconnaissance prévue aujourd’hui."
+    },
+    {
+      "name": "Coordination contre le dragon",
+      "state": "À lancer",
+      "owner": "Varek / Draeven / Maeris",
+      "note": "Réunion à organiser ; état stratégique uniquement."
+    },
+    {
+      "name": "Surveillance des Confins",
+      "state": "En cours",
+      "owner": "Voss / Edric",
+      "note": "Maintenue sans alerte nouvelle."
+    },
+    {
+      "name": "BOT-COL-001 · Collecte dans les Confins",
+      "state": "En cours",
+      "owner": "Issen / Voss",
+      "note": "Premiers lots reçus et début d’installation dans parcelles témoins ; quantités définitives inconnues"
+    }
+  ],
+  "pending_deadlines": [
+    {
+      "id": "JRN-011",
+      "type": "Échéance indicative",
+      "name": "Premier essai territorial déchets",
+      "state": "Six essais réussis",
+      "owner": "Trent",
+      "deadline_rp": "17 avril 1298 · vers 12h20",
+      "source": "C23 12h26–12h42",
+      "note": "Échantillons intacts ; longues distances, volumes, liquides, dangereux à valider."
+    },
+    {
+      "id": "JRN-014",
+      "type": "Échéance indicative",
+      "name": "Gravitation ×10 premier cycle",
+      "state": "Premier cycle stable",
+      "owner": "Halvek / Trent",
+      "deadline_rp": "17 avril 1298 · vers 12h30",
+      "source": "C23 12h26–12h42",
+      "note": "Répétition nécessaire, pas validation complète."
+    }
+  ],
+  "pending_commitments": [
+    {
+      "id": "JRN-003",
+      "type": "Mission",
+      "name": "Collecte botanique et fruitiers",
+      "state": "Réception / inventaire",
+      "owner": "Issen / Voss",
+      "deadline_rp": null,
+      "source": "C23 11h31–11h46",
+      "note": "Premiers lots reçus ; arboriculture fruitière accord propriétaire attendu."
+    },
+    {
+      "id": "JRN-006",
+      "type": "Engagement",
+      "name": "Accueil initial et accompagnement volontaires",
+      "state": "Actif",
+      "owner": "Saëlan",
+      "deadline_rp": null,
+      "source": "C23 10h52–11h03",
+      "note": "Volontariat et préservation de l’identité ; premier Rappel vers COG-ACC-001 ou COG-MON-001, aucun éveil forcé."
+    },
+    {
+      "id": "JRN-007",
+      "type": "Mission",
+      "name": "Programmes académiques",
+      "state": "Préparation",
+      "owner": "Varek",
+      "deadline_rp": null,
+      "source": "C23 10h25–10h38",
+      "note": "Voss et Gorvakh souhaités, aucune affectation nouvelle."
+    },
+    {
+      "id": "JRN-008",
+      "type": "Engagement",
+      "name": "Préserver les 20 Sarthaks de l’usage contre leur peuple",
+      "state": "Promesse attestée",
+      "owner": "Rei",
+      "deadline_rp": null,
+      "source": "C21 Dernier Seuil",
+      "note": "Affectations et volonté à confirmer, aucun ordre automatique."
+    },
+    {
+      "id": "JRN-009",
+      "type": "Contrôle métrique",
+      "name": "Intersection apparente COG-MON-001 / HYD-002",
+      "state": "Corrigé",
+      "owner": "Autorité / Caeldran",
+      "deadline_rp": null,
+      "source": "C23 12h26–12h42",
+      "note": "CORR-0001 : complexe intégral + collecteurs et destinations translatés X−200 m ; écart 50m."
+    },
+    {
+      "id": "JRN-010",
+      "type": "Contrôle métrique",
+      "name": "Archives A5 / galerie ouest A8",
+      "state": "Jonction fonctionnelle confirmée",
+      "owner": "Caeldran / Autorité",
+      "deadline_rp": null,
+      "source": "C23 12h42–13h00 · PROJ-TERR-001 V2",
+      "note": "90 m² de jonction d’accès, aucune collision ni modification."
+    },
+    {
+      "id": "JRN-012",
+      "type": "Projet",
+      "name": "Réserve d’urgence indépendante",
+      "state": "Sanctuaire construit",
+      "owner": "Halvek / Falko",
+      "deadline_rp": null,
+      "source": "C23 12h26–12h42",
+      "note": "URG-001 vide, quatre prototypes assemblés à vide ; attente calibration et autorisation."
+    },
+    {
+      "id": "JRN-013",
+      "type": "Mission",
+      "name": "Approvisionnement familial BOT-COL-002",
+      "state": "En attente du déplacement",
+      "owner": "Serya / Issen",
+      "deadline_rp": null,
+      "source": "C23 12h26–12h42",
+      "note": "Aucune demande envoyée ; Rei et Serya doivent aller à Veyl."
+    },
+    {
+      "id": "JRN-015",
+      "type": "Décision",
+      "name": "PROJ-TERR-001 · Plan directeur V2",
+      "state": "Attente validation souveraine",
+      "owner": "Rei / Autorité / Caeldran / Trent",
+      "deadline_rp": null,
+      "source": "C23 12h42–13h00 · PROJ-TERR-001 V2",
+      "note": "16 études lancées, 8 déplacements candidats, portance/drainage et réseaux à confirmer. Aucune construction."
+    }
+  ],
+  "research_limit_count": 15,
+  "research_limits": [
+    {
+      "id": "EXP-REST-001",
+      "name": "Restauration accélérée",
+      "state": "Suspendu",
+      "owner": "Autorité / Saëlan",
+      "source": "C23 11h31–11h46",
+      "limits": "Aucune accélération sur véritables Liens."
+    },
+    {
+      "id": "EXP-DEC-TRANS-001",
+      "name": "Transport automatisé déchets importés",
+      "state": "Expérimental",
+      "owner": "Trent",
+      "source": "C23 12h26–12h42",
+      "limits": "Longue distance, grosses charges, liquides et dangereux restent à valider. Aucune généralisation des 1 384 collecteurs, vivants/corps/Liens exclus."
+    },
+    {
+      "id": "EXP-SOL-REST-001",
+      "name": "Restitution du mana à Rei",
+      "state": "Attente déficit",
+      "owner": "Halvek / Falko",
+      "source": "C23 11h46–11h56",
+      "limits": "Aucun transfert effectif, maximum 285."
+    },
+    {
+      "id": "EXP-RAP-URG-001",
+      "name": "Rappel automatique comptable",
+      "state": "Simulation",
+      "owner": "Halvek / Sept Cercles",
+      "source": "C23 11h56–12h12",
+      "limits": "Aucun Rappel ou prélèvement réel."
+    },
+    {
+      "id": "PROJ-URG-001",
+      "name": "Accumulateurs runo-cristallins indépendants",
+      "state": "Expérimental",
+      "owner": "Halvek / Falko",
+      "source": "C23 12h26–12h42",
+      "limits": "Aucune recharge native ou automatique."
+    },
+    {
+      "id": "EXP-URG-ACC-001",
+      "name": "Accumulateurs runo-cristallins de mana souverain",
+      "state": "Expérimental",
+      "owner": "Halvek / Falko / Sept Cercles",
+      "source": "C23 12h26–12h42",
+      "limits": "Calibration à vide en préparation ; premier stockage 0,1 mana nécessite autorisation."
+    }
+  ],
+  "audit_gap_count": 9,
+  "audit_gaps": [
+    {
+      "formation": "Kaelrathie",
+      "gap": "27 cadres génériques à répartir individuellement ; 6 anciens mages dans Runique en agrégat ; identifier les 3 ID transférés à Halvek, confirmer chaque rôle/grade et compte final par corps.",
+      "source": "kael"
+    },
+    {
+      "formation": "Trois Crocs",
+      "gap": "Répartition des 76 bannières par rang et subdivision non complète dans le V10.2 ; 4 rangs de pertes inconnus dont une collision ID VK-1-0004 (perte du 28 mars distincte).",
+      "source": "v102"
+    },
+    {
+      "formation": "Korr",
+      "gap": "Deux rangs de pertes manquants et un rôle ; 98 actifs, pas 102.",
+      "source": "v102"
+    },
+    {
+      "formation": "Chevaux",
+      "gap": "4 rangs non établis, dont Sombrevent.",
+      "source": "v91"
+    },
+    {
+      "formation": "Nhar-Kel",
+      "gap": "Maeris : rang explicitement non attesté ; grades individuels des officiers 63 à confirmer.",
+      "source": "nhar"
+    },
+    {
+      "formation": "Dernier Seuil",
+      "gap": "Les 20 rangs ont été fixés collectivement ; croisement exact ID×rang manquant pour 14 ; 8E 9D 2C 1B confirmé.",
+      "source": "sar_rank"
+    }
+  ],
+  "latest_change": {
+    "date_rp": "17 avril 1298 · 13h00",
+    "version": "14",
+    "event": "URG-001 construit, 89 passages, 192 ha du complexe cognitif translatés, registre corrections et anti-collision, six tests déchets, quatre prototypes à vide, attente Veyl. Refonte générale non exécutée. Graphe relationnel, bestiaire, diplomatie et briefing MJ ; ergonomie harmonisée. Plan directeur V2 simulé, REG-ENV/CART actifs, jonction A5/A8 confirmée ; 8 implantations, 10 districts, 241 places candidats, aucun déplacement réel supplémentaire.",
+    "type": "Canon + documentation"
+  },
+  "limitations": [
+    "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
+    "Les événements du joueur ne sont actifs qu’après validation MJ.",
+    "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.",
+    "Lecture documentaire partielle : les jalons ne couvrent pas toutes les scènes, les listes ci-dessus sont des sélections.",
+    "Un état expérimental, une prévisualisation, une affectation nominale et une validation effective ne sont pas interchangeables.",
+    "Aucune consigne d’action, aucune progression narrative, aucun tirage et aucun secret MJ non joué ne sont inclus.",
+    "Les données non communiquées restent inconnues ; un chiffre historique daté n’est pas une valeur actuelle."
+  ],
+  "registers": [
+    {
+      "label": "État canonique",
+      "path": "/data/canon.md"
+    },
+    {
+      "label": "Atlas",
+      "path": "/data/atlas.md"
+    },
+    {
+      "label": "Armées",
+      "path": "/data/military.md"
+    },
+    {
+      "label": "Liens",
+      "path": "/data/links-index.md"
+    },
+    {
+      "label": "Énergie",
+      "path": "/data/energy.md"
+    },
+    {
+      "label": "Autorité",
+      "path": "/data/authority.md"
+    },
+    {
+      "label": "Projets",
+      "path": "/data/projects.md"
+    },
+    {
+      "label": "Recherches",
+      "path": "/data/research.md"
+    },
+    {
+      "label": "Journal",
+      "path": "/data/journal.md"
+    },
+    {
+      "label": "Chronologie",
+      "path": "/data/chronology.md"
+    },
+    {
+      "label": "Révisions",
+      "path": "/data/changelog.md"
+    },
+    {
+      "label": "Sources",
+      "path": "/data/sources.md"
+    }
+  ]
+}

@@ -1,23 +1,24 @@
 # Journal souverain
 
-Canon : 17 avril 1298 · 12h12 · révision 0d3c136f6fc70320 · actualisation 2026-12-28T17:00:00+00:00. Lecture seule.
+Canon : 17 avril 1298 · 13h00 · révision e0cb8b5d2acd4181 · actualisation 2026-12-28T17:36:55+00:00. Lecture seule.
 
 | Dossier | Type | État | Responsable | Échéance RP | Source | Note |
 | --- | --- | --- | --- | --- | --- | --- |
 | Essai de conservation Soleil noir | Échéance | Terminé · conservation et transfert faible charge | Halvek / Sept Cercles | 17 avril 1298 · 11h29 | C23 11h31–11h46 | Échéance atteinte 11h29 ; aller-retour 197,1 conservés, 100 réservés. Aucun Rappel réel. |
 | Préserver Huitième Cercle royal au Sanctuaire | Engagement | Confirmé | Rei / Halvek | Non attesté | C23 10h25–10h38 | MIL-05 exclusivement expérimental ; aucun stockage Soleil noir ni recharge native. |
 | Collecte botanique et fruitiers | Mission | Réception / inventaire | Issen / Voss | Non attesté | C23 11h31–11h46 | Premiers lots reçus ; arboriculture fruitière accord propriétaire attendu. |
-| Grand Carrefour territorial | Proposition | Construit / actif | Rei / Autorité | Non attesté | C23 11h03–11h18 | CAR-TERR-001 241 emplacements, 71 ouverts ; 88 passages territoriaux au total. |
+| Grand Carrefour territorial | Proposition | Construit / actif | Rei / Autorité | Non attesté | C23 12h26–12h42 | 89 passages dans le domaine ; 72 au Grand Carrefour. |
 | Complexe de recyclage | Proposition | Construit / mise en service | Trent / Caeldran / Issen | Non attesté | C23 11h31–11h46 | DEC-001 48ha, 50 installations ; 4 stations transport inertes, pas de déploiement général. |
 | Accueil initial et accompagnement volontaires | Engagement | Actif | Saëlan | Non attesté | C23 10h52–11h03 | Volontariat et préservation de l’identité ; premier Rappel vers COG-ACC-001 ou COG-MON-001, aucun éveil forcé. |
 | Programmes académiques | Mission | Préparation | Varek | Non attesté | C23 10h25–10h38 | Voss et Gorvakh souhaités, aucune affectation nouvelle. |
 | Préserver les 20 Sarthaks de l’usage contre leur peuple | Engagement | Promesse attestée | Rei | Non attesté | C21 Dernier Seuil | Affectations et volonté à confirmer, aucun ordre automatique. |
-| Intersection apparente COG-MON-001 / HYD-002 | Contrôle métrique | À arbitrer | Autorité / Caeldran | Non attesté | C23 11h03 et 09h23 | Le MJ indique que l’implantation définitive évite les hydriques existants, mais l’emprise XY de COG-MON-001 (X −3600 à −2000, Y +100 à +700) recouvre HYD-002 (centre −2100,+400, 100×80 m). Conserver les deux métrés source, demander arbitrage de niveaux/implantation ; ne pas déplacer automatiquement. |
-| Archives A5 / galerie ouest A8 | Contrôle métrique | À arbitrer | Caeldran / Autorité | Non attesté | C23 08h43 | Archives A5 X −42 à +10 Y +52 à +74 ; galerie ouest A8 X −47 à −37 Y −70 à +70. Intersection X −42 à −37, Y +52 à +70, 5×18m. Peut être jonction volontaire. |
-| Premier essai territorial déchets | Échéance indicative | Préparation | Trent | 17 avril 1298 · vers 12h20 | C23 11h46–11h56 | Estimation, pas garantie. |
-| Réserve d’urgence indépendante | Projet | Étude / prévisualisation | Halvek / Falko | Non attesté | C23 11h56–12h12 | Ne pas déplacer les 100 réservés avant validation. |
-| Approvisionnement familial BOT-COL-002 | Mission | Demande transmise | Serya / Issen | Non attesté | C23 11h56–12h12 | Aucune réception confirmée. |
-| Gravitation ×10 premier cycle | Échéance indicative | En cours | Halvek / Trent | 17 avril 1298 · vers 12h30 | C23 11h46–11h56 | Estimation, pas validation. |
+| Intersection apparente COG-MON-001 / HYD-002 | Contrôle métrique | Corrigé | Autorité / Caeldran | Non attesté | C23 12h26–12h42 | CORR-0001 : complexe intégral + collecteurs et destinations translatés X−200 m ; écart 50m. |
+| Archives A5 / galerie ouest A8 | Contrôle métrique | Jonction fonctionnelle confirmée | Caeldran / Autorité | Non attesté | C23 12h42–13h00 · PROJ-TERR-001 V2 | 90 m² de jonction d’accès, aucune collision ni modification. |
+| Premier essai territorial déchets | Échéance indicative | Six essais réussis | Trent | 17 avril 1298 · vers 12h20 | C23 12h26–12h42 | Échantillons intacts ; longues distances, volumes, liquides, dangereux à valider. |
+| Réserve d’urgence indépendante | Projet | Sanctuaire construit | Halvek / Falko | Non attesté | C23 12h26–12h42 | URG-001 vide, quatre prototypes assemblés à vide ; attente calibration et autorisation. |
+| Approvisionnement familial BOT-COL-002 | Mission | En attente du déplacement | Serya / Issen | Non attesté | C23 12h26–12h42 | Aucune demande envoyée ; Rei et Serya doivent aller à Veyl. |
+| Gravitation ×10 premier cycle | Échéance indicative | Premier cycle stable | Halvek / Trent | 17 avril 1298 · vers 12h30 | C23 12h26–12h42 | Répétition nécessaire, pas validation complète. |
+| PROJ-TERR-001 · Plan directeur V2 | Décision | Attente validation souveraine | Rei / Autorité / Caeldran / Trent | Non attesté | C23 12h42–13h00 · PROJ-TERR-001 V2 | 16 études lancées, 8 déplacements candidats, portance/drainage et réseaux à confirmer. Aucune construction. |
 
 
 ## Chronologie
@@ -63,5 +64,8 @@ Canon : 17 avril 1298 · 12h12 · révision 0d3c136f6fc70320 · actualisation 20
 | 17 avr. 1298 · 11h46 | Transfert aller-retour et restauration | Soleil I 197,1, II vide ; 100 urgence intactes. Restauration accélérée suspendue. | C23 |
 | 17 avr. 1298 · 11h56 | Restitution royale, collecte | Programme restitution et Rappel simulé, collecteurs déployés. | C23 |
 | 17 avr. 1298 · 12h12 | Collecteurs et réserve d’urgence | 1384 collecteurs, 877,76m³ nominal ; étude URG-001 et demande Vael’shir. | C23 |
+| 17 avr. 1298 · 12h26 | Réserve urgente et premiers tests | URG-001 construit et vide, PASS089 actif ; STD-REEMP / STD-BOT-PAT actifs. | C23 |
+| 17 avr. 1298 · 12h42 | Correction cartographique intégrale | Complexe cognitif translaté X−200m ; 50m HYD-002 ; standard anti-collision actif ; six tests transfert intacts. | C23 |
+| 17 avr. 1298 · 13h00 | Plan directeur V2 (simulation) | 16 études lancées, 8 implantations candidates, 241 emplacements candidats du Carrefour ; A5/A8 jonction confirmée. Aucun travail exécuté. | C23 |
 
 

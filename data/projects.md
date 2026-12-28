@@ -1,6 +1,6 @@
 # Projets et chantiers
 
-Canon : 17 avril 1298 · 12h12 · révision 0d3c136f6fc70320 · actualisation 2026-12-28T17:00:00+00:00. Lecture seule.
+Canon : 17 avril 1298 · 13h00 · révision e0cb8b5d2acd4181 · actualisation 2026-12-28T17:36:55+00:00. Lecture seule.
 
 | Projet | État | Responsables | Résultats / obstacles | Échéance |
 | --- | --- | --- | --- | --- |
@@ -63,27 +63,36 @@ Canon : 17 avril 1298 · 12h12 · révision 0d3c136f6fc70320 · actualisation 20
 | MIL-12-CAR-001 | Terminé | Autorité | MIL-12-CAR-001 Ø400m, 12,57 ha, 15 passages PASS-TERR-003..017 ; 17 territoriaux au total. | Non attesté |
 | MIL-01-REL-001 | Terminé | Autorité | MIL-01-REL-001, 3 massifs, canyon, plateau ; 246 km². Cotes attestées, courbes de niveau inconnues. | Non attesté |
 | REG-MAG-001 | Actif | Halvek / Sept Cercles | REG-MAG-001 ; fiches utilisateur, coûts, effets, limites, théorie/observé/maîtrisé distincts. | Non attesté |
-| EXP-GRAV-001 | En cours | Trent / Halvek | Essais matériels initiaux stables ×0, ×0,25, ×0,5, ×1,5, ×2 ; ×3 préparation. Aucune validation complète. | Non attesté |
+| EXP-GRAV-001 | En cours | Trent / Halvek | Premier cycle matériel ×10 stable, répétition nécessaire. | Non attesté |
 | PROJ-ACAD-001 | Terminé | Varek / Caeldran | 48 ha construits, MIL-12-ACAD-001 ; préparation enseignements sans affectation. | Non attesté |
 | PROJ-PROD-MIL-001 | Terminé | Trent / Dhorim / Hadrik / Oruhn | 96 ha construits puis réorganisés, chaîne native R&D et 12 stations, exportable distincte. | Non attesté |
 | PROJ-ARCANA-001 | Terminé | Halvek / Vor’Ghar / Sept Cercles | 300 ha construits, 97 installations annoncées + 8 préexistantes ; aucun Huitième Cercle royal. | Non attesté |
 | PROJ-FOUDRE-001 | En cours | Tharok / Halvek | REL-03 spécialisé 60km², essais réels verrouillés, isolation en calibration. | Non attesté |
-| PROJ-COG-001 | Terminé | Saëlan / Maeris / Caeldran | 192 ha construits et étendus ; premier Rappel à COG-ACC ou COG-MON. | Non attesté |
+| PROJ-COG-001 | Terminé | Saëlan / Maeris / Caeldran | 192 ha construits puis translatés X−200m ; capacités, fonctions, 192 collecteurs et passages préservés ; raccordements à remesurer. | Non attesté |
 | EXP-BIO-EXPORT-001 | En cours | Issen / Edric | Premiers végétaux témoins installés ; aucun fruit exporté ni résultat d’export validé. | Non attesté |
 | PROJ-DEC-001 | Terminé | Trent / Caeldran / Issen | Réintégration native compatible opérationnelle ; recyclage physique importé, compostage en attente microorganismes. | Non attesté |
-| PROJ-CAR-TERR-001 | Terminé | Autorité | Construit 314,16ha. 71 nouveaux passages, 88 au total, 170 libres. | Non attesté |
+| PROJ-CAR-TERR-001 | Terminé | Autorité | 314,16 ha, 72 ouverts, 89 passages au total, 169 libres. | Non attesté |
 | REG-MAT-001 | Actif | Trent | Inventaire importé en cours. | Non attesté |
 | REG-EQUIP-001 | Actif | Trent | Modèles validés et ensembles ; aucune attribution automatique. | Non attesté |
 | REG-DOC-MIL-001 | Actif | Varek | Doctrines attestées, simulations distinctes. | Non attesté |
 | EXP-SOL-001 | Terminé | Halvek / Sept Cercles | Aller-retour 96% faible charge ; 197,1, urgence 100 ; Rei et Rappel autonomes non testés. | Non attesté |
 | REG-REST-001 | Actif | Saëlan / Autorité | Délais naturels verrouillés. | Non attesté |
 | EXP-REST-001 | Suspendu | Halvek / Saëlan | Accélération refusée par le joueur ; chambres libérées. | Non attesté |
-| EXP-DEC-TRANS-001 | En cours | Trent | 4 stations expérimentales internes, pas de généralisation. | Non attesté |
+| EXP-DEC-TRANS-001 | En cours | Trent | Six échantillons inertes transférés intacts ; extension générale non autorisée. | Non attesté |
 | EXP-SOL-REST-001 | En cours | Halvek / Falko | Attente déficit personnel ; aucun transfert réel. | Non attesté |
 | EXP-RAP-URG-001 | En cours | Halvek / Sept Cercles | Détection et coût fictif conformes ; aucun rappel réel. | Non attesté |
-| PROJ-URG-001 | Proposé | Halvek / Falko | Capacités cibles 100/200, pas de stockage actuel. | Non attesté |
-| PROJ-URG-SAN-001 | Proposé | Halvek / Caeldran | URG-001 1,2ha proposé ; PASS089 réservé inactif. | Non attesté |
+| PROJ-URG-001 | En cours | Halvek / Falko | Quatre prototypes vides, capacités cibles 100/200 non validées. | Non attesté |
+| PROJ-URG-SAN-001 | Terminé | Halvek / Caeldran | URG-001 construit, 1,2 ha, PASS089 actif et restreint ; 0 mana. | Non attesté |
 | REG-COL-DEC-001 | Actif | Trent | 1384 collecteurs en service ; 877,76 m³ nominal, quantité réelle non publiée. | Non attesté |
-| BOT-COL-002 | En cours | Serya / Issen | Demande transmise Vael’shir, en attente. | Non attesté |
+| BOT-COL-002 | En attente | Serya / Issen | Aucune demande envoyée ; déplacement Rei/Serya à Veyl nécessaire. | Non attesté |
+| EXP-URG-ACC-001 | En cours | Halvek / Falko / Sept Cercles | Quatre prototypes à vide ; calibration et autorisation avant 0,1 mana. | Non attesté |
+| AUD-CART-001 | Exécuté · suivi | Caeldran / Trent / Autorité | Conflit COG corrigé, autres métrés incomplets. | Non attesté |
+| REG-CART-CORR-001 | Actif | Autorité | Historique corrections permanent. | Non attesté |
+| PROJ-TERR-001 | Proposé | Rei / Autorité / Trent / Caeldran | Plan directeur V2, 16 procédures acceptées, aucune exécution physique ; 8 implantations candidates et 10 districts proposés. | Non attesté |
+| REG-ENV-001 | Actif | Autorité | Acquisition progressive topographie, géologie, hydrologie et contraintes. | Non attesté |
+| REG-CART-001 | Actif | Autorité / Caeldran | Consolidation métrique, jonction A5/A8 confirmée, fondations à recenser. | Non attesté |
+| PROJ-PAYS-001 | Proposé | Autorité / Issen | Paysage simulé ; stocks végétaux et études requis. | Non attesté |
+| PROJ-MIL-001 | En cours | Varek / Autorité | Audit initial terminé, MIL-13/15 étude comparative pour Nhar-Kel ; aucune affectation. | Non attesté |
+| OUV-MON-001 | Proposé | Trent / Caeldran | Passage inférieur V2, portance et drainage à valider. | Non attesté |
 
 

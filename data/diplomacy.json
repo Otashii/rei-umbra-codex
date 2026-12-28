@@ -1,0 +1,602 @@
+{
+  "schema_version": 1,
+  "revision": "e0cb8b5d2acd4181",
+  "codex_version": "14",
+  "updated_at_utc": "2026-12-28T17:36:55+00:00",
+  "date_rp": "17 avril 1298 · 13h00",
+  "mode": "lecture seule",
+  "rules": [
+    "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
+    "Les événements du joueur ne sont actifs qu’après validation MJ.",
+    "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis."
+  ],
+  "registry": {
+    "schema_version": 1,
+    "scope": "Dossiers diplomatiques et engagements connus du joueur. Les clés DIP- et ENG- servent au classement documentaire ; elles ne sont pas des identifiants surnaturels ou des numéros de traité officiels.",
+    "source": "TXT16–19, C20–22 et registre canonique des mondes ; état documentaire au 17 avril 1298. Les dates correspondent aux scènes et non à une revalidation fictive de tous les dossiers.",
+    "records": [
+      {
+        "id": "DIP-ALDREN-MISSION",
+        "name": "Mandat de conseiller militaire spécial d’Aldren",
+        "type": "Mandat",
+        "status": "actif",
+        "date": "4 avril 1298 · 11h15 (rappel et confirmation)",
+        "parties": [
+          "POL-ALDREN"
+        ],
+        "owners": [
+          "Rei Umbra",
+          "Émeric de Valcerne"
+        ],
+        "summary": "Rei intervient comme conseiller militaire spécial d’Aldren sur les menaces dimensionnelles, l’information des royaumes et la coopération scientifique. Émeric le désigne intervenant principal d’Aldren pour la conférence projetée. Ce mandat ne donne pas à Rei le pouvoir de convoquer les souverains en leur nom.",
+        "pending": [
+          {
+            "action": "Préparer l’exposé et distinguer constats, hypothèses et découvertes non démontrées.",
+            "owner": "Rei",
+            "status": "en attente",
+            "condition": "Conférence à une date non fixée."
+          }
+        ],
+        "source": "TXT16–19, mission de conseiller spécial ; 4 avr. 1298 · 11h15, cabinet d’Émeric."
+      },
+      {
+        "id": "DIP-ALDREN-CONF",
+        "name": "Soutien officiel d’Aldren à la conférence",
+        "type": "Déclaration officielle",
+        "status": "confirmé",
+        "date": "4 avril 1298 · 11h15",
+        "parties": [
+          "POL-ALDREN",
+          "DIM-AETHARIS"
+        ],
+        "owners": [
+          "Émeric",
+          "Chancellerie d’Aldren",
+          "Rei"
+        ],
+        "summary": "Émeric accepte officiellement le principe d’une conférence internationale d’information sur les menaces dimensionnelles, avec spécialistes des Portails et Veilleurs. Aucun engagement militaire, partage obligatoire de secrets d’État ou traité imposé.",
+        "pending": [
+          {
+            "action": "Note diplomatique et invitations officielles ; réception et réponses des autres Couronnes.",
+            "owner": "Chancellerie d’Aldren",
+            "status": "en attente",
+            "condition": "Aucune convocation universelle attestée."
+          }
+        ],
+        "source": "TXT16–19, 4 avr. 1298 · 11h15, décision d’Émeric."
+      },
+      {
+        "id": "DIP-VEY-CONF",
+        "name": "Soutien de principe de Veyl à la concertation",
+        "type": "Déclaration officielle",
+        "status": "confirmé",
+        "date": "1er avril 1298 · 12h29",
+        "parties": [
+          "POL-VEYL",
+          "POL-ALDREN"
+        ],
+        "owners": [
+          "Althéon",
+          "Théomar"
+        ],
+        "summary": "Le prince Althéon soutient le projet de conférence ; Théomar prépare les démarches diplomatiques. Veyl reste une principauté indépendante, en dehors des huit grandes puissances.",
+        "pending": [
+          {
+            "action": "Finaliser et transmettre le dossier diplomatique ; confirmer réception et modalités de délégation.",
+            "owner": "Théomar / Veyl",
+            "status": "en attente",
+            "condition": "Courriers attendus, aucune réponse définitive de toutes les puissances."
+          }
+        ],
+        "source": "TXT16–19, 1er avr. 1298 · 12h29 ; 4 avr. · 11h19."
+      },
+      {
+        "id": "DIP-SYL-CONF",
+        "name": "Dossier sylvarien de Menharel pour la conférence",
+        "type": "Coopération préparatoire",
+        "status": "en attente",
+        "date": "Avril 1298",
+        "parties": [
+          "POL-SYLVARIS",
+          "POL-ALDREN"
+        ],
+        "owners": [
+          "Elaris",
+          "Autorités de Sylvaris"
+        ],
+        "summary": "La commandante Elaris doit constituer le dossier de Menharel et solliciter le soutien de sa Couronne. L’intérêt exprimé n’est pas assimilé à une acceptation officielle de participation.",
+        "pending": [
+          {
+            "action": "Constitution du dossier, décision de la Couronne de Sylvaris et réception par Aldren.",
+            "owner": "Elaris / Couronne de Sylvaris",
+            "status": "en attente",
+            "condition": "Accord souverain formel non établi dans les échanges consultés."
+          }
+        ],
+        "source": "TXT16–19, échange avant audience d’Émeric et 4 avr. · 11h19."
+      },
+      {
+        "id": "DIP-AURELIANE",
+        "name": "Accueil éventuel des souverains à Auréliane",
+        "type": "Projet diplomatique",
+        "status": "conditionnel",
+        "date": "4 avril 1298 · 11h19",
+        "parties": [
+          "POL-ALDREN",
+          "DIM-AETHARIS"
+        ],
+        "owners": [
+          "Cassian Umbra",
+          "Émeric",
+          "Darius",
+          "Maître du protocole"
+        ],
+        "summary": "Cassian propose sa résidence familiale ; Émeric retient Auréliane comme lieu privilégié, sans décision définitive. Les délégations seraient invitées diplomatiquement par Aldren et reçues matériellement par la maison Umbra.",
+        "pending": [
+          {
+            "action": "Proposition formelle de Cassian, coordination des préparatifs et examen de la sécurité.",
+            "owner": "Cassian / administration de la Marche / protocole royal",
+            "status": "en attente",
+            "condition": "Validation d’Émeric et consultation des autres Couronnes."
+          },
+          {
+            "action": "Fixer la date et les délégations.",
+            "owner": "Chancelleries",
+            "status": "conditionnel",
+            "condition": "Réponses officielles des Couronnes ; aucune date attestée."
+          }
+        ],
+        "source": "TXT16–19, 4 avr. 1298 · 11h15–11h19."
+      },
+      {
+        "id": "DIP-REG-PORTAILS",
+        "name": "Proposition de registre continental des Portails",
+        "type": "Projet diplomatique",
+        "status": "projet",
+        "date": "7 avril 1298 · 08h20",
+        "parties": [
+          "DIM-AETHARIS",
+          "POL-VEYL",
+          "POL-ALDREN"
+        ],
+        "owners": [
+          "Saëlan",
+          "Ilyra",
+          "Aëlor",
+          "Rei"
+        ],
+        "summary": "Rei souhaite soumettre aux souverains le recensement des Portails, leurs ouvertures forcées et l’échange rapide des renseignements. Saëlan et Ilyra préparent un modèle documentaire distinguant signalement d’urgence et actualisation régulière ; Aëlor examine les conditions d’un soutien de Veyl. Aucun traité ni partage automatique de secrets militaires.",
+        "pending": [
+          {
+            "action": "Préparer un dossier préliminaire à partir des registres vérifiés.",
+            "owner": "Saëlan / Ilyra",
+            "status": "en attente",
+            "condition": "Document préparatoire, pas accord international."
+          },
+          {
+            "action": "Soumettre les deux sujets lors de la conférence.",
+            "owner": "Rei",
+            "status": "en attente",
+            "condition": "Conférence effectivement réunie."
+          }
+        ],
+        "source": "TXT16–19, 7 avr. 1298 · 08h20 et échange suivant."
+      },
+      {
+        "id": "DIP-NON-ING",
+        "name": "Doctrine d’indépendance et de non-ingérence",
+        "type": "Position souveraine",
+        "status": "confirmé",
+        "date": "16 avril 1298 · 14h50",
+        "parties": [
+          "POL-NECROPOLE",
+          "DIM-AETHARIS"
+        ],
+        "owners": [
+          "Rei"
+        ],
+        "summary": "Rei souhaite que les autres puissances respectent son indépendance ; il ne recherche ni reconnaissance politique officielle, ni siège parmi leurs souverains, ni légitimité accordée par leurs institutions. Ce positionnement n’engage pas les autres Couronnes et ne signifie pas que les morts liés peuvent librement circuler sur leurs territoires.",
+        "pending": [],
+        "source": "C22, 16 avr. 1298 · 14h50, position diplomatique explicitement résumée par le MJ."
+      },
+      {
+        "id": "DIP-NHAR-MAERIS",
+        "name": "Souveraineté de Maeris et reconstruction de Nhar-Kel",
+        "type": "Accord de gouvernance",
+        "status": "actif",
+        "date": "16 avril 1298 · 11h53–11h56",
+        "parties": [
+          "POL-NECROPOLE",
+          "DIM-NHAR-KEL"
+        ],
+        "owners": [
+          "Maeris",
+          "Rei",
+          "Caeldran",
+          "Vaelor",
+          "Narziel"
+        ],
+        "summary": "Maeris accepte la réhabilitation de Nhar-Kel et reçoit pleine responsabilité territoriale et administrative : patrimoine, reconstruction et développement. Coordination de la défense avec Varek/Korr ; aucune modification de l’autorité nécromantique ou des affectations militaires existantes. Rei s’interdit d’imposer ses troupes sur ce territoire.",
+        "pending": [
+          {
+            "action": "Inventorier bâtiments, infrastructures, ressources et terres ; consulter les anciens soldats conscients.",
+            "owner": "Maeris / Caeldran / Vaelor / Narziel",
+            "status": "en attente",
+            "condition": "Premières conclusions à transmettre quand suffisamment avancées."
+          },
+          {
+            "action": "Tout éventuel accueil de troupes supplémentaires nécessite un accord.",
+            "owner": "Maeris / Rei",
+            "status": "conditionnel",
+            "condition": "Ni transfert ni attribution automatique."
+          }
+        ],
+        "source": "C22, 16 avr. 1298 · 11h48–11h56 et 12h30."
+      },
+      {
+        "id": "ENG-CONFINS",
+        "name": "Restituer les Confins de Noire-Ronce",
+        "type": "Engagement souverain",
+        "status": "conditionnel",
+        "date": "16 avril 1298 · 12h51–12h58",
+        "parties": [
+          "POL-NECROPOLE",
+          "POL-SYLVARIS",
+          "POL-DRAKENOR"
+        ],
+        "owners": [
+          "Rei",
+          "Autorités de Sylvaris et Drakenor"
+        ],
+        "summary": "Rei réaffirme son intention de restituer les terres à leurs propriétaires légitimes après libération des Confins. Cassian soutient ce principe. Rei ne revendique pas leur souveraineté ; délimitation historique et successions restent à établir par les Couronnes concernées. Aucune restitution exécutée ni concession d’exploitation négociée.",
+        "pending": [
+          {
+            "action": "Libération et sécurisation du territoire avant restitution.",
+            "owner": "Rei",
+            "status": "conditionnel",
+            "condition": "Menaces restantes et portail à régler ; aucune date fixée."
+          },
+          {
+            "action": "Délimitation, propriété et héritiers à établir.",
+            "owner": "Sylvaris / Drakenor",
+            "status": "en attente",
+            "condition": "Rei refuse de se substituer à leurs autorités."
+          }
+        ],
+        "source": "C22, 16 avr. 1298 · 12h51–12h58."
+      },
+      {
+        "id": "ENG-CONFINS-RESSOURCES",
+        "name": "Préserver les ressources avant restitution des Confins",
+        "type": "Position souveraine",
+        "status": "confirmé",
+        "date": "16 avril 1298 · 12h58",
+        "parties": [
+          "POL-NECROPOLE",
+          "POL-SYLVARIS",
+          "POL-DRAKENOR"
+        ],
+        "owners": [
+          "Rei"
+        ],
+        "summary": "Rei prévoit des prélèvements raisonnables avant restitution, sans déforestation ni destruction disproportionnée des montagnes. Cassian conseille un registre précis des prélèvements. L’exploitation actuelle ne constitue pas un droit de propriété ni une concession après restitution.",
+        "pending": [
+          {
+            "action": "Tenir des comptes transparents des prélèvements : recommandation de Cassian, exécution non confirmée.",
+            "owner": "Rei / administration",
+            "status": "projet",
+            "condition": "À valider souverainement ; aucune concession signée."
+          }
+        ],
+        "source": "C22, 16 avr. 1298 · 12h58–13h09."
+      },
+      {
+        "id": "ENG-SARTHAK",
+        "name": "Parole donnée aux anciens combattants sarthaks",
+        "type": "Promesse à respecter",
+        "status": "actif",
+        "date": "14–15 avril 1298",
+        "parties": [
+          "POL-NECROPOLE",
+          "DIM-SARTHAK"
+        ],
+        "owners": [
+          "Rei"
+        ],
+        "summary": "Rei a donné sa parole aux vingt Sarthaks liés de ne pas les employer contre leur propre peuple. Maeris le rappelle, et le MJ confirme que l’engagement demeure. Leur éventuelle affectation civile doit respecter cette parole ; elle ne vaut pas traité de paix général avec les Sarthaks.",
+        "pending": [
+          {
+            "action": "Maintenir l’exclusion de tout ordre les employant contre leur peuple.",
+            "owner": "Rei",
+            "status": "actif",
+            "condition": "Engagement permanent, pas de réaffectation automatique."
+          }
+        ],
+        "source": "C21 Dernier Seuil ; C22, 15 avr. 1298 · 14h39 ; JRN-008."
+      },
+      {
+        "id": "ENG-MALRIC",
+        "name": "Assister au futur adoubement de Malric",
+        "type": "Promesse familiale",
+        "status": "en attente",
+        "date": "15 avril 1298 · 12h25",
+        "parties": [
+          "POL-ALDREN"
+        ],
+        "owners": [
+          "Rei",
+          "Darius"
+        ],
+        "summary": "Les deux frères promettent à Malric d’assister à son futur adoubement. La scène n’établit ni date de cérémonie ni présence d’autres invités extraordinaires.",
+        "pending": [
+          {
+            "action": "Assister à l’adoubement de Malric lorsqu’il aura lieu.",
+            "owner": "Rei / Darius",
+            "status": "en attente",
+            "condition": "Date non communiquée."
+          }
+        ],
+        "source": "C22, 15 avr. 1298 · 12h23–12h25 ; engagement explicite dans le bilan MJ."
+      },
+      {
+        "id": "DIP-MENHAREL-TRUCE",
+        "name": "Pourparlers et restitution des prisonniers de Menharel",
+        "type": "Accord limité",
+        "status": "historique",
+        "date": "Mars 1298",
+        "parties": [
+          "POL-SYLVARIS",
+          "POL-ALDREN",
+          "POL-DOMINION"
+        ],
+        "owners": [
+          "Rei",
+          "Varesh Dalkor"
+        ],
+        "summary": "Quatre captifs elfes vivants ont été rendus et quatre dépouilles récupérées. Rei a tenu sa parole de ne pas attaquer pendant la restitution. Engagement d’épargner et recevoir comme prisonniers de guerre les soldats déposant les armes ; aucun traité de paix conclu ni promesse de renoncement à l’offensive suivante.",
+        "pending": [],
+        "source": "TXT16–19, récit rétrospectif des pourparlers de Menharel ; TXT14–15."
+      }
+    ],
+    "policy": "Le registre ne prononce aucun accord et n’exécute aucun ordre. Distinguer une parole personnelle, un acte unilatéral, un projet, une coopération et un traité signé entre parties. Les relations diplomatiques non attestées restent inconnues.",
+    "followups": {
+      "DIP-KAEL-AETH": {
+        "type": "Décret unilatéral",
+        "owners": [
+          "Serkhan Veld"
+        ],
+        "latest_confirmation": "C22, 15 avr. 1298 · 22h20 : cessez-le-feu maintenu, aucun nouveau traité reçu.",
+        "pending": [
+          {
+            "action": "Inventaire des archives, suppression des coordonnées et vérifications du décret.",
+            "owner": "Autorités du Dominion",
+            "status": "en attente",
+            "condition": "Achèvement ou réception générale non confirmés ; pas de traité permanent reçu."
+          }
+        ]
+      },
+      "DIP-CONFERENCE": {
+        "type": "Projet diplomatique",
+        "owners": [
+          "Rei",
+          "Émeric",
+          "Chancelleries",
+          "Cassian"
+        ],
+        "pending": [
+          {
+            "action": "Obtenir les réponses formelles des Couronnes, finaliser lieu et date.",
+            "owner": "Chancelleries / Couronnes",
+            "status": "en attente",
+            "condition": "Aucune conférence tenue attestée ; consulter les dossiers Aldren, Veyl, Sylvaris, Auréliane et registre des Portails."
+          }
+        ]
+      },
+      "DIP-THAR": {
+        "type": "Coopération historique"
+      },
+      "DIP-SYLVARIS": {
+        "type": "Coopération historique"
+      },
+      "DIP-NARETH": {
+        "type": "Témoignage historique"
+      },
+      "DIP-VELKORA": {
+        "type": "Témoignage historique"
+      },
+      "DIP-OSSANDOR": {
+        "type": "Témoignage historique"
+      }
+    }
+  },
+  "world_dossiers": [
+    {
+      "id": "DIP-KAEL-AETH",
+      "name": "Décret du Dominarch",
+      "parties": [
+        "DIM-KAELRATH",
+        "DIM-AETHARIS"
+      ],
+      "status": "actif",
+      "date": "12 avril 1298 · 13h35",
+      "summary": "Acte unilatéral signé par Serkhan Veld : suspension et interdiction des opérations offensives et clandestines contre Aetharis, y compris reconnaissances offensives et financement d’intermédiaires. Inventaire des archives, suppression des coordonnées et vérifications restent à établir ; réception générale non confirmée. Pas encore de traité permanent ni d’engagement réciproque des huit couronnes.",
+      "source": "C20 12 avr. 13h32–13h41, acte souverain"
+    },
+    {
+      "id": "DIP-THAR",
+      "name": "Entente et libération de Thar-Veyr",
+      "parties": [
+        "DIM-NECROPOLE",
+        "DIM-THAR-VEYR"
+      ],
+      "status": "historique",
+      "date": "14 avril 1298",
+      "summary": "Coopération avec Varesh Tal et les défenseurs locaux. Portail fermé ; adieux et souhait de paix. Aucun traité permanent ou obligation d’assistance ultérieure attestés.",
+      "source": "C21 14 avr. 14h30"
+    },
+    {
+      "id": "DIP-SYLVARIS",
+      "name": "Coopération de Menharel",
+      "parties": [
+        "POL-ALDREN",
+        "POL-SYLVARIS"
+      ],
+      "status": "historique",
+      "date": "28 mars 1298",
+      "summary": "Coopération opérationnelle de Rei et des forces sylvariennes lors de Menharel ; leurs prisonniers ont été libérés avant retrait. Ne constitue pas une alliance générale.",
+      "source": "TXT14–15 bilan de Menharel"
+    },
+    {
+      "id": "DIP-CONFERENCE",
+      "name": "Conférence des huit grandes puissances",
+      "parties": [
+        "POL-ALDREN",
+        "POL-SYLVARIS",
+        "POL-VEYL",
+        "DIM-AETHARIS"
+      ],
+      "status": "projet",
+      "date": "1–12 avril 1298",
+      "summary": "Information des dirigeants, preuves et sensibilisation sur les portails et les invasions. Huit grandes puissances et principautés concernées ; aucun commandement commun ni engagement militaire. Préparation et coordination diplomatique, conférence tenue non attestée.",
+      "source": "TXT14–19 ; C20 12 avr. 21h04"
+    },
+    {
+      "id": "DIP-NARETH",
+      "name": "Domination déclarée de Nareth",
+      "parties": [
+        "DIM-KAELRATH",
+        "DIM-NARETH"
+      ],
+      "status": "rapporté",
+      "date": "Mars 1298",
+      "summary": "Domination kaelrathie attestée par le témoignage historique ; situation contemporaine et autonomie locale non établies.",
+      "source": "TXT14–15 rapport de Menharel"
+    },
+    {
+      "id": "DIP-VELKORA",
+      "name": "Domination déclarée de Velkora",
+      "parties": [
+        "DIM-KAELRATH",
+        "DIM-VELKORA"
+      ],
+      "status": "rapporté",
+      "date": "Mars 1298",
+      "summary": "Domination kaelrathie déclarée ; situation contemporaine non établie.",
+      "source": "TXT14–15 rapport de Menharel"
+    },
+    {
+      "id": "DIP-OSSANDOR",
+      "name": "Domination déclarée d’Ossandor",
+      "parties": [
+        "DIM-KAELRATH",
+        "DIM-OSSANDOR"
+      ],
+      "status": "rapporté",
+      "date": "Mars 1298",
+      "summary": "Domination kaelrathie déclarée ; situation contemporaine non établie.",
+      "source": "TXT14–15 rapport de Menharel"
+    }
+  ],
+  "polities": [
+    {
+      "id": "POL-ALDREN",
+      "name": "Aldren",
+      "world": "DIM-AETHARIS",
+      "type": "Grande puissance",
+      "leader": "Émeric de Valcerne",
+      "summary": "Marche d’Onyx, Maison Umbra. Recensement des portails ordonné ; dossier historique demandé, non reçu au 12 avril selon Cassian.",
+      "source": "TXT16–19 ; C20 12 avr. 21h04"
+    },
+    {
+      "id": "POL-SYLVARIS",
+      "name": "Sylvaris",
+      "world": "DIM-AETHARIS",
+      "type": "Grande puissance",
+      "summary": "Coopération à Menharel ; recommandation de concertation entre souverains. Pas d’alliance générale attestée.",
+      "source": "TXT14–15 bilan et projet de conférence"
+    },
+    {
+      "id": "POL-DRAKENOR",
+      "name": "Drakenor",
+      "world": "DIM-AETHARIS",
+      "type": "Grande puissance",
+      "summary": "Grande puissance reconnue ; réponse à une conférence non attestée.",
+      "source": "TXT14–15 liste des puissances"
+    },
+    {
+      "id": "POL-KHARAD",
+      "name": "Kharad",
+      "world": "DIM-AETHARIS",
+      "type": "Grande puissance",
+      "summary": "Grande puissance reconnue ; aucune position diplomatique nouvelle attestée.",
+      "source": "TXT14–15 liste des puissances"
+    },
+    {
+      "id": "POL-VALORIA",
+      "name": "Valoria",
+      "world": "DIM-AETHARIS",
+      "type": "Grande puissance",
+      "summary": "Grande puissance reconnue.",
+      "source": "TXT14–15 liste des puissances"
+    },
+    {
+      "id": "POL-NORHILD",
+      "name": "Norhild",
+      "world": "DIM-AETHARIS",
+      "type": "Grande puissance",
+      "summary": "Grande puissance reconnue.",
+      "source": "TXT14–15 liste des puissances"
+    },
+    {
+      "id": "POL-ESMERAN",
+      "name": "Esméran",
+      "world": "DIM-AETHARIS",
+      "type": "Grande puissance",
+      "summary": "Grande puissance reconnue.",
+      "source": "TXT14–15 liste des puissances"
+    },
+    {
+      "id": "POL-SOLMIRE",
+      "name": "Solmire",
+      "world": "DIM-AETHARIS",
+      "type": "Grande puissance",
+      "summary": "Grande puissance reconnue.",
+      "source": "TXT14–15 liste des puissances"
+    },
+    {
+      "id": "POL-VEYL",
+      "name": "Veyl",
+      "world": "DIM-AETHARIS",
+      "type": "Principauté",
+      "leader": "Althéon",
+      "summary": "Indépendante des huit grandes puissances. Soutient le projet de concertation informative ; foyer de la famille Vael’Shir.",
+      "source": "TXT16–19 1 avr. 13h10"
+    },
+    {
+      "id": "POL-DOMINION",
+      "name": "Dominion de Kaelrath",
+      "world": "DIM-KAELRATH",
+      "type": "Dominion",
+      "leader": "Serkhan Veld",
+      "summary": "Varkhess, Haut Collège des Traverses et Hautes Maisons. Acte souverain de suspension des opérations contre Aetharis, 12 avr. 13h35.",
+      "source": "C20 12 avr. 13h35"
+    },
+    {
+      "id": "POL-NECROPOLE",
+      "name": "Couronne de la Nécropole",
+      "world": "DIM-NECROPOLE",
+      "type": "Domaine souverain",
+      "leader": "Rei Umbra",
+      "summary": "Ne pas confondre indépendance de fait, reconnaissance royale interne et reconnaissance politique par toutes les couronnes extérieures.",
+      "source": "C21–23"
+    },
+    {
+      "id": "POL-TROIS-CROCS",
+      "name": "Trois Crocs",
+      "world": "DIM-ORC",
+      "type": "Organisation orque",
+      "summary": "Entité historique ; ne pas confondre son état politique avec ses morts liés au service de Rei.",
+      "source": "TXT09–13"
+    }
+  ]
+}

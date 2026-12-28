@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "0d3c136f6fc70320",
-  "codex_version": "13",
-  "updated_at_utc": "2026-12-28T17:00:00+00:00",
-  "date_rp": "17 avril 1298 · 12h12",
+  "revision": "e0cb8b5d2acd4181",
+  "codex_version": "14",
+  "updated_at_utc": "2026-12-28T17:36:55+00:00",
+  "date_rp": "17 avril 1298 · 13h00",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -64,7 +64,7 @@
       "location": "MIL-05",
       "validated_levels": 1,
       "levels_total": 8,
-      "state": "×50 instruments recalibrés, nouveau cycle lancé ; modèle expérimental.",
+      "state": "×50 matériel stable, validation spirituelle en cours",
       "target_factors": [
         10,
         25,
@@ -77,7 +77,7 @@
       ],
       "extreme_validation": false,
       "current_factor": 50,
-      "source": "C23 11h56–12h12",
+      "source": "C23 12h26–12h42",
       "results": [
         {
           "factor": 10,
@@ -93,9 +93,9 @@
         },
         {
           "factor": 50,
-          "material": "Essai lancé",
-          "spirit": "Non attesté",
-          "source": "C23 10h52–11h03"
+          "material": "Nouveau cycle matériel stable",
+          "spirit": "Validation en cours",
+          "source": "C23 12h26–12h42"
         }
       ],
       "note": "×25 stable mais validation formelle non annoncée ; pas de coefficient opérationnel militaire."
@@ -259,7 +259,7 @@
     },
     "gravity_experiment": {
       "id": "EXP-GRAV-001",
-      "state": "×10 premier essai matériel en cours ; aucun coefficient réel validé.",
+      "state": "Premier cycle matériel ×10 stable ; répétition nécessaire, pas validation complète",
       "location": "MIL-05",
       "rooms": 4,
       "room_details": {
@@ -279,7 +279,7 @@
         10
       ],
       "validated_levels": 0,
-      "source": "C23 11h56–12h12",
+      "source": "C23 12h26–12h42",
       "note": "Quatre chambres supplémentaires distinctes des 4 temporelles ; essais indépendants initialement. Aucun véritable mort lié ou vivant exposé.",
       "results": [
         {
@@ -319,8 +319,8 @@
         },
         {
           "factor": 10,
-          "result": "En attente",
-          "source": "C23 10h52–11h03"
+          "result": "Premier cycle matériel stable, répétition nécessaire",
+          "source": "C23 12h26–12h42"
         }
       ]
     },
