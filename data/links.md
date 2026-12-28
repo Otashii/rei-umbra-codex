@@ -1,6 +1,6 @@
 # Registre des Liens
 
-Canon : 17 avril 1298 · 14h02 · révision 014067dd6f9eea91 · actualisation 2026-12-28T18:00:54+00:00. Lecture seule.
+Canon : 17 avril 1298 · 14h08 · révision 81579185065e138a · actualisation 2026-12-28T18:35:08+00:00. Lecture seule.
 
 **4878 Liens actifs ; 4373 fiches d’ID historiques et actuelles (dont 16 détruites et 76 refus définitifs documentés individuellement).**
 
@@ -50,7 +50,7 @@ Canon : 17 avril 1298 · 14h02 · révision 014067dd6f9eea91 · actualisation 20
 | Mavren Isk |  | D | Commandant | Armée kaelrathie | Rempart | Confirmée |
 | Edda Cromm |  | C | Non attesté | Armée kaelrathie | Rempart | Confirmée |
 | Maïssé Irven |  | C | Officière de formation | Armée kaelrathie | Formation | Confirmée |
-| Julek Tor |  | D | Non attesté | Armée kaelrathie | Infanterie ; ancien sous-officier | Confirmée |
+| Julek Tor |  | D | Sous-officier (ancien titre attesté) | Armée kaelrathie | Infanterie ; corps précis non communiqué | Confirmée |
 | Ilan Kestr |  | D | Non attesté | Armée kaelrathie | Lances | Confirmée |
 | Béris Tolk |  | D | Non attesté | Armée kaelrathie | Projection | Confirmée |
 | Orric Senn |  | D | Non attesté | Armée kaelrathie | Projection | Confirmée |
@@ -84,7 +84,7 @@ Canon : 17 avril 1298 · 14h02 · révision 014067dd6f9eea91 · actualisation 20
 | Kayzel |  | C | Non attribué | Formations historiques | Reconnaissance | Non renseignée |
 | Nyssara |  | B | Non attribué | Formations historiques | Monture | Non renseignée |
 | Sombrevent |  | Non attesté | Non attribué | Formations historiques | Monture | Non renseignée |
-| Sergent Gris |  | D | Non attribué | Formations historiques | Section du Roc | Non renseignée |
+| Sergent Gris |  | D | Sergent (titre historique attesté) | Formations historiques | Section du Roc | Non renseignée |
 
 ## Entrées individuelles (non additionnables aux noms)
 | ID | Nom | Espèce | Rang | Rôle | Armée | Affectation | État | Conscience | Source | Date |
@@ -3175,8 +3175,8 @@ Canon : 17 avril 1298 · 14h02 · révision 014067dd6f9eea91 · actualisation 20
 | KI-057 |  | Kaelrathi | C | Mages runiques | Kaelrath / sanctuaire | Affectation individuelle à vérifier | Lié (historique) | Non renseignée | v11 | 1 avril 1298 |
 | KI-058 |  | Kaelrathi | C | Mages runiques | Kaelrath / sanctuaire | Affectation individuelle à vérifier | Lié (historique) | Non renseignée | v11 | 1 avril 1298 |
 | GTR-001 | Biscuit | Non documentée | A | Gardien de la Traverse | Indépendant | Gardien de la Traverse | Lié | Confirmée | c21 | 14 avril 1298 |
-| WNR-001 |  | Non documentée | C | Wyverne adulte | Créatures liées | Affectation à confirmer | Lié (historique) | Non renseignée | v11 | 1 avril 1298 |
-| WNR-002 |  | Non documentée | C | Wyverne adulte | Créatures liées | Affectation à confirmer | Lié (historique) | Non renseignée | v11 | 1 avril 1298 |
+| WNR-001 |  | Wyverne des Confins | C | Wyverne adulte | Créatures liées | Cartographie des Confins (mission temporaire achevée) | Lié (historique) | Non renseignée | v11 | 1 avril 1298 |
+| WNR-002 |  | Wyverne des Confins | C | Wyverne adulte | Créatures liées | Cartographie des Confins (mission temporaire achevée) | Lié (historique) | Non renseignée | v11 | 1 avril 1298 |
 | MAE-RC-001 |  | À identifier (ancien Lien de Nhar-Kel) | E | Boucliers | Armée de Nhar-Kel | Boucliers | Lien reconnecté | Non renseignée | nhar | 14 avril 1298 |
 | MAE-RC-002 |  | À identifier (ancien Lien de Nhar-Kel) | E | Boucliers | Armée de Nhar-Kel | Boucliers | Lien reconnecté | Non renseignée | nhar | 14 avril 1298 |
 | MAE-RC-003 |  | À identifier (ancien Lien de Nhar-Kel) | E | Boucliers | Armée de Nhar-Kel | Boucliers | Lien reconnecté | Non renseignée | nhar | 14 avril 1298 |
@@ -3250,7 +3250,7 @@ Canon : 17 avril 1298 · 14h02 · révision 014067dd6f9eea91 · actualisation 20
 | SAR-DS-008 |  | Sarthak | Non attesté | Infanterie | Dernier Seuil | Sans unité permanente attestée | Lié | Non détectable | c23 | 17 avril 1298 |
 | SAR-DS-009 |  | Sarthak | D | Cuirassé lourd | Dernier Seuil | Sans unité permanente attestée | Lié | Latente | c23 | 17 avril 1298 |
 | SAR-DS-010 | Methaïs Keluun | Sarthak | C | Ancienne cheffe de section | Dernier Seuil | Sans unité permanente attestée | Lié | Confirmée | c23 | 17 avril 1298 |
-| SAR-DS-011 |  | Sarthak | Non attesté | Cuirassé lourd | Dernier Seuil | Sans unité permanente attestée | Lié | Non détectable | c23 | 17 avril 1298 |
+| SAR-DS-011 |  | Sarthak | D | Cuirassé lourd | Dernier Seuil | Sans unité permanente attestée | Lié | Non détectable | c23 | 17 avril 1298 |
 | SAR-DS-012 |  | Tessari | Non attesté | Infanterie | Dernier Seuil | Sans unité permanente attestée | Lié | Non détectable | c23 | 17 avril 1298 |
 | SAR-DS-013 |  | Sarthak | Non attesté | Infanterie | Dernier Seuil | Sans unité permanente attestée | Lié | Non détectable | c23 | 17 avril 1298 |
 | SAR-DS-014 |  | Tessari | Non attesté | Infanterie | Dernier Seuil | Sans unité permanente attestée | Lié | Non détectable | c23 | 17 avril 1298 |
@@ -4478,6 +4478,7 @@ Canon : 17 avril 1298 · 14h02 · révision 014067dd6f9eea91 · actualisation 20
 | 14 avril · 13h34 | 4877 | +63 anciens Liens reconnectés depuis 4 814, pas de nouveau Lien lors de la seule création d’armée. | nhar |
 | 14 avril · 22h43 | 4878 | +1 Atlas SS. | atlas |
 | 17 avril · 08h43 | 4878 | Solde actuel confirmé ; aucune nouvelle perte ou création annoncée. | latest |
+| 17 avril · 14h08 | 4878 | Solde inchangé ; les trois géants dans les Confins, aucun nouvel Appel ou Rappel. | c23_1408 |
 
 
 

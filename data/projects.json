@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "014067dd6f9eea91",
-  "codex_version": "15",
-  "updated_at_utc": "2026-12-28T18:00:54+00:00",
-  "date_rp": "17 avril 1298 · 14h02",
+  "revision": "81579185065e138a",
+  "codex_version": "16",
+  "updated_at_utc": "2026-12-28T18:35:08+00:00",
+  "date_rp": "17 avril 1298 · 14h08",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -50,7 +50,7 @@
       "name": "Banque centrale BOT-001-BAN",
       "state": "Terminé",
       "owners": "Issen",
-      "result_and_blocker": "2 ha inclus dans BOT-001 ; conservation active, stock 0 ; registre opérationnel.",
+      "result_and_blocker": "2 ha inclus dans BOT-001 ; registre actif, stock 0 au relevé initial 09h09, stock réel actuel inconnu.",
       "deadline_rp": null
     },
     {
@@ -260,7 +260,7 @@
       "name": "PROJ-BOT-EXP-001",
       "state": "En cours",
       "owners": "Issen",
-      "result_and_blocker": "Huit groupes prêts ; premiers lots en attente des prélèvements BOT-COL-001, aucun coefficient validé sur plantes.",
+      "result_and_blocker": "×1 enracinement, ×10 premières pousses, ×25 développement végétatif observé, ×50 en cours, ×100–1000 attente validation ; pas de coefficient opérationnel général ou fruit mûr confirmé.",
       "deadline_rp": null
     },
     {
@@ -274,7 +274,7 @@
       "name": "BOT-COL-001 · Collecte dans les Confins",
       "state": "En cours",
       "owners": "Issen / Voss",
-      "result_and_blocker": "Premiers lots reçus et début d’installation dans parcelles témoins ; quantités définitives inconnues",
+      "result_and_blocker": "Premiers spécimens des Confins en terre ; herbes et graminées réagissent bien, jeunes arbres à surveiller. Quantités inconnues.",
       "deadline_rp": null
     },
     {
@@ -470,7 +470,7 @@
       "name": "EXP-BIO-EXPORT-001",
       "state": "En cours",
       "owners": "Issen / Edric",
-      "result_and_blocker": "Premiers végétaux témoins installés ; aucun fruit exporté ni résultat d’export validé.",
+      "result_and_blocker": "Premiers spécimens plantés ; aucun fruit exporté ni résultat d’export validé. Serya confirme la nécessité de tester le retour en Aetharis à 14h08.",
       "deadline_rp": null
     },
     {

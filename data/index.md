@@ -1,6 +1,6 @@
 # Index général du Codex
 
-Canon : 17 avril 1298 · 14h02 · révision 014067dd6f9eea91 · actualisation 2026-12-28T18:00:54+00:00. Lecture seule.
+Canon : 17 avril 1298 · 14h08 · révision 81579185065e138a · actualisation 2026-12-28T18:35:08+00:00. Lecture seule.
 
 Commencer par [briefing.md](briefing.md) pour le résumé ciblé, puis [canon.md](canon.md), choisir ensuite le registre concerné. Les mêmes données sont disponibles en JSON. Les révisions identiques garantissent une génération commune. GitHub raw main peut être mis en cache : vérifier la révision de l’index et du fichier ciblé ; si elles divergent, lire dans un même commit GitHub figé. Ne pas considérer les dates réelles de génération comme dates fictives.
 
@@ -29,6 +29,7 @@ Commencer par [briefing.md](briefing.md) pour le résumé ciblé, puis [canon.md
 | Espèces, origines, individus et morphologies attestées | [bestiary.json](/data/bestiary.json) | [bestiary.md](/data/bestiary.md) |
 | Dossiers diplomatiques et engagements connus | [diplomacy.json](/data/diplomacy.json) | [diplomacy.md](/data/diplomacy.md) |
 | Briefing MJ compact, faits récents, échéances et questions ouvertes | [briefing.json](/data/briefing.json) | [briefing.md](/data/briefing.md) |
+| Ventilation complète documentée par formation, rang, grade et affectation | [army-detail.json](/data/army-detail.json) | [army-detail.md](/data/army-detail.md) |
 
 ## Règles du MJ
 - Rang distinct du grade ; ne jamais déduire une identité d’un total.

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "014067dd6f9eea91",
-  "codex_version": "15",
-  "updated_at_utc": "2026-12-28T18:00:54+00:00",
-  "date_rp": "17 avril 1298 · 14h02",
+  "revision": "81579185065e138a",
+  "codex_version": "16",
+  "updated_at_utc": "2026-12-28T18:35:08+00:00",
+  "date_rp": "17 avril 1298 · 14h08",
   "mode": "lecture seule",
   "rules": {
     "id": "CODEX-MANA-V3-LIEN",

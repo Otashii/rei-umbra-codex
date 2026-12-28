@@ -1,6 +1,6 @@
 # Bestiaire dimensionnel documentaire
 
-Canon : 17 avril 1298 · 14h02 · révision 014067dd6f9eea91 · actualisation 2026-12-28T18:00:54+00:00. Lecture seule.
+Canon : 17 avril 1298 · 14h08 · révision 81579185065e138a · actualisation 2026-12-28T18:35:08+00:00. Lecture seule.
 
 Index documentaire non exhaustif : espèces, familles morphologiques et individus sont distincts. Les rangs sont ceux documentés pour des individus, jamais un rang intrinsèque à une espèce. Lieux de rencontre distincts de provenance dimensionnelle. Les clés locales de fiches ne sont pas des identifiants de Liens. La galerie illustre, ne prouve pas une statistique.
 
@@ -326,11 +326,11 @@ Index documentaire non exhaustif : espèces, familles morphologiques et individu
 | id | wyvern |
 | origin_world | DIM-INCONNU-CONFINS |
 | encounter | Falaises de Noire-Ronce |
-| ranks | ["C","B"] |
+| ranks | ["C","B","D"] |
 | morphology | Créatures volantes ; anatomie de type wyverne et membranes alaires. |
 | abilities | Vol, plongée, virages, reconnaissance aérienne et transport monté attestés. Souffle non confirmé pour Kayzel. |
 | source | C7–8 · Kayzel et essais montés ; C12 · Nyssara ; C19 · 8 avril |
-| note | Les jeunes spécimens sauvages ne sont pas automatiquement des Liens ; 9 cartographes = mission temporaire, pas stock additionnel. Rattachement documentaire aux Confins, dimension biologique d’origine non identifiée. |
+| note | Les jeunes spécimens sauvages ne sont pas automatiquement des Liens ; 9 cartographes = mission temporaire, pas stock additionnel. Rattachement documentaire aux Confins, dimension biologique d’origine non identifiée. 9 cartographes du Confins 6 C +3 D ; mission clôturée 15 avril 09h38, aucun perdu, pas une formation permanente additionnelle. |
 
 | Individus | Rang | Source | Note |
 | --- | --- | --- | --- |

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "014067dd6f9eea91",
-  "codex_version": "15",
-  "updated_at_utc": "2026-12-28T18:00:54+00:00",
-  "date_rp": "17 avril 1298 · 14h02",
+  "revision": "81579185065e138a",
+  "codex_version": "16",
+  "updated_at_utc": "2026-12-28T18:35:08+00:00",
+  "date_rp": "17 avril 1298 · 14h08",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -194,11 +194,11 @@
         "name": "Origine du Portail des Confins (non identifiée)",
         "status": "inconnu",
         "type": "Destination documentaire inconnue",
-        "summary": "La rupture de 1258 est connue mais l’état physique du passage naturel et le monde de destination ne sont pas établis. À distinguer du portail royal vers les Confins.",
+        "summary": "Portail naturel de 1258 localisé ouvert dans le massif septentrional le 15 avril 09h34–09h38. Dimension de destination inconnue, rang A historique non remesuré ; distinct du portail royal.",
         "places": [],
         "people": [],
         "time": "Non attesté.",
-        "source": "TXT16–19 7 avr. 08h14"
+        "source": "C21 15 avril 09h34–09h38 ; C22 15 avril 17h10"
       }
     ],
     "portals": [
@@ -268,9 +268,9 @@
         "to": "DIM-INCONNU-CONFINS",
         "destination": "Confins de Noire-Ronce",
         "type": "naturel",
-        "status": "inconnu",
-        "summary": "Rupture historique de 1258. Saëlan précise que l’état physique du passage aujourd’hui demeure inconnu. Ne pas le compter comme ouvert.",
-        "source": "TXT16–19 7 avr. 08h14"
+        "status": "Ouvert au dernier relevé",
+        "summary": "Rupture naturelle 1258 ; Edric (15 avril 09h34–09h38) localise l’ouverture toujours active dans le massif septentrional. Rang A historique de 1258, puissance contemporaine non remesurée. Destination dimensionnelle non identifiée. Aucun fermeture attestée ; ne pas intégrer aux 3 portails royaux.",
+        "source": "C21 15 avril 09h34–09h38 ; C22 15 avril 17h10"
       },
       {
         "id": "PORT-DERN-SEUIL",

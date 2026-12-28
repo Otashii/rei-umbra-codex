@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "014067dd6f9eea91",
-  "codex_version": "15",
-  "updated_at_utc": "2026-12-28T18:00:54+00:00",
-  "date_rp": "17 avril 1298 · 14h02",
+  "revision": "81579185065e138a",
+  "codex_version": "16",
+  "updated_at_utc": "2026-12-28T18:35:08+00:00",
+  "date_rp": "17 avril 1298 · 14h08",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -327,6 +327,45 @@
           }
         ],
         "limits": "Calibration à vide en préparation ; premier stockage 0,1 mana nécessite autorisation."
+      },
+      {
+        "id": "PROJ-BOT-EXP-001",
+        "name": "Maturation végétale expérimentale",
+        "domain": "Botanique",
+        "state": "Expérimental",
+        "owner": "Issen",
+        "source": "C23 14h06",
+        "results": [
+          {
+            "factor": 1,
+            "result": "Enracinement normal",
+            "state": "Observé"
+          },
+          {
+            "factor": 10,
+            "result": "Germination et premières pousses",
+            "state": "Observé"
+          },
+          {
+            "factor": 25,
+            "result": "Développement végétatif observable",
+            "state": "Observé"
+          },
+          {
+            "factor": 50,
+            "result": "Essai en cours sous surveillance renforcée",
+            "state": "Expérimental"
+          },
+          {
+            "factor_range": [
+              100,
+              1000
+            ],
+            "result": "En attente de validation progressive",
+            "state": "Non validé"
+          }
+        ],
+        "limits": "Herbes et graminées réagissent bien. Jeunes arbres : solidité des racines à vérifier. Pas de maturité fruitière, coefficient opérationnel général, rendement ou exportation confirmé. Lots originels intacts ; aucun stock chiffré."
       }
     ]
   },
@@ -831,7 +870,7 @@
   "biology": {
     "id": "EXP-BIO-EXPORT-001",
     "state": "ACTIF · premiers prélèvements reçus, attente spécimens fruitiers et essais",
-    "source": "C23 10h52–11h03",
+    "source": "C23 14h02–14h08",
     "groups": [
       {
         "id": "BIO-A",
@@ -878,7 +917,7 @@
       "+7 j",
       "Cycle reproductif suivant"
     ],
-    "result": "Premiers végétaux témoins installés ; aucun fruit exporté ni résultat d’export validé.",
+    "result": "Premiers spécimens plantés ; aucun fruit exporté ni résultat d’export validé. Serya confirme la nécessité de tester le retour en Aetharis à 14h08.",
     "native_free": "Réversion",
     "incorporated": "Stabilisation incertaine",
     "biologically_transformed": "Compatible sous conditions, non prouvé pour fruits complets.",

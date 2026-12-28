@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "014067dd6f9eea91",
-  "codex_version": "15",
-  "updated_at_utc": "2026-12-28T18:00:54+00:00",
-  "date_rp": "17 avril 1298 · 14h02",
+  "revision": "81579185065e138a",
+  "codex_version": "16",
+  "updated_at_utc": "2026-12-28T18:35:08+00:00",
+  "date_rp": "17 avril 1298 · 14h08",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -564,7 +564,8 @@
         "encounter": "Falaises de Noire-Ronce",
         "ranks": [
           "C",
-          "B"
+          "B",
+          "D"
         ],
         "morphology": "Créatures volantes ; anatomie de type wyverne et membranes alaires.",
         "abilities": "Vol, plongée, virages, reconnaissance aérienne et transport monté attestés. Souffle non confirmé pour Kayzel.",
@@ -588,7 +589,7 @@
           "VIS-046"
         ],
         "record_species": [],
-        "note": "Les jeunes spécimens sauvages ne sont pas automatiquement des Liens ; 9 cartographes = mission temporaire, pas stock additionnel. Rattachement documentaire aux Confins, dimension biologique d’origine non identifiée."
+        "note": "Les jeunes spécimens sauvages ne sont pas automatiquement des Liens ; 9 cartographes = mission temporaire, pas stock additionnel. Rattachement documentaire aux Confins, dimension biologique d’origine non identifiée. 9 cartographes du Confins 6 C +3 D ; mission clôturée 15 avril 09h38, aucun perdu, pas une formation permanente additionnelle."
       },
       {
         "id": "dragon",

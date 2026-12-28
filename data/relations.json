@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "014067dd6f9eea91",
-  "codex_version": "15",
-  "updated_at_utc": "2026-12-28T18:00:54+00:00",
-  "date_rp": "17 avril 1298 · 14h02",
+  "revision": "81579185065e138a",
+  "codex_version": "16",
+  "updated_at_utc": "2026-12-28T18:35:08+00:00",
+  "date_rp": "17 avril 1298 · 14h08",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -580,14 +580,19 @@
       "date": "14 avril 1298",
       "units": [
         [
+          "État-major",
+          "Kareth Voss / Borsan Mereth",
+          2
+        ],
+        [
           "Rempart",
           "Mavren Isk",
-          631
+          630
         ],
         [
           "Lances",
           "Rastan Olvek",
-          627
+          628
         ],
         [
           "Projection",
@@ -606,13 +611,8 @@
         ],
         [
           "Cadres à ventiler par corps",
-          "Cadres comptés séparément ; répartition à confirmer",
-          27
-        ],
-        [
-          "État-major",
-          "Cadres comptés séparément ; répartition à confirmer",
-          1
+          "Maïssé Irven (formation) / Julek Tor (infanterie) ; 24 autres cadres",
+          26
         ]
       ]
     },
@@ -779,7 +779,7 @@
       "name": "Wyvernes cartographes",
       "head": "Edric",
       "second": "Non attesté",
-      "date": "14 avril 1298",
+      "date": "15 avril 1298 · 09h38",
       "units": []
     }
   ]

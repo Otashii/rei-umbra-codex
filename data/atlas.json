@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "014067dd6f9eea91",
-  "codex_version": "15",
-  "updated_at_utc": "2026-12-28T18:00:54+00:00",
-  "date_rp": "17 avril 1298 · 14h02",
+  "revision": "81579185065e138a",
+  "codex_version": "16",
+  "updated_at_utc": "2026-12-28T18:35:08+00:00",
+  "date_rp": "17 avril 1298 · 14h08",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -426,7 +426,7 @@
     },
     "botanical_program": {
       "id": "PROJ-BOT-EXP-001",
-      "state": "Premiers végétaux témoins installés ; quantités et coefficients validés non communiqués.",
+      "state": "Premiers spécimens des Confins plantés ; essais par lots distincts, résultats partiels, aucune généralisation.",
       "target_factors": [
         1,
         10,
@@ -440,7 +440,7 @@
       "validated_on_live_crops": [],
       "excluded_historical_test_plots": true,
       "environment_time_factor": 1,
-      "source": "C23 11h31–11h46",
+      "source": "C23 14h06",
       "profiles": {
         "Germination": "Jeune plant viable",
         "Multiplication des semences": "Graines matures et viables",
@@ -470,7 +470,38 @@
           "Aucune création spontanée de végétaux"
         ],
         "note": "Banque existante compartimentée sans extension."
-      }
+      },
+      "observed_live_crop_factors": [
+        {
+          "factor": 1,
+          "result": "Enracinement normal",
+          "state": "Observé"
+        },
+        {
+          "factor": 10,
+          "result": "Germination et premières pousses",
+          "state": "Observé"
+        },
+        {
+          "factor": 25,
+          "result": "Développement végétatif observable",
+          "state": "Observé"
+        },
+        {
+          "factor": 50,
+          "result": "Essai en cours sous surveillance renforcée",
+          "state": "Expérimental"
+        },
+        {
+          "factor_range": [
+            100,
+            1000
+          ],
+          "result": "En attente de validation progressive",
+          "state": "Non validé"
+        }
+      ],
+      "note": "Herbes et graminées réagissent bien. Jeunes arbres : solidité des racines à vérifier. Pas de maturité fruitière, coefficient opérationnel général, rendement ou exportation confirmé. Lots originels intacts ; aucun stock chiffré."
     },
     "hydraulic_network": {
       "id": "HYD-001",
@@ -796,7 +827,7 @@
       "manager": "Issen",
       "support": "Voss",
       "location": "Confins · secteur sécurisé autour des Pierres Muettes",
-      "state": "Premiers lots reçus et début d’installation dans parcelles témoins ; quantités définitives inconnues",
+      "state": "Premiers spécimens des Confins en terre ; herbes et graminées réagissent bien, jeunes arbres à surveiller. Quantités inconnues.",
       "first_lots": "BOT-COL-001-A graines : réception ; B herbacées/mottes : réception ; C fougères/mousses : réception ; D jeunes plants : réception ; E sols/microbiote : quarantaine.",
       "types": [
         "Herbacées",
@@ -812,8 +843,8 @@
         "Microorganismes associés"
       ],
       "seed_bank_stock": null,
-      "source": "C23 11h31–11h46",
-      "note": "Prélèvements sauvages privilégiés ; premiers lots en observation normale, quantités non publiées. BOT-COL-002 famille Vael’shir demandé, non reçu."
+      "source": "C23 14h06",
+      "note": "Prélèvements sauvages privilégiés ; premiers lots plantés et essais accélérés sur échantillons distincts, aucune accélération des originaux. BOT-COL-002 non envoyé, déplacement à Veyl requis."
     },
     "technical_registry": {
       "id": "REG-TECH-001",
@@ -1982,7 +2013,7 @@
     "biological_export": {
       "id": "EXP-BIO-EXPORT-001",
       "state": "ACTIF · premiers prélèvements reçus, attente spécimens fruitiers et essais",
-      "source": "C23 10h52–11h03",
+      "source": "C23 14h02–14h08",
       "groups": [
         {
           "id": "BIO-A",
@@ -2029,7 +2060,7 @@
         "+7 j",
         "Cycle reproductif suivant"
       ],
-      "result": "Premiers végétaux témoins installés ; aucun fruit exporté ni résultat d’export validé.",
+      "result": "Premiers spécimens plantés ; aucun fruit exporté ni résultat d’export validé. Serya confirme la nécessité de tester le retour en Aetharis à 14h08.",
       "native_free": "Réversion",
       "incorporated": "Stabilisation incertaine",
       "biologically_transformed": "Compatible sous conditions, non prouvé pour fruits complets.",
@@ -12224,7 +12255,7 @@
       "note": "Anciennes positions jouées après CORR-0001 ; V2 était une simulation et non une construction."
     }
   ],
-  "atlas_source": "Chapitre 23 · 17 avril 1298 13h00–14h02",
+  "atlas_source": "Chapitre 23 · 17 avril 1298 14h02–14h08",
   "territorial_passages": [
     {
       "from": "Carrefour des portails",

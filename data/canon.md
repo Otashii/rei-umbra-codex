@@ -1,6 +1,6 @@
 # État canonique général
 
-Canon : 17 avril 1298 · 14h02 · révision 014067dd6f9eea91 · actualisation 2026-12-28T18:00:54+00:00. Lecture seule.
+Canon : 17 avril 1298 · 14h08 · révision 81579185065e138a · actualisation 2026-12-28T18:35:08+00:00. Lecture seule.
 
 **4878 Liens actifs · Mana 285/285 · Souverain : Rei Umbra.**
 
@@ -32,9 +32,9 @@ Portails : Auréliane, Confins de Noire-Ronce, Nhar-Kel. 24 catégories consult�
 | Dhorim | Forgeron | Mort lié conscient | Forge avec Hadrik. |
 | Hadrik | Forge | Spécialiste | Organisation de l’outillage. |
 | Narziel | Commandement Nhar-Kel | Mort lié | Commandant auprès de Maeris, quitte Bahamut. |
-| Atlas | Rang SS | Mort lié conscient | Dernier lien connu : 14 avril 22 h 43, 4 878e ; nommé le 15 avril à 08 h 33. |
-| Enclume | Colosse rang S | Mort lié conscient | Plaque mobile achevée, transit validé. |
-| Biscuit | Colosse | Mort lié conscient | Ancien enclos identifié dans secteur des colosses. |
+| Atlas | Rang SS | Mort lié conscient | Dernier lien connu : 14 avril 22 h 43, 4 878e ; nommé le 15 avril à 08 h 33. · 14h08 : promenade dans les Confins de Noire-Ronce, aucun Rappel. |
+| Enclume | Colosse rang S | Mort lié conscient | Plaque mobile achevée, transit validé. · 14h08 : promenade dans les Confins de Noire-Ronce, aucun Rappel. |
+| Biscuit | Colosse | Mort lié conscient | Ancien enclos identifié dans secteur des colosses. · 14h08 : promenade dans les Confins de Noire-Ronce, aucun Rappel. |
 | Nyssara | Wyverne | Créature liée | Monture utilisée lors de l’expédition de Maeris. |
 | Mogra | Sept Cercles | Spécialiste | Inscription runique royale. |
 | Nargul | Sept Cercles | Spécialiste | Inscription runique royale. |

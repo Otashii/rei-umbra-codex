@@ -1,6 +1,6 @@
 # Centre de recherche
 
-Canon : 17 avril 1298 · 14h02 · révision 014067dd6f9eea91 · actualisation 2026-12-28T18:00:54+00:00. Lecture seule.
+Canon : 17 avril 1298 · 14h08 · révision 81579185065e138a · actualisation 2026-12-28T18:35:08+00:00. Lecture seule.
 
 | ID | Nom | État | Responsable | Résultat documenté | Limites | Source |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19,6 +19,7 @@ Canon : 17 avril 1298 · 14h02 · révision 014067dd6f9eea91 · actualisation 20
 | EXP-RAP-URG-001 | Rappel automatique comptable | Simulation | Halvek / Sept Cercles | [{"cost":2,"count":1},{"cost":8,"count":4},{"cost":2,"count":25},{"cost":4,"count":100},{"cost":14,"count":1000},{"cost":58,"count":4878}] | Aucun Rappel ou prélèvement réel. | C23 11h56–12h12 |
 | PROJ-URG-001 | Accumulateurs runo-cristallins indépendants | Expérimental | Halvek / Falko | "URG-001 construit ; 4 prototypes à vide, aucune charge. Capacité 100/200 uniquement cible." | Aucune recharge native ou automatique. | C23 12h26–12h42 |
 | EXP-URG-ACC-001 | Accumulateurs runo-cristallins de mana souverain | Expérimental | Halvek / Falko / Sept Cercles | [{"composition":"Support runique natif","id":"ACC-EXP-01","state":"Assemblé à vide"},{"composition":"Cristal natif","id":"ACC-EXP-02","state":"Assemblé à vide"},{"composition":"Cristal et réseau runique","id":"ACC-EXP-03","state":"Assemblé à vide"},{"composition":"Structure multicouche","id":"ACC-EXP-04","state":"Assemblé à vide"}] | Calibration à vide en préparation ; premier stockage 0,1 mana nécessite autorisation. | C23 12h26–12h42 |
+| PROJ-BOT-EXP-001 | Maturation végétale expérimentale | Expérimental | Issen | [{"factor":1,"result":"Enracinement normal","state":"Observé"},{"factor":10,"result":"Germination et premières pousses","state":"Observé"},{"factor":25,"result":"Développement végétatif observable","state":"Observé"},{"factor":50,"result":"Essai en cours sous surveillance renforcée","state":"Expérimental"},{"factor_range":[100,1000],"result":"En attente de validation progressive","state":"Non validé"}] | Herbes et graminées réagissent bien. Jeunes arbres : solidité des racines à vérifier. Pas de maturité fruitière, coefficient opérationnel général, rendement ou exportation confirmé. Lots originels intacts ; aucun stock chiffré. | C23 14h06 |
 
 
 Les validations sur modèles artificiels ne sont pas une validation des véritables Liens.

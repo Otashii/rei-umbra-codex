@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "014067dd6f9eea91",
-  "codex_version": "15",
-  "updated_at_utc": "2026-12-28T18:00:54+00:00",
-  "date_rp": "17 avril 1298 · 14h02",
+  "revision": "81579185065e138a",
+  "codex_version": "16",
+  "updated_at_utc": "2026-12-28T18:35:08+00:00",
+  "date_rp": "17 avril 1298 · 14h08",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -2176,12 +2176,27 @@
       ]
     }
   ],
-  "source": "Chapitre 23 · 17 avril 1298 13h00–14h02",
+  "source": "Chapitre 23 · 17 avril 1298 14h02–14h08",
+  "knowledge_limits": {
+    "source": "C23 14h02–14h08",
+    "note": "Les Umbra ignorent les aménagements territoriaux/architecturaux récents ; aucune divulgation supplémentaire lors du repas. Lyria à Esmeran. Une visite du sanctuaire des Soleils et des plantations est envisagée, pas exécutée."
+  },
+  "mobile_giants": {
+    "names": [
+      "Biscuit",
+      "Atlas",
+      "L’Enclume de Khar-Dem"
+    ],
+    "position": "Confins de Noire-Ronce",
+    "activity": "Promenade commune ; pas de déplacement ordonné, aucun Rappel.",
+    "source": "C23 14h02–14h08",
+    "date_rp": "17 avril 1298 · 14h08"
+  },
   "links_actifs": 4878,
   "liens_registre_fiches": 4373,
   "morts_nommes_index": 79,
   "energy": {
-    "date_rp": "17 avril 1298 · 14h02",
+    "date_rp": "17 avril 1298 · 14h08",
     "mana_personnel": {
       "actuel": 285,
       "maximum": 285,
@@ -2782,7 +2797,7 @@
     },
     "botanical_program": {
       "id": "PROJ-BOT-EXP-001",
-      "state": "Premiers végétaux témoins installés ; quantités et coefficients validés non communiqués.",
+      "state": "Premiers spécimens des Confins plantés ; essais par lots distincts, résultats partiels, aucune généralisation.",
       "target_factors": [
         1,
         10,
@@ -2796,7 +2811,7 @@
       "validated_on_live_crops": [],
       "excluded_historical_test_plots": true,
       "environment_time_factor": 1,
-      "source": "C23 11h31–11h46",
+      "source": "C23 14h06",
       "profiles": {
         "Germination": "Jeune plant viable",
         "Multiplication des semences": "Graines matures et viables",
@@ -2826,7 +2841,38 @@
           "Aucune création spontanée de végétaux"
         ],
         "note": "Banque existante compartimentée sans extension."
-      }
+      },
+      "observed_live_crop_factors": [
+        {
+          "factor": 1,
+          "result": "Enracinement normal",
+          "state": "Observé"
+        },
+        {
+          "factor": 10,
+          "result": "Germination et premières pousses",
+          "state": "Observé"
+        },
+        {
+          "factor": 25,
+          "result": "Développement végétatif observable",
+          "state": "Observé"
+        },
+        {
+          "factor": 50,
+          "result": "Essai en cours sous surveillance renforcée",
+          "state": "Expérimental"
+        },
+        {
+          "factor_range": [
+            100,
+            1000
+          ],
+          "result": "En attente de validation progressive",
+          "state": "Non validé"
+        }
+      ],
+      "note": "Herbes et graminées réagissent bien. Jeunes arbres : solidité des racines à vérifier. Pas de maturité fruitière, coefficient opérationnel général, rendement ou exportation confirmé. Lots originels intacts ; aucun stock chiffré."
     },
     "hydraulic_network": {
       "id": "HYD-001",
@@ -3152,7 +3198,7 @@
       "manager": "Issen",
       "support": "Voss",
       "location": "Confins · secteur sécurisé autour des Pierres Muettes",
-      "state": "Premiers lots reçus et début d’installation dans parcelles témoins ; quantités définitives inconnues",
+      "state": "Premiers spécimens des Confins en terre ; herbes et graminées réagissent bien, jeunes arbres à surveiller. Quantités inconnues.",
       "first_lots": "BOT-COL-001-A graines : réception ; B herbacées/mottes : réception ; C fougères/mousses : réception ; D jeunes plants : réception ; E sols/microbiote : quarantaine.",
       "types": [
         "Herbacées",
@@ -3168,8 +3214,8 @@
         "Microorganismes associés"
       ],
       "seed_bank_stock": null,
-      "source": "C23 11h31–11h46",
-      "note": "Prélèvements sauvages privilégiés ; premiers lots en observation normale, quantités non publiées. BOT-COL-002 famille Vael’shir demandé, non reçu."
+      "source": "C23 14h06",
+      "note": "Prélèvements sauvages privilégiés ; premiers lots plantés et essais accélérés sur échantillons distincts, aucune accélération des originaux. BOT-COL-002 non envoyé, déplacement à Veyl requis."
     },
     "technical_registry": {
       "id": "REG-TECH-001",
@@ -4338,7 +4384,7 @@
     "biological_export": {
       "id": "EXP-BIO-EXPORT-001",
       "state": "ACTIF · premiers prélèvements reçus, attente spécimens fruitiers et essais",
-      "source": "C23 10h52–11h03",
+      "source": "C23 14h02–14h08",
       "groups": [
         {
           "id": "BIO-A",
@@ -4385,7 +4431,7 @@
         "+7 j",
         "Cycle reproductif suivant"
       ],
-      "result": "Premiers végétaux témoins installés ; aucun fruit exporté ni résultat d’export validé.",
+      "result": "Premiers spécimens plantés ; aucun fruit exporté ni résultat d’export validé. Serya confirme la nécessité de tester le retour en Aetharis à 14h08.",
       "native_free": "Réversion",
       "incorporated": "Stabilisation incertaine",
       "biologically_transformed": "Compatible sous conditions, non prouvé pour fruits complets.",
@@ -10690,19 +10736,19 @@
       "Atlas",
       "Rang SS",
       "Mort lié conscient",
-      "Dernier lien connu : 14 avril 22 h 43, 4 878e ; nommé le 15 avril à 08 h 33."
+      "Dernier lien connu : 14 avril 22 h 43, 4 878e ; nommé le 15 avril à 08 h 33. · 14h08 : promenade dans les Confins de Noire-Ronce, aucun Rappel."
     ],
     [
       "Enclume",
       "Colosse rang S",
       "Mort lié conscient",
-      "Plaque mobile achevée, transit validé."
+      "Plaque mobile achevée, transit validé. · 14h08 : promenade dans les Confins de Noire-Ronce, aucun Rappel."
     ],
     [
       "Biscuit",
       "Colosse",
       "Mort lié conscient",
-      "Ancien enclos identifié dans secteur des colosses."
+      "Ancien enclos identifié dans secteur des colosses. · 14h08 : promenade dans les Confins de Noire-Ronce, aucun Rappel."
     ],
     [
       "Nyssara",
@@ -10725,16 +10771,6 @@
   ],
   "audit_gaps": [
     {
-      "formation": "Kaelrathie",
-      "gap": "27 cadres génériques à répartir individuellement ; 6 anciens mages dans Runique en agrégat ; identifier les 3 ID transférés à Halvek, confirmer chaque rôle/grade et compte final par corps.",
-      "source": "kael"
-    },
-    {
-      "formation": "Trois Crocs",
-      "gap": "Répartition des 76 bannières par rang et subdivision non complète dans le V10.2 ; 4 rangs de pertes inconnus dont une collision ID VK-1-0004 (perte du 28 mars distincte).",
-      "source": "v102"
-    },
-    {
       "formation": "Korr",
       "gap": "Deux rangs de pertes manquants et un rôle ; 98 actifs, pas 102.",
       "source": "v102"
@@ -10751,7 +10787,7 @@
     },
     {
       "formation": "Dernier Seuil",
-      "gap": "Les 20 rangs ont été fixés collectivement ; croisement exact ID×rang manquant pour 14 ; 8E 9D 2C 1B confirmé.",
+      "gap": "20 rangs collectifs exacts ; 7 ID résolus (dont SAR-DS-011 D par déduction unique), croisement de 13 autres ID×rang manquant. 16 Sarthak/4 Tessari, 4 catégories de récupération avec matrices exactes.",
       "source": "sar_rank"
     },
     {
@@ -10765,9 +10801,24 @@
       "source": "latest_state"
     },
     {
+      "formation": "Kaelrathie",
+      "gap": "26 cadres à ventiler par corps (2 noms/rôles attestés, 24 anonymes), IDs des 3 opérateurs historiques sous Halvek et correspondance Gaïda/Lenzo, effectifs des subdivisions non communiqués. Borsan C état-major et Rastan C Lances imputés sans changer 1723.",
+      "source": "kael"
+    },
+    {
+      "formation": "Trois Crocs",
+      "gap": "76 bannières métiers×rangs retrouvés ; croisement exact vers corps final incomplet. Quatre pertes de rang réel inconnu, six survivants non ventilés au-delà des minima. Collision historique VK-1-0004 à arbitrer.",
+      "source": "v102"
+    },
+    {
       "formation": "Orcs du Sanctuaire",
-      "gap": "Affectation confirmée par le joueur ; retrouver ou faire confirmer la ventilation exacte des 66 (45 E + 21 D) entre corps et date du transfert, sans les ajouter deux fois ni les déclarer non affectés.",
+      "gap": "66 déjà affectés (45 E + 21 D) ; provenance 24+42 documentée, ventilation corps×rang actuelle inconnue. Ne pas additionner au 2544 historique.",
       "source": "sanctuaire_correction"
+    },
+    {
+      "formation": "Wyvernes cartographes",
+      "gap": "9 = 6 C et 3 D ; mission terminée, affectation permanente actuelle et identité de chaque wyverne à confirmer ; aucun double comptage avec Kayzel/Nyssara.",
+      "source": "latest_state"
     }
   ],
   "cognitive_diagnostics": {

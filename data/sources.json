@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "014067dd6f9eea91",
-  "codex_version": "15",
-  "updated_at_utc": "2026-12-28T18:00:54+00:00",
-  "date_rp": "17 avril 1298 · 14h02",
+  "revision": "81579185065e138a",
+  "codex_version": "16",
+  "updated_at_utc": "2026-12-28T18:35:08+00:00",
+  "date_rp": "17 avril 1298 · 14h08",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -35,7 +35,8 @@
     "c23_1025": "Chapitre 23 — 17 avril 1298, 10h06–10h25 : reliefs militaires, passages, gestion, recherche et apprentissage.",
     "c23_1103": "Chapitre 23, 17 avril 1298 10h25–11h03 : constructions et métrés, protocoles de restauration et de recherche, matériaux, équipements, essais inertes.",
     "c23_1146": "Chapitre 23 — 17 avril 1298 11h03–11h46 : Grand Carrefour, recyclage, restauration, passages et expérience Soleil noir.",
-    "c23_1212": "Chapitre 23 — 17 avril 1298 11h46–12h12 : réserve indépendante proposée, collecteurs, restitution et rappel simulé."
+    "c23_1212": "Chapitre 23 — 17 avril 1298 11h46–12h12 : réserve indépendante proposée, collecteurs, restitution et rappel simulé.",
+    "c23_1408": "C23 14h02–14h08 : corrections de continuité, position des géants, résultats botaniques"
   },
   "policy": "Références par chapitre, date RP, fichier et lignes. Identifiants de compte et URLs privées exclus."
 }

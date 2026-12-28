@@ -1,6 +1,6 @@
 # Références historiques
 
-Canon : 17 avril 1298 · 14h02 · révision 014067dd6f9eea91 · actualisation 2026-12-28T18:00:54+00:00. Lecture seule.
+Canon : 17 avril 1298 · 14h08 · révision 81579185065e138a · actualisation 2026-12-28T18:35:08+00:00. Lecture seule.
 
 <a id="voss"></a>
 ## voss
@@ -101,3 +101,7 @@ Chapitre 23 — 17 avril 1298 11h03–11h46 : Grand Carrefour, recyclage, restau
 <a id="c23_1212"></a>
 ## c23_1212
 Chapitre 23 — 17 avril 1298 11h46–12h12 : réserve indépendante proposée, collecteurs, restitution et rappel simulé.
+
+<a id="c23_1408"></a>
+## c23_1408
+C23 14h02–14h08 : corrections de continuité, position des géants, résultats botaniques

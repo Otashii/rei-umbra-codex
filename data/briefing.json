@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "014067dd6f9eea91",
-  "codex_version": "15",
-  "updated_at_utc": "2026-12-28T18:00:54+00:00",
-  "date_rp": "17 avril 1298 · 14h02",
+  "revision": "81579185065e138a",
+  "codex_version": "16",
+  "updated_at_utc": "2026-12-28T18:35:08+00:00",
+  "date_rp": "17 avril 1298 · 14h08",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -13,49 +13,49 @@
   "sovereign": "Rei Umbra",
   "queen": "Serya Vael’Shir",
   "location": "Auréliane · salle à manger familiale",
-  "source": "Chapitre 23 · 17 avril 1298 13h00–14h02",
-  "military_updated_rp": "17 avril 1298 · 14h02",
+  "source": "Chapitre 23 · 17 avril 1298 14h02–14h08",
+  "military_updated_rp": "17 avril 1298 · 14h08",
   "facts": [
     {
       "label": "Liens actifs",
       "value": 4878,
       "unit": null,
-      "source": "17 avril 1298 · 14h02",
+      "source": "17 avril 1298 · 14h08",
       "note": "Solde canonique ; ne pas additionner morts nommés, cohortes de provenance et fiches historiques."
     },
     {
       "label": "Mana personnel",
       "value": 285,
       "unit": "mana",
-      "source": "17 avril 1298 · 14h02",
+      "source": "17 avril 1298 · 14h08",
       "note": "Maximum 285"
     },
     {
       "label": "Soleil noir — réserve",
       "value": 197.1,
       "unit": "unités",
-      "source": "17 avril 1298 · 14h02",
+      "source": "17 avril 1298 · 14h08",
       "note": "Affectées 100 ; libres 97.1. Affectation ≠ extraction."
     },
     {
       "label": "Soleil noir — alimentation native autorisée",
       "value": false,
       "unit": null,
-      "source": "17 avril 1298 · 14h02",
+      "source": "17 avril 1298 · 14h08",
       "note": null
     },
     {
       "label": "Territoire",
       "value": 40000,
       "unit": "km²",
-      "source": "Chapitre 23 · 17 avril 1298 13h00–14h02",
+      "source": "Chapitre 23 · 17 avril 1298 14h02–14h08",
       "note": "4 parcelles répertoriées."
     },
     {
       "label": "Portails royaux actifs",
       "value": 3,
       "unit": null,
-      "source": "17 avril 1298 · 14h02",
+      "source": "17 avril 1298 · 14h08",
       "note": "Auréliane, Confins de Noire-Ronce, Nhar-Kel"
     },
     {
@@ -111,17 +111,11 @@
       "label": "Recensement des consciences",
       "value": 100,
       "unit": "%",
-      "source": "Chapitre 23 · 17 avril 1298 13h00–14h02",
+      "source": "Chapitre 23 · 17 avril 1298 14h02–14h08",
       "note": "Classification exhaustive : Non ; nouveaux éveils confirmés : 0."
     }
   ],
   "recent_events": [
-    {
-      "date_rp": "17 avr. 1298 · 12h12",
-      "title": "Collecteurs et réserve d’urgence",
-      "detail": "1384 collecteurs, 877,76m³ nominal ; étude URG-001 et demande Vael’shir.",
-      "source": "C23"
-    },
     {
       "date_rp": "17 avr. 1298 · 12h26",
       "title": "Réserve urgente et premiers tests",
@@ -150,6 +144,12 @@
       "date_rp": "17 avr. 1298 · 14h02",
       "title": "Déjeuner à Auréliane",
       "detail": "Rei, Serya, Nerys, Saëlan rejoignent Elenya et Malric à la salle à manger.",
+      "source": "C23"
+    },
+    {
+      "date_rp": "17 avr. 1298 · 14h08",
+      "title": "Déjeuner et premiers essais botaniques",
+      "detail": "Spécimens Confins plantés, premiers résultats ×1/×10/×25 ; lots ×50 en essai. Géants aux Confins, Umbra ignorent la refonte.",
       "source": "C23"
     }
   ],
@@ -249,7 +249,7 @@
       "name": "BOT-COL-001 · Collecte dans les Confins",
       "state": "En cours",
       "owner": "Issen / Voss",
-      "note": "Premiers lots reçus et début d’installation dans parcelles témoins ; quantités définitives inconnues"
+      "note": "Premiers spécimens des Confins en terre ; herbes et graminées réagissent bien, jeunes arbres à surveiller. Quantités inconnues."
     }
   ],
   "pending_deadlines": [
@@ -376,16 +376,8 @@
       "note": "Sols et emprises aménagés ; témoins préservés, pas de plantation spontanée."
     }
   ],
-  "research_limit_count": 15,
+  "research_limit_count": 16,
   "research_limits": [
-    {
-      "id": "EXP-REST-001",
-      "name": "Restauration accélérée",
-      "state": "Suspendu",
-      "owner": "Autorité / Saëlan",
-      "source": "C23 11h31–11h46",
-      "limits": "Aucune accélération sur véritables Liens."
-    },
     {
       "id": "EXP-DEC-TRANS-001",
       "name": "Transport automatisé déchets importés",
@@ -425,20 +417,18 @@
       "owner": "Halvek / Falko / Sept Cercles",
       "source": "C23 12h26–12h42",
       "limits": "Calibration à vide en préparation ; premier stockage 0,1 mana nécessite autorisation."
+    },
+    {
+      "id": "PROJ-BOT-EXP-001",
+      "name": "Maturation végétale expérimentale",
+      "state": "Expérimental",
+      "owner": "Issen",
+      "source": "C23 14h06",
+      "limits": "Herbes et graminées réagissent bien. Jeunes arbres : solidité des racines à vérifier. Pas de maturité fruitière, coefficient opérationnel général, rendement ou exportation confirmé. Lots originels intacts ; aucun stock chiffré."
     }
   ],
-  "audit_gap_count": 9,
+  "audit_gap_count": 10,
   "audit_gaps": [
-    {
-      "formation": "Kaelrathie",
-      "gap": "27 cadres génériques à répartir individuellement ; 6 anciens mages dans Runique en agrégat ; identifier les 3 ID transférés à Halvek, confirmer chaque rôle/grade et compte final par corps.",
-      "source": "kael"
-    },
-    {
-      "formation": "Trois Crocs",
-      "gap": "Répartition des 76 bannières par rang et subdivision non complète dans le V10.2 ; 4 rangs de pertes inconnus dont une collision ID VK-1-0004 (perte du 28 mars distincte).",
-      "source": "v102"
-    },
     {
       "formation": "Korr",
       "gap": "Deux rangs de pertes manquants et un rôle ; 98 actifs, pas 102.",
@@ -456,15 +446,25 @@
     },
     {
       "formation": "Dernier Seuil",
-      "gap": "Les 20 rangs ont été fixés collectivement ; croisement exact ID×rang manquant pour 14 ; 8E 9D 2C 1B confirmé.",
+      "gap": "20 rangs collectifs exacts ; 7 ID résolus (dont SAR-DS-011 D par déduction unique), croisement de 13 autres ID×rang manquant. 16 Sarthak/4 Tessari, 4 catégories de récupération avec matrices exactes.",
       "source": "sar_rank"
+    },
+    {
+      "formation": "Fouisseurs",
+      "gap": "37 après FOU-24 le 8 avril vs 38 annoncés plus tard ; Dominant classé B présumé à l’origine.",
+      "source": "txt19"
+    },
+    {
+      "formation": "Total 4 878",
+      "gap": "Mouvements, positions et identités des cohortes non intégralement renseignés ; solde souverain confirmé mais somme des fiches historiques non équivalente.",
+      "source": "latest_state"
     }
   ],
   "latest_change": {
-    "date_rp": "17 avril 1298 · 14h02",
-    "version": "15",
-    "event": "V3 exécutée 13h47, CORR-0002 et dépendances, 10 districts, 5 standards activés, 240 places périphériques et 71 affectations cotées, OUV-MON-001 opérationnel, 5 axes principaux confirmés. Totaux réseaux après travaux non communiqués. 14h02 à Auréliane.",
-    "type": "Canon + cartographie"
+    "date_rp": "17 avril 1298 · 14h08",
+    "version": "16",
+    "event": "Consolidation documentaire des formations, interface militaire et matrice des affectations/rangs ; premiers essais botaniques attestés, position des trois géants, continuité familiale. Aucun changement de solde. 11 dossiers, 332 lignes documentaires, 26 cadres kaelrathis à ventiler par corps (24 non nommés), 9 wyvernes 6C/3D ; aucune affectation inventée.",
+    "type": "Canon + documentation"
   },
   "limitations": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",

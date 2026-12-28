@@ -1,6 +1,6 @@
 # Journal souverain
 
-Canon : 17 avril 1298 · 14h02 · révision 014067dd6f9eea91 · actualisation 2026-12-28T18:00:54+00:00. Lecture seule.
+Canon : 17 avril 1298 · 14h08 · révision 81579185065e138a · actualisation 2026-12-28T18:35:08+00:00. Lecture seule.
 
 | Dossier | Type | État | Responsable | Échéance RP | Source | Note |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -71,5 +71,6 @@ Canon : 17 avril 1298 · 14h02 · révision 014067dd6f9eea91 · actualisation 20
 | 17 avr. 1298 · 13h00 | Plan directeur V2 (simulation) | 16 études lancées, 8 implantations candidates, 241 emplacements candidats du Carrefour ; A5/A8 jonction confirmée. Aucun travail exécuté. | C23 |
 | 17 avr. 1298 · 13h47 | PROJ-TERR-001 V3 exécutée | 8 structures déplacées, 10 districts organisés, 5 standards actifs, OUV-MON-001 en service, pas de perte. | C23 |
 | 17 avr. 1298 · 14h02 | Déjeuner à Auréliane | Rei, Serya, Nerys, Saëlan rejoignent Elenya et Malric à la salle à manger. | C23 |
+| 17 avr. 1298 · 14h08 | Déjeuner et premiers essais botaniques | Spécimens Confins plantés, premiers résultats ×1/×10/×25 ; lots ×50 en essai. Géants aux Confins, Umbra ignorent la refonte. | C23 |
 
 

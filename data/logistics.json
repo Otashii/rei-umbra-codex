@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "014067dd6f9eea91",
-  "codex_version": "15",
-  "updated_at_utc": "2026-12-28T18:00:54+00:00",
-  "date_rp": "17 avril 1298 · 14h02",
+  "revision": "81579185065e138a",
+  "codex_version": "16",
+  "updated_at_utc": "2026-12-28T18:35:08+00:00",
+  "date_rp": "17 avril 1298 · 14h08",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -41,11 +41,11 @@
       {
         "id": "BOT-COL-001",
         "name": "Collecte botanique",
-        "state": "Réception et installation témoin",
+        "state": "Premiers spécimens plantés",
         "quantity": null,
         "unit": "quantité en inventaire",
-        "source": "C23 11h31–11h46",
-        "notes": "Inventaire en cours, ne pas annoncer stock nul ou inventer quantités. Pommiers adultes en attente d’accord propriétaires."
+        "source": "C23 14h06",
+        "notes": "Herbes et graminées réagissent bien. Jeunes arbres : solidité des racines à vérifier. Pas de maturité fruitière, coefficient opérationnel général, rendement ou exportation confirmé. Lots originels intacts ; aucun stock chiffré."
       },
       {
         "id": "EXP-BIO-EXPORT-001",
@@ -598,7 +598,7 @@
       "manager": "Issen",
       "support": "Voss",
       "location": "Confins · secteur sécurisé autour des Pierres Muettes",
-      "state": "Premiers lots reçus et début d’installation dans parcelles témoins ; quantités définitives inconnues",
+      "state": "Premiers spécimens des Confins en terre ; herbes et graminées réagissent bien, jeunes arbres à surveiller. Quantités inconnues.",
       "first_lots": "BOT-COL-001-A graines : réception ; B herbacées/mottes : réception ; C fougères/mousses : réception ; D jeunes plants : réception ; E sols/microbiote : quarantaine.",
       "types": [
         "Herbacées",
@@ -614,8 +614,8 @@
         "Microorganismes associés"
       ],
       "seed_bank_stock": null,
-      "source": "C23 11h31–11h46",
-      "note": "Prélèvements sauvages privilégiés ; premiers lots en observation normale, quantités non publiées. BOT-COL-002 famille Vael’shir demandé, non reçu."
+      "source": "C23 14h06",
+      "note": "Prélèvements sauvages privilégiés ; premiers lots plantés et essais accélérés sur échantillons distincts, aucune accélération des originaux. BOT-COL-002 non envoyé, déplacement à Veyl requis."
     },
     "recycling": {
       "id": "PROJ-DEC-001",
@@ -901,7 +901,7 @@
     }
   },
   "energy": {
-    "date_rp": "17 avril 1298 · 14h02",
+    "date_rp": "17 avril 1298 · 14h08",
     "mana_personnel": {
       "actuel": 285,
       "maximum": 285,

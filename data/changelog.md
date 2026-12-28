@@ -1,6 +1,6 @@
 # Historique des modifications
 
-Canon : 17 avril 1298 · 14h02 · révision 014067dd6f9eea91 · actualisation 2026-12-28T18:00:54+00:00. Lecture seule.
+Canon : 17 avril 1298 · 14h08 · révision 81579185065e138a · actualisation 2026-12-28T18:35:08+00:00. Lecture seule.
 
 | Date RP | Version | Événement | Type |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@ Canon : 17 avril 1298 · 14h02 · révision 014067dd6f9eea91 · actualisation 20
 | 17 avril 1298 · 12h12 | 13 | 1384 collecteurs, 877,76m³ nominal ; URG-001 proposé, PASS089 réservé inactif, 88 actifs. EXP-SOL-REST/RAP-URG sans transfert réel ; BOT-COL-002 demandé. Fiches bâtiments, itinéraires et restauration. | Canon + documentation |
 | 17 avril 1298 · 13h00 | 14 | URG-001 construit, 89 passages, 192 ha du complexe cognitif translatés, registre corrections et anti-collision, six tests déchets, quatre prototypes à vide, attente Veyl. Refonte générale non exécutée. Graphe relationnel, bestiaire, diplomatie et briefing MJ ; ergonomie harmonisée. Plan directeur V2 simulé, REG-ENV/CART actifs, jonction A5/A8 confirmée ; 8 implantations, 10 districts, 241 places candidats, aucun déplacement réel supplémentaire. | Canon + documentation |
 | 17 avril 1298 · 14h02 | 15 | V3 exécutée 13h47, CORR-0002 et dépendances, 10 districts, 5 standards activés, 240 places périphériques et 71 affectations cotées, OUV-MON-001 opérationnel, 5 axes principaux confirmés. Totaux réseaux après travaux non communiqués. 14h02 à Auréliane. | Canon + cartographie |
+| 17 avril 1298 · 14h08 | 16 | Consolidation documentaire des formations, interface militaire et matrice des affectations/rangs ; premiers essais botaniques attestés, position des trois géants, continuité familiale. Aucun changement de solde. 11 dossiers, 332 lignes documentaires, 26 cadres kaelrathis à ventiler par corps (24 non nommés), 9 wyvernes 6C/3D ; aucune affectation inventée. | Canon + documentation |
 
 | Date RP | Registre militaire |
 | --- | --- |
@@ -29,5 +30,7 @@ Canon : 17 avril 1298 · 14h02 · révision 014067dd6f9eea91 · actualisation 20
 | 17 avril 1298 · 11h03 | Accueil initial COG-ACC / COG-MON, STD-RAP-ACC-001 actif ; aucun rappel exécuté, 4878 Liens inchangés. |
 | 17 avril 1298 · 11h46 | REG-REST-001 actif, durées naturelles conservées ; aucun nouveau Rappel, perte, rang, affectation ou éveil. |
 | 17 avril 1298 · 12h12 | EXP-RAP-URG-001 simulation seulement ; 4878 Liens actifs inchangés. |
+| 17 avril 1298 · 14h08 | Promenade commune Biscuit/Atlas/Enclume aux Confins attestée ; pas de nouveau Lien ni Rappel, effectifs inchangés. Relecture documentaire des formations. |
+| 17 avril 1298 · 14h08 — consolidation documentaire | 332 lignes de ventilation vérifiées, 11 dossiers ; solde 4 878 inchangé. Trois Crocs bases 1305/1137 et planchers ; Kaelrathie corrections Borsan/Rastan ; Wyvernes 9 (6C/3D), mission terminée. |
 
 

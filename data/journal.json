@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "014067dd6f9eea91",
-  "codex_version": "15",
-  "updated_at_utc": "2026-12-28T18:00:54+00:00",
-  "date_rp": "17 avril 1298 · 14h02",
+  "revision": "81579185065e138a",
+  "codex_version": "16",
+  "updated_at_utc": "2026-12-28T18:35:08+00:00",
+  "date_rp": "17 avril 1298 · 14h08",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -440,6 +440,12 @@
       "17 avr. 1298 · 14h02",
       "Déjeuner à Auréliane",
       "Rei, Serya, Nerys, Saëlan rejoignent Elenya et Malric à la salle à manger.",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 14h08",
+      "Déjeuner et premiers essais botaniques",
+      "Spécimens Confins plantés, premiers résultats ×1/×10/×25 ; lots ×50 en essai. Géants aux Confins, Umbra ignorent la refonte.",
       "C23"
     ]
   ]

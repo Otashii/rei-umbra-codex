@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "014067dd6f9eea91",
-  "codex_version": "15",
-  "updated_at_utc": "2026-12-28T18:00:54+00:00",
-  "date_rp": "17 avril 1298 · 14h02",
+  "revision": "81579185065e138a",
+  "codex_version": "16",
+  "updated_at_utc": "2026-12-28T18:35:08+00:00",
+  "date_rp": "17 avril 1298 · 14h08",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -544,10 +544,10 @@
     {
       "name": "Julek Tor",
       "rank": "D",
-      "grade": "Non attesté",
+      "grade": "Sous-officier (ancien titre attesté)",
       "army": "Armée kaelrathie",
-      "unit": "Infanterie ; ancien sous-officier",
-      "detail": "",
+      "unit": "Infanterie ; corps précis non communiqué",
+      "detail": "Se présente comme sous-officier, rôle de discipline de l’infanterie attesté ; grade actuel formel non réattribué. C20 10 avril 10h16–10h18, C21 14 avril 14h32.",
       "id": "",
       "source": "named",
       "date": "TXT 21 · 14 avril 1298",
@@ -811,11 +811,14 @@
       "grade": "Aucun grade",
       "army": "Indépendant",
       "unit": "Gardien",
-      "detail": "Conscience personnelle attestée.",
+      "detail": "Conscience personnelle attestée. Position rapportée 14h08 : Confins de Noire-Ronce, promenade commune, aucun Rappel.",
       "id": "GTR-001",
       "source": "c21",
       "date": "TXT 21 · 14 avril 1298",
-      "conscience": "Confirmée"
+      "conscience": "Confirmée",
+      "position": "Confins de Noire-Ronce",
+      "position_date": "17 avril 1298 · 14h08",
+      "position_source": "C23 14h02–14h08"
     },
     {
       "name": "L’Enclume de Khar-Dem",
@@ -823,11 +826,14 @@
       "grade": "Aucun grade",
       "army": "Indépendant",
       "unit": "Colosse",
-      "detail": "Plaque mobile achevée ; déplacement libre convenu.",
+      "detail": "Plaque mobile achevée ; déplacement libre convenu. Position rapportée 14h08 : Confins de Noire-Ronce, promenade commune, aucun Rappel.",
       "id": "",
       "source": "c23",
       "date": "17 avril",
-      "conscience": "Confirmée"
+      "conscience": "Confirmée",
+      "position": "Confins de Noire-Ronce",
+      "position_date": "17 avril 1298 · 14h08",
+      "position_source": "C23 14h02–14h08"
     },
     {
       "name": "Atlas",
@@ -835,11 +841,14 @@
       "grade": "Non attribué",
       "army": "Indépendant",
       "unit": "Colosse",
-      "detail": "4 878e Lien, 14 avril 22h43 ; nommé le 15 avril.",
+      "detail": "4 878e Lien, 14 avril 22h43 ; nommé le 15 avril. Position rapportée 14h08 : Confins de Noire-Ronce, promenade commune, aucun Rappel.",
       "id": "",
       "source": "atlas",
       "date": "14–15 avril",
-      "conscience": "Confirmée"
+      "conscience": "Confirmée",
+      "position": "Confins de Noire-Ronce",
+      "position_date": "17 avril 1298 · 14h08",
+      "position_source": "C23 14h02–14h08"
     },
     {
       "name": "Bahamut",
@@ -952,10 +961,10 @@
     {
       "name": "Sergent Gris",
       "rank": "D",
-      "grade": "Non attribué",
+      "grade": "Sergent (titre historique attesté)",
       "army": "Formations historiques",
       "unit": "Section du Roc",
-      "detail": "Dernier rang attesté dans les sources historiques ; conscience non déduite.",
+      "detail": "Dernier rang attesté dans les sources historiques ; conscience non déduite. Titre historique, grade actuel formel non réattribué.",
       "id": "",
       "source": "v11",
       "date": "1 avril 1298",
@@ -47251,7 +47260,10 @@
       "date": "14 avril 1298",
       "notes": "Rang A attesté ; distinct de toute autre créature.",
       "attempts": 1,
-      "species": "Non documentée"
+      "species": "Non documentée",
+      "position": "Confins de Noire-Ronce",
+      "position_date": "17 avril 1298 · 14h08",
+      "position_source": "C23 14h02–14h08"
     },
     {
       "id": "WNR-001",
@@ -47259,14 +47271,14 @@
       "rank": "C",
       "role": "Wyverne adulte",
       "army": "Créatures liées",
-      "unit": "Affectation à confirmer",
+      "unit": "Cartographie des Confins (mission temporaire achevée)",
       "state": "Lié (historique)",
       "conscience": "Non renseignée",
       "source": "v11",
       "date": "1 avril 1298",
-      "notes": "",
+      "notes": "Provenance Confins corrigée TXT16–19 ; deux adultes C parmi les neuf, mission achevée 15 avril 09h38. Aucune affectation permanente ensuite attestée.",
       "attempts": 1,
-      "species": "Non documentée"
+      "species": "Wyverne des Confins"
     },
     {
       "id": "WNR-002",
@@ -47274,14 +47286,14 @@
       "rank": "C",
       "role": "Wyverne adulte",
       "army": "Créatures liées",
-      "unit": "Affectation à confirmer",
+      "unit": "Cartographie des Confins (mission temporaire achevée)",
       "state": "Lié (historique)",
       "conscience": "Non renseignée",
       "source": "v11",
       "date": "1 avril 1298",
-      "notes": "",
+      "notes": "Provenance Confins corrigée TXT16–19 ; deux adultes C parmi les neuf, mission achevée 15 avril 09h38. Aucune affectation permanente ensuite attestée.",
       "attempts": 1,
-      "species": "Non documentée"
+      "species": "Wyverne des Confins"
     },
     {
       "id": "MAE-RC-001",
@@ -48381,7 +48393,7 @@
     {
       "id": "SAR-DS-011",
       "name": "",
-      "rank": "Non attesté",
+      "rank": "D",
       "role": "Cuirassé lourd",
       "army": "Dernier Seuil",
       "unit": "Sans unité permanente attestée",
@@ -48389,7 +48401,7 @@
       "conscience": "Non détectable",
       "source": "c23",
       "date": "17 avril 1298",
-      "notes": "Espèce : Sarthak ; 20 liés restaurés ; diagnostic actualisé à 08h00. Rang individuel absent si non explicitement fixé.",
+      "notes": "Espèce : Sarthak ; 20 liés restaurés ; diagnostic actualisé à 08h00. Rang individuel absent si non explicitement fixé. · Rang D déduit de manière unique du tableau 009–011 (2 D,1 C) après 009 D et 010 C attestés ; pas un relevé individuel distinct. C21 13 avril 21h31–21h34.",
       "attempts": null,
       "species": "Sarthak"
     },
@@ -68727,6 +68739,12 @@
       4878,
       "Solde actuel confirmé ; aucune nouvelle perte ou création annoncée.",
       "latest"
+    ],
+    [
+      "17 avril · 14h08",
+      4878,
+      "Solde inchangé ; les trois géants dans les Confins, aucun nouvel Appel ou Rappel.",
+      "c23_1408"
     ]
   ],
   "sources": {
@@ -68754,7 +68772,8 @@
     "c23_1025": "Chapitre 23 — 17 avril 1298, 10h06–10h25 : reliefs militaires, passages, gestion, recherche et apprentissage.",
     "c23_1103": "Chapitre 23, 17 avril 1298 10h25–11h03 : constructions et métrés, protocoles de restauration et de recherche, matériaux, équipements, essais inertes.",
     "c23_1146": "Chapitre 23 — 17 avril 1298 11h03–11h46 : Grand Carrefour, recyclage, restauration, passages et expérience Soleil noir.",
-    "c23_1212": "Chapitre 23 — 17 avril 1298 11h46–12h12 : réserve indépendante proposée, collecteurs, restitution et rappel simulé."
+    "c23_1212": "Chapitre 23 — 17 avril 1298 11h46–12h12 : réserve indépendante proposée, collecteurs, restitution et rappel simulé.",
+    "c23_1408": "C23 14h02–14h08 : corrections de continuité, position des géants, résultats botaniques"
   },
   "note": "Fiches historiques et refusées incluses ; ne pas confondre nombre de fiches avec Liens actifs. Positions seulement si attestées dans notes, aucune localisation inventée."
 }

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "014067dd6f9eea91",
-  "codex_version": "15",
-  "updated_at_utc": "2026-12-28T18:00:54+00:00",
-  "date_rp": "17 avril 1298 · 14h02",
+  "revision": "81579185065e138a",
+  "codex_version": "16",
+  "updated_at_utc": "2026-12-28T18:35:08+00:00",
+  "date_rp": "17 avril 1298 · 14h08",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -100,6 +100,12 @@
       "version": "15",
       "event": "V3 exécutée 13h47, CORR-0002 et dépendances, 10 districts, 5 standards activés, 240 places périphériques et 71 affectations cotées, OUV-MON-001 opérationnel, 5 axes principaux confirmés. Totaux réseaux après travaux non communiqués. 14h02 à Auréliane.",
       "type": "Canon + cartographie"
+    },
+    {
+      "date_rp": "17 avril 1298 · 14h08",
+      "version": "16",
+      "event": "Consolidation documentaire des formations, interface militaire et matrice des affectations/rangs ; premiers essais botaniques attestés, position des trois géants, continuité familiale. Aucun changement de solde. 11 dossiers, 332 lignes documentaires, 26 cadres kaelrathis à ventiler par corps (24 non nommés), 9 wyvernes 6C/3D ; aucune affectation inventée.",
+      "type": "Canon + documentation"
     }
   ],
   "military_updates": [
@@ -130,6 +136,14 @@
     [
       "17 avril 1298 · 12h12",
       "EXP-RAP-URG-001 simulation seulement ; 4878 Liens actifs inchangés."
+    ],
+    [
+      "17 avril 1298 · 14h08",
+      "Promenade commune Biscuit/Atlas/Enclume aux Confins attestée ; pas de nouveau Lien ni Rappel, effectifs inchangés. Relecture documentaire des formations."
+    ],
+    [
+      "17 avril 1298 · 14h08 — consolidation documentaire",
+      "332 lignes de ventilation vérifiées, 11 dossiers ; solde 4 878 inchangé. Trois Crocs bases 1305/1137 et planchers ; Kaelrathie corrections Borsan/Rastan ; Wyvernes 9 (6C/3D), mission terminée."
     ]
   ]
 }

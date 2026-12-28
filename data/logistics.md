@@ -1,13 +1,13 @@
 # Logistique et ressources
 
-Canon : 17 avril 1298 · 14h02 · révision 014067dd6f9eea91 · actualisation 2026-12-28T18:00:54+00:00. Lecture seule.
+Canon : 17 avril 1298 · 14h08 · révision 81579185065e138a · actualisation 2026-12-28T18:35:08+00:00. Lecture seule.
 
 | ID | Nom | État | Quantité | Unité | Notes | Source |
 | --- | --- | --- | --- | --- | --- | --- |
 | REG-MAT-001 | Stocks importés | Inventaire en cours | Non attesté | Non communiqué | Stocks réels séparés des modèles natifs. | C23 10h38–10h44 |
 | STD-DEC-001 | Tri et valorisation | ACTIF / DEC-001 construit | Non attesté | Non attesté | Réintégration native compatible opérationnelle ; recyclage physique importé, compostage en attente microorganismes. | C23 11h31–11h46 |
 | STD-EQUIP-001 | Matérialisation native inerte | ACTIF | 12 | stations | Coût personnel 0 ; équipements natifs non exportables. | C23 10h44–10h52 |
-| BOT-COL-001 | Collecte botanique | Réception et installation témoin | Non attesté | quantité en inventaire | Inventaire en cours, ne pas annoncer stock nul ou inventer quantités. Pommiers adultes en attente d’accord propriétaires. | C23 11h31–11h46 |
+| BOT-COL-001 | Collecte botanique | Premiers spécimens plantés | Non attesté | quantité en inventaire | Herbes et graminées réagissent bien. Jeunes arbres : solidité des racines à vérifier. Pas de maturité fruitière, coefficient opérationnel général, rendement ou exportation confirmé. Lots originels intacts ; aucun stock chiffré. | C23 14h06 |
 | EXP-BIO-EXPORT-001 | Compatibilité biologique externe | ACTIF · premiers prélèvements reçus, attente spécimens fruitiers et essais | 6 | groupes réservés | Premiers végétaux témoins installés ; aucun fruit exporté ni résultat d’export validé. | C23 11h31–11h46 |
 | STD-COL-DEC-001 | Collecteurs intelligents | Déploiement exécuté | 1384 | collecteurs | 877,76 m³ capacité totale nominale ; remplissage réel non communiqué ; XYZ individuels non publiés. | C23 11h56–12h12 |
 | BOT-COL-002 | Approvisionnement familial Vael’shir | Attente déplacement à Veyl | Non attesté | Non attesté | Aucune demande envoyée ; canal de communication précédemment inventé par le MJ et explicitement corrigé. Aucune acquisition attestée. | C23 12h26–12h42 |

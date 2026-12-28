@@ -1,6 +1,6 @@
 # Projets et chantiers
 
-Canon : 17 avril 1298 · 14h02 · révision 014067dd6f9eea91 · actualisation 2026-12-28T18:00:54+00:00. Lecture seule.
+Canon : 17 avril 1298 · 14h08 · révision 81579185065e138a · actualisation 2026-12-28T18:35:08+00:00. Lecture seule.
 
 | Projet | État | Responsables | Résultats / obstacles | Échéance |
 | --- | --- | --- | --- | --- |
@@ -9,7 +9,7 @@ Canon : 17 avril 1298 · 14h02 · révision 014067dd6f9eea91 · actualisation 20
 | Table cartographique souveraine | Terminé | Rei / Trent / Caeldran | PAL-CART-001 créée 08h45, table standard STD-CART-001 à 08h46 ; simulations seules, validation obligatoire. | Non attesté |
 | Subdivisions territoriales | En cours | Rei / Trent / Caeldran | STD-TERR-002 actif ; 4 parcelles et 16 secteurs militaires créés ; aucune région/district formel attesté. | Non attesté |
 | Complexe botanique BOT-001 | Terminé | Issen / Rei | 48 ha créés, premiers végétaux témoins installés ; stock individuel en inventaire, ×1. | Non attesté |
-| Banque centrale BOT-001-BAN | Terminé | Issen | 2 ha inclus dans BOT-001 ; conservation active, stock 0 ; registre opérationnel. | Non attesté |
+| Banque centrale BOT-001-BAN | Terminé | Issen | 2 ha inclus dans BOT-001 ; registre actif, stock 0 au relevé initial 09h09, stock réel actuel inconnu. | Non attesté |
 | Végétalisation / reboisement | En cours | Issen / Serya / Mirelya | STD-VEG-001 actif, 4 profils ; plantations en attente des stocks, aucun végétal créé. | Non attesté |
 | PROJ-TEMP-MIL-001 · Expérimentation temporelle | En cours | Varek / Trent / Halvek | STD-TEMP-MIL-001 actif, secteurs tous ×1 ; EXP-TEMP-MIL-001 lancé en 4 chambres MIL-05 sur modèles artificiels, 0/8 coefficients validés. | Non attesté |
 | MIL-01-EXP-001 · Complexe expérimental | En cours | Rei / Trent / Halvek | Construit Ø6000 m, essais sur modèles inertes ; tests réels verrouillés, limites du confinement non attestées. | Non attesté |
@@ -39,9 +39,9 @@ Canon : 17 avril 1298 · 14h02 · révision 014067dd6f9eea91 · actualisation 20
 | Surveillance des Confins | En cours | Voss / Edric | Maintenue sans alerte nouvelle. | Non attesté |
 | Plaque mobile de l’Enclume | Terminé | Trent / Halvek | Terminée, transit validé. | Non attesté |
 | Registre dynamique des projets architecturaux et territoriaux | Terminé | Rei / Trent / Caeldran | REG-PROJ-001 actif, état de validation, métrés et versions synchronisés avec Atlas. Les projets physiques nécessitent toujours validation. | Non attesté |
-| PROJ-BOT-EXP-001 | En cours | Issen | Huit groupes prêts ; premiers lots en attente des prélèvements BOT-COL-001, aucun coefficient validé sur plantes. | Non attesté |
+| PROJ-BOT-EXP-001 | En cours | Issen | ×1 enracinement, ×10 premières pousses, ×25 développement végétatif observé, ×50 en cours, ×100–1000 attente validation ; pas de coefficient opérationnel général ou fruit mûr confirmé. | Non attesté |
 | Automatisation des récoltes | À lancer | Issen / Trent | Récolte, tri et plantation nécessitent dispositifs ; aucun cycle lancé. | Non attesté |
-| BOT-COL-001 · Collecte dans les Confins | En cours | Issen / Voss | Premiers lots reçus et début d’installation dans parcelles témoins ; quantités définitives inconnues | Non attesté |
+| BOT-COL-001 · Collecte dans les Confins | En cours | Issen / Voss | Premiers spécimens des Confins en terre ; herbes et graminées réagissent bien, jeunes arbres à surveiller. Quantités inconnues. | Non attesté |
 | HYD-001 · Réseau hydrique territorial | En cours | Trent / Caeldran | Neuf ouvrages construits, 6 circuits ; 60 m³ stockés sur 60 000, nominal 12 000 m³/j, débits et potabilité complète en contrôle ; longueurs globales confirmées, XYZ individuels non communiqués. | Non attesté |
 | STD-GAL-001 · Galeries techniques | En cours | Trent / Caeldran | 18 460 m de galeries (12 840 principales, 5 620 secondaires). Raccordements et conduites : 67 960 m ; profils/XYZ individuels non communiqués. | Non attesté |
 | Équipements sanitaires résidentiels | Terminé | Rei / Autorité | Chalet, Maison I et appartements résidentiels adaptés ; eau chaude disponible après validation locale potabilité/évacuation. | Non attesté |
@@ -69,7 +69,7 @@ Canon : 17 avril 1298 · 14h02 · révision 014067dd6f9eea91 · actualisation 20
 | PROJ-ARCANA-001 | Terminé | Halvek / Vor’Ghar / Sept Cercles | 300 ha construits, 97 installations annoncées + 8 préexistantes ; aucun Huitième Cercle royal. | Non attesté |
 | PROJ-FOUDRE-001 | En cours | Tharok / Halvek | REL-03 spécialisé 60km², essais réels verrouillés, isolation en calibration. | Non attesté |
 | PROJ-COG-001 | Terminé | Saëlan / Maeris / Caeldran | 192ha translatés CORR-0001 puis CORR-0002 ; capacités inchangées, destinations repositionnées.  | Non attesté |
-| EXP-BIO-EXPORT-001 | En cours | Issen / Edric | Premiers végétaux témoins installés ; aucun fruit exporté ni résultat d’export validé. | Non attesté |
+| EXP-BIO-EXPORT-001 | En cours | Issen / Edric | Premiers spécimens plantés ; aucun fruit exporté ni résultat d’export validé. Serya confirme la nécessité de tester le retour en Aetharis à 14h08. | Non attesté |
 | PROJ-DEC-001 | Terminé | Trent / Caeldran / Issen | Réintégration native compatible opérationnelle ; recyclage physique importé, compostage en attente microorganismes. | Non attesté |
 | PROJ-CAR-TERR-001 | Terminé | Autorité | V3 72 occupées sur 241 places (169 libres) ; 89 passages domaine, 3 portails interd. | Non attesté |
 | REG-MAT-001 | Actif | Trent | Inventaire importé en cours. | Non attesté |

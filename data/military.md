@@ -1,6 +1,8 @@
 # Registre militaire consolidé
 
-Canon : 17 avril 1298 · 14h02 · révision 014067dd6f9eea91 · actualisation 2026-12-28T18:00:54+00:00. Lecture seule.
+Canon : 17 avril 1298 · 14h08 · révision 81579185065e138a · actualisation 2026-12-28T18:35:08+00:00. Lecture seule.
+
+[Ventilation détaillée des armées, rôles, rangs et affectations](army-detail.md) · [JSON](army-detail.json)
 
 ## Chaîne hiérarchique
 | Nom | Fonction | Autorité | Rang / statut |
@@ -21,7 +23,7 @@ Canon : 17 avril 1298 · 14h02 · révision 014067dd6f9eea91 · actualisation 20
 | Serya Vael’Shir | Reine | Non attesté | Vivante, titre royal ; aucun commandement militaire transmis par ce titre |
 
 ## Trois Crocs — 2544 (5 avril 1298)
-Chef : Gorvakh ; second : Kharzûg. 2 544 confirmés le 5 avril. V9.1 + 1 137 Varkhen + 76 bannières + 38 recrues + 7 maîtres − 19 pertes = 2 544. Matrices des cohortes détaillées ; rangs exacts des 4 pertes et croisement rang/unité des bannières restent à confirmer par MJ. Les 66 Orcs du Sanctuaire ont déjà été affectés selon la correction explicite du joueur ; retirés des formations prétendument non affectées. Voir le registre de provenance. Le chiffre de 2 544 est un instantané au 5 avril, pas un total actuel réconcilié.
+Chef : Gorvakh ; second : Kharzûg. 2 544 confirmés le 5 avril, instantané non réconcilié après correction des 66. Les matrices individuelles V9.1 (1 305) et Varkhen (1 137), métiers×rangs des deux bannières (76) et 19 pertes sont maintenant ventilés. Quatre pertes de rang non attesté donnent intervalles E1721–1725, D728–732, C81–83, B7, A1 ; minima simultanés non indépendants. Les 66 Orcs du Sanctuaire affectés selon joueur, non additionnables sans rapprochement.
 
 Rangs : Non ventilé.
 
@@ -113,33 +115,33 @@ Rangs : Non ventilé.
 | Avant-garde de Rhazgor | 6 | E=2, D=2 |  |
 | Poing du Général | 1 | E=1 |  |
 
-Réconciliation : {"pertes_connu":{"D":5,"E":10},"pertes_rang_a_confirmer":4,"pre_pertes":{"A":1,"B":7,"C":83,"D":737,"E":1735},"total":2544}
+Réconciliation : {"guaranteed_floor":{"A":1,"B":7,"C":81,"D":728,"E":1721},"historical_snapshot":"1er avril 1298 20h32, reconfirmé 5 avril 16h17","note":"Bornes par rang non indépendantes ; aucun total par rang arbitraire. Instantané 2 544 non réconcilié après correction des 66.","pertes_connu":{"D":5,"E":10},"pertes_rang_a_confirmer":4,"pre_pertes":{"A":1,"B":7,"C":83,"D":737,"E":1735},"surviving_rank_intervals":{"A":{"max":1,"min":1},"B":{"max":7,"min":7},"C":{"max":83,"min":81},"D":{"max":732,"min":728},"E":{"max":1725,"min":1721}},"total":2544,"unallocated_survivors_relative_to_floor":6,"unknown_losses_constraints":"1 Mur E/D/C, 1 Lances E/D/C, 1 Avant-garde porte-bouclier E/D, 1 Avant-garde lancier E/D ; source V9.1 + V11 p. 5–7,14"}
 
 ## Armée kaelrathie — 1723 (14 avril 1298)
-Chef : Kareth Voss ; second : Borsan Mereth. 1 723 = 1 609 + 114 ; 21 consciences. Matrice des métiers et rangs complète ; section générique de 27 cadres à ventiler et identité exacte des 3 mages transférés à confirmer. Les 3 mages hors armée sont déjà déduits.
+Chef : Kareth Voss ; second : Borsan Mereth. 1 723 = 1 609 + 114 ; E1402 D289 C28 B4 ; 21 consciences. Matrice métiers/rangs complète ; 26 cadres à ventiler par corps (2 noms/rôles attestés, 24 autres), 3 mages historiques hors armée confirmés Neyra Uth C, Esdrik Saol C, Ovelis Caëm D, ID du registre V11 non identifié. Borsan C et Rastan C imputés au bon corps. Le détail des corps est un plancher et le total courant est inchangé.
 
 Rangs : E=1402, D=289, C=28, B=4.
 
 | Subdivision | Responsable | Effectif / plancher |
 | --- | --- | --- |
-| Rempart | Mavren Isk | 631 |
-| Lances | Rastan Olvek | 627 |
+| État-major | Kareth Voss / Borsan Mereth | 2 |
+| Rempart | Mavren Isk | 630 |
+| Lances | Rastan Olvek | 628 |
 | Projection | Sovan Damar | 355 |
 | Génie | Hadrik Pell | 69 |
 | Runique | Falko Ried | 13 |
-| Cadres à ventiler par corps | Cadres comptés séparément ; répartition à confirmer | 27 |
-| État-major | Cadres comptés séparément ; répartition à confirmer | 1 |
+| Cadres à ventiler par corps | Maïssé Irven (formation) / Julek Tor (infanterie) ; 24 autres cadres | 26 |
 
 ### Subdivision × rang
 | Subdivision / métier | Effectif | Rangs | Date / remarque |
 | --- | --- | --- | --- |
-| Cadres à ventiler par corps | 27 | D=16, C=11 |  |
-| Génie | 69 | E=44, D=24, B=1 |  |
-| Lances | 627 | E=547, D=80 |  |
-| Projection | 355 | E=293, D=61, B=1 |  |
-| Rempart | 631 | E=518, D=106, C=7 |  |
-| Runique | 13 | C=10, B=1, D=2 |  |
-| État-major | 1 | B=1 |  |
+| État-major | 2 | B=1, C=1 | Deux titulaires nommés attestés ; Borsan retiré comptablement des gardes historiques, pas de double comptage. Autres éventuels cadres non attribués. |
+| Rempart | 630 | E=518, D=106, C=6 | Plancher 630, corrigé : Borsan C désormais état-major, ne reste pas compté dans les 13 gardes historiques. Mavren compris dans les 42 boucliers historiques ; Gaïda Holst E, Lenzo Bratt E, Edda Cromm C y sont affectés ; Gaïda/Lenzo ne sont pas assignables à un ID ou sous-catégorie précise. |
+| Lances | 628 | E=547, D=80, C=1 | Plancher corrigé à 628, avec Rastan C extrait des 27 cadres génériques du registre d’origine ; pas de sous-unité chiffrée supplémentaire attestée. |
+| Projection | 355 | E=293, D=61, B=1 | 355 minimum ; arbalétriers, éclaireurs, cavaliers en sections distinctes. Tilo est rattaché à Sovan tout en demeurant tireur spécial de Rei. Les montures ne sont pas comprises. |
+| Génie | 69 | E=44, D=24, B=1 | 69 minimum, Hadrik B et 68 sapeurs ; aucun grade individuel des autres sapeurs inféré. |
+| Runique | 13 | D=2, C=10, B=1 | 13 minimum = 7 recrutés de Voss (6 C+Falko B) + 6 anciens (4 C,2 D). Sous-divisions techniques précises non consignées ; coopération avec Halvek ne vaut pas transfert. |
+| Cadres à ventiler par corps | 26 | D=16, C=10 | 26 après Rastan. Deux sont nommément identifiés : Maïssé et Julek, fonctions attestées mais corps non attribué. 24 autres cadres (15 D,9 C) sans attribution nominative. Ce n’est pas une formation permanente. |
 
 ### Spécialité × rang
 | Subdivision / métier | Effectif | Rangs | Date / remarque |
@@ -165,7 +167,7 @@ Rangs : E=1402, D=289, C=28, B=4.
 | Éclaireur | 35 | E=29, D=6 |  |
 | Mages runiques historiques (après transfert de 3 au Corps de Magie) | 6 | D=2, C=4 |  |
 
-Matrice rôle → corps selon l’ordre officiel ; cadres génériques (23 officiers + 4 sous-officiers) restent à distribuer individuellement, six mages historiques ventilés par rang sans ID de transfert. Totaux par corps = plancher documenté, non ventilation définitive.
+C20 10 avr. 10h39–10h43 : cinq corps officiels, Voss général, Borsan second (grade d’origine garde C de la cohorte historique 114 ; retrait de son comptage du Rempart). Rastan commandant C (ancien officier C de la cohorte Voss 1 609 ; extraction d’un cadre générique). Les totaux de métier historique ne changent pas : seules les imputations par corps sont corrigées. Les 26 cadres restent 22 officiers et 4 sous-officiers, avec Maïssé C/Julek D connus, corps non communiqué ; 24 autres non ventilés. Totaux par corps = planchers documentés, pas de ventilation individuelle définitive.
 
 ## Armée de Nhar-Kel — 65 (14 avril 1298)
 Chef : Maeris ; second : Narziel. 65 : 63 anciens (13 E,32 D,14 C,4 B), Narziel C et Maeris (rang non fixé). Maeris générale ; Narziel commandant. Officiers subalternes non désignés. Aucune réorganisation supplémentaire jouée.
@@ -196,7 +198,7 @@ Rangs : E=13, D=32, C=15, B=4, À confirmer=1.
 | Commandement Maeris | 1 | Non ventilé | Rang explicitement NON ATTESTÉ par MJ le 14 avril 13h38. |
 
 ## Formations historiques — 396 (1 avril 1298)
-Chef : Varek ; second : Arven Korr. Instantané historique, ne pas sommer avec les chiffres actuels. Bahamut descend à 4 le 14 avril ; Corps de Magie accueille 3 Kaelrathis ; autres changements à rapprocher. Les matrices historiques de toutes les formations sont réintégrées avec corrections ultérieures sourcées.
+Chef : Varek ; second : Arven Korr. 396 est l’instantané du 1er avril. Korr 98 (planchers rangs), Garrik 90 (89 présents sans chef), Bestiale 27 après perte du 7/4, Magie 7 après transfert de 3 Kaelrathis, Bahamut 4 après transfert Narziel : états plus récents séparés, non additionnables. Mage Varnek n°2 D distinct d’Edric C.
 
 Rangs : Non ventilé.
 
@@ -308,10 +310,10 @@ Chef : Bahamut ; second : Non attesté. Narziel transféré à l’Armée de Nha
 
 Rangs : B=1, C=3.
 
-## Wyvernes cartographes — 9 (14 avril 1298)
-Chef : Edric ; second : Non attesté. Formation temporaire, aucun double comptage avec unités permanentes.
+## Wyvernes cartographes — 9 (15 avril 1298 · 09h38)
+Chef : Edric ; second : Non attesté. 9 wyvernes des Confins : 4 C+3 D du 9 février, 2 adultes C ajoutées. Kayzel et Nyssara exclues, Edric supervision hors effectif. C21 15 avril 09h38 clôt la cartographie 9/9, zéro perte. Mission temporaire achevée ; affectation permanente suivante non attestée.
 
-Rangs : Non ventilé.
+Rangs : C=6, D=3.
 
 ## Cohortes de provenance non additionnables
 | Nom | Effectif | Rangs | État | Note |
@@ -328,19 +330,20 @@ Rangs : Non ventilé.
 ## Points à arbitrer par le MJ
 | Formation | Point |
 | --- | --- |
-| Kaelrathie | 27 cadres génériques à répartir individuellement ; 6 anciens mages dans Runique en agrégat ; identifier les 3 ID transférés à Halvek, confirmer chaque rôle/grade et compte final par corps. |
-| Trois Crocs | Répartition des 76 bannières par rang et subdivision non complète dans le V10.2 ; 4 rangs de pertes inconnus dont une collision ID VK-1-0004 (perte du 28 mars distincte). |
 | Korr | Deux rangs de pertes manquants et un rôle ; 98 actifs, pas 102. |
 | Chevaux | 4 rangs non établis, dont Sombrevent. |
 | Nhar-Kel | Maeris : rang explicitement non attesté ; grades individuels des officiers 63 à confirmer. |
-| Dernier Seuil | Les 20 rangs ont été fixés collectivement ; croisement exact ID×rang manquant pour 14 ; 8E 9D 2C 1B confirmé. |
+| Dernier Seuil | 20 rangs collectifs exacts ; 7 ID résolus (dont SAR-DS-011 D par déduction unique), croisement de 13 autres ID×rang manquant. 16 Sarthak/4 Tessari, 4 catégories de récupération avec matrices exactes. |
 | Fouisseurs | 37 après FOU-24 le 8 avril vs 38 annoncés plus tard ; Dominant classé B présumé à l’origine. |
 | Total 4 878 | Mouvements, positions et identités des cohortes non intégralement renseignés ; solde souverain confirmé mais somme des fiches historiques non équivalente. |
-| Orcs du Sanctuaire | Affectation confirmée par le joueur ; retrouver ou faire confirmer la ventilation exacte des 66 (45 E + 21 D) entre corps et date du transfert, sans les ajouter deux fois ni les déclarer non affectés. |
+| Kaelrathie | 26 cadres à ventiler par corps (2 noms/rôles attestés, 24 anonymes), IDs des 3 opérateurs historiques sous Halvek et correspondance Gaïda/Lenzo, effectifs des subdivisions non communiqués. Borsan C état-major et Rastan C Lances imputés sans changer 1723. |
+| Trois Crocs | 76 bannières métiers×rangs retrouvés ; croisement exact vers corps final incomplet. Quatre pertes de rang réel inconnu, six survivants non ventilés au-delà des minima. Collision historique VK-1-0004 à arbitrer. |
+| Orcs du Sanctuaire | 66 déjà affectés (45 E + 21 D) ; provenance 24+42 documentée, ventilation corps×rang actuelle inconnue. Ne pas additionner au 2544 historique. |
+| Wyvernes cartographes | 9 = 6 C et 3 D ; mission terminée, affectation permanente actuelle et identité de chaque wyverne à confirmer ; aucun double comptage avec Kayzel/Nyssara. |
 
 
 ## Commande HRP de consolidation (non exécutée)
-(HRP : audit de consolidation canonique, sans avancer le temps, sans créer de Lien, modifier une affectation ni inventer d’historique. Consulte le registre du Codex et les TXT. Pour les données réellement absentes, procède à une consultation de l’Autorité de Nécropole / diagnostic des Liens et établis les rangs de référence actuels, en distinguant rang de puissance et grade. Réconcilie les 4 878 Liens actifs par armée → corps → subdivision → rôle → rang → espèce → affectation individuelle, avec ID existants, chefs, seconds, pertes et transferts. Ventile les 1 723 Kaelrathis, les 76 bannières, les 66 Orcs du Sanctuaire déjà affectés (45 E et 21 D ; provenance seule) et les quatre pertes orques de rang manquant ; précise les deux pertes de Korr, Maeris, les 4 chevaux, les 20 SAR-DS et le bilan des fouisseurs (37/38). Vérifie les totaux de chaque ligne et somme générale, sans compter deux fois les montures, réserves, transferts et morts nommés. Fournis une réponse structurée en tableaux Markdown ou JSON avec date RP et corrections explicites.)
+(HRP : consultation documentaire de l’Autorité de Nécropole et des Liens uniquement, sans avancer le temps, créer/reclasser/rappeler un Lien ni modifier une affectation. En t’appuyant sur le Codex, restitue la ventilation intégrale et actuelle des 4 878 Liens par armée → corps → subdivision → métier → rang de puissance → grade → espèce → affectation/position, ID existants, chefs et seconds, pertes et transferts. Les 1 723 Kaelrathis sont réconciliés ; précise corps des 26 cadres restants (Maïssé C/Julek D connus, 24 anonymes), ID historiques des trois opérateurs Halvek et Gaïda/Lenzo, sous-unités de ligne. Pour les Trois Crocs : réconcilie 2 544 historiques après affectation des 66 Orcs déjà liés (45 E,21 D) sans double compte ; précise répartition par corps des 76 bannières (métiers×rangs déjà récupérés), rangs des quatre pertes et collision d’ID VK-1-0004. Pour Korr : deux pertes de rang inconnu ; pour autres formations historiques : nouveaux effectifs et rôles/grades. Nhar-Kel : rang de Maeris non attesté, responsables secondaires et subdivisions effectives ; ne pas affecter MIL-15 sans décision. Dernier Seuil : croisement des 13 ID manquants par rang (8E 9D 2C 1B confirmé), 37/38 fouisseurs contradictoires, rangs des quatre chevaux, affectation des 9 wyvernes cartographes (6 C,3 D, mission terminée). Ne jamais assimiler un grade à un rang, additionner parents/enfants, montures, historiques, provenance ou transferts. Restitue tables JSON ou Markdown avec date RP et sources ; garde les inconnues explicites.)
 
 ## Registres d’entraînement et de recherche
 | Registre | État et paramètres |
