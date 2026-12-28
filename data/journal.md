@@ -1,6 +1,6 @@
 # Journal souverain
 
-Canon : 17 avril 1298 · 11h46 · révision dca17033053f4cb0 · actualisation 2026-12-28T16:51:51+00:00. Lecture seule.
+Canon : 17 avril 1298 · 12h12 · révision 0d3c136f6fc70320 · actualisation 2026-12-28T17:00:00+00:00. Lecture seule.
 
 | Dossier | Type | État | Responsable | Échéance RP | Source | Note |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14,6 +14,10 @@ Canon : 17 avril 1298 · 11h46 · révision dca17033053f4cb0 · actualisation 20
 | Préserver les 20 Sarthaks de l’usage contre leur peuple | Engagement | Promesse attestée | Rei | Non attesté | C21 Dernier Seuil | Affectations et volonté à confirmer, aucun ordre automatique. |
 | Intersection apparente COG-MON-001 / HYD-002 | Contrôle métrique | À arbitrer | Autorité / Caeldran | Non attesté | C23 11h03 et 09h23 | Le MJ indique que l’implantation définitive évite les hydriques existants, mais l’emprise XY de COG-MON-001 (X −3600 à −2000, Y +100 à +700) recouvre HYD-002 (centre −2100,+400, 100×80 m). Conserver les deux métrés source, demander arbitrage de niveaux/implantation ; ne pas déplacer automatiquement. |
 | Archives A5 / galerie ouest A8 | Contrôle métrique | À arbitrer | Caeldran / Autorité | Non attesté | C23 08h43 | Archives A5 X −42 à +10 Y +52 à +74 ; galerie ouest A8 X −47 à −37 Y −70 à +70. Intersection X −42 à −37, Y +52 à +70, 5×18m. Peut être jonction volontaire. |
+| Premier essai territorial déchets | Échéance indicative | Préparation | Trent | 17 avril 1298 · vers 12h20 | C23 11h46–11h56 | Estimation, pas garantie. |
+| Réserve d’urgence indépendante | Projet | Étude / prévisualisation | Halvek / Falko | Non attesté | C23 11h56–12h12 | Ne pas déplacer les 100 réservés avant validation. |
+| Approvisionnement familial BOT-COL-002 | Mission | Demande transmise | Serya / Issen | Non attesté | C23 11h56–12h12 | Aucune réception confirmée. |
+| Gravitation ×10 premier cycle | Échéance indicative | En cours | Halvek / Trent | 17 avril 1298 · vers 12h30 | C23 11h46–11h56 | Estimation, pas validation. |
 
 
 ## Chronologie
@@ -57,5 +61,7 @@ Canon : 17 avril 1298 · 11h46 · révision dca17033053f4cb0 · actualisation 20
 | 17 avr. 1298 · 11h18 | Grand Carrefour et recyclage construits | 71 passages ajoutés ; DEC-001 48 ha ; CAR-TERR-001 314,16 ha. | C23 |
 | 17 avr. 1298 · 11h29–11h31 | Conservation et calibration | Soleil I 197,3, épreuve à vide achevée, délais restauration retrouvés. | C23 |
 | 17 avr. 1298 · 11h46 | Transfert aller-retour et restauration | Soleil I 197,1, II vide ; 100 urgence intactes. Restauration accélérée suspendue. | C23 |
+| 17 avr. 1298 · 11h56 | Restitution royale, collecte | Programme restitution et Rappel simulé, collecteurs déployés. | C23 |
+| 17 avr. 1298 · 12h12 | Collecteurs et réserve d’urgence | 1384 collecteurs, 877,76m³ nominal ; étude URG-001 et demande Vael’shir. | C23 |
 
 

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "dca17033053f4cb0",
-  "codex_version": "12",
-  "updated_at_utc": "2026-12-28T16:51:51+00:00",
-  "date_rp": "17 avril 1298 · 11h46",
+  "revision": "0d3c136f6fc70320",
+  "codex_version": "13",
+  "updated_at_utc": "2026-12-28T17:00:00+00:00",
+  "date_rp": "17 avril 1298 · 12h12",
   "mode": "lecture seule",
   "rules": "CONSULTÉ ne signifie pas ACTIF. Les standards créés sans secteur désigné ne s’appliquent pas globalement.",
   "categories": [
@@ -5385,6 +5385,198 @@
       "historical": false,
       "copy_text": "Autorité de Nécropole, consultation du Grand Carrefour CAR-TERR-001 et des 88 passages actifs, métrés individuels et restrictions, sans exécution.",
       "copy_kind": "Reformulée (consultation uniquement)"
+    },
+    {
+      "id": "AU-240",
+      "group": "Énergie, collecte et mémoire des projets",
+      "name": "Programme de restitution royale",
+      "status": "ACTIF / ATTENTE",
+      "detail": "EXP-SOL-REST-001, aucun déficit ni transfert réel.",
+      "source": "C23 11h46–11h56",
+      "category_ids": [
+        "03",
+        "09",
+        "18",
+        "19",
+        "20"
+      ],
+      "topics": [
+        "architecture",
+        "energie",
+        "automatisation",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un programme expérimental de restitution du mana du Soleil noir I vers la réserve personnelle du souverain par la connexion spirituelle du Huitième Cercle, étude du rendement, du débit, de la stabilité extradimensionnelle et des mécanismes d'interruption, préservation des cent unités d'urgence, interdiction de dépasser la capacité personnelle maximale de 285 mana, aucune restitution effective sans déficit disponible et autorisation souveraine.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-241",
+      "group": "Énergie, collecte et mémoire des projets",
+      "name": "Rappel d’urgence simulé",
+      "status": "ACTIF / SIMULATION",
+      "detail": "EXP-RAP-URG-001, 58 mana comptables pour 4878, aucun rappel.",
+      "source": "C23 11h46–11h56",
+      "category_ids": [
+        "03",
+        "09",
+        "18",
+        "19",
+        "20"
+      ],
+      "topics": [
+        "architecture",
+        "energie",
+        "automatisation",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, expérimentation de l'alimentation directe du protocole de Rappel automatique d'urgence depuis la matrice des Soleils noirs, simulation des coûts du Codex V3, déclenchement individuel et collectif, délais de réaction, interruption, protection contre les déclenchements injustifiés et comptabilité énergétique, sans Rappel réel ni prélèvement de la réserve d'urgence.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-242",
+      "group": "Énergie, collecte et mémoire des projets",
+      "name": "Déployer collecteurs intelligents",
+      "status": "EXÉCUTÉ",
+      "detail": "1384 à 12h12, 877,76 m³ nominal, aucun transport territorial généralisé.",
+      "source": "C23 11h46–11h56",
+      "category_ids": [
+        "03",
+        "09",
+        "18",
+        "19",
+        "20"
+      ],
+      "topics": [
+        "architecture",
+        "energie",
+        "automatisation",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, déploiement permanent des collecteurs intelligents conformes à STD-COL-DEC-001 dans les installations existantes compatibles, bâtiments résidentiels, ateliers, casernes, complexes militaires, laboratoires, carrefours et espaces communs, adaptation des capacités aux usages, intégration automatique aux futures constructions et actualisation de l'Atlas dynamique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-243",
+      "group": "Énergie, collecte et mémoire des projets",
+      "name": "Consulter capacité Soleils",
+      "status": "CONSULTÉ",
+      "detail": "199,5 maximum historique observé, capacité maximale inconnue ; 197,1 actuellement.",
+      "source": "C23 11h46–11h56",
+      "category_ids": [
+        "03",
+        "09",
+        "18",
+        "19",
+        "20"
+      ],
+      "topics": [
+        "architecture",
+        "energie",
+        "automatisation",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, consultation approfondie des capacités maximales théoriques et attestées des Soleils noirs, stabilité selon la charge, densité énergétique, saturation des socles, débit de transfert, pertes cumulées, fonctionnement autonome du Huitième Cercle et possibilités de réduction des déperditions, sans création ni alimentation supplémentaire.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-244",
+      "group": "Énergie, collecte et mémoire des projets",
+      "name": "Consulter registre projets",
+      "status": "CONSULTÉ",
+      "detail": "REG-PROJ-001, échéances indicatives, pas garanties.",
+      "source": "C23 11h46–11h56",
+      "category_ids": [
+        "03",
+        "09",
+        "18",
+        "19",
+        "20"
+      ],
+      "topics": [
+        "architecture",
+        "energie",
+        "automatisation",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, consultation consolidée de REG-PROJ-001, état de tous les projets actifs, responsables, résultats obtenus, échéances, obstacles, validations nécessaires et propositions prioritaires, distinction des projets terminés, suspendus, expérimentaux et opérationnels.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-245",
+      "group": "Énergie, collecte et mémoire des projets",
+      "name": "Étudier réserve indépendante",
+      "status": "ÉTUDE FAVORABLE",
+      "detail": "PROJ-URG-001, 100/200 mana cibles runo-cristallines, aucune construction/alimentation.",
+      "source": "C23 11h56–12h12",
+      "category_ids": [
+        "03",
+        "09",
+        "18",
+        "19",
+        "20"
+      ],
+      "topics": [
+        "architecture",
+        "energie",
+        "automatisation",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude approfondie de faisabilité d'une réserve de mana d'urgence indépendante des Soleils noirs, comparaison des accumulateurs runiques, cristallins et spirituels, capacité initiale souhaitée de cent unités, alimentation volontaire par le mana souverain, conservation permanente, isolation physique et spirituelle, connexion exclusive au protocole de Rappel automatique d'urgence, absence de prélèvement sur les Soleils noirs après validation, aucune création spontanée de mana.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-246",
+      "group": "Énergie, collecte et mémoire des projets",
+      "name": "Prévisualiser sanctuaire urgence",
+      "status": "PROPOSÉ",
+      "detail": "PROJ-URG-SAN-001, URG-001 120×100 m, X2400 Y−3200 ; PASS089 réservé inactif.",
+      "source": "C23 11h56–12h12",
+      "category_ids": [
+        "03",
+        "09",
+        "18",
+        "19",
+        "20"
+      ],
+      "topics": [
+        "architecture",
+        "energie",
+        "automatisation",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, conception et prévisualisation d'un sanctuaire indépendant de réserve d'urgence, accumulateurs modulaires, circuits redondants, protections runiques et spirituelles, matrice de régulation, connexion au protocole de Rappel automatique, capacité extensible, accès contrôlés, raccordements routiers et techniques, implantation sans conflit territorial, aucune construction ni alimentation avant validation.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-247",
+      "group": "Énergie, collecte et mémoire des projets",
+      "name": "Registre collecteurs intelligent",
+      "status": "ACTIF",
+      "detail": "REG-COL-DEC-001, 1384, consolidation 19 zones et 6 modèles ; XYZ individuels non exportés.",
+      "source": "C23 11h56–12h12",
+      "category_ids": [
+        "03",
+        "09",
+        "18",
+        "19",
+        "20"
+      ],
+      "topics": [
+        "architecture",
+        "energie",
+        "automatisation",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un registre dynamique intégral des collecteurs intelligents déployés, identifiants individuels, coordonnées, bâtiments associés, capacités, catégories de déchets, stocks, état opérationnel et raccordements, consolidation des quantités et intégration à REG-TECH-001 et à l'Atlas dynamique.",
+      "copy_kind": "Originale"
     }
   ],
   "standards": [
@@ -6518,6 +6710,20 @@
         "AU-236"
       ],
       "copy_text": "Autorité de Nécropole, création d'un standard permanent de collecteurs intelligents de déchets, identification et tri des matières déposées, réintégration locale des matières natives inertes compatibles, séparation des matières importées récupérables, confinement des substances dangereuses, exclusion absolue des organismes vivants, corps et morts liés, intégration aux standards architecturaux et à REG-MAT-001.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "REG-COL-DEC-001",
+      "name": "Registre des collecteurs intelligents",
+      "type": "Registre permanent",
+      "status": "ACTIF",
+      "scope": "1384 collecteurs ; 877,76 m³ nominaux ; XYZ internes enregistrés en RP, non exportés.",
+      "category": "Logistique",
+      "source": "C23 11h56–12h12",
+      "related_commands": [
+        "AU-247"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un registre dynamique intégral des collecteurs intelligents déployés, identifiants individuels, coordonnées, bâtiments associés, capacités, catégories de déchets, stocks, état opérationnel et raccordements, consolidation des quantités et intégration à REG-TECH-001 et à l'Atlas dynamique.",
       "copy_kind": "Originale"
     }
   ],
@@ -7808,6 +8014,38 @@
     {
       "title": "C23 11h31–11h46 · commande joueur (ACTIF)",
       "text": "Autorité de Nécropole, intégration permanente à REG-REST-001 des délais canoniques de restauration naturelle, blessures légères quelques secondes à deux minutes, moyennes deux à dix minutes, graves dix à trente minutes, humanoïdes extrêmement endommagés trente à quatre-vingt-dix minutes, créatures massives extrêmement endommagées une à quatre heures, disponibilité immédiate après restauration complète, exclusion de toute modification sans validation souveraine."
+    },
+    {
+      "title": "C23 11h46–11h56 · commande joueur (ACTIF / ATTENTE)",
+      "text": "Autorité de Nécropole, création d'un programme expérimental de restitution du mana du Soleil noir I vers la réserve personnelle du souverain par la connexion spirituelle du Huitième Cercle, étude du rendement, du débit, de la stabilité extradimensionnelle et des mécanismes d'interruption, préservation des cent unités d'urgence, interdiction de dépasser la capacité personnelle maximale de 285 mana, aucune restitution effective sans déficit disponible et autorisation souveraine."
+    },
+    {
+      "title": "C23 11h46–11h56 · commande joueur (ACTIF / SIMULATION)",
+      "text": "Autorité de Nécropole, expérimentation de l'alimentation directe du protocole de Rappel automatique d'urgence depuis la matrice des Soleils noirs, simulation des coûts du Codex V3, déclenchement individuel et collectif, délais de réaction, interruption, protection contre les déclenchements injustifiés et comptabilité énergétique, sans Rappel réel ni prélèvement de la réserve d'urgence."
+    },
+    {
+      "title": "C23 11h46–11h56 · commande joueur (EXÉCUTÉ)",
+      "text": "Autorité de Nécropole, déploiement permanent des collecteurs intelligents conformes à STD-COL-DEC-001 dans les installations existantes compatibles, bâtiments résidentiels, ateliers, casernes, complexes militaires, laboratoires, carrefours et espaces communs, adaptation des capacités aux usages, intégration automatique aux futures constructions et actualisation de l'Atlas dynamique."
+    },
+    {
+      "title": "C23 11h46–11h56 · commande joueur (CONSULTÉ)",
+      "text": "Autorité de Nécropole, consultation approfondie des capacités maximales théoriques et attestées des Soleils noirs, stabilité selon la charge, densité énergétique, saturation des socles, débit de transfert, pertes cumulées, fonctionnement autonome du Huitième Cercle et possibilités de réduction des déperditions, sans création ni alimentation supplémentaire."
+    },
+    {
+      "title": "C23 11h46–11h56 · commande joueur (CONSULTÉ)",
+      "text": "Autorité de Nécropole, consultation consolidée de REG-PROJ-001, état de tous les projets actifs, responsables, résultats obtenus, échéances, obstacles, validations nécessaires et propositions prioritaires, distinction des projets terminés, suspendus, expérimentaux et opérationnels."
+    },
+    {
+      "title": "C23 11h56–12h12 · commande joueur (ÉTUDE FAVORABLE)",
+      "text": "Autorité de Nécropole, étude approfondie de faisabilité d'une réserve de mana d'urgence indépendante des Soleils noirs, comparaison des accumulateurs runiques, cristallins et spirituels, capacité initiale souhaitée de cent unités, alimentation volontaire par le mana souverain, conservation permanente, isolation physique et spirituelle, connexion exclusive au protocole de Rappel automatique d'urgence, absence de prélèvement sur les Soleils noirs après validation, aucune création spontanée de mana."
+    },
+    {
+      "title": "C23 11h56–12h12 · commande joueur (PROPOSÉ)",
+      "text": "Autorité de Nécropole, conception et prévisualisation d'un sanctuaire indépendant de réserve d'urgence, accumulateurs modulaires, circuits redondants, protections runiques et spirituelles, matrice de régulation, connexion au protocole de Rappel automatique, capacité extensible, accès contrôlés, raccordements routiers et techniques, implantation sans conflit territorial, aucune construction ni alimentation avant validation."
+    },
+    {
+      "title": "C23 11h56–12h12 · commande joueur (ACTIF)",
+      "text": "Autorité de Nécropole, création d'un registre dynamique intégral des collecteurs intelligents déployés, identifiants individuels, coordonnées, bâtiments associés, capacités, catégories de déchets, stocks, état opérationnel et raccordements, consolidation des quantités et intégration à REG-TECH-001 et à l'Atlas dynamique."
     }
   ],
   "magic_registry": {
@@ -8938,6 +9176,20 @@
         "AU-236"
       ],
       "copy_text": "Autorité de Nécropole, création d'un standard permanent de collecteurs intelligents de déchets, identification et tri des matières déposées, réintégration locale des matières natives inertes compatibles, séparation des matières importées récupérables, confinement des substances dangereuses, exclusion absolue des organismes vivants, corps et morts liés, intégration aux standards architecturaux et à REG-MAT-001.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "REG-COL-DEC-001",
+      "name": "Registre des collecteurs intelligents",
+      "type": "Registre permanent",
+      "status": "ACTIF",
+      "scope": "1384 collecteurs ; 877,76 m³ nominaux ; XYZ internes enregistrés en RP, non exportés.",
+      "category": "Logistique",
+      "source": "C23 11h56–12h12",
+      "related_commands": [
+        "AU-247"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un registre dynamique intégral des collecteurs intelligents déployés, identifiants individuels, coordonnées, bâtiments associés, capacités, catégories de déchets, stocks, état opérationnel et raccordements, consolidation des quantités et intégration à REG-TECH-001 et à l'Atlas dynamique.",
       "copy_kind": "Originale"
     }
   ]

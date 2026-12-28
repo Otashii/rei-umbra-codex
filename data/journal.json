@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "dca17033053f4cb0",
-  "codex_version": "12",
-  "updated_at_utc": "2026-12-28T16:51:51+00:00",
-  "date_rp": "17 avril 1298 · 11h46",
+  "revision": "0d3c136f6fc70320",
+  "codex_version": "13",
+  "updated_at_utc": "2026-12-28T17:00:00+00:00",
+  "date_rp": "17 avril 1298 · 12h12",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -103,6 +103,44 @@
         "owner": "Caeldran / Autorité",
         "source": "C23 08h43",
         "note": "Archives A5 X −42 à +10 Y +52 à +74 ; galerie ouest A8 X −47 à −37 Y −70 à +70. Intersection X −42 à −37, Y +52 à +70, 5×18m. Peut être jonction volontaire."
+      },
+      {
+        "id": "JRN-011",
+        "type": "Échéance indicative",
+        "name": "Premier essai territorial déchets",
+        "state": "Préparation",
+        "owner": "Trent",
+        "deadline_rp": "17 avril 1298 · vers 12h20",
+        "source": "C23 11h46–11h56",
+        "note": "Estimation, pas garantie."
+      },
+      {
+        "id": "JRN-012",
+        "type": "Projet",
+        "name": "Réserve d’urgence indépendante",
+        "state": "Étude / prévisualisation",
+        "owner": "Halvek / Falko",
+        "source": "C23 11h56–12h12",
+        "note": "Ne pas déplacer les 100 réservés avant validation."
+      },
+      {
+        "id": "JRN-013",
+        "type": "Mission",
+        "name": "Approvisionnement familial BOT-COL-002",
+        "state": "Demande transmise",
+        "owner": "Serya / Issen",
+        "source": "C23 11h56–12h12",
+        "note": "Aucune réception confirmée."
+      },
+      {
+        "id": "JRN-014",
+        "type": "Échéance indicative",
+        "name": "Gravitation ×10 premier cycle",
+        "state": "En cours",
+        "owner": "Halvek / Trent",
+        "deadline_rp": "17 avril 1298 · vers 12h30",
+        "source": "C23 11h46–11h56",
+        "note": "Estimation, pas validation."
       }
     ]
   },
@@ -333,6 +371,18 @@
       "17 avr. 1298 · 11h46",
       "Transfert aller-retour et restauration",
       "Soleil I 197,1, II vide ; 100 urgence intactes. Restauration accélérée suspendue.",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 11h56",
+      "Restitution royale, collecte",
+      "Programme restitution et Rappel simulé, collecteurs déployés.",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 12h12",
+      "Collecteurs et réserve d’urgence",
+      "1384 collecteurs, 877,76m³ nominal ; étude URG-001 et demande Vael’shir.",
       "C23"
     ]
   ]

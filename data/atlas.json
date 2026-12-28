@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "dca17033053f4cb0",
-  "codex_version": "12",
-  "updated_at_utc": "2026-12-28T16:51:51+00:00",
-  "date_rp": "17 avril 1298 · 11h46",
+  "revision": "0d3c136f6fc70320",
+  "codex_version": "13",
+  "updated_at_utc": "2026-12-28T17:00:00+00:00",
+  "date_rp": "17 avril 1298 · 12h12",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -713,7 +713,7 @@
       ],
       "seed_bank_stock": null,
       "source": "C23 11h31–11h46",
-      "note": "Inventaire en cours, ne pas annoncer stock nul ou inventer quantités. Pommiers adultes en attente d’accord propriétaires."
+      "note": "Prélèvements sauvages privilégiés ; premiers lots en observation normale, quantités non publiées. BOT-COL-002 famille Vael’shir demandé, non reçu."
     },
     "technical_registry": {
       "id": "REG-TECH-001",
@@ -844,14 +844,15 @@
       "operation": "Réintégration native compatible opérationnelle ; recyclage physique importé, compostage en attente microorganismes.",
       "collectors": {
         "id": "STD-COL-DEC-001",
-        "state": "ACTIF · déploiement général non effectué",
-        "source": "C23 11h31–11h46",
-        "note": "Matières volontairement déposées seulement ; aucun équipement porté ni organisme vivant ni corps/Lien."
+        "state": "DÉPLOIEMENT EXÉCUTÉ · 1384 collecteurs inventoriés",
+        "source": "C23 11h56–12h12",
+        "note": "Matières volontairement déposées seulement ; aucun équipement porté ni organisme vivant ni corps/Lien.",
+        "registry": "REG-COL-DEC-001"
       },
       "experiment": {
         "id": "EXP-DEC-TRANS-001",
-        "state": "ACTIF",
-        "source": "C23 11h31–11h46",
+        "state": "Transport mécanique fonctionnel sur inertes, premier territorial en préparation",
+        "source": "C23 11h56–12h12",
         "stations": {
           "DEC-EXP-01": "Transport mécanique",
           "DEC-EXP-02": "Conduits",
@@ -1156,7 +1157,7 @@
         "location": "MIL-05",
         "validated_levels": 1,
         "levels_total": 8,
-        "state": "×10 validé sur modèles, ×25 répété stable, ×50 premier cycle matériel stable ; anomalie de synchronisation localisée aux instruments, expérimental.",
+        "state": "×50 instruments recalibrés, nouveau cycle lancé ; modèle expérimental.",
         "target_factors": [
           10,
           25,
@@ -1169,7 +1170,7 @@
         ],
         "extreme_validation": false,
         "current_factor": 50,
-        "source": "C23 11h31–11h46",
+        "source": "C23 11h56–12h12",
         "results": [
           {
             "factor": 10,
@@ -1351,7 +1352,7 @@
       },
       "gravity_experiment": {
         "id": "EXP-GRAV-001",
-        "state": "×0, .25, .5, 1.5, 2, 3 et 5 premières stabilités matérielles observées ; ×10 préparation. Pas de validation complète.",
+        "state": "×10 premier essai matériel en cours ; aucun coefficient réel validé.",
         "location": "MIL-05",
         "rooms": 4,
         "room_details": {
@@ -1371,7 +1372,7 @@
           10
         ],
         "validated_levels": 0,
-        "source": "C23 11h31–11h46",
+        "source": "C23 11h56–12h12",
         "note": "Quatre chambres supplémentaires distinctes des 4 temporelles ; essais indépendants initialement. Aucun véritable mort lié ou vivant exposé.",
         "results": [
           {
@@ -1899,14 +1900,28 @@
         "REG-PASS-001",
         "STD-SIG-001"
       ],
-      "limits": "Trois portails interdimensionnels au carrefour historique conservés. Les arches inertes ne sont pas des passages actifs. Réservations automatiques, ouverture sur validation souveraine."
+      "limits": "Trois portails interdimensionnels au carrefour historique conservés. Les arches inertes ne sont pas des passages actifs. Réservations automatiques, ouverture sur validation souveraine.",
+      "reserved_pending": 1,
+      "reserved_passage": "PASS-TERR-089",
+      "free_unreserved": 169,
+      "note": "170 emplacements sans passage actif dont un réservé pour URG-001 ; 169 libres non réservés. 88 passages actifs, PASS-TERR-089 inactif."
     },
     "passage_register": {
       "id": "REG-PASS-001",
       "state": "ACTIF",
       "count": 88,
       "source": "C23 11h03–11h18",
-      "note": "Les coordonnées et dimensions individuelles manquantes ne doivent pas être déduites des centres de secteurs ou des bâtiments."
+      "note": "Les coordonnées et dimensions individuelles manquantes ne doivent pas être déduites des centres de secteurs ou des bâtiments.",
+      "reserved": [
+        {
+          "id": "PASS-TERR-089",
+          "from": "CAR-TERR-001",
+          "to": "URG-001",
+          "status": "RÉSERVÉ / INACTIF",
+          "source": "C23 11h56–12h12",
+          "note": "Pas de passage ouvert ni construction."
+        }
+      ]
     },
     "restoration_registry": {
       "id": "REG-REST-001",
@@ -1949,8 +1964,8 @@
       "limits": "Aucun retour d’un Lien détruit ; pas de résurrection biologique, pas d’éveil automatique, pas de modification de rang."
     },
     "geometry_audit": {
-      "date_rp": "17 avril 1298 · 11h46",
-      "scope": "191 entrées cartographiques après ajout des 2 complexes (bâtiments et repères, pas 191 bâtiments distincts). Audit XY des emprises indépendantes cotées et chevauchements du même niveau ; tracés et altitudes inconnus non vérifiables.",
+      "date_rp": "17 avril 1298 · 12h12",
+      "scope": "191 entrées cartographiques à 12h12, emprises bâties inchangées depuis 11h18 ; proposition URG-001 distincte. Audit des emprises indépendantes cotées ; tracés et altitudes inconnus non vérifiables.",
       "issues": [
         {
           "id": "GEO-001",
@@ -1979,10 +1994,197 @@
         "BOT-001 contient banque BOT-001-BAN 2ha ; pas un doublon.",
         "Centres identiques secteur MIL-01 et MIL-01-EXP-001, MIL-05 et MIL-05-ARCANA-001, MIL-12 et MIL-12-CAR-001, MIL-16 et MIL-16-PROD-001 : secteurs incluent complexes ; point de passage n’est pas bâtiment.",
         "Enceinte et palais, cour et monument, complexes et salles internes, galeries techniques jointives, niveaux différents (N3/N11) : chevauchements de fonction ou de niveau non assimilables à fusion.",
-        "CAR-TERR-001 et DEC-001 ne recouvrent aucun bâtiment indépendant coté dans l’état actuel."
+        "CAR-TERR-001 et DEC-001 ne recouvrent aucun bâtiment indépendant coté dans l’état actuel.",
+        "URG-001 proposé X2400 Y−3200, 120×100m, 1,4km du sanctuaire existant ; projection XY sans intersection avec autres emprises indépendantes cotées. Proposition uniquement, pas de construction."
       ],
       "limits": "Les centres militaires ou de réception des portails ne sont pas les XYZ des arches ; hauteurs, tracés de conduites et détails internes incomplets. Ne pas déplacer ni fusionner automatiquement.",
       "consultation": "Autorité de Nécropole, consultation et audit de cohérence géométrique de l’Atlas dynamique sans exécution : vérifier les emprises XYZ réellement construites de COG-MON-001 et HYD-002, actuellement superposées sur 8 000 m² en XY malgré la correction précédente ; vérifier Archives A5 et galerie ouest A8 au niveau Z0, intersection de 90 m². Distinguer jonction, niveau différent, inclusion volontaire et collision réelle ; fournir plans, cotes et propositions de correction sans déplacement ni construction, avec conservation des identifiants et historique."
+    },
+    "collector_registry": {
+      "id": "REG-COL-DEC-001",
+      "state": "ACTIF",
+      "count": 1384,
+      "nominal_total_m3": 877.76,
+      "actual_fill_m3": null,
+      "zones": [
+        {
+          "name": "Palais royal",
+          "first_id": "COL-0001",
+          "last_id": "COL-0048",
+          "count": 48
+        },
+        {
+          "name": "Casernes",
+          "first_id": "COL-0049",
+          "last_id": "COL-0120",
+          "count": 72
+        },
+        {
+          "name": "Ateliers de la Citadelle",
+          "first_id": "COL-0121",
+          "last_id": "COL-0168",
+          "count": 48
+        },
+        {
+          "name": "Écuries et espaces des créatures",
+          "first_id": "COL-0169",
+          "last_id": "COL-0192",
+          "count": 24
+        },
+        {
+          "name": "Espaces communs de la Citadelle",
+          "first_id": "COL-0193",
+          "last_id": "COL-0240",
+          "count": 48
+        },
+        {
+          "name": "Centre cognitif et restauration",
+          "first_id": "COL-0241",
+          "last_id": "COL-0432",
+          "count": 192
+        },
+        {
+          "name": "Complexe botanique",
+          "first_id": "COL-0433",
+          "last_id": "COL-0480",
+          "count": 48
+        },
+        {
+          "name": "Jardins d’Issen",
+          "first_id": "COL-0481",
+          "last_id": "COL-0492",
+          "count": 12
+        },
+        {
+          "name": "Entrepôts alimentaires",
+          "first_id": "COL-0493",
+          "last_id": "COL-0516",
+          "count": 24
+        },
+        {
+          "name": "Laboratoires biologique et spirituel",
+          "first_id": "COL-0517",
+          "last_id": "COL-0540",
+          "count": 24
+        },
+        {
+          "name": "Grand Carrefour territorial",
+          "first_id": "COL-0541",
+          "last_id": "COL-0636",
+          "count": 96
+        },
+        {
+          "name": "Secteurs militaires",
+          "first_id": "COL-0637",
+          "last_id": "COL-1020",
+          "count": 384
+        },
+        {
+          "name": "Académie militaire",
+          "first_id": "COL-1021",
+          "last_id": "COL-1084",
+          "count": 64
+        },
+        {
+          "name": "Complexe de production militaire",
+          "first_id": "COL-1085",
+          "last_id": "COL-1180",
+          "count": 96
+        },
+        {
+          "name": "Complexe de recherche magique",
+          "first_id": "COL-1181",
+          "last_id": "COL-1276",
+          "count": 96
+        },
+        {
+          "name": "Complexe de recyclage",
+          "first_id": "COL-1277",
+          "last_id": "COL-1324",
+          "count": 48
+        },
+        {
+          "name": "Chalet Nerys",
+          "first_id": "COL-1325",
+          "last_id": "COL-1330",
+          "count": 6
+        },
+        {
+          "name": "Maison aethérienne I",
+          "first_id": "COL-1331",
+          "last_id": "COL-1334",
+          "count": 4
+        },
+        {
+          "name": "Installations hydrauliques",
+          "first_id": "COL-1335",
+          "last_id": "COL-1384",
+          "count": 50
+        }
+      ],
+      "models": [
+        {
+          "name": "Domestique",
+          "count": 224,
+          "unit_capacity_l": 60,
+          "total_capacity_m3": 13.44
+        },
+        {
+          "name": "Collectif",
+          "count": 608,
+          "unit_capacity_l": 240,
+          "total_capacity_m3": 145.92
+        },
+        {
+          "name": "Industriel",
+          "count": 232,
+          "unit_capacity_l": 1000,
+          "total_capacity_m3": 232.0
+        },
+        {
+          "name": "Biologique",
+          "count": 128,
+          "unit_capacity_l": 500,
+          "total_capacity_m3": 64.0
+        },
+        {
+          "name": "Sécurisé",
+          "count": 112,
+          "unit_capacity_l": 200,
+          "total_capacity_m3": 22.4
+        },
+        {
+          "name": "Monumental",
+          "count": 80,
+          "unit_capacity_l": 5000,
+          "total_capacity_m3": 400.0
+        }
+      ],
+      "source": "C23 11h56–12h12",
+      "note": "Les groupes des complexes militaires spécialisés sont distincts des groupes communs. Coordonnées et modèles individuels enregistrés en RP mais non exportés ; ne pas inventer attribution ou XYZ. Remplissage réel non communiqué."
+    },
+    "botanical_family_collection": {
+      "id": "BOT-COL-002",
+      "state": "DEMANDE TRANSMISE / réception en attente",
+      "owner": "Serya / famille Vael’shir / Issen",
+      "source": "C23 11h56–12h12",
+      "requested": [
+        "Pommes",
+        "Poires",
+        "Prunes",
+        "Cerises",
+        "Fraises",
+        "Framboises",
+        "Baies",
+        "Jeunes plants",
+        "Greffons",
+        "Boutures",
+        "Graines",
+        "Bulbes",
+        "Plantes aromatiques et médicinales",
+        "Substrats biologiques"
+      ],
+      "note": "Demande, pas inventaire ni acquisition effective ; privilégier prélèvements sauvages et approvisionnement familial."
     }
   },
   "structures": [
@@ -5279,6 +5481,28 @@
         }
       ],
       "portals": "88 passages territoriaux, 3 portails interdimensionnels."
+    },
+    {
+      "date_rp": "17 avril 1298 · 12h12",
+      "source": "C23 11h56–12h12",
+      "changes": [
+        {
+          "id": "REG-COL-DEC-001",
+          "state": "DÉPLOYÉ",
+          "detail": "1384 collecteurs, 877,76m³ nominal, coordonnées individuelles non exportées."
+        },
+        {
+          "id": "PROJ-URG-SAN-001",
+          "state": "PROPOSÉ",
+          "detail": "URG-001 120×100m, X2400 Y−3200 ; non construit, raccordements estimés seulement."
+        },
+        {
+          "id": "PASS-TERR-089",
+          "state": "RÉSERVÉ INACTIF",
+          "detail": "Vers futur sanctuaire d’urgence ; ne pas compter dans 88 actifs."
+        }
+      ],
+      "portals": "88 passages territoriaux actifs et 3 interdimensionnels ; 1 réservé inactif."
     }
   ],
   "historical_versions": [
@@ -5559,7 +5783,7 @@
       "note": "Les neuf ouvrages cotés ont été matérialisés aux mêmes implantations à 09h23–09h29. Emprises historiques non additionnables."
     }
   ],
-  "atlas_source": "Chapitre 23 · 17 avril 1298 11h03–11h46",
+  "atlas_source": "Chapitre 23 · 17 avril 1298 11h46–12h12",
   "territorial_passages": [
     {
       "from": "Carrefour des portails",
@@ -7033,7 +7257,48 @@
       "note": "Passage technique ; XYZ individuel non communiqué."
     }
   ],
-  "proposals": [],
+  "proposals": [
+    {
+      "id": "PROJ-URG-SAN-001",
+      "proposed_structure_id": "URG-001",
+      "name": "Sanctuaire de réserve d’urgence",
+      "state": "PRÉVISUALISATION · NON CONSTRUIT",
+      "status": "PRÉVISUALISATION · NON CONSTRUIT",
+      "x": 2400,
+      "y": -3200,
+      "dx": 120,
+      "dy": 100,
+      "area_ha": 1.2,
+      "levels_m": [
+        0,
+        -8,
+        -18,
+        -26
+      ],
+      "levels_note": "RDC, deux sous-sols, fondations ; cotes proposées",
+      "distance_from_soleils_m": 1400,
+      "owners": "Halvek / Falko / Vor’Ghar",
+      "source": "C23 11h56–12h12",
+      "installations": {
+        "Chambres énergétiques": 2,
+        "Emplacements accumulateurs": 20,
+        "Matrices redondantes": 2,
+        "Chambres expérimentales": 4,
+        "Postes surveillance": 2,
+        "Enceintes protectrices": 3,
+        "Salle contrôle": 1,
+        "Atelier maintenance": 1,
+        "Réception territoriale": 1
+      },
+      "estimated_connections": {
+        "road_m": 1600,
+        "gallery_m": 1450,
+        "pipe_m": 2100,
+        "reserved_passage": "PASS-TERR-089"
+      },
+      "note": "Estimation, aucun raccordement ou bâtiment construit. Aucun conflit XY identifié dans le relevé coté, Z et réseaux enterrés incomplets."
+    }
+  ],
   "proposal_history": [
     {
       "id": "PROJ-ACAD-001",

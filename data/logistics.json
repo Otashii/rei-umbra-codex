@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "dca17033053f4cb0",
-  "codex_version": "12",
-  "updated_at_utc": "2026-12-28T16:51:51+00:00",
-  "date_rp": "17 avril 1298 · 11h46",
+  "revision": "0d3c136f6fc70320",
+  "codex_version": "13",
+  "updated_at_utc": "2026-12-28T17:00:00+00:00",
+  "date_rp": "17 avril 1298 · 12h12",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -59,10 +59,19 @@
       {
         "id": "STD-COL-DEC-001",
         "name": "Collecteurs intelligents",
-        "state": "Standard actif, pas de déploiement général",
+        "state": "Déploiement exécuté",
+        "quantity": 1384,
+        "source": "C23 11h56–12h12",
+        "notes": "877,76 m³ capacité totale nominale ; remplissage réel non communiqué ; XYZ individuels non publiés.",
+        "unit": "collecteurs"
+      },
+      {
+        "id": "BOT-COL-002",
+        "name": "Approvisionnement familial Vael’shir",
+        "state": "Demande transmise",
         "quantity": null,
-        "source": "C23 11h31–11h46",
-        "notes": "Uniquement déchets déposés ; 4 stations expérimentales dans DEC-001."
+        "source": "C23 11h56–12h12",
+        "notes": "Demande, pas inventaire ni acquisition effective ; privilégier prélèvements sauvages et approvisionnement familial."
       }
     ]
   },
@@ -519,7 +528,7 @@
       ],
       "seed_bank_stock": null,
       "source": "C23 11h31–11h46",
-      "note": "Inventaire en cours, ne pas annoncer stock nul ou inventer quantités. Pommiers adultes en attente d’accord propriétaires."
+      "note": "Prélèvements sauvages privilégiés ; premiers lots en observation normale, quantités non publiées. BOT-COL-002 famille Vael’shir demandé, non reçu."
     },
     "recycling": {
       "id": "PROJ-DEC-001",
@@ -549,14 +558,15 @@
       "operation": "Réintégration native compatible opérationnelle ; recyclage physique importé, compostage en attente microorganismes.",
       "collectors": {
         "id": "STD-COL-DEC-001",
-        "state": "ACTIF · déploiement général non effectué",
-        "source": "C23 11h31–11h46",
-        "note": "Matières volontairement déposées seulement ; aucun équipement porté ni organisme vivant ni corps/Lien."
+        "state": "DÉPLOIEMENT EXÉCUTÉ · 1384 collecteurs inventoriés",
+        "source": "C23 11h56–12h12",
+        "note": "Matières volontairement déposées seulement ; aucun équipement porté ni organisme vivant ni corps/Lien.",
+        "registry": "REG-COL-DEC-001"
       },
       "experiment": {
         "id": "EXP-DEC-TRANS-001",
-        "state": "ACTIF",
-        "source": "C23 11h31–11h46",
+        "state": "Transport mécanique fonctionnel sur inertes, premier territorial en préparation",
+        "source": "C23 11h56–12h12",
         "stations": {
           "DEC-EXP-01": "Transport mécanique",
           "DEC-EXP-02": "Conduits",
@@ -565,10 +575,196 @@
         },
         "note": "Dans DEC-001, aucune extension ni généralisation validée."
       }
+    },
+    "collectors": {
+      "id": "REG-COL-DEC-001",
+      "state": "ACTIF",
+      "count": 1384,
+      "nominal_total_m3": 877.76,
+      "actual_fill_m3": null,
+      "zones": [
+        {
+          "name": "Palais royal",
+          "first_id": "COL-0001",
+          "last_id": "COL-0048",
+          "count": 48
+        },
+        {
+          "name": "Casernes",
+          "first_id": "COL-0049",
+          "last_id": "COL-0120",
+          "count": 72
+        },
+        {
+          "name": "Ateliers de la Citadelle",
+          "first_id": "COL-0121",
+          "last_id": "COL-0168",
+          "count": 48
+        },
+        {
+          "name": "Écuries et espaces des créatures",
+          "first_id": "COL-0169",
+          "last_id": "COL-0192",
+          "count": 24
+        },
+        {
+          "name": "Espaces communs de la Citadelle",
+          "first_id": "COL-0193",
+          "last_id": "COL-0240",
+          "count": 48
+        },
+        {
+          "name": "Centre cognitif et restauration",
+          "first_id": "COL-0241",
+          "last_id": "COL-0432",
+          "count": 192
+        },
+        {
+          "name": "Complexe botanique",
+          "first_id": "COL-0433",
+          "last_id": "COL-0480",
+          "count": 48
+        },
+        {
+          "name": "Jardins d’Issen",
+          "first_id": "COL-0481",
+          "last_id": "COL-0492",
+          "count": 12
+        },
+        {
+          "name": "Entrepôts alimentaires",
+          "first_id": "COL-0493",
+          "last_id": "COL-0516",
+          "count": 24
+        },
+        {
+          "name": "Laboratoires biologique et spirituel",
+          "first_id": "COL-0517",
+          "last_id": "COL-0540",
+          "count": 24
+        },
+        {
+          "name": "Grand Carrefour territorial",
+          "first_id": "COL-0541",
+          "last_id": "COL-0636",
+          "count": 96
+        },
+        {
+          "name": "Secteurs militaires",
+          "first_id": "COL-0637",
+          "last_id": "COL-1020",
+          "count": 384
+        },
+        {
+          "name": "Académie militaire",
+          "first_id": "COL-1021",
+          "last_id": "COL-1084",
+          "count": 64
+        },
+        {
+          "name": "Complexe de production militaire",
+          "first_id": "COL-1085",
+          "last_id": "COL-1180",
+          "count": 96
+        },
+        {
+          "name": "Complexe de recherche magique",
+          "first_id": "COL-1181",
+          "last_id": "COL-1276",
+          "count": 96
+        },
+        {
+          "name": "Complexe de recyclage",
+          "first_id": "COL-1277",
+          "last_id": "COL-1324",
+          "count": 48
+        },
+        {
+          "name": "Chalet Nerys",
+          "first_id": "COL-1325",
+          "last_id": "COL-1330",
+          "count": 6
+        },
+        {
+          "name": "Maison aethérienne I",
+          "first_id": "COL-1331",
+          "last_id": "COL-1334",
+          "count": 4
+        },
+        {
+          "name": "Installations hydrauliques",
+          "first_id": "COL-1335",
+          "last_id": "COL-1384",
+          "count": 50
+        }
+      ],
+      "models": [
+        {
+          "name": "Domestique",
+          "count": 224,
+          "unit_capacity_l": 60,
+          "total_capacity_m3": 13.44
+        },
+        {
+          "name": "Collectif",
+          "count": 608,
+          "unit_capacity_l": 240,
+          "total_capacity_m3": 145.92
+        },
+        {
+          "name": "Industriel",
+          "count": 232,
+          "unit_capacity_l": 1000,
+          "total_capacity_m3": 232.0
+        },
+        {
+          "name": "Biologique",
+          "count": 128,
+          "unit_capacity_l": 500,
+          "total_capacity_m3": 64.0
+        },
+        {
+          "name": "Sécurisé",
+          "count": 112,
+          "unit_capacity_l": 200,
+          "total_capacity_m3": 22.4
+        },
+        {
+          "name": "Monumental",
+          "count": 80,
+          "unit_capacity_l": 5000,
+          "total_capacity_m3": 400.0
+        }
+      ],
+      "source": "C23 11h56–12h12",
+      "note": "Les groupes des complexes militaires spécialisés sont distincts des groupes communs. Coordonnées et modèles individuels enregistrés en RP mais non exportés ; ne pas inventer attribution ou XYZ. Remplissage réel non communiqué."
+    },
+    "botanical_family": {
+      "id": "BOT-COL-002",
+      "state": "DEMANDE TRANSMISE / réception en attente",
+      "owner": "Serya / famille Vael’shir / Issen",
+      "source": "C23 11h56–12h12",
+      "requested": [
+        "Pommes",
+        "Poires",
+        "Prunes",
+        "Cerises",
+        "Fraises",
+        "Framboises",
+        "Baies",
+        "Jeunes plants",
+        "Greffons",
+        "Boutures",
+        "Graines",
+        "Bulbes",
+        "Plantes aromatiques et médicinales",
+        "Substrats biologiques"
+      ],
+      "note": "Demande, pas inventaire ni acquisition effective ; privilégier prélèvements sauvages et approvisionnement familial."
     }
   },
   "energy": {
-    "date_rp": "17 avril 1298 · 11h46",
+    "date_rp": "17 avril 1298 · 12h12",
     "mana_personnel": {
       "actuel": 285,
       "maximum": 285,
@@ -623,7 +819,11 @@
         "observed_isolation_minutes": 10,
         "emergency_reserve_untouched": 100,
         "scope": "Faible charge uniquement ; autorisation expérimentale achevée. Transfert massif et rappel réel non testés, alimentation native interdite."
-      }
+      },
+      "max_historical_stable_mana": 199.5,
+      "max_capacity_mana": null,
+      "tested_flow_mana_s": 0.25,
+      "max_flow_mana_s": null
     },
     "matrice_regulation": {
       "etat": "Calibration inerte terminée ; aller-retour à faible charge validé",
@@ -631,7 +831,7 @@
       "source": "C23 11h31–11h46"
     },
     "reseau": "Sous-sol principal à Z −9 m ; ramifications secondaires non métrées.",
-    "source": "C22 R411 ; C23 audit 08h00 et atlas 08h43 ; C23 09h09 : route/lampadaires et botanique 0 mana/h ; C23 09h29 réseau hydrique et galeries 0 mana/h ; C23 11h29–11h46",
+    "source": "C22 R411 ; C23 audit 08h00 et atlas 08h43 ; C23 09h09 : route/lampadaires et botanique 0 mana/h ; C23 09h29 réseau hydrique et galeries 0 mana/h ; C23 11h29–11h46 ; C23 11h56–12h12",
     "eclairage_routier": {
       "standard": "STD-LUM-001",
       "source": "Énergie native exclusivement",
@@ -648,12 +848,60 @@
       "source": "C23 09h19–09h29"
     },
     "emergency_recall": {
-      "state": "Détection active, alimentation énergétique réelle verrouillée",
+      "state": "EXP-RAP-URG-001 simulation active, détection et coûts conformes sur modèles ; aucune alimentation effective",
       "all_links": 4878,
       "estimated_cost_mana": 58,
       "reserved": 100,
-      "source": "C23 11h18–11h31",
-      "note": "Simulation comptable uniquement ; aucun prélèvement ni Rappel exécuté."
+      "source": "C23 11h56–12h12",
+      "note": "100 restent réservés dans Soleil I, aucune consommation réelle ni nouveau Rappel.",
+      "simulation_costs": [
+        {
+          "count": 1,
+          "cost": 2
+        },
+        {
+          "count": 4,
+          "cost": 8
+        },
+        {
+          "count": 25,
+          "cost": 2
+        },
+        {
+          "count": 100,
+          "cost": 4
+        },
+        {
+          "count": 1000,
+          "cost": 14
+        },
+        {
+          "count": 4878,
+          "cost": 58
+        }
+      ]
+    },
+    "sovereign_return": {
+      "id": "EXP-SOL-REST-001",
+      "state": "ACTIF / attente déficit personnel",
+      "source": "C23 11h46–11h56",
+      "mana_cap": 285,
+      "current_withdrawal": 0,
+      "note": "Signature royale confirmée, connexion compatible, interruption configurée. Rendement réel et restitution extradimensionnelle non testés ; aucun transfert sans déficit et autorisation."
+    },
+    "independent_emergency_reserve": {
+      "id": "PROJ-URG-001",
+      "state": "ÉTUDE FAVORABLE / NON CONSTRUIT NON ALIMENTÉ",
+      "source": "C23 11h56–12h12",
+      "method": "Runo-cristallin proposé, non validé",
+      "target_initial_mana": 100,
+      "target_extended_mana": 200,
+      "target_unit_mana": 10,
+      "main_accumulators": 10,
+      "optional_accumulators": 10,
+      "matrices": 2,
+      "actual_mana": 0,
+      "note": "Objectifs, pas capacité mesurée. Alimentation volontaire par Rei ; entretien natif seulement, aucune création ni recharge automatique ; réserve Soleil I 100 conservée jusqu’à validation/transition."
     }
   },
   "material_registry": {

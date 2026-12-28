@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "dca17033053f4cb0",
-  "codex_version": "12",
-  "updated_at_utc": "2026-12-28T16:51:51+00:00",
-  "date_rp": "17 avril 1298 · 11h46",
+  "revision": "0d3c136f6fc70320",
+  "codex_version": "13",
+  "updated_at_utc": "2026-12-28T17:00:00+00:00",
+  "date_rp": "17 avril 1298 · 12h12",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -451,7 +451,7 @@
     "note": "Théorie, manifestation observée et technique maîtrisée distinctes. Pas de maîtrise automatique ni valeurs non attestées."
   },
   "energy": {
-    "date_rp": "17 avril 1298 · 11h46",
+    "date_rp": "17 avril 1298 · 12h12",
     "mana_personnel": {
       "actuel": 285,
       "maximum": 285,
@@ -506,7 +506,11 @@
         "observed_isolation_minutes": 10,
         "emergency_reserve_untouched": 100,
         "scope": "Faible charge uniquement ; autorisation expérimentale achevée. Transfert massif et rappel réel non testés, alimentation native interdite."
-      }
+      },
+      "max_historical_stable_mana": 199.5,
+      "max_capacity_mana": null,
+      "tested_flow_mana_s": 0.25,
+      "max_flow_mana_s": null
     },
     "matrice_regulation": {
       "etat": "Calibration inerte terminée ; aller-retour à faible charge validé",
@@ -514,7 +518,7 @@
       "source": "C23 11h31–11h46"
     },
     "reseau": "Sous-sol principal à Z −9 m ; ramifications secondaires non métrées.",
-    "source": "C22 R411 ; C23 audit 08h00 et atlas 08h43 ; C23 09h09 : route/lampadaires et botanique 0 mana/h ; C23 09h29 réseau hydrique et galeries 0 mana/h ; C23 11h29–11h46",
+    "source": "C22 R411 ; C23 audit 08h00 et atlas 08h43 ; C23 09h09 : route/lampadaires et botanique 0 mana/h ; C23 09h29 réseau hydrique et galeries 0 mana/h ; C23 11h29–11h46 ; C23 11h56–12h12",
     "eclairage_routier": {
       "standard": "STD-LUM-001",
       "source": "Énergie native exclusivement",
@@ -531,12 +535,60 @@
       "source": "C23 09h19–09h29"
     },
     "emergency_recall": {
-      "state": "Détection active, alimentation énergétique réelle verrouillée",
+      "state": "EXP-RAP-URG-001 simulation active, détection et coûts conformes sur modèles ; aucune alimentation effective",
       "all_links": 4878,
       "estimated_cost_mana": 58,
       "reserved": 100,
-      "source": "C23 11h18–11h31",
-      "note": "Simulation comptable uniquement ; aucun prélèvement ni Rappel exécuté."
+      "source": "C23 11h56–12h12",
+      "note": "100 restent réservés dans Soleil I, aucune consommation réelle ni nouveau Rappel.",
+      "simulation_costs": [
+        {
+          "count": 1,
+          "cost": 2
+        },
+        {
+          "count": 4,
+          "cost": 8
+        },
+        {
+          "count": 25,
+          "cost": 2
+        },
+        {
+          "count": 100,
+          "cost": 4
+        },
+        {
+          "count": 1000,
+          "cost": 14
+        },
+        {
+          "count": 4878,
+          "cost": 58
+        }
+      ]
+    },
+    "sovereign_return": {
+      "id": "EXP-SOL-REST-001",
+      "state": "ACTIF / attente déficit personnel",
+      "source": "C23 11h46–11h56",
+      "mana_cap": 285,
+      "current_withdrawal": 0,
+      "note": "Signature royale confirmée, connexion compatible, interruption configurée. Rendement réel et restitution extradimensionnelle non testés ; aucun transfert sans déficit et autorisation."
+    },
+    "independent_emergency_reserve": {
+      "id": "PROJ-URG-001",
+      "state": "ÉTUDE FAVORABLE / NON CONSTRUIT NON ALIMENTÉ",
+      "source": "C23 11h56–12h12",
+      "method": "Runo-cristallin proposé, non validé",
+      "target_initial_mana": 100,
+      "target_extended_mana": 200,
+      "target_unit_mana": 10,
+      "main_accumulators": 10,
+      "optional_accumulators": 10,
+      "matrices": 2,
+      "actual_mana": 0,
+      "note": "Objectifs, pas capacité mesurée. Alimentation volontaire par Rei ; entretien natif seulement, aucune création ni recharge automatique ; réserve Soleil I 100 conservée jusqu’à validation/transition."
     }
   }
 }

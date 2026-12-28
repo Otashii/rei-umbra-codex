@@ -1,6 +1,6 @@
 # Projets et chantiers
 
-Canon : 17 avril 1298 · 11h46 · révision dca17033053f4cb0 · actualisation 2026-12-28T16:51:51+00:00. Lecture seule.
+Canon : 17 avril 1298 · 12h12 · révision 0d3c136f6fc70320 · actualisation 2026-12-28T17:00:00+00:00. Lecture seule.
 
 | Projet | État | Responsables | Résultats / obstacles | Échéance |
 | --- | --- | --- | --- | --- |
@@ -79,5 +79,11 @@ Canon : 17 avril 1298 · 11h46 · révision dca17033053f4cb0 · actualisation 20
 | REG-REST-001 | Actif | Saëlan / Autorité | Délais naturels verrouillés. | Non attesté |
 | EXP-REST-001 | Suspendu | Halvek / Saëlan | Accélération refusée par le joueur ; chambres libérées. | Non attesté |
 | EXP-DEC-TRANS-001 | En cours | Trent | 4 stations expérimentales internes, pas de généralisation. | Non attesté |
+| EXP-SOL-REST-001 | En cours | Halvek / Falko | Attente déficit personnel ; aucun transfert réel. | Non attesté |
+| EXP-RAP-URG-001 | En cours | Halvek / Sept Cercles | Détection et coût fictif conformes ; aucun rappel réel. | Non attesté |
+| PROJ-URG-001 | Proposé | Halvek / Falko | Capacités cibles 100/200, pas de stockage actuel. | Non attesté |
+| PROJ-URG-SAN-001 | Proposé | Halvek / Caeldran | URG-001 1,2ha proposé ; PASS089 réservé inactif. | Non attesté |
+| REG-COL-DEC-001 | Actif | Trent | 1384 collecteurs en service ; 877,76 m³ nominal, quantité réelle non publiée. | Non attesté |
+| BOT-COL-002 | En cours | Serya / Issen | Demande transmise Vael’shir, en attente. | Non attesté |
 
 

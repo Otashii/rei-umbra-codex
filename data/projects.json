@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "dca17033053f4cb0",
-  "codex_version": "12",
-  "updated_at_utc": "2026-12-28T16:51:51+00:00",
-  "date_rp": "17 avril 1298 · 11h46",
+  "revision": "0d3c136f6fc70320",
+  "codex_version": "13",
+  "updated_at_utc": "2026-12-28T17:00:00+00:00",
+  "date_rp": "17 avril 1298 · 12h12",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -535,9 +535,92 @@
       "owners": "Trent",
       "result_and_blocker": "4 stations expérimentales internes, pas de généralisation.",
       "deadline_rp": null
+    },
+    {
+      "name": "EXP-SOL-REST-001",
+      "state": "En cours",
+      "owners": "Halvek / Falko",
+      "result_and_blocker": "Attente déficit personnel ; aucun transfert réel.",
+      "deadline_rp": null
+    },
+    {
+      "name": "EXP-RAP-URG-001",
+      "state": "En cours",
+      "owners": "Halvek / Sept Cercles",
+      "result_and_blocker": "Détection et coût fictif conformes ; aucun rappel réel.",
+      "deadline_rp": null
+    },
+    {
+      "name": "PROJ-URG-001",
+      "state": "Proposé",
+      "owners": "Halvek / Falko",
+      "result_and_blocker": "Capacités cibles 100/200, pas de stockage actuel.",
+      "deadline_rp": null
+    },
+    {
+      "name": "PROJ-URG-SAN-001",
+      "state": "Proposé",
+      "owners": "Halvek / Caeldran",
+      "result_and_blocker": "URG-001 1,2ha proposé ; PASS089 réservé inactif.",
+      "deadline_rp": null
+    },
+    {
+      "name": "REG-COL-DEC-001",
+      "state": "Actif",
+      "owners": "Trent",
+      "result_and_blocker": "1384 collecteurs en service ; 877,76 m³ nominal, quantité réelle non publiée.",
+      "deadline_rp": null
+    },
+    {
+      "name": "BOT-COL-002",
+      "state": "En cours",
+      "owners": "Serya / Issen",
+      "result_and_blocker": "Demande transmise Vael’shir, en attente.",
+      "deadline_rp": null
     }
   ],
-  "proposals": [],
+  "proposals": [
+    {
+      "id": "PROJ-URG-SAN-001",
+      "proposed_structure_id": "URG-001",
+      "name": "Sanctuaire de réserve d’urgence",
+      "state": "PRÉVISUALISATION · NON CONSTRUIT",
+      "status": "PRÉVISUALISATION · NON CONSTRUIT",
+      "x": 2400,
+      "y": -3200,
+      "dx": 120,
+      "dy": 100,
+      "area_ha": 1.2,
+      "levels_m": [
+        0,
+        -8,
+        -18,
+        -26
+      ],
+      "levels_note": "RDC, deux sous-sols, fondations ; cotes proposées",
+      "distance_from_soleils_m": 1400,
+      "owners": "Halvek / Falko / Vor’Ghar",
+      "source": "C23 11h56–12h12",
+      "installations": {
+        "Chambres énergétiques": 2,
+        "Emplacements accumulateurs": 20,
+        "Matrices redondantes": 2,
+        "Chambres expérimentales": 4,
+        "Postes surveillance": 2,
+        "Enceintes protectrices": 3,
+        "Salle contrôle": 1,
+        "Atelier maintenance": 1,
+        "Réception territoriale": 1
+      },
+      "estimated_connections": {
+        "road_m": 1600,
+        "gallery_m": 1450,
+        "pipe_m": 2100,
+        "reserved_passage": "PASS-TERR-089"
+      },
+      "note": "Estimation, aucun raccordement ou bâtiment construit. Aucun conflit XY identifié dans le relevé coté, Z et réseaux enterrés incomplets."
+    }
+  ],
   "registration": {
     "id": "REG-PROJ-001",
     "status": "ACTIF",

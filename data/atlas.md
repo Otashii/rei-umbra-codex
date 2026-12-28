@@ -1,6 +1,6 @@
 # Atlas souverain
 
-Canon : 17 avril 1298 · 11h46 · révision dca17033053f4cb0 · actualisation 2026-12-28T16:51:51+00:00. Lecture seule.
+Canon : 17 avril 1298 · 12h12 · révision 0d3c136f6fc70320 · actualisation 2026-12-28T17:00:00+00:00. Lecture seule.
 
 ## Territoire
 | Parcelle | Centre X | Centre Y | Bornes X | Bornes Y | km² |
@@ -290,6 +290,9 @@ Canon : 17 avril 1298 · 11h46 · révision dca17033053f4cb0 · actualisation 20
 | 17 avril 1298 · 11h18 | PASS-TERR-018..088 | ACTIF | 71 nouveaux, 88 au total ; centres de réception et secteurs ne sont pas tous XYZ exacts des arches. |
 | 17 avril 1298 · 11h46 | DEC-EXP-01..04 | AMÉNAGÉ INTERNE | 4 stations internes DEC-001, aucune nouvelle emprise |
 | 17 avril 1298 · 11h46 | EXP-REST-001 | SUSPENDU | 4 chambres réintégrées au centre, délais naturels verrouillés |
+| 17 avril 1298 · 12h12 | REG-COL-DEC-001 | DÉPLOYÉ | 1384 collecteurs, 877,76m³ nominal, coordonnées individuelles non exportées. |
+| 17 avril 1298 · 12h12 | PROJ-URG-SAN-001 | PROPOSÉ | URG-001 120×100m, X2400 Y−3200 ; non construit, raccordements estimés seulement. |
+| 17 avril 1298 · 12h12 | PASS-TERR-089 | RÉSERVÉ INACTIF | Vers futur sanctuaire d’urgence ; ne pas compter dans 88 actifs. |
 
 
 [Plan original PDF historique](/atlas-original.pdf) · [Plan de masse PNG historique](/citadelle-original.png)
@@ -493,11 +496,17 @@ Surface brute : 246 km². Altitudes de base, points culminants XY, contours et c
 
 Les coordonnées exactes des nouvelles arches individuelles ne sont pas communiquées.
 
+## Projets et prévisualisations (NON CONSTRUITS)
+| ID | Nom | État | X proposé | Y proposé | Dimensions proposées | Responsables | Détails |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PROJ-URG-SAN-001 | Sanctuaire de réserve d’urgence | PRÉVISUALISATION · NON CONSTRUIT | 2400 | -3200 | 120 × 100 m | Halvek / Falko / Vor’Ghar | {"area_ha":1.2,"distance_from_soleils_m":1400,"dx":120,"dy":100,"estimated_connections":{"gallery_m":1450,"pipe_m":2100,"reserved_passage":"PASS-TERR-089","road_m":1600},"id":"PROJ-URG-SAN-001","installations":{"Atelier maintenance":1,"Chambres expérimentales":4,"Chambres énergétiques":2,"Emplacements accumulateurs":20,"Enceintes protectrices":3,"Matrices redondantes":2,"Postes surveillance":2,"Réception territoriale":1,"Salle contrôle":1},"levels_m":[0,-8,-18,-26],"levels_note":"RDC, deux sous-sols, fondations ; cotes proposées","name":"Sanctuaire de réserve d’urgence","note":"Estimation, aucun raccordement ou bâtiment construit. Aucun conflit XY identifié dans le relevé coté, Z et réseaux enterrés incomplets.","owners":"Halvek / Falko / Vor’Ghar","proposed_structure_id":"URG-001","source":"C23 11h56–12h12","state":"PRÉVISUALISATION · NON CONSTRUIT","status":"PRÉVISUALISATION · NON CONSTRUIT","x":2400,"y":-3200} |
+
+
 ## Commande de consultation des mesures manquantes – non exécutée
 Autorité de Nécropole, consultation et export du référentiel topographique et hydrologique intégral des quatre parcelles, sans modification du territoire : pour chaque relief, massif, sommet, vallée, canyon, plateau, cours d’eau, lac, bassin et nappe, fournir ID stable, parcelle et secteur, limites XY métriques, points XYZ cotés et courbes de niveau, altitudes min/max et du terrain de base, coordonnées des sommets et fonds, tracé des rives et axes d’écoulement, sens, largeur, profondeur, profil longitudinal et débits lorsqu’attestés ; distinguer mesures exactes, approximations, lacunes et références historiques. Relever également les implantations, altitudes de base, hauteurs, niveaux et emprises des bâtiments, routes, ponts, galeries, conduites, passages et installations non encore cotés. Synchroniser ces relevés avec l’Atlas dynamique, sans construction, façonnage, changement de standard ou progression du temps RP ; fournir tableaux structurés et points de relevé exportables.
 
-## Audit géométrique — 17 avril 1298 · 11h46
-191 entrées cartographiques après ajout des 2 complexes (bâtiments et repères, pas 191 bâtiments distincts). Audit XY des emprises indépendantes cotées et chevauchements du même niveau ; tracés et altitudes inconnus non vérifiables.
+## Audit géométrique — 17 avril 1298 · 12h12
+191 entrées cartographiques à 12h12, emprises bâties inchangées depuis 11h18 ; proposition URG-001 distincte. Audit des emprises indépendantes cotées ; tracés et altitudes inconnus non vérifiables.
 | ID | Structures | État | Intersection m² | Source | Détail |
 | --- | --- | --- | --- | --- | --- |
 | GEO-001 | COG-MON-001, HYD-002 | CHEVAUCHEMENT XY · À ARBITRER | 8000 | C23 11h03 (coordonnées définitives) ; C23 09h23 (HYD-002) | COG-MON X −3600 à −2000, Y +100 à +700 ; réserve HYD-002 X −2150 à −2050, Y +360 à +440 entièrement incluse. Le MJ disait éviter les ouvrages ; altitude non cotée, collision 3D non démontrée. |
@@ -508,6 +517,7 @@ Autorité de Nécropole, consultation et export du référentiel topographique e
 - Centres identiques secteur MIL-01 et MIL-01-EXP-001, MIL-05 et MIL-05-ARCANA-001, MIL-12 et MIL-12-CAR-001, MIL-16 et MIL-16-PROD-001 : secteurs incluent complexes ; point de passage n’est pas bâtiment.
 - Enceinte et palais, cour et monument, complexes et salles internes, galeries techniques jointives, niveaux différents (N3/N11) : chevauchements de fonction ou de niveau non assimilables à fusion.
 - CAR-TERR-001 et DEC-001 ne recouvrent aucun bâtiment indépendant coté dans l’état actuel.
+- URG-001 proposé X2400 Y−3200, 120×100m, 1,4km du sanctuaire existant ; projection XY sans intersection avec autres emprises indépendantes cotées. Proposition uniquement, pas de construction.
 Les centres militaires ou de réception des portails ne sont pas les XYZ des arches ; hauteurs, tracés de conduites et détails internes incomplets. Ne pas déplacer ni fusionner automatiquement.
 
 Commande de consultation (non exécutée) : Autorité de Nécropole, consultation et audit de cohérence géométrique de l’Atlas dynamique sans exécution : vérifier les emprises XYZ réellement construites de COG-MON-001 et HYD-002, actuellement superposées sur 8 000 m² en XY malgré la correction précédente ; vérifier Archives A5 et galerie ouest A8 au niveau Z0, intersection de 90 m². Distinguer jonction, niveau différent, inclusion volontaire et collision réelle ; fournir plans, cotes et propositions de correction sans déplacement ni construction, avec conservation des identifiants et historique.
@@ -548,3 +558,18 @@ Galeries : {"additional_access":"Intersections","central_passage_width_m":2.6,"c
 Raccordements : {"Casernes":"Réalisé","Chalet Nerys":"Réalisé","Complexe botanique":"Réalisé","Entrepôts alimentaires":"Réalisé","Forges et ateliers":"Réalisé","Jardins d’Issen":"Réalisé","Laboratoire biologique":"Réalisé","Laboratoire spirituel":"Réalisé","Maison aethérienne I":"Réalisé","Palais royal":"Réalisé","Sanctuaires":"Raccordement périphérique sécurisé","Écuries":"Réalisé"}
 
 Sanitaires : {"automatic_connection":"Proposition routes, eau, énergie, assainissement ; validation souveraine obligatoire.","equipment":["Eau chaude/froide","Lavabo","Baignoire","Douche","Toilettes hydrauliques","Évier","Prévention brûlures/fuites","Restauration native"],"existing_adaptations":{"Appartements résidentiels du palais":"Adaptations compatibles ; salles historiques/archives/salon Maeris préservés","Chalet Nerys":"252 m² inchangés ; équipements installés, mobilier, garde-manger et confidentialité préservés","Maison aethérienne I":"80 m² inchangés"},"hot_water_note":"Disponible après validation locale potabilité et évacuation","id":"STD-SAN-001","public_buildings_created":false,"public_standards":{"STD-PUB-001":"Bains publics","STD-PUB-002":"Lavoirs","STD-PUB-003":"Sanitaires collectifs","STD-PUB-004":"Fontaines publiques"},"source":"C23 09h23–09h29","status":"ACTIF / INSTANCIÉ"}
+
+## Passages réservés et inactifs — ne pas additionner aux actifs
+[{"from":"CAR-TERR-001","id":"PASS-TERR-089","note":"Pas de passage ouvert ni construction.","source":"C23 11h56–12h12","status":"RÉSERVÉ / INACTIF","to":"URG-001"}]
+
+## Référentiel restauration naturelle
+| Catégorie | Durée |
+| --- | --- |
+| Légères | Quelques secondes à 2 min |
+| Moyennes | 2 à 10 min |
+| Graves | 10 à 30 min |
+| Humanoïde extrême | 30 à 90 min |
+| Créature massive extrême | 1 à 4 h |
+
+DÉSACTIVÉE · EXP-REST-001 suspendu sur décision joueur, 4 chambres rendues au centre
+Aucun retour d’un Lien détruit ; pas de résurrection biologique, pas d’éveil automatique, pas de modification de rang.
