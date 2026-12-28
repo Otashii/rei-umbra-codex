@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "9f9883f17f1e38c0",
-  "codex_version": "19",
-  "updated_at_utc": "2026-12-28T20:36:15+00:00",
+  "revision": "c8c881559f24122b",
+  "codex_version": "20",
+  "updated_at_utc": "2026-12-28T21:22:10+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
@@ -495,11 +495,16 @@
       "source": "latest_state"
     }
   ],
+  "documentary_review": {
+    "count": 16,
+    "path": "/data/memory-review.md",
+    "status": "Annotations historiques et propositions HRP, sans effet RP"
+  },
   "latest_change": {
     "date_rp": "17 avril 1298 · 16h08",
-    "version": "19",
-    "event": "Audit REG-PASS-001 C23-1608 : 89 passages territoriaux, 3 royaux, 184 XYZ, orientations/aires de réception, restrictions, raccordements et protections. Noyaux Sauvage Z184 et Jeu Z236 protégés. 0 modification physique, 0 chevauchement de zones, 72 occupées/169 libres. Coordonnées locales externes distinctes. Cartes 2D/3D et itinéraires actualisés.",
-    "type": "Canon + cartographie"
+    "version": "20",
+    "event": "Annexe Mémoire du monde : 16 fiches historiques sourcées, lacunes et consultations MJ, distinctes du canon actif. Révision purement documentaire, aucun changement de Liens, rangs, mana, constructions, affectations, coordonnées ni heure RP.",
+    "type": "Documentation uniquement"
   },
   "limitations": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",

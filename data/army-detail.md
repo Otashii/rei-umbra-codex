@@ -1,6 +1,6 @@
 # Ventilation des armées et affectations
 
-Canon : 17 avril 1298 · 16h08 · révision 9f9883f17f1e38c0 · actualisation 2026-12-28T20:36:15+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision c8c881559f24122b · actualisation 2026-12-28T21:22:10+00:00. Lecture seule.
 
 **4878 Liens actifs selon échéance souveraine.** Les lignes ci-dessous peuvent être des parents, des enfants, des cohortes, des individus ou des instantanés distincts ; aucun total global ne doit être calculé en les additionnant.
 Registre documentaire unique enrichissant military.json. Tous les tableaux historiques sont datés indépendamment. Les ID locaux servent au classement non canonique ; seuls les ID d’origine explicitement indiqués sont des identifiants de Liens. Aucun compte d’entrées ne s’ajoute à une autre formation sans preuve. Les bornes/planchers ne constituent pas une ventilation exacte ; aucune affectation n’a été créée.

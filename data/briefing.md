@@ -1,9 +1,9 @@
 # Briefing MJ
 
-Canon : 17 avril 1298 · 16h08 · révision 9f9883f17f1e38c0 · actualisation 2026-12-28T20:36:15+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision c8c881559f24122b · actualisation 2026-12-28T21:22:10+00:00. Lecture seule.
 
 (HRP : briefing documentaire, lecture seule. Ne pas exécuter automatiquement. Ne pas faire progresser le RP.)
-**17 avril 1298 · 16h08 · édition 19**
+**17 avril 1298 · 16h08 · édition 20**
 Souverain : Rei Umbra · Reine : Serya Vael’Shir · Lieu : Nécropole · Parcelle Entraînement · Académie militaire (devant le passage de retour).
 Source principale : Chapitre 23 · 17 avril 1298 16h08, addendum REG-PASS-001 ; relevé militaire : 17 avril 1298 · 16h08.
 
@@ -88,7 +88,7 @@ Source principale : Chapitre 23 · 17 avril 1298 16h08, addendum REG-PASS-001 ; 
 - **Total 4 878** : Mouvements, positions et identités des cohortes non intégralement renseignés ; solde souverain confirmé mais somme des fiches historiques non équivalente. · latest_state
 
 ## Révision récente et conventions
-- 17 avril 1298 · 16h08 · v19 · Canon + cartographie : Audit REG-PASS-001 C23-1608 : 89 passages territoriaux, 3 royaux, 184 XYZ, orientations/aires de réception, restrictions, raccordements et protections. Noyaux Sauvage Z184 et Jeu Z236 protégés. 0 modification physique, 0 chevauchement de zones, 72 occupées/169 libres. Coordonnées locales externes distinctes. Cartes 2D/3D et itinéraires actualisés.
+- 17 avril 1298 · 16h08 · v20 · Documentation uniquement : Annexe Mémoire du monde : 16 fiches historiques sourcées, lacunes et consultations MJ, distinctes du canon actif. Révision purement documentaire, aucun changement de Liens, rangs, mana, constructions, affectations, coordonnées ni heure RP.
 - Rang distinct du grade ; ne jamais déduire une identité d’un total.
 - Les événements du joueur ne sont actifs qu’après validation MJ.
 - Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.
@@ -99,6 +99,9 @@ Source principale : Chapitre 23 · 17 avril 1298 16h08, addendum REG-PASS-001 ; 
 - Un état expérimental, une prévisualisation, une affectation nominale et une validation effective ne sont pas interchangeables.
 - Aucune consigne d’action, aucune progression narrative, aucun tirage et aucun secret MJ non joué ne sont inclus.
 - Les données non communiquées restent inconnues ; un chiffre historique daté n’est pas une valeur actuelle.
+
+## Revue de mémoire documentaire
+16 fiches · [Annotations historiques et propositions HRP, sans effet RP](/data/memory-review.md). Aucune action automatique ; les sources historiques et les inconnues ne remplacent pas le canon actif.
 
 ## Registres ciblés
 - [État canonique](/data/canon.md)

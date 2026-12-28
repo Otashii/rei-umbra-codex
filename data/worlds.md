@@ -1,6 +1,6 @@
 # Atlas interdimensionnel
 
-Canon : 17 avril 1298 · 16h08 · révision 9f9883f17f1e38c0 · actualisation 2026-12-28T20:36:15+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision c8c881559f24122b · actualisation 2026-12-28T21:22:10+00:00. Lecture seule.
 
 Atlas documentaire non exhaustif. Les coordonnées du graphe constituent une mise en page, jamais une cosmographie. Les informations sont issues de scènes jouées et de témoignages accessibles au joueur, et ne valent pas connaissance universelle des PNJ. Les identifiants DIM/PORT/DIP/PEUP sont des clés documentaires de ce registre, pas des identifiants magiques inventés.
 

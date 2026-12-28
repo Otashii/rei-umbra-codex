@@ -1,6 +1,6 @@
 # Index général du Codex
 
-Canon : 17 avril 1298 · 16h08 · révision 9f9883f17f1e38c0 · actualisation 2026-12-28T20:36:15+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision c8c881559f24122b · actualisation 2026-12-28T21:22:10+00:00. Lecture seule.
 
 Commencer par [briefing.md](briefing.md) pour le résumé ciblé, puis [canon.md](canon.md), choisir ensuite le registre concerné. Les mêmes données sont disponibles en JSON. Les révisions identiques garantissent une génération commune. GitHub raw main peut être mis en cache : vérifier la révision de l’index et du fichier ciblé ; si elles divergent, lire dans un même commit GitHub figé. Ne pas considérer les dates réelles de génération comme dates fictives.
 
@@ -31,6 +31,7 @@ Commencer par [briefing.md](briefing.md) pour le résumé ciblé, puis [canon.md
 | Briefing MJ compact, faits récents, échéances et questions ouvertes | [briefing.json](/data/briefing.json) | [briefing.md](/data/briefing.md) |
 | Ventilation complète documentée par formation, rang, grade et affectation | [army-detail.json](/data/army-detail.json) | [army-detail.md](/data/army-detail.md) |
 | REG-PASS-001 : 92 liaisons et 184 extrémités XYZ, zones protégées, restrictions et raccordements | [passages.json](/data/passages.json) | [passages.md](/data/passages.md) |
+| Mémoire du monde : revue historique, lacunes et consultations HRP (hors canon actif) | [memory-review.json](/data/memory-review.json) | [memory-review.md](/data/memory-review.md) |
 
 ## Règles du MJ
 - Rang distinct du grade ; ne jamais déduire une identité d’un total.
