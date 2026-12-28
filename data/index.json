@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "kind": "external-read-test",
+  "project": "Rei Umbra Codex",
+  "test_id": "REI-UMBRA-HTTP-01",
+  "verification_marker": "NECROPOLE-CF139BFF",
+  "canonical_revision": "a6cf3d9e0c2bea50",
+  "date_rp": "17 avril 1298 · 08h44",
+  "format": "JSON",
+  "status": "test_only",
+  "resources": [],
+  "note": "Index de test. Aucune donnée individuelle, aucune information personnelle, aucun secret MJ. Les registres seront ajoutés seulement après validation de la lecture et autorisation explicite."
+}
