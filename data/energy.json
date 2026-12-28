@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "27367262026397bb",
-  "codex_version": "10",
-  "updated_at_utc": "2026-12-28T16:10:23+00:00",
-  "date_rp": "17 avril 1298 · 10h25",
+  "revision": "8af5d659ae6a587a",
+  "codex_version": "11",
+  "updated_at_utc": "2026-12-28T16:37:04+00:00",
+  "date_rp": "17 avril 1298 · 11h03",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -41,7 +41,7 @@
     "essai_conservation_echeance_rp": "17 avril 1298 · 11h29"
   },
   "matrice_regulation": {
-    "etat": "Prototype en calibration",
+    "etat": "Essai prolongé ; 26 min restantes à 11h03, échéance 11h29",
     "validation": "Essai sans charge, zéro transfert réel autorisé"
   },
   "reseau": "Sous-sol principal à Z −9 m ; ramifications secondaires non métrées.",
@@ -60,5 +60,181 @@
     "mana_h": 0,
     "soleil_noir": false,
     "source": "C23 09h19–09h29"
+  },
+  "mana_v3": {
+    "source": "C10 · Codex Mana V3, validé le 15 nov. 2026 à 22h58 ; activé le 30 janvier 1298",
+    "individual": {
+      "F": 2,
+      "E": 3,
+      "D": 7,
+      "C": 12,
+      "B": 16,
+      "A": 45,
+      "S": 110
+    },
+    "cohort_hundredths": {
+      "F": 9,
+      "E": 9,
+      "D": 44,
+      "C": 159,
+      "B": 709,
+      "A": 3209,
+      "S": 9009
+    },
+    "legion_thousandths": {
+      "F": 75,
+      "E": 75,
+      "D": 375,
+      "C": 1325,
+      "B": 6075,
+      "A": 28075,
+      "S": 75075
+    },
+    "base_collective": 2,
+    "cohort_max_bodies": 100,
+    "cohort_min_bodies": 5,
+    "legion_first_tier_attempts": 100,
+    "top_individual_floor": 4,
+    "attempts_max_per_body": 3,
+    "regeneration_h": {
+      "Sommeil": 43.43,
+      "Repos éveillé": 32.57,
+      "Activité ordinaire": 21.71,
+      "Combat intense": 0
+    },
+    "appel": {
+      "individual": 3,
+      "cohort_base": 2,
+      "cohort_divisor": 30,
+      "legion_base": 6,
+      "legion_divisor": 75
+    },
+    "rappel": {
+      "individual": 2,
+      "cohort_base": 1,
+      "cohort_divisor": 36,
+      "legion_base": 4,
+      "legion_divisor": 90
+    },
+    "camouflage": {
+      "stationnaire": 1,
+      "mobile": 2
+    }
+  },
+  "link_rules": {
+    "id": "CODEX-MANA-V3-LIEN",
+    "status": "Règles V3 validées et appliquées en RP ; seuils D100 de référence E–B attestés pour le registre historique, pas universels.",
+    "source": "TXT 09–11, validation du Codex V3 (15/11/2026, 22h58) ; TXT 12–13, registre D100 (18/11/2026, 22h07) ; TXT 16–19, exemple des 123 corps et 167 tentatives.",
+    "max_attempts": 3,
+    "rank_cost_per_attempt": {
+      "F": 2,
+      "E": 3,
+      "D": 7,
+      "C": 12,
+      "B": 16,
+      "A": 45,
+      "S": 110
+    },
+    "rank_threshold_d100_reference": {
+      "E": 80,
+      "D": 65,
+      "C": 50,
+      "B": 35
+    },
+    "threshold_source": "TXT 12–13, 18/11/2026 22h07 : registre des 784 résultats D100 ; E ≤80, D ≤65, C ≤50, B ≤35. TXT 12–13, 23/11/2026 01h25 : quatre maîtres C, seuil ≤50. Seuils particuliers restent possibles selon la cible.",
+    "threshold_examples_nonuniversal": [
+      {
+        "rank": "F",
+        "range": [
+          84,
+          90
+        ],
+        "source": "TXT 01–03 · grappe 28 corps, six F, seuils individuels 84–90"
+      },
+      {
+        "rank": "A",
+        "value": 15,
+        "source": "TXT 12–13 · Vor’Ghar, arbitré par MJ à 15 %, explicitement non démontré comme probabilité historique universelle"
+      },
+      {
+        "rank": "S",
+        "value": null,
+        "source": "Aucun seuil universel vérifié dans les sources consultées"
+      }
+    ],
+    "group_size_distinct_bodies": {
+      "individual": [
+        1,
+        4
+      ],
+      "cohort": [
+        5,
+        100
+      ],
+      "legion_min": 101
+    },
+    "collective_base": 2,
+    "cohort_attempt_factor": {
+      "F": 0.09,
+      "E": 0.09,
+      "D": 0.44,
+      "C": 1.59,
+      "B": 7.09,
+      "A": 32.09,
+      "S": 90.09
+    },
+    "legion_attempt_factor": {
+      "F": 0.075,
+      "E": 0.075,
+      "D": 0.375,
+      "C": 1.325,
+      "B": 6.075,
+      "A": 28.075,
+      "S": 75.075
+    },
+    "legion_cohort_attempts": 100,
+    "collective_floor_top_individual_attempts": 4,
+    "rounding": "Arrondi supérieur unique après somme pondérée ; plancher des quatre tentatives individuelles les plus coûteuses. Seuil de technique selon corps distincts de ce rituel, pas le nombre de jets.",
+    "call": {
+      "individual_per_link": 3,
+      "cohort_base": 2,
+      "cohort_divisor": 30,
+      "legion_base": 6,
+      "legion_divisor": 75
+    },
+    "recall": {
+      "individual_per_link": 2,
+      "cohort_base": 1,
+      "cohort_divisor": 36,
+      "legion_base": 4,
+      "legion_divisor": 90
+    },
+    "mana_max_post_awakening": 285,
+    "natural_regeneration_per_hour": {
+      "sleep": 43.43,
+      "awake_rest": 32.57,
+      "ordinary": 21.71,
+      "intense_combat": 0
+    },
+    "constraints": [
+      "Dépouilles réellement mortes, accessibles/éligibles, balisées si nécessaire ; tentative individuelle et indépendante même dans un rituel collectif.",
+      "D100 de 1 à 100 inclus ; réussite si jet ≤ seuil choisi ; arrêt immédiat après réussite ; le troisième échec ferme définitivement la possibilité de créer ce Lien.",
+      "Les échecs consomment du mana ; pas de récupération pendant l’effort magique intense.",
+      "Créer un Lien ne déplace ni ne restaure, n’éveille pas automatiquement la conscience et n’affecte pas à une formation ; Rappel et Appel sont des opérations distinctes.",
+      "Refus définitif de recrutement ≠ destruction définitive d’un Lien existant.",
+      "Rangs SS et tarifs au-delà de S non établis dans ce barème ; aucun extrapolation.",
+      "Ce simulateur ne modifie aucun registre canonique ni aucune réserve réelle."
+    ],
+    "recall_reception": {
+      "id": "STD-RAP-ACC-001",
+      "status": "ACTIF",
+      "source": "C23 10h52–11h03",
+      "first_recall": "COG-ACC-001 (−3200,+1000)",
+      "large_creature": "COG-MON-001 (−2800,+400)",
+      "ordinary": "Destination existante ou sélectionnée",
+      "emergency": "Destination sécurisée compatible",
+      "formed_unit": "Organisation conservée",
+      "cost_change": false
+    }
   }
 }

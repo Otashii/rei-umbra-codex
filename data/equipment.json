@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "revision": "8af5d659ae6a587a",
+  "codex_version": "11",
+  "updated_at_utc": "2026-12-28T16:37:04+00:00",
+  "date_rp": "17 avril 1298 · 11h03",
+  "mode": "lecture seule",
+  "rules": [
+    "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
+    "Les événements du joueur ne sont actifs qu’après validation MJ.",
+    "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis."
+  ],
+  "registry": {
+    "id": "REG-EQUIP-001",
+    "state": "ACTIF · extension ensembles",
+    "source": "C23 10h44–10h52",
+    "standards": [
+      "STD-PROD-001",
+      "STD-MAT-001",
+      "STD-EXP-001",
+      "STD-QUAL-001",
+      "STD-EQUIP-001"
+    ],
+    "fields": [
+      "ID",
+      "Concepteur",
+      "Plans versionnés",
+      "Dimensions et masse",
+      "Matériaux",
+      "Origine",
+      "Propriétés",
+      "Compatibilité dimensionnelle",
+      "Résistance et essais",
+      "Reproductibilité après validation",
+      "Affectation et propriétaire"
+    ],
+    "material_registry": {
+      "id": "REG-MAT-001",
+      "state": "ACTIF · inventaire importé en cours",
+      "source": "C23 10h38–10h44",
+      "categories": [
+        "Minerais natifs",
+        "Bois natif inerte",
+        "Pierre native",
+        "Métaux importés",
+        "Bois importé",
+        "Matériaux interdimensionnels",
+        "Composants magiques",
+        "Chutes artisanales"
+      ],
+      "note": "Quantités physiques inconnues non inventées. Travail du matériau n’altère pas son origine."
+    },
+    "origin_rules": {
+      "Natif": "Réversion extérieure ; sortie suspendue si risque",
+      "Importé": "Franchissement si compatible",
+      "Hybride": "Analyse des composants",
+      "Enchantement dépendant du domaine": "Désactivation signalée",
+      "Inconnu": "Diagnostic préalable"
+    },
+    "model_groups": {
+      "Équipements matériels inertes ordinaires": "Compatibles après validation du modèle",
+      "Arcs et arbalètes": "Validation mécanique",
+      "Selles et harnais": "Validation morphologique",
+      "Machines complètes": "Validation technique",
+      "Artefacts uniques et pouvoirs personnels": "Exclus"
+    },
+    "materialization_cost_personal_mana": 0,
+    "ensemble_fields": [
+      "Espèce",
+      "Morphologie",
+      "Fonction",
+      "Rang attesté",
+      "Doctrine",
+      "Mobilité",
+      "Protection",
+      "Compatibilité"
+    ],
+    "note": "Aucune nouvelle affectation ni modèle inédit validé sans essais. 12 stations de matérialisation directe. Chaîne artisanale exportable physiquement distincte.",
+    "items": [
+      {
+        "id": "EQ-DOC-001",
+        "name": "Noire",
+        "kind": "Artefact unique / épée",
+        "owner": "Rei Umbra",
+        "state": "Possession attestée ; non reproductible",
+        "origin": "Non attestée ici",
+        "visual": "VIS-043",
+        "source": "TXT 16–19, lignes 193214–193240 (correction joueur 8 avril 1298) ; C23 REG-EQUIP-001 10h38",
+        "note": "Distinction explicite avec Noire-Lame. Dimensions et composants exacts à consolider."
+      },
+      {
+        "id": "EQ-DOC-002",
+        "name": "Noire-Lame",
+        "kind": "Épée historique",
+        "owner": "Rei Umbra",
+        "state": "Retirée comme arme actuelle ; projet de présentation salon privé",
+        "origin": "Acier noir (historique)",
+        "source": "TXT 16–19 lignes 113173–113215, 4 avril 1298 7h50",
+        "note": "Ancienne épée, choisie pour le salon royal ; exposition effective non confirmée."
+      },
+      {
+        "id": "EQ-DOC-003",
+        "name": "Armure noire matérielle Antumbra",
+        "kind": "Armure personnelle",
+        "owner": "Rei Umbra",
+        "state": "Équipement attesté",
+        "visual": "VIS-022",
+        "source": "TXT 16–19 lignes 192661–192831 ; archive V15.1",
+        "note": "Distincte de l’armure de mana. Pas de dimensions ou résistance déduites du visuel."
+      },
+      {
+        "id": "EQ-DOC-004",
+        "name": "Bouclier lourd Antumbra",
+        "kind": "Équipement de corps",
+        "owner": "Corps des boucliers lourds Antumbra",
+        "state": "Référence visuelle validée",
+        "visual": "VIS-022",
+        "source": "Archive V15.1, correction utilisateur",
+        "note": "Aucune affectation individuelle ou quantité déduite de l’image."
+      },
+      {
+        "id": "EQ-DOC-005",
+        "name": "Équipement à balises de Dren",
+        "kind": "Projet",
+        "owner": "Dren Vask / Trent",
+        "state": "Prototype à valider",
+        "source": "C22, tableau de projets, lignes 16335 et 16410",
+        "note": "Disposition des supports étudiée, prototype non validé au dernier relevé connu."
+      }
+    ]
+  }
+}

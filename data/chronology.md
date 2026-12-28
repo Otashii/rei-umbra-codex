@@ -1,6 +1,6 @@
 # Chronologie
 
-Canon : 17 avril 1298 · 10h25 · révision 27367262026397bb · actualisation 2026-12-28T16:10:23+00:00. Lecture seule.
+Canon : 17 avril 1298 · 11h03 · révision 8af5d659ae6a587a · actualisation 2026-12-28T16:37:04+00:00. Lecture seule.
 
 | Date | Événement | Résultat | Source |
 | --- | --- | --- | --- |
@@ -35,6 +35,10 @@ Canon : 17 avril 1298 · 10h25 · révision 27367262026397bb · actualisation 20
 | 17 avr. 1298 · 09h54–10h06 | Complexe militaire construit | 16 secteurs, réseaux globaux, passage territorial et prototypes ; temporel expérimental inerte, aucun vrai Lien. | C23 |
 | 17 avr. 1298 · 10h06–10h14 | Reliefs et administration militaire | Cinq reliefs 246 km², quinze passages militaires, gestion des terrains et apprentissage actifs. | C23 |
 | 17 avr. 1298 · 10h14–10h25 | Recherche et entraînement | 27 prototypes artificiels, sécurité et registre magique actifs, quatre chambres gravitationnelles inertes ; quatre projets non construits. | C23 |
+| 17 avr. 1298 · 10h38 | MIL-12-ACAD-001 | MIL-12-ACAD-001 : 800×600 m 48 ha; MIL-16-PROD-001 : 1200×800 m 96 ha; MIL-05-ARCANA-001 : 2000×1500 m 300 ha; REL-03 : Massif conducteur, emprise conservée | C23 |
+| 17 avr. 1298 · 10h44 | PROJ-COG-001 | PROJ-COG-001 : 48 ha, centre −2400,+1000 | C23 |
+| 17 avr. 1298 · 10h52 | COG-001 | COG-001 : 800×600 m, 48 ha; MIL-16-PROD-001 : Emprise inchangée, matérialisation native | C23 |
+| 17 avr. 1298 · 11h03 | COG-ACC-001 | COG-ACC-001 : −3200,+1000 ; 800×600 m; COG-MON-001 : −2800,+400 ; 1600×600 m; PROJ-DEC-001 : 48 ha non construit; PROJ-CAR-TERR-001 : Ø2000 m, 241 emplacements non actifs | C23 |
 
 ## Journal des Liens
 | Date | Total | Événement | Source |

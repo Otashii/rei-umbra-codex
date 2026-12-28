@@ -1,6 +1,6 @@
 # Index général du Codex
 
-Canon : 17 avril 1298 · 10h25 · révision 27367262026397bb · actualisation 2026-12-28T16:10:23+00:00. Lecture seule.
+Canon : 17 avril 1298 · 11h03 · révision 8af5d659ae6a587a · actualisation 2026-12-28T16:37:04+00:00. Lecture seule.
 
 Commencer par [canon.md](canon.md), choisir ensuite le registre concerné. Les mêmes données sont disponibles en JSON. Les révisions identiques garantissent une génération commune. GitHub raw main peut être mis en cache : vérifier la révision de l’index et du fichier ciblé ; si elles divergent, lire dans un même commit GitHub figé. Ne pas considérer les dates réelles de génération comme dates fictives.
 
@@ -18,6 +18,13 @@ Commencer par [canon.md](canon.md), choisir ensuite le registre concerné. Les m
 | Provenance historique sans identifiants du compte | [sources.json](/data/sources.json) | [sources.md](/data/sources.md) |
 | Index des pages ciblées du registre des Liens | [links-index.json](/data/links-index.json) | [links-index.md](/data/links-index.md) |
 | Index des références visuelles existantes (images hébergées sur le Codex, pas dans le miroir texte) | [visuals.json](/data/visuals.json) | [visuals.md](/data/visuals.md) |
+| Grimoire des techniques de Rei, règles de mana V3 et registre magique | [magic.json](/data/magic.json) | [magic.md](/data/magic.md) |
+| Règles vérifiées du Lien, de l’Appel et du Rappel ; aucun tirage canonique | [link-simulation.json](/data/link-simulation.json) | [link-simulation.md](/data/link-simulation.md) |
+| Arsenal, modèles, origines, compatibilité et matériel | [equipment.json](/data/equipment.json) | [equipment.md](/data/equipment.md) |
+| Recherche et expériences, résultats et critères validés | [research.json](/data/research.json) | [research.md](/data/research.md) |
+| Stocks, réseaux et dépendances logistiques | [logistics.json](/data/logistics.json) | [logistics.md](/data/logistics.md) |
+| Atlas interdimensionnel, passages, peuples et diplomatie | [worlds.json](/data/worlds.json) | [worlds.md](/data/worlds.md) |
+| Journal souverain, obligations, échéances et décisions | [journal.json](/data/journal.json) | [journal.md](/data/journal.md) |
 
 ## Règles du MJ
 - Rang distinct du grade ; ne jamais déduire une identité d’un total.

@@ -1,6 +1,6 @@
 # Historique des modifications
 
-Canon : 17 avril 1298 · 10h25 · révision 27367262026397bb · actualisation 2026-12-28T16:10:23+00:00. Lecture seule.
+Canon : 17 avril 1298 · 11h03 · révision 8af5d659ae6a587a · actualisation 2026-12-28T16:37:04+00:00. Lecture seule.
 
 | Date RP | Version | Événement | Type |
 | --- | --- | --- | --- |
@@ -14,6 +14,7 @@ Canon : 17 avril 1298 · 10h25 · révision 27367262026397bb · actualisation 20
 | 17 avril 1298 · 09h41 | 08 | 9 commandes, REG-TECH-001, 18 460m galeries, 67 960m conduites et 60m³ d’eau ; projets culturels, PROTO-COG-001, STD-COG-002 et REG-COMP-001. Centre de commandement, 3D, réseaux, fiches, audit. | Canon + documentation |
 | 17 avril 1298 · 10h06 | 09 | 17 commandes : PAR-004, 16 secteurs MIL et PASS-TERR-002 ; réseau territorial 1 383,187 km routes, 1 098,460 km galeries, 3 907,960 km conduites, 25 ouvrages hydriques. Vue 3D tactile et topographique schématique séparée des mesures. | Canon + documentation |
 | 17 avril 1298 · 10h25 | 10 | 14 nouvelles commandes ; 5 reliefs cotés, 15 passages, REG-MIL-001/STD-APP-001/STD-SEC-MIL-001/REG-MAG-001 actifs, 27 simulateurs inertes et 4 chambres gravitationnelles ; 4 projets non exécutés. Exploration 3D, construction, coupes, entraînement, historique. | Canon + documentation |
+| 17 avril 1298 · 11h03 | 11 | Académie, production, recherche magique, massif REL-03, centre cognitif/restauration 192ha ; 17 passages conservés, 1415,187km routes / 1120,460km galeries / 3966,960km conduites. Nouveaux registres et simulateur documentaire. | Canon + documentation |
 
 | Date RP | Registre militaire |
 | --- | --- |
@@ -21,5 +22,6 @@ Canon : 17 avril 1298 · 10h25 · révision 27367262026397bb · actualisation 20
 | 17 avril 1298 · consolidation documentaire | Index Varkhen, matrice des métiers kaelrathis, V9.1 et annexe V10.2, rangs Drakûn/Rokkesh/Veshkar, 31 fouisseurs + 11 corrosifs, sous-unités Nhar-Kel et Dernier Seuil, lacunes à faire arbitrer par MJ. Aucun changement de canon joué. |
 | 17 avril 1298 · 08h44 | Correction joueur : 66 Orcs du Sanctuaire déjà affectés, retrait de la pseudo-formation sans affectation ; conservation de l’instantané historique V10.2 et des rangs. |
 | 17 avril 1298 · 10h25 | STD-APP-001 actif ; 4878 fiches de suivi en RP, aucune nouvelle compétence individualisée, perte, affectation ou conscience attestée. Simulateurs indépendants non-Liens. |
+| 17 avril 1298 · 11h03 | Accueil initial COG-ACC / COG-MON, STD-RAP-ACC-001 actif ; aucun rappel exécuté, 4878 Liens inchangés. |
 
 

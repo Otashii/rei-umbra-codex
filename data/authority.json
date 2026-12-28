@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "27367262026397bb",
-  "codex_version": "10",
-  "updated_at_utc": "2026-12-28T16:10:23+00:00",
-  "date_rp": "17 avril 1298 · 10h25",
+  "revision": "8af5d659ae6a587a",
+  "codex_version": "11",
+  "updated_at_utc": "2026-12-28T16:37:04+00:00",
+  "date_rp": "17 avril 1298 · 11h03",
   "mode": "lecture seule",
   "rules": "CONSULTÉ ne signifie pas ACTIF. Les standards créés sans secteur désigné ne s’appliquent pas globalement.",
   "categories": [
@@ -179,6 +179,131 @@
       ],
       "revocable": "Sur ordre souverain",
       "source": "C23 09h01–09h09"
+    },
+    {
+      "id": "DEL-ACAD-001",
+      "beneficiaries": [
+        "Varek"
+      ],
+      "duration": "Permanente et nominative",
+      "status": "ACTIF",
+      "scope": "MIL-12-ACAD-001",
+      "allowed": [
+        "Gestion",
+        "Réservation",
+        "Consultation",
+        "Propositions",
+        "Activités ou expériences autorisées"
+      ],
+      "denied": [
+        "Modifier standards",
+        "Dépasser seuils autorisés",
+        "Modifier Liens",
+        "Sous-délégation",
+        "Accès aux réserves royales sans autorisation"
+      ],
+      "revocable": "Sur ordre souverain",
+      "source": "C23 10h38–10h44"
+    },
+    {
+      "id": "DEL-PROD-001",
+      "beneficiaries": [
+        "Trent"
+      ],
+      "duration": "Permanente et nominative",
+      "status": "ACTIF",
+      "scope": "MIL-16-PROD-001",
+      "allowed": [
+        "Gestion",
+        "Réservation",
+        "Consultation",
+        "Propositions",
+        "Activités ou expériences autorisées"
+      ],
+      "denied": [
+        "Modifier standards",
+        "Dépasser seuils autorisés",
+        "Modifier Liens",
+        "Sous-délégation",
+        "Accès aux réserves royales sans autorisation"
+      ],
+      "revocable": "Sur ordre souverain",
+      "source": "C23 10h38–10h44"
+    },
+    {
+      "id": "DEL-ARCANA-001",
+      "beneficiaries": [
+        "Halvek"
+      ],
+      "duration": "Permanente et nominative",
+      "status": "ACTIF",
+      "scope": "MIL-05-ARCANA-001",
+      "allowed": [
+        "Gestion",
+        "Réservation",
+        "Consultation",
+        "Propositions",
+        "Activités ou expériences autorisées"
+      ],
+      "denied": [
+        "Modifier standards",
+        "Dépasser seuils autorisés",
+        "Modifier Liens",
+        "Sous-délégation",
+        "Accès aux réserves royales sans autorisation"
+      ],
+      "revocable": "Sur ordre souverain",
+      "source": "C23 10h38–10h44"
+    },
+    {
+      "id": "DEL-ARCANA-002",
+      "beneficiaries": [
+        "Vor’Ghar"
+      ],
+      "duration": "Permanente et nominative",
+      "status": "ACTIF",
+      "scope": "MIL-05-ARCANA-001",
+      "allowed": [
+        "Gestion",
+        "Réservation",
+        "Consultation",
+        "Propositions",
+        "Activités ou expériences autorisées"
+      ],
+      "denied": [
+        "Modifier standards",
+        "Dépasser seuils autorisés",
+        "Modifier Liens",
+        "Sous-délégation",
+        "Accès aux réserves royales sans autorisation"
+      ],
+      "revocable": "Sur ordre souverain",
+      "source": "C23 10h38–10h44"
+    },
+    {
+      "id": "DEL-COG-001",
+      "beneficiaries": [
+        "Saëlan"
+      ],
+      "duration": "Permanente et nominative",
+      "status": "ACTIF",
+      "scope": "COG-001",
+      "allowed": [
+        "Gestion",
+        "Réservation",
+        "Consultation",
+        "Propositions",
+        "Activités ou expériences autorisées"
+      ],
+      "denied": [
+        "Modifier standards",
+        "Dépasser seuils autorisés",
+        "Modifier Liens",
+        "Sous-délégation",
+        "Accès aux réserves royales sans autorisation"
+      ],
+      "revocable": "Sur ordre souverain",
+      "source": "C23 10h52–11h03"
     }
   ],
   "copy_notice": "Les boutons copient uniquement une commande RP. Originale lorsque le texte exact est conservé ; formulation réutilisable lorsqu’il s’agit d’une synthèse. Une commande d’activation copiée et envoyée peut modifier le RP : le statut et les limites sont affichés, jamais ajoutés au texte copié.",
@@ -4366,6 +4491,516 @@
       "historical": false,
       "copy_text": "Autorité de Nécropole, création d'un programme expérimental de validation gravitationnelle sur modèles matériels et spirituels artificiels, coefficients x0, x0,25, x0,5, x1,5, x2, x3, x5, x10 et supérieurs si compatibles, mesure des contraintes, stabilité des structures, retour automatique à x1 et étude progressive de compatibilité temporelle.",
       "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-202",
+      "group": "Recherche, restauration et logistique du 17 avril",
+      "name": "Valider académie",
+      "status": "EXÉCUTÉ",
+      "detail": "MIL-12-ACAD-001 construit 48 ha.",
+      "source": "C23 10h25–10h38",
+      "category_ids": [
+        "03",
+        "18",
+        "19"
+      ],
+      "topics": [
+        "architecture",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, validation et exécution du projet PROJ-ACAD-001 dans MIL-12, construction de l'académie militaire selon les métrés proposés, salles stratégiques, bibliothèque, archives, simulations tactiques, terrains pratiques et espaces de repos, coordination avec Varek, temporalité initiale normale et actualisation de l'Atlas dynamique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-203",
+      "group": "Recherche, restauration et logistique du 17 avril",
+      "name": "Valider production",
+      "status": "EXÉCUTÉ",
+      "detail": "MIL-16-PROD-001 construit 96 ha, séparation native/exportable ; réorganisation à 10h52.",
+      "source": "C23 10h25–10h38",
+      "category_ids": [
+        "03",
+        "18",
+        "19"
+      ],
+      "topics": [
+        "architecture",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, validation et exécution du projet PROJ-PROD-MIL-001 dans MIL-16 selon les métrés proposés, construction des ateliers, stations de reproduction, contrôle qualité et entrepôts, création d'un standard permanent de reproduction des équipements natifs validés, préservation des ateliers artisanaux existants et coordination avec Trent.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-204",
+      "group": "Recherche, restauration et logistique du 17 avril",
+      "name": "Valider complexe magique",
+      "status": "EXÉCUTÉ",
+      "detail": "MIL-05-ARCANA-001 construit 300 ha ; Huitième Cercle royal réservé au Sanctuaire, aucun stockage Soleil noir.",
+      "source": "C23 10h25–10h38",
+      "category_ids": [
+        "03",
+        "18",
+        "19"
+      ],
+      "topics": [
+        "architecture",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, validation et exécution du projet PROJ-ARCANA-001 dans MIL-05 selon les métrés proposés, construction du sanctuaire monumental à sept plateformes périphériques et plateforme centrale, laboratoires spécialisés, isolation indépendante des circuits, instruments de mesure, préservation des installations existantes, temporalité et gravitation initiales normales.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-205",
+      "group": "Recherche, restauration et logistique du 17 avril",
+      "name": "Spécialiser REL-03",
+      "status": "EXÉCUTÉ",
+      "detail": "MIL-01-REL-03, 60 km² existants, pas de duplication ; confinement en calibration.",
+      "source": "C23 10h25–10h38",
+      "category_ids": [
+        "14",
+        "16",
+        "18",
+        "19",
+        "20"
+      ],
+      "topics": [
+        "savoir",
+        "securite",
+        "automatisation",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, validation et exécution du projet PROJ-FOUDRE-001, spécialisation du massif méridional REL-03 de MIL-01, composition minérale configurable, stations de mesure, cibles électriques, réseau indépendant de mise à la terre, confinement et restauration native, essais inertes avant autorisation des manifestations réelles.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-206",
+      "group": "Recherche, restauration et logistique du 17 avril",
+      "name": "Assister la recherche",
+      "status": "ACTIF",
+      "detail": "STD-RECH-001 ; résultats, anomalies, propositions, pas de modification des standards.",
+      "source": "C23 10h25–10h38",
+      "category_ids": [
+        "14",
+        "16",
+        "18",
+        "19",
+        "20"
+      ],
+      "topics": [
+        "savoir",
+        "securite",
+        "automatisation",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent d'assistance à la recherche expérimentale, comparaison des résultats, détection des anomalies, analyse des variables, reproductibilité, propositions d'amélioration, archivage des échecs et réussites, intégration aux registres dynamiques et validation obligatoire avant toute modification des standards ou des véritables Liens.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-207",
+      "group": "Recherche, restauration et logistique du 17 avril",
+      "name": "Créer registre équipements",
+      "status": "ACTIF",
+      "detail": "REG-EQUIP-001 ; modèles et dimensions attestés, artefacts uniques exclus.",
+      "source": "C23 10h25–10h38",
+      "category_ids": [
+        "03",
+        "18",
+        "19"
+      ],
+      "topics": [
+        "architecture",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un registre dynamique des équipements, plans techniques, matériaux, propriétés, dimensions, compatibilités, résultats des essais, versions successives et modèles natifs reproductibles, consultation selon délégations et contrôle qualité obligatoire.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-208",
+      "group": "Recherche, restauration et logistique du 17 avril",
+      "name": "Déléguer gestion complexes",
+      "status": "ACTIF",
+      "detail": "DEL-ACAD-001, DEL-PROD-001, DEL-ARCANA-001/002 ; quatre délégations nominatives révocables.",
+      "source": "C23 10h38–10h44",
+      "category_ids": [
+        "03",
+        "18",
+        "19"
+      ],
+      "topics": [
+        "architecture",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création de délégations permanentes et révocables de gestion des complexes MIL-12-ACAD-001, MIL-16-PROD-001 et MIL-05-ARCANA-001, respectivement sous coordination de Varek, Trent, Halvek et Vor'Ghar, réservation des installations, gestion des recherches, consultation des registres, utilisation des modèles validés, interdiction de modifier les standards souverains ou de dépasser les seuils expérimentaux autorisés.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-209",
+      "group": "Recherche, restauration et logistique du 17 avril",
+      "name": "Registre des doctrines",
+      "status": "ACTIF",
+      "detail": "REG-DOC-MIL-001 ; observations, interprétations, hypothèses distinctes.",
+      "source": "C23 10h38–10h44",
+      "category_ids": [
+        "14",
+        "16",
+        "18",
+        "19",
+        "20"
+      ],
+      "topics": [
+        "savoir",
+        "securite",
+        "automatisation",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un registre dynamique des doctrines militaires attestées, formations, tactiques, stratégies, comportements, morphologies, capacités et limites observées, distinction des faits historiques et hypothèses, intégration aux simulations de l'académie militaire et aux adversaires artificiels après validation par les commandants autorisés.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-210",
+      "group": "Recherche, restauration et logistique du 17 avril",
+      "name": "Registre des matériaux",
+      "status": "ACTIF",
+      "detail": "REG-MAT-001 ; inventaire physique importé non chiffré, séparation native.",
+      "source": "C23 10h38–10h44",
+      "category_ids": [
+        "14",
+        "16",
+        "18",
+        "19",
+        "20"
+      ],
+      "topics": [
+        "savoir",
+        "securite",
+        "automatisation",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un registre dynamique des matières premières natives et importées, provenance dimensionnelle, quantité, propriétés, compatibilité, stocks, consommation, récupération des chutes et traçabilité, séparation stricte des réserves natives et exportables, intégration à REG-EQUIP-001 et aux ateliers militaires.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-211",
+      "group": "Recherche, restauration et logistique du 17 avril",
+      "name": "Étudier centre cognitif",
+      "status": "ÉTUDE FAVORABLE",
+      "detail": "PROJ-COG-001 proposé 48 ha puis construit à 10h52.",
+      "source": "C23 10h38–10h44",
+      "category_ids": [
+        "14",
+        "16",
+        "18",
+        "19",
+        "20"
+      ],
+      "topics": [
+        "savoir",
+        "securite",
+        "automatisation",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude d'implantation et de faisabilité d'un centre de recherche et d'accompagnement cognitif, espaces individuels et communautaires, environnements culturels familiers, temporalité configurable, observation non invasive, repos, protection spirituelle et participation volontaire des individus conscients, sans construction ni expérimentation immédiate.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-212",
+      "group": "Recherche, restauration et logistique du 17 avril",
+      "name": "Consulter résultats expérimentaux",
+      "status": "CONSULTÉ",
+      "detail": "EXP-MIL 10h44, ×10 modèle validé, ×25 premier cycle, gravité 0,.25,.5 initial stable ; pas de vrais Liens.",
+      "source": "C23 10h38–10h44",
+      "category_ids": [
+        "14",
+        "16",
+        "18",
+        "19",
+        "20"
+      ],
+      "topics": [
+        "savoir",
+        "securite",
+        "automatisation",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, consultation consolidée des résultats expérimentaux disponibles, temporalité militaire, gravitation, instruments de mesure, simulateurs artificiels, confinement destructif, sécurité des duels et massif conducteur, distinction des paramètres validés, expérimentaux et refusés, identification des anomalies et propositions de prochaines étapes.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-213",
+      "group": "Recherche, restauration et logistique du 17 avril",
+      "name": "Matérialisation directe",
+      "status": "ACTIF",
+      "detail": "STD-EQUIP-001, 0 mana personnel, modèles inertes après validation, pas exportables.",
+      "source": "C23 10h44–10h52",
+      "category_ids": [
+        "03",
+        "18",
+        "19"
+      ],
+      "topics": [
+        "architecture",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de modélisation et de matérialisation directe des équipements natifs inertes, armes, armures, boucliers, outils et composants mécaniques, enregistrement des dimensions, matériaux, propriétés, assemblages et morphologies compatibles, reproduction selon modèles validés sans chaîne de fabrication intermédiaire, intégration à REG-EQUIP-001 et exclusion des artefacts uniques, consciences et pouvoirs personnels.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-214",
+      "group": "Recherche, restauration et logistique du 17 avril",
+      "name": "Réorganisation MIL-16",
+      "status": "EXÉCUTÉ",
+      "detail": "12 stations de matérialisation ; conservation de chaîne exportable, même emprise 96ha.",
+      "source": "C23 10h44–10h52",
+      "category_ids": [
+        "03",
+        "18",
+        "19"
+      ],
+      "topics": [
+        "architecture",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, réorganisation du complexe MIL-16-PROD-001, reconversion des ateliers de production native en ateliers de conception, prototypage, apprentissage et expérimentation, transformation des stations de reproduction en stations de matérialisation directe, contrôle et distribution des équipements natifs validés, conservation intégrale de la chaîne artisanale exportable et actualisation de l'Atlas dynamique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-215",
+      "group": "Recherche, restauration et logistique du 17 avril",
+      "name": "Étendre ensembles équipements",
+      "status": "ACTIF",
+      "detail": "REG-EQUIP-001 ; morphologie et fonction, aucun équipement distribué automatiquement.",
+      "source": "C23 10h44–10h52",
+      "category_ids": [
+        "03",
+        "18",
+        "19"
+      ],
+      "topics": [
+        "architecture",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, extension de REG-EQUIP-001 aux standards d'ensembles d'équipements militaires, classification par espèce, morphologie, rôle, rang, dimensions et doctrine, compatibilité individuelle, validation technique et militaire, matérialisation native sur instruction autorisée, exclusion de toute affectation automatique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-216",
+      "group": "Recherche, restauration et logistique du 17 avril",
+      "name": "Construire centre cognitif",
+      "status": "EXÉCUTÉ",
+      "detail": "COG-001 48 ha, centre −2400,+1000 ; aucune stimulation coercitive.",
+      "source": "C23 10h44–10h52",
+      "category_ids": [
+        "03",
+        "18",
+        "19"
+      ],
+      "topics": [
+        "architecture",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, validation et exécution du projet PROJ-COG-001 selon les métrés proposés, construction du centre de recherche et d'accompagnement cognitif, logements, espaces communautaires, ateliers, jardins, laboratoires et environnements culturels documentés, participation volontaire des individus conscients, temporalité initiale normale, préservation de l'identité et absence de stimulation coercitive.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-217",
+      "group": "Recherche, restauration et logistique du 17 avril",
+      "name": "Trier et valoriser déchets",
+      "status": "ACTIF",
+      "detail": "STD-DEC-001 ; distinctions d’origine, corps/Liens exclus, aucun centre construit.",
+      "source": "C23 10h44–10h52",
+      "category_ids": [
+        "14",
+        "16",
+        "18",
+        "19",
+        "20"
+      ],
+      "topics": [
+        "savoir",
+        "securite",
+        "automatisation",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de tri, collecte, traitement et valorisation des déchets, distinction des matières natives et importées, réintégration des matières natives inertes compatibles, recyclage artisanal des matériaux importés, compostage biologique compatible, confinement des substances dangereuses, exclusion absolue des corps et morts liés, traçabilité et intégration à REG-MAT-001.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-218",
+      "group": "Recherche, restauration et logistique du 17 avril",
+      "name": "Consulter export biologique",
+      "status": "CONSULTÉ",
+      "detail": "Matière native libre réversion, biologiquement transformée conditionnelle ; fruit complet non prouvé.",
+      "source": "C23 10h52–11h03",
+      "category_ids": [
+        "14",
+        "16",
+        "18",
+        "19",
+        "20"
+      ],
+      "topics": [
+        "savoir",
+        "securite",
+        "automatisation",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, consultation approfondie du devenir dimensionnel de la matière native assimilée par les végétaux importés, distinction des tissus biologiques, eau libre, eau intracellulaire, minéraux, sucres, graines, bois et fibres végétales, identification des conditions de stabilisation hors domaine et des limites connues.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-219",
+      "group": "Recherche, restauration et logistique du 17 avril",
+      "name": "Programme export biologique",
+      "status": "ACTIF · ATTENTE",
+      "detail": "EXP-BIO-EXPORT-001 six groupes, aucun fruit exporté.",
+      "source": "C23 10h52–11h03",
+      "category_ids": [
+        "14",
+        "16",
+        "18",
+        "19",
+        "20"
+      ],
+      "topics": [
+        "savoir",
+        "securite",
+        "automatisation",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création du programme expérimental EXP-BIO-EXPORT-001, culture comparative de végétaux fruitiers importés sur substrats natifs, importés et mixtes, comparaison des eaux et nutriments, accélération biologique selon coefficients validés, analyse des fruits, graines, bois et tissus produits, essais de franchissement dimensionnel sur échantillons, mesure de la stabilité immédiate et prolongée, coordination avec Issen, Edric et les chercheurs autorisés.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-220",
+      "group": "Recherche, restauration et logistique du 17 avril",
+      "name": "Étendre collecte botanique",
+      "status": "ACTIF",
+      "detail": "BOT-COL-001 autorisée arbres fruitiers, greffons, terre, microorganismes ; pas de stock reçu.",
+      "source": "C23 10h52–11h03",
+      "category_ids": [
+        "14",
+        "16",
+        "18",
+        "19",
+        "20"
+      ],
+      "topics": [
+        "savoir",
+        "securite",
+        "automatisation",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, extension du programme BOT-COL-001 à la collecte autorisée d'arbres fruitiers adultes, jeunes plants, graines, boutures et greffons, préservation des racines et microorganismes associés, traçabilité des provenances, intégration au complexe botanique et au programme EXP-BIO-EXPORT-001.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-221",
+      "group": "Recherche, restauration et logistique du 17 avril",
+      "name": "Déléguer COG-001",
+      "status": "ACTIF",
+      "detail": "DEL-COG-001 Saëlan ; activités volontaires, pas de modification des Liens.",
+      "source": "C23 10h52–11h03",
+      "category_ids": [
+        "14",
+        "16",
+        "18",
+        "19",
+        "20"
+      ],
+      "topics": [
+        "savoir",
+        "securite",
+        "automatisation",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'une délégation permanente et révocable de coordination du centre COG-001 à Saëlan, collaboration avec Maeris, Caeldran et les spécialistes autorisés, gestion des espaces, activités volontaires, observations et propositions d'amélioration, interdiction de toute modification des consciences, des Liens ou des seuils temporels sans validation souveraine.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-222",
+      "group": "Recherche, restauration et logistique du 17 avril",
+      "name": "Étudier complexe déchets",
+      "status": "ÉTUDE FAVORABLE",
+      "detail": "PROJ-DEC-001 proposé 48ha, non construit.",
+      "source": "C23 10h52–11h03",
+      "category_ids": [
+        "03",
+        "18",
+        "19"
+      ],
+      "topics": [
+        "architecture",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude et prévisualisation d'un complexe centralisé de tri, recyclage, compostage et confinement des déchets selon STD-DEC-001, récupération des matières importées, réintégration des matières natives compatibles, circuits logistiques, séparation des substances dangereuses et intégration aux réseaux techniques existants.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-223",
+      "group": "Accueil et transport",
+      "name": "Implanter accueil initial",
+      "status": "EXÉCUTÉ",
+      "detail": "STD-RAP-ACC-001 actif, COG-ACC et COG-MON matérialisés aux coordonnées définitives.",
+      "source": "C23 10h52–11h03",
+      "category_ids": [
+        "03",
+        "10",
+        "11",
+        "12",
+        "19"
+      ],
+      "topics": [
+        "architecture",
+        "dimension",
+        "esprit"
+      ],
+      "historical": false,
+      "copy_text": "Je veux que les premiers rappel des morts liés se fasse dans le centre cognitif et de restauration, avec une aire dedié aux grosse créatures, et bien sûr, tout est connecté par des routes",
+      "copy_kind": "Originale (demande HRP)"
+    },
+    {
+      "id": "AU-224",
+      "group": "Accueil et transport",
+      "name": "Prévisualiser Grand Carrefour",
+      "status": "PROPOSÉ",
+      "detail": "PROJ-CAR-TERR-001, 241 emplacements proposés, non construit.",
+      "source": "C23 10h52–11h03",
+      "category_ids": [
+        "03",
+        "10",
+        "11",
+        "12",
+        "19"
+      ],
+      "topics": [
+        "architecture",
+        "dimension",
+        "esprit"
+      ],
+      "historical": false,
+      "copy_text": "J’aimerai aussi crée un portail bidirectionnelle entre le carrefour des portails et un carrefour des portails beaucoup plus grand, qui distribuerai un portail bidirectionnelle dans chaque secteur et sous secteur",
+      "copy_kind": "Originale (demande HRP)"
     }
   ],
   "standards": [
@@ -5276,6 +5911,160 @@
       ],
       "copy_text": "Autorité de Nécropole, création d'un registre dynamique des manifestations magiques attestées, sorts, techniques, rituels, coûts, effets, limites, conditions d'utilisation, résultats expérimentaux, classification par spécialité et intégration aux registres de compétences, consultation selon délégations.",
       "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-PROD-001",
+      "name": "Reproduction native",
+      "type": "Standard / registre permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Modèles validés",
+      "category": "Registre et domaine",
+      "source": "C23 10h25–10h38",
+      "related_commands": [
+        "AU-203"
+      ],
+      "copy_text": "Autorité de Nécropole, validation et exécution du projet PROJ-PROD-MIL-001 dans MIL-16 selon les métrés proposés, construction des ateliers, stations de reproduction, contrôle qualité et entrepôts, création d'un standard permanent de reproduction des équipements natifs validés, préservation des ateliers artisanaux existants et coordination avec Trent.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-MAT-001",
+      "name": "Classification des matériaux",
+      "type": "Standard / registre permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Origine native/importée",
+      "category": "Registre et domaine",
+      "source": "C23 10h25–10h38",
+      "related_commands": [
+        "AU-203"
+      ],
+      "copy_text": "Autorité de Nécropole, validation et exécution du projet PROJ-PROD-MIL-001 dans MIL-16 selon les métrés proposés, construction des ateliers, stations de reproduction, contrôle qualité et entrepôts, création d'un standard permanent de reproduction des équipements natifs validés, préservation des ateliers artisanaux existants et coordination avec Trent.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-EXP-001",
+      "name": "Compatibilité dimensionnelle",
+      "type": "Standard / registre permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Portails contrôle origine et réversion",
+      "category": "Registre et domaine",
+      "source": "C23 10h25–10h38",
+      "related_commands": [
+        "AU-203"
+      ],
+      "copy_text": "Autorité de Nécropole, validation et exécution du projet PROJ-PROD-MIL-001 dans MIL-16 selon les métrés proposés, construction des ateliers, stations de reproduction, contrôle qualité et entrepôts, création d'un standard permanent de reproduction des équipements natifs validés, préservation des ateliers artisanaux existants et coordination avec Trent.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-QUAL-001",
+      "name": "Contrôle qualité",
+      "type": "Standard / registre permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Avant distribution",
+      "category": "Registre et domaine",
+      "source": "C23 10h25–10h38",
+      "related_commands": [
+        "AU-203"
+      ],
+      "copy_text": "Autorité de Nécropole, validation et exécution du projet PROJ-PROD-MIL-001 dans MIL-16 selon les métrés proposés, construction des ateliers, stations de reproduction, contrôle qualité et entrepôts, création d'un standard permanent de reproduction des équipements natifs validés, préservation des ateliers artisanaux existants et coordination avec Trent.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-RECH-001",
+      "name": "Assistance recherche",
+      "type": "Standard / registre permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Analyse expérimentale et propositions, validation souveraine.",
+      "category": "Registre et domaine",
+      "source": "C23 10h25–10h38",
+      "related_commands": [
+        "AU-206"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent d'assistance à la recherche expérimentale, comparaison des résultats, détection des anomalies, analyse des variables, reproductibilité, propositions d'amélioration, archivage des échecs et réussites, intégration aux registres dynamiques et validation obligatoire avant toute modification des standards ou des véritables Liens.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "REG-EQUIP-001",
+      "name": "Équipements",
+      "type": "Standard / registre permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Plans et modèles versionnés, affectations attestées.",
+      "category": "Registre et domaine",
+      "source": "C23 10h25–10h38",
+      "related_commands": [
+        "AU-207"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un registre dynamique des équipements, plans techniques, matériaux, propriétés, dimensions, compatibilités, résultats des essais, versions successives et modèles natifs reproductibles, consultation selon délégations et contrôle qualité obligatoire.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "REG-DOC-MIL-001",
+      "name": "Doctrines",
+      "type": "Standard / registre permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Faits, interprétations, hypothèses et simulations distincts.",
+      "category": "Registre et domaine",
+      "source": "C23 10h38–10h44",
+      "related_commands": [
+        "AU-209"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un registre dynamique des doctrines militaires attestées, formations, tactiques, stratégies, comportements, morphologies, capacités et limites observées, distinction des faits historiques et hypothèses, intégration aux simulations de l'académie militaire et aux adversaires artificiels après validation par les commandants autorisés.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "REG-MAT-001",
+      "name": "Matières premières",
+      "type": "Standard / registre permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Stocks natifs et importés séparés.",
+      "category": "Registre et domaine",
+      "source": "C23 10h38–10h44",
+      "related_commands": [
+        "AU-210"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un registre dynamique des matières premières natives et importées, provenance dimensionnelle, quantité, propriétés, compatibilité, stocks, consommation, récupération des chutes et traçabilité, séparation stricte des réserves natives et exportables, intégration à REG-EQUIP-001 et aux ateliers militaires.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-EQUIP-001",
+      "name": "Matérialisation directe",
+      "type": "Standard / registre permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Équipements natifs inertes validés, 0 mana personnel, exclus artefacts uniques.",
+      "category": "Registre et domaine",
+      "source": "C23 10h44–10h52",
+      "related_commands": [
+        "AU-213"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de modélisation et de matérialisation directe des équipements natifs inertes, armes, armures, boucliers, outils et composants mécaniques, enregistrement des dimensions, matériaux, propriétés, assemblages et morphologies compatibles, reproduction selon modèles validés sans chaîne de fabrication intermédiaire, intégration à REG-EQUIP-001 et exclusion des artefacts uniques, consciences et pouvoirs personnels.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-DEC-001",
+      "name": "Déchets",
+      "type": "Standard / registre permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Tri, réintégration native, recyclage importé, compostage compatible, aucun corps.",
+      "category": "Registre et domaine",
+      "source": "C23 10h44–10h52",
+      "related_commands": [
+        "AU-217"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de tri, collecte, traitement et valorisation des déchets, distinction des matières natives et importées, réintégration des matières natives inertes compatibles, recyclage artisanal des matériaux importés, compostage biologique compatible, confinement des substances dangereuses, exclusion absolue des corps et morts liés, traçabilité et intégration à REG-MAT-001.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-RAP-ACC-001",
+      "name": "Destination premier Rappel",
+      "type": "Protocole permanent",
+      "status": "ACTIF",
+      "scope": "COG-ACC ou COG-MON, coûts V3 inchangés",
+      "category": "Liens",
+      "source": "C23 10h52–11h03",
+      "related_commands": [
+        "AU-223"
+      ],
+      "copy_text": "Je veux que les premiers rappel des morts liés se fasse dans le centre cognitif et de restauration, avec une aire dedié aux grosse créatures, et bien sûr, tout est connecté par des routes",
+      "copy_kind": "Originale (demande HRP)"
     }
   ],
   "original_command_excerpts": [
@@ -6425,6 +7214,90 @@
     {
       "title": "C23 10h14–10h25 · commande joueur (EXÉCUTÉ / EN COURS)",
       "text": "Autorité de Nécropole, création d'un programme expérimental de validation gravitationnelle sur modèles matériels et spirituels artificiels, coefficients x0, x0,25, x0,5, x1,5, x2, x3, x5, x10 et supérieurs si compatibles, mesure des contraintes, stabilité des structures, retour automatique à x1 et étude progressive de compatibilité temporelle."
+    },
+    {
+      "title": "C23 10h25–10h38 · commande joueur (EXÉCUTÉ)",
+      "text": "Autorité de Nécropole, validation et exécution du projet PROJ-ACAD-001 dans MIL-12, construction de l'académie militaire selon les métrés proposés, salles stratégiques, bibliothèque, archives, simulations tactiques, terrains pratiques et espaces de repos, coordination avec Varek, temporalité initiale normale et actualisation de l'Atlas dynamique."
+    },
+    {
+      "title": "C23 10h25–10h38 · commande joueur (EXÉCUTÉ)",
+      "text": "Autorité de Nécropole, validation et exécution du projet PROJ-PROD-MIL-001 dans MIL-16 selon les métrés proposés, construction des ateliers, stations de reproduction, contrôle qualité et entrepôts, création d'un standard permanent de reproduction des équipements natifs validés, préservation des ateliers artisanaux existants et coordination avec Trent."
+    },
+    {
+      "title": "C23 10h25–10h38 · commande joueur (EXÉCUTÉ)",
+      "text": "Autorité de Nécropole, validation et exécution du projet PROJ-ARCANA-001 dans MIL-05 selon les métrés proposés, construction du sanctuaire monumental à sept plateformes périphériques et plateforme centrale, laboratoires spécialisés, isolation indépendante des circuits, instruments de mesure, préservation des installations existantes, temporalité et gravitation initiales normales."
+    },
+    {
+      "title": "C23 10h25–10h38 · commande joueur (EXÉCUTÉ)",
+      "text": "Autorité de Nécropole, validation et exécution du projet PROJ-FOUDRE-001, spécialisation du massif méridional REL-03 de MIL-01, composition minérale configurable, stations de mesure, cibles électriques, réseau indépendant de mise à la terre, confinement et restauration native, essais inertes avant autorisation des manifestations réelles."
+    },
+    {
+      "title": "C23 10h25–10h38 · commande joueur (ACTIF)",
+      "text": "Autorité de Nécropole, création d'un standard permanent d'assistance à la recherche expérimentale, comparaison des résultats, détection des anomalies, analyse des variables, reproductibilité, propositions d'amélioration, archivage des échecs et réussites, intégration aux registres dynamiques et validation obligatoire avant toute modification des standards ou des véritables Liens."
+    },
+    {
+      "title": "C23 10h25–10h38 · commande joueur (ACTIF)",
+      "text": "Autorité de Nécropole, création d'un registre dynamique des équipements, plans techniques, matériaux, propriétés, dimensions, compatibilités, résultats des essais, versions successives et modèles natifs reproductibles, consultation selon délégations et contrôle qualité obligatoire."
+    },
+    {
+      "title": "C23 10h38–10h44 · commande joueur (ACTIF)",
+      "text": "Autorité de Nécropole, création de délégations permanentes et révocables de gestion des complexes MIL-12-ACAD-001, MIL-16-PROD-001 et MIL-05-ARCANA-001, respectivement sous coordination de Varek, Trent, Halvek et Vor'Ghar, réservation des installations, gestion des recherches, consultation des registres, utilisation des modèles validés, interdiction de modifier les standards souverains ou de dépasser les seuils expérimentaux autorisés."
+    },
+    {
+      "title": "C23 10h38–10h44 · commande joueur (ACTIF)",
+      "text": "Autorité de Nécropole, création d'un registre dynamique des doctrines militaires attestées, formations, tactiques, stratégies, comportements, morphologies, capacités et limites observées, distinction des faits historiques et hypothèses, intégration aux simulations de l'académie militaire et aux adversaires artificiels après validation par les commandants autorisés."
+    },
+    {
+      "title": "C23 10h38–10h44 · commande joueur (ACTIF)",
+      "text": "Autorité de Nécropole, création d'un registre dynamique des matières premières natives et importées, provenance dimensionnelle, quantité, propriétés, compatibilité, stocks, consommation, récupération des chutes et traçabilité, séparation stricte des réserves natives et exportables, intégration à REG-EQUIP-001 et aux ateliers militaires."
+    },
+    {
+      "title": "C23 10h38–10h44 · commande joueur (ÉTUDE FAVORABLE)",
+      "text": "Autorité de Nécropole, étude d'implantation et de faisabilité d'un centre de recherche et d'accompagnement cognitif, espaces individuels et communautaires, environnements culturels familiers, temporalité configurable, observation non invasive, repos, protection spirituelle et participation volontaire des individus conscients, sans construction ni expérimentation immédiate."
+    },
+    {
+      "title": "C23 10h38–10h44 · commande joueur (CONSULTÉ)",
+      "text": "Autorité de Nécropole, consultation consolidée des résultats expérimentaux disponibles, temporalité militaire, gravitation, instruments de mesure, simulateurs artificiels, confinement destructif, sécurité des duels et massif conducteur, distinction des paramètres validés, expérimentaux et refusés, identification des anomalies et propositions de prochaines étapes."
+    },
+    {
+      "title": "C23 10h44–10h52 · commande joueur (ACTIF)",
+      "text": "Autorité de Nécropole, création d'un standard permanent de modélisation et de matérialisation directe des équipements natifs inertes, armes, armures, boucliers, outils et composants mécaniques, enregistrement des dimensions, matériaux, propriétés, assemblages et morphologies compatibles, reproduction selon modèles validés sans chaîne de fabrication intermédiaire, intégration à REG-EQUIP-001 et exclusion des artefacts uniques, consciences et pouvoirs personnels."
+    },
+    {
+      "title": "C23 10h44–10h52 · commande joueur (EXÉCUTÉ)",
+      "text": "Autorité de Nécropole, réorganisation du complexe MIL-16-PROD-001, reconversion des ateliers de production native en ateliers de conception, prototypage, apprentissage et expérimentation, transformation des stations de reproduction en stations de matérialisation directe, contrôle et distribution des équipements natifs validés, conservation intégrale de la chaîne artisanale exportable et actualisation de l'Atlas dynamique."
+    },
+    {
+      "title": "C23 10h44–10h52 · commande joueur (ACTIF)",
+      "text": "Autorité de Nécropole, extension de REG-EQUIP-001 aux standards d'ensembles d'équipements militaires, classification par espèce, morphologie, rôle, rang, dimensions et doctrine, compatibilité individuelle, validation technique et militaire, matérialisation native sur instruction autorisée, exclusion de toute affectation automatique."
+    },
+    {
+      "title": "C23 10h44–10h52 · commande joueur (EXÉCUTÉ)",
+      "text": "Autorité de Nécropole, validation et exécution du projet PROJ-COG-001 selon les métrés proposés, construction du centre de recherche et d'accompagnement cognitif, logements, espaces communautaires, ateliers, jardins, laboratoires et environnements culturels documentés, participation volontaire des individus conscients, temporalité initiale normale, préservation de l'identité et absence de stimulation coercitive."
+    },
+    {
+      "title": "C23 10h44–10h52 · commande joueur (ACTIF)",
+      "text": "Autorité de Nécropole, création d'un standard permanent de tri, collecte, traitement et valorisation des déchets, distinction des matières natives et importées, réintégration des matières natives inertes compatibles, recyclage artisanal des matériaux importés, compostage biologique compatible, confinement des substances dangereuses, exclusion absolue des corps et morts liés, traçabilité et intégration à REG-MAT-001."
+    },
+    {
+      "title": "C23 10h52–11h03 · commande joueur (CONSULTÉ)",
+      "text": "Autorité de Nécropole, consultation approfondie du devenir dimensionnel de la matière native assimilée par les végétaux importés, distinction des tissus biologiques, eau libre, eau intracellulaire, minéraux, sucres, graines, bois et fibres végétales, identification des conditions de stabilisation hors domaine et des limites connues."
+    },
+    {
+      "title": "C23 10h52–11h03 · commande joueur (ACTIF · ATTENTE)",
+      "text": "Autorité de Nécropole, création du programme expérimental EXP-BIO-EXPORT-001, culture comparative de végétaux fruitiers importés sur substrats natifs, importés et mixtes, comparaison des eaux et nutriments, accélération biologique selon coefficients validés, analyse des fruits, graines, bois et tissus produits, essais de franchissement dimensionnel sur échantillons, mesure de la stabilité immédiate et prolongée, coordination avec Issen, Edric et les chercheurs autorisés."
+    },
+    {
+      "title": "C23 10h52–11h03 · commande joueur (ACTIF)",
+      "text": "Autorité de Nécropole, extension du programme BOT-COL-001 à la collecte autorisée d'arbres fruitiers adultes, jeunes plants, graines, boutures et greffons, préservation des racines et microorganismes associés, traçabilité des provenances, intégration au complexe botanique et au programme EXP-BIO-EXPORT-001."
+    },
+    {
+      "title": "C23 10h52–11h03 · commande joueur (ACTIF)",
+      "text": "Autorité de Nécropole, création d'une délégation permanente et révocable de coordination du centre COG-001 à Saëlan, collaboration avec Maeris, Caeldran et les spécialistes autorisés, gestion des espaces, activités volontaires, observations et propositions d'amélioration, interdiction de toute modification des consciences, des Liens ou des seuils temporels sans validation souveraine."
+    },
+    {
+      "title": "C23 10h52–11h03 · commande joueur (ÉTUDE FAVORABLE)",
+      "text": "Autorité de Nécropole, étude et prévisualisation d'un complexe centralisé de tri, recyclage, compostage et confinement des déchets selon STD-DEC-001, récupération des matières importées, réintégration des matières natives compatibles, circuits logistiques, séparation des substances dangereuses et intégration aux réseaux techniques existants."
     }
   ],
   "magic_registry": {
@@ -7332,6 +8205,160 @@
       ],
       "copy_text": "Autorité de Nécropole, création d'un registre dynamique des manifestations magiques attestées, sorts, techniques, rituels, coûts, effets, limites, conditions d'utilisation, résultats expérimentaux, classification par spécialité et intégration aux registres de compétences, consultation selon délégations.",
       "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-PROD-001",
+      "name": "Reproduction native",
+      "type": "Standard / registre permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Modèles validés",
+      "category": "Registre et domaine",
+      "source": "C23 10h25–10h38",
+      "related_commands": [
+        "AU-203"
+      ],
+      "copy_text": "Autorité de Nécropole, validation et exécution du projet PROJ-PROD-MIL-001 dans MIL-16 selon les métrés proposés, construction des ateliers, stations de reproduction, contrôle qualité et entrepôts, création d'un standard permanent de reproduction des équipements natifs validés, préservation des ateliers artisanaux existants et coordination avec Trent.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-MAT-001",
+      "name": "Classification des matériaux",
+      "type": "Standard / registre permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Origine native/importée",
+      "category": "Registre et domaine",
+      "source": "C23 10h25–10h38",
+      "related_commands": [
+        "AU-203"
+      ],
+      "copy_text": "Autorité de Nécropole, validation et exécution du projet PROJ-PROD-MIL-001 dans MIL-16 selon les métrés proposés, construction des ateliers, stations de reproduction, contrôle qualité et entrepôts, création d'un standard permanent de reproduction des équipements natifs validés, préservation des ateliers artisanaux existants et coordination avec Trent.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-EXP-001",
+      "name": "Compatibilité dimensionnelle",
+      "type": "Standard / registre permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Portails contrôle origine et réversion",
+      "category": "Registre et domaine",
+      "source": "C23 10h25–10h38",
+      "related_commands": [
+        "AU-203"
+      ],
+      "copy_text": "Autorité de Nécropole, validation et exécution du projet PROJ-PROD-MIL-001 dans MIL-16 selon les métrés proposés, construction des ateliers, stations de reproduction, contrôle qualité et entrepôts, création d'un standard permanent de reproduction des équipements natifs validés, préservation des ateliers artisanaux existants et coordination avec Trent.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-QUAL-001",
+      "name": "Contrôle qualité",
+      "type": "Standard / registre permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Avant distribution",
+      "category": "Registre et domaine",
+      "source": "C23 10h25–10h38",
+      "related_commands": [
+        "AU-203"
+      ],
+      "copy_text": "Autorité de Nécropole, validation et exécution du projet PROJ-PROD-MIL-001 dans MIL-16 selon les métrés proposés, construction des ateliers, stations de reproduction, contrôle qualité et entrepôts, création d'un standard permanent de reproduction des équipements natifs validés, préservation des ateliers artisanaux existants et coordination avec Trent.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-RECH-001",
+      "name": "Assistance recherche",
+      "type": "Standard / registre permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Analyse expérimentale et propositions, validation souveraine.",
+      "category": "Registre et domaine",
+      "source": "C23 10h25–10h38",
+      "related_commands": [
+        "AU-206"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent d'assistance à la recherche expérimentale, comparaison des résultats, détection des anomalies, analyse des variables, reproductibilité, propositions d'amélioration, archivage des échecs et réussites, intégration aux registres dynamiques et validation obligatoire avant toute modification des standards ou des véritables Liens.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "REG-EQUIP-001",
+      "name": "Équipements",
+      "type": "Standard / registre permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Plans et modèles versionnés, affectations attestées.",
+      "category": "Registre et domaine",
+      "source": "C23 10h25–10h38",
+      "related_commands": [
+        "AU-207"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un registre dynamique des équipements, plans techniques, matériaux, propriétés, dimensions, compatibilités, résultats des essais, versions successives et modèles natifs reproductibles, consultation selon délégations et contrôle qualité obligatoire.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "REG-DOC-MIL-001",
+      "name": "Doctrines",
+      "type": "Standard / registre permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Faits, interprétations, hypothèses et simulations distincts.",
+      "category": "Registre et domaine",
+      "source": "C23 10h38–10h44",
+      "related_commands": [
+        "AU-209"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un registre dynamique des doctrines militaires attestées, formations, tactiques, stratégies, comportements, morphologies, capacités et limites observées, distinction des faits historiques et hypothèses, intégration aux simulations de l'académie militaire et aux adversaires artificiels après validation par les commandants autorisés.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "REG-MAT-001",
+      "name": "Matières premières",
+      "type": "Standard / registre permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Stocks natifs et importés séparés.",
+      "category": "Registre et domaine",
+      "source": "C23 10h38–10h44",
+      "related_commands": [
+        "AU-210"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un registre dynamique des matières premières natives et importées, provenance dimensionnelle, quantité, propriétés, compatibilité, stocks, consommation, récupération des chutes et traçabilité, séparation stricte des réserves natives et exportables, intégration à REG-EQUIP-001 et aux ateliers militaires.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-EQUIP-001",
+      "name": "Matérialisation directe",
+      "type": "Standard / registre permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Équipements natifs inertes validés, 0 mana personnel, exclus artefacts uniques.",
+      "category": "Registre et domaine",
+      "source": "C23 10h44–10h52",
+      "related_commands": [
+        "AU-213"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de modélisation et de matérialisation directe des équipements natifs inertes, armes, armures, boucliers, outils et composants mécaniques, enregistrement des dimensions, matériaux, propriétés, assemblages et morphologies compatibles, reproduction selon modèles validés sans chaîne de fabrication intermédiaire, intégration à REG-EQUIP-001 et exclusion des artefacts uniques, consciences et pouvoirs personnels.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-DEC-001",
+      "name": "Déchets",
+      "type": "Standard / registre permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Tri, réintégration native, recyclage importé, compostage compatible, aucun corps.",
+      "category": "Registre et domaine",
+      "source": "C23 10h44–10h52",
+      "related_commands": [
+        "AU-217"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de tri, collecte, traitement et valorisation des déchets, distinction des matières natives et importées, réintégration des matières natives inertes compatibles, recyclage artisanal des matériaux importés, compostage biologique compatible, confinement des substances dangereuses, exclusion absolue des corps et morts liés, traçabilité et intégration à REG-MAT-001.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-RAP-ACC-001",
+      "name": "Destination premier Rappel",
+      "type": "Protocole permanent",
+      "status": "ACTIF",
+      "scope": "COG-ACC ou COG-MON, coûts V3 inchangés",
+      "category": "Liens",
+      "source": "C23 10h52–11h03",
+      "related_commands": [
+        "AU-223"
+      ],
+      "copy_text": "Je veux que les premiers rappel des morts liés se fasse dans le centre cognitif et de restauration, avec une aire dedié aux grosse créatures, et bien sûr, tout est connecté par des routes",
+      "copy_kind": "Originale (demande HRP)"
     }
   ]
 }

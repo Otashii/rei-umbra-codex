@@ -1,6 +1,6 @@
 # Atlas souverain
 
-Canon : 17 avril 1298 · 10h25 · révision 27367262026397bb · actualisation 2026-12-28T16:10:23+00:00. Lecture seule.
+Canon : 17 avril 1298 · 11h03 · révision 8af5d659ae6a587a · actualisation 2026-12-28T16:37:04+00:00. Lecture seule.
 
 ## Territoire
 | Parcelle | Centre X | Centre Y | Bornes X | Bornes Y | km² |
@@ -192,10 +192,16 @@ Canon : 17 avril 1298 · 10h25 · révision 27367262026397bb · actualisation 20
 | PASS-TERR-002-DST | Sortie du passage militaire | Parcelle Entraînement • secteur Commandement | -62500 | -12500 | — | — | Non attesté | Non mesuré | PASS-TERR-002, MIL-12 Commandement ↔ Carrefour, ouverture utile 24 × 24 m ; ×1, 0 mana/h. |
 | REL-01 | Massif occidental | Parcelle Entraînement • reliefs MIL-01 | -145000 | 38000 | 8000 | 12000 | Non attesté | Sommet 3200 m | Centre et dimensions attestés. Profil exact, altitude de base et coordonnées XYZ détaillées du sommet / fond non communiqués. |
 | REL-02 | Massif septentrional | Parcelle Entraînement • reliefs MIL-01 | -136000 | 46000 | 9000 | 6000 | Non attesté | Sommet 2650 m | Centre et dimensions attestés. Profil exact, altitude de base et coordonnées XYZ détaillées du sommet / fond non communiqués. |
-| REL-03 | Massif méridional | Parcelle Entraînement • reliefs MIL-01 | -137000 | 29000 | 10000 | 6000 | Non attesté | Sommet 1850 m | Centre et dimensions attestés. Profil exact, altitude de base et coordonnées XYZ détaillées du sommet / fond non communiqués. |
+| REL-03 | Massif méridional | Parcelle Entraînement • reliefs MIL-01 | -137000 | 29000 | 10000 | 6000 | Non attesté | Sommet 1850 m | Centre et dimensions attestés. Profil exact, altitude de base et coordonnées XYZ détaillées du sommet / fond non communiqués. ; massif conducteur spécialisé à 10h38, non dupliqué. |
 | REL-04 | Canyon expérimental | Parcelle Entraînement • reliefs MIL-01 | -129000 | 39000 | 2000 | 8000 | Non attesté | Profondeur maximale 480 m | Centre et dimensions attestés. Profil exact, altitude de base et coordonnées XYZ détaillées du sommet / fond non communiqués. |
 | REL-05 | Plateau rocheux | Parcelle Entraînement • reliefs MIL-01 | -129000 | 30000 | 4000 | 5000 | Non attesté | Altitude 720 m | Centre et dimensions attestés. Profil exact, altitude de base et coordonnées XYZ détaillées du sommet / fond non communiqués. |
 | MIL-12-CAR-001 | Carrefour des portails militaires | Parcelle Entraînement • secteur Commandement | -62500 | -12500 | Ø400 | Ø400 | 400 | Non mesuré | 12,57 ha ; 15 nouvelles destinations, accès Citadelle existant conservé. Arches usuelles 24×24m, MIL-02 et MIL-03 80×80m, ×1 aux extrémités, 0 mana personnel. |
+| MIL-12-ACAD-001 | Académie militaire | Parcelle Entraînement • MIL-12 | -62500 | -11700 | 800 | 600 | Non attesté | Non mesuré | 48 ha construits ; Varek / Caeldran. C23 10h38. |
+| MIL-16-PROD-001 | Complexe de production et ingénierie | Parcelle Entraînement • MIL-16 | -62500 | -37500 | 1200 | 800 | Non attesté | Non mesuré | 96 ha construits ; Trent / Dhorim / Hadrik / Oruhn. C23 10h38. |
+| MIL-05-ARCANA-001 | Complexe de recherche magique | Parcelle Entraînement • MIL-05 | -137500 | 12500 | 2000 | 1500 | Non attesté | Non mesuré | 300 ha construits ; Halvek / Vor’Ghar / Sept Cercles. C23 10h38. |
+| COG-001 | Centre cognitif | Extérieurs • Centre cognitif et restauration | -2400 | 1000 | 800 | 600 | Non attesté | Non mesuré | 48 ha ; coordonnées définitives construites, C23 10h52–11h03. |
+| COG-ACC-001 | Accueil et restauration initiale | Extérieurs • Centre cognitif et restauration | -3200 | 1000 | 800 | 600 | Non attesté | Non mesuré | 48 ha ; coordonnées définitives construites, C23 10h52–11h03. |
+| COG-MON-001 | Accueil monumental | Extérieurs • Centre cognitif et restauration | -2800 | 400 | 1600 | 600 | Non attesté | Non mesuré | 96 ha ; coordonnées définitives construites, C23 10h52–11h03. Le MJ indique que l’implantation définitive évite les hydriques existants, mais l’emprise XY de COG-MON-001 (X −3600 à −2000, Y +100 à +700) recouvre HYD-002 (centre −2100,+400, 100×80 m). Conserver les deux métrés source, demander arbitrage de niveaux/implantation ; ne pas déplacer automatiquement. |
 
 ## Route du chalet
 | X départ | Y départ | X arrivée | Y arrivée |
@@ -266,6 +272,17 @@ Canon : 17 avril 1298 · 10h25 · révision 27367262026397bb · actualisation 20
 | 17 avril 1298 · 10h25 | PROJ-PROD-MIL-001 | ÉTUDE FAVORABLE · NON CONSTRUIT | Complexe de production militaire ; projet distinct des emprises construites. |
 | 17 avril 1298 · 10h25 | PROJ-ARCANA-001 | PRÉVISUALISATION · NON CONSTRUIT | Complexe de recherche magique ; projet distinct des emprises construites. |
 | 17 avril 1298 · 10h25 | PROJ-FOUDRE-001 | ÉTUDE FAVORABLE · NON EXÉCUTÉ | Massif expérimental conducteur ; projet distinct des emprises construites. |
+| 17 avril 1298 · 10h38 | MIL-12-ACAD-001 | CONSTRUIT | 800×600 m 48 ha |
+| 17 avril 1298 · 10h38 | MIL-16-PROD-001 | CONSTRUIT | 1200×800 m 96 ha |
+| 17 avril 1298 · 10h38 | MIL-05-ARCANA-001 | CONSTRUIT | 2000×1500 m 300 ha |
+| 17 avril 1298 · 10h38 | REL-03 | SPÉCIALISÉ | Massif conducteur, emprise conservée |
+| 17 avril 1298 · 10h44 | PROJ-COG-001 | PROPOSÉ | 48 ha, centre −2400,+1000 |
+| 17 avril 1298 · 10h52 | COG-001 | CONSTRUIT | 800×600 m, 48 ha |
+| 17 avril 1298 · 10h52 | MIL-16-PROD-001 | RÉORGANISÉ | Emprise inchangée, matérialisation native |
+| 17 avril 1298 · 11h03 | COG-ACC-001 | CONSTRUIT | −3200,+1000 ; 800×600 m |
+| 17 avril 1298 · 11h03 | COG-MON-001 | CONSTRUIT | −2800,+400 ; 1600×600 m |
+| 17 avril 1298 · 11h03 | PROJ-DEC-001 | PROPOSÉ | 48 ha non construit |
+| 17 avril 1298 · 11h03 | PROJ-CAR-TERR-001 | PROPOSÉ | Ø2000 m, 241 emplacements non actifs |
 
 
 [Plan original PDF historique](/atlas-original.pdf) · [Plan de masse PNG historique](/citadelle-original.png)
@@ -339,26 +356,26 @@ Les 5 relevés de MIL-01 sont attestés ; forme des pentes, base, contours et ea
 | MIL-02 | Colosses | -112500 | 37500 | 25000 | 25000 | 625 | AMÉNAGÉ | 4 plaines monumentales, reliefs massifs |
 | MIL-03 | Combat aérien | -87500 | 37500 | 25000 | 25000 | 625 | AMÉNAGÉ | 8 plateformes, parcours aériens |
 | MIL-04 | Créatures terrestres | -62500 | 37500 | 25000 | 25000 | 625 | AMÉNAGÉ | 12 parcours adaptés aux morphologies |
-| MIL-05 | Corps de Magie | -137500 | 12500 | 25000 | 25000 | 625 | AMÉNAGÉ | 24 arènes, 8 salles rituelles ; 4 chambres expérimentales isolées ; 4 chambres gravitationnelles supplémentaires |
+| MIL-05 | Corps de Magie | -137500 | 12500 | 25000 | 25000 | 625 | AMÉNAGÉ | 24 arènes, 8 salles rituelles ; 4 chambres expérimentales isolées ; 4 chambres gravitationnelles supplémentaires ; MIL-05-ARCANA-001 construit |
 | MIL-06 | Armées historiques | -112500 | 12500 | 25000 | 25000 | 625 | AMÉNAGÉ | 12 terrains, 4 fortifications |
 | MIL-07 | Armée orque | -87500 | 12500 | 25000 | 25000 | 625 | AMÉNAGÉ | 12 terrains, 4 fortifications |
 | MIL-08 | Armée kaelrathie | -62500 | 12500 | 25000 | 25000 | 625 | AMÉNAGÉ | 12 terrains, 4 fortifications |
 | MIL-09 | Duels | -137500 | -12500 | 25000 | 25000 | 625 | AMÉNAGÉ | 64 arènes individuelles ; prototypes MES-01 à MES-10 |
 | MIL-10 | Manœuvres communes | -112500 | -12500 | 25000 | 25000 | 625 | AMÉNAGÉ | 8 champs de bataille polyvalents |
 | MIL-11 | Petites formations | -87500 | -12500 | 25000 | 25000 | 625 | AMÉNAGÉ | 48 terrains spécialisés |
-| MIL-12 | Commandement | -62500 | -12500 | 25000 | 25000 | 625 | AMÉNAGÉ | Centre stratégique, observatoires et passage territorial ; MIL-12-CAR-001, 15 destinations |
+| MIL-12 | Commandement | -62500 | -12500 | 25000 | 25000 | 625 | AMÉNAGÉ | Centre stratégique, observatoires et passage territorial ; MIL-12-CAR-001, 15 destinations ; MIL-12-ACAD-001 construit |
 | MIL-13 | Réserve occidentale | -137500 | -37500 | 25000 | 25000 | 625 | RÉSERVE NATURELLE | Terrain naturel disponible |
 | MIL-14 | Sièges et villes | -112500 | -37500 | 25000 | 25000 | 625 | AMÉNAGÉ | 4 villes d’exercice sans habitants, 6 forteresses |
 | MIL-15 | Réserve méridionale | -87500 | -37500 | 25000 | 25000 | 625 | RÉSERVE NATURELLE | Terrain naturel disponible |
-| MIL-16 | Logistique | -62500 | -37500 | 25000 | 25000 | 625 | AMÉNAGÉ | 12 entrepôts, 8 ateliers, espaces repos |
+| MIL-16 | Logistique | -62500 | -37500 | 25000 | 25000 | 625 | AMÉNAGÉ | 12 entrepôts, 8 ateliers, espaces repos ; MIL-16-PROD-001 construit |
 
 Les 16 secteurs totalisent 10 000 km², routes et emprises incluses. Tous ×1 et gravitation normale ; aucune affectation militaire nouvelle.
 
 | Réseaux | Ajout militaire (m) | Total domaine (m) |
 | --- | --- | --- |
-| Routes | 1320000 | 1383187 |
-| Galeries | 1080000 | 1098460 |
-| Conduites | 3840000 | 3907960 |
+| Routes | 1342400 | 1415187 |
+| Galeries | 1094800 | 1120460 |
+| Conduites | 3878600 | 3966960 |
 
 25 installations hydriques dont 16 militaires indépendantes. Les capacités des ouvrages militaires et tracés individuels ne sont pas communiqués.
 
@@ -401,10 +418,8 @@ Les coordonnées exactes des nouvelles arches individuelles ne sont pas communiq
 ## Projets et prévisualisations (NON CONSTRUITS)
 | ID | Nom | État | X proposé | Y proposé | Dimensions proposées | Responsables | Détails |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| PROJ-ACAD-001 | Académie militaire | PRÉVISUALISATION · NON CONSTRUIT | -62500 | -11700 | 800 × 600 m | Varek / Caeldran | {"area_ha":48,"dx":800,"dy":600,"id":"PROJ-ACAD-001","installations":{"Amphithéâtres stratégiques":4,"Archives":1,"Bibliothèque":1,"Espaces communautaires":6,"Quartiers instructeurs":4,"Salles instruction":24,"Salles simulation":12,"Salles évaluation":16,"Tables cartographiques":8,"Terrains pratiques":4},"name":"Académie militaire","owners":"Varek / Caeldran","sector":"MIL-12","source":"C23 10h14–10h25","status":"PRÉVISUALISATION · NON CONSTRUIT","x":-62500,"y":-11700} |
-| PROJ-PROD-MIL-001 | Complexe de production militaire | ÉTUDE FAVORABLE · NON CONSTRUIT | -62500 | -37500 | 1200 × 800 m | Trent / Dhorim / Hadrik / Oruhn | {"area_ha":96,"dx":1200,"dy":800,"id":"PROJ-PROD-MIL-001","installations":{"Armureries":8,"Ateliers machines de siège":4,"Ateliers mécaniques":6,"Ateliers runiques":4,"Entrepôts":16,"Forges":8,"Menuiseries":6,"Stations contrôle qualité":8,"Stations reproduction":12},"name":"Complexe de production militaire","note":"Ateliers existants conservés, aucun nouvel équipement produit ; équipements uniques, pouvoirs et matériaux importés inconnus exclus.","owners":"Trent / Dhorim / Hadrik / Oruhn","sector":"MIL-16","source":"C23 10h14–10h25","status":"ÉTUDE FAVORABLE · NON CONSTRUIT","x":-62500,"y":-37500} |
-| PROJ-ARCANA-001 | Complexe de recherche magique | PRÉVISUALISATION · NON CONSTRUIT | -137500 | 12500 | 2000 × 1500 m | Halvek / Vor’Ghar / Sept Cercles | {"area_ha":300,"dx":2000,"dy":1500,"id":"PROJ-ARCANA-001","installations":{"Arènes entraves":12,"Chambres barrières":12,"Chambres isolation":8,"Chambres synchronisation":8,"Chambres électriques":8,"Laboratoires anatomiques":12,"Laboratoires polyvalents":16,"Laboratoires runiques":12,"Sanctuaire monumental":1,"Terrains géologiques":8},"name":"Complexe de recherche magique","note":"7 plateformes périphériques, 1 centrale ; 4 chambres temporelles existantes distinctes. Aucun transfert de mana automatique.","owners":"Halvek / Vor’Ghar / Sept Cercles","sector":"MIL-05","source":"C23 10h14–10h25","status":"PRÉVISUALISATION · NON CONSTRUIT","x":-137500,"y":12500} |
-| PROJ-FOUDRE-001 | Massif expérimental conducteur | ÉTUDE FAVORABLE · NON EXÉCUTÉ | -137000 | 29000 | 10000 × 6000 m | Tharok / Halvek | {"dx":10000,"dy":6000,"id":"PROJ-FOUDRE-001","installations":{"Cibles électriques":24,"Stations mesure":12},"name":"Massif expérimental conducteur","note":"Spécialisation proposée du relief REL-03 existant, pas de quatrième montagne. Isolation à calibrer.","owners":"Tharok / Halvek","relief":"REL-03","sector":"MIL-01","source":"C23 10h14–10h25","status":"ÉTUDE FAVORABLE · NON EXÉCUTÉ","x":-137000,"y":29000,"z_peak":1850} |
+| PROJ-DEC-001 | Complexe centralisé de traitement | ÉTUDE FAVORABLE · NON CONSTRUIT | -3200 | -2400 | 800 × 600 m | Trent / Caeldran / Issen | {"area_ha":48,"dx":800,"dy":600,"id":"PROJ-DEC-001","installations":{"Analyse":4,"Bois":4,"Centres de tri":4,"Compostage":8,"Confinement":12,"Entrepôts":8,"Métal":4,"Réintégration native":4,"Verre/céramique":2},"limits":"Compostage nécessite organismes compatibles ; corps, morts liés et structures spirituelles exclus ; pas de suppression de matière importée.","name":"Complexe centralisé de traitement","owners":"Trent / Caeldran / Issen","source":"C23 10h52–11h03","standard":"STD-DEC-001 actif","state":"ÉTUDE FAVORABLE · NON CONSTRUIT","status":"ÉTUDE FAVORABLE · NON CONSTRUIT","x":-3200,"y":-2400} |
+| PROJ-CAR-TERR-001 | Grand Carrefour territorial | PRÉVISUALISATION · NON CONSTRUIT | 3500 | 0 | 2000 × 2000 m | Autorité / coordination à confirmer | {"area_ha":314.16,"diameter":2000,"dx":2000,"dy":2000,"id":"PROJ-CAR-TERR-001","installations":{"Arches collectives 24×24 m":64,"Arches monumentales 80×80 m":16,"Arches ordinaires 8×8 m":160,"Portail central":1},"name":"Grand Carrefour territorial","note":"241 emplacements proposés, aucun passage ouvert ; préserver les passages existants et MIL-12 indépendant.","owners":"Autorité / coordination à confirmer","source":"C23 10h52–11h03","status":"PRÉVISUALISATION · NON CONSTRUIT","x":3500,"y":0} |
 
 
 ## Commande de consultation des mesures manquantes – non exécutée

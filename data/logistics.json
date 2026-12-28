@@ -1,0 +1,606 @@
+{
+  "schema_version": 1,
+  "revision": "8af5d659ae6a587a",
+  "codex_version": "11",
+  "updated_at_utc": "2026-12-28T16:37:04+00:00",
+  "date_rp": "17 avril 1298 · 11h03",
+  "mode": "lecture seule",
+  "rules": [
+    "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
+    "Les événements du joueur ne sont actifs qu’après validation MJ.",
+    "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis."
+  ],
+  "registry": {
+    "records": [
+      {
+        "id": "REG-MAT-001",
+        "name": "Stocks importés",
+        "state": "Inventaire en cours",
+        "quantity": null,
+        "unit": "Non communiqué",
+        "source": "C23 10h38–10h44",
+        "notes": "Stocks réels séparés des modèles natifs."
+      },
+      {
+        "id": "STD-DEC-001",
+        "name": "Tri et valorisation",
+        "state": "ACTIF",
+        "quantity": null,
+        "source": "C23 10h44–10h52",
+        "notes": "Compostage nécessite organismes compatibles ; corps, morts liés et structures spirituelles exclus ; pas de suppression de matière importée."
+      },
+      {
+        "id": "STD-EQUIP-001",
+        "name": "Matérialisation native inerte",
+        "state": "ACTIF",
+        "quantity": 12,
+        "unit": "stations",
+        "source": "C23 10h44–10h52",
+        "notes": "Coût personnel 0 ; équipements natifs non exportables."
+      },
+      {
+        "id": "BOT-COL-001",
+        "name": "Collecte botanique",
+        "state": "Acheminement",
+        "quantity": 0,
+        "unit": "stock en banque au dernier relevé",
+        "source": "C23 10h52–11h03",
+        "notes": "Premiers lots non comptabilisés."
+      },
+      {
+        "id": "EXP-BIO-EXPORT-001",
+        "name": "Compatibilité biologique externe",
+        "state": "Attente spécimens",
+        "quantity": 6,
+        "unit": "groupes réservés",
+        "source": "C23 10h52–11h03",
+        "notes": "Aucun fruit/bois/graines exportés dans cet essai, compatibilité conditionnelle à établir."
+      }
+    ]
+  },
+  "territory": {
+    "road": {
+      "standard": "STD-ROUTE-001",
+      "light_standard": "STD-LUM-001",
+      "surface": "Pierre pavée",
+      "width_m": 5,
+      "shoulder_m_each": 0.75,
+      "minimum_footprint_m": 6.5,
+      "direction": "Bidirectionnelle",
+      "light_height_m": 4,
+      "nominal_spacing_m": 25,
+      "light_placement": "alterné",
+      "light": "Blanc chaud légèrement ambré, focalisée chaussée et diffuse faible, réglage automatique",
+      "energy": "Énergie native, aucun prélèvement mana ou Soleil noir",
+      "maintenance_mana_h": 0,
+      "roads": [
+        {
+          "id": "RTE-001",
+          "destination": "Chalet Nerys",
+          "state": "Modernisée",
+          "length_m": 46447,
+          "bridge_count": 4,
+          "route_geometry": "Tracé historique attesté",
+          "streetlight_count": null
+        },
+        {
+          "id": "RTE-002",
+          "destination": "Complexe alimentaire",
+          "state": "Connecté",
+          "length_m": 310,
+          "bridge_count": null,
+          "route_geometry": null,
+          "streetlight_count": null
+        },
+        {
+          "id": "RTE-003",
+          "destination": "Jardins d’Issen",
+          "state": "Connecté",
+          "length_m": 560,
+          "bridge_count": null,
+          "route_geometry": null,
+          "streetlight_count": null
+        },
+        {
+          "id": "RTE-004",
+          "destination": "Complexe botanique",
+          "state": "Connecté",
+          "length_m": 620,
+          "bridge_count": null,
+          "route_geometry": null,
+          "streetlight_count": null
+        },
+        {
+          "id": "RTE-005",
+          "destination": "Laboratoire biologique",
+          "state": "Connecté",
+          "length_m": 910,
+          "bridge_count": null,
+          "route_geometry": null,
+          "streetlight_count": null
+        },
+        {
+          "id": "RTE-006",
+          "destination": "Laboratoire spirituel",
+          "state": "Connecté",
+          "length_m": 1040,
+          "bridge_count": null,
+          "route_geometry": null,
+          "streetlight_count": null
+        },
+        {
+          "id": "RTE-007",
+          "destination": "Sanctuaire des Soleils noirs",
+          "state": "Connecté",
+          "length_m": 2860,
+          "bridge_count": null,
+          "route_geometry": null,
+          "streetlight_count": null
+        },
+        {
+          "id": "RTE-008",
+          "destination": "Sanctuaire spirituel souverain",
+          "state": "Connecté",
+          "length_m": 2780,
+          "bridge_count": null,
+          "route_geometry": null,
+          "streetlight_count": null
+        },
+        {
+          "id": "RTE-009",
+          "destination": "Maison aethérienne I",
+          "state": "Connecté",
+          "length_m": 1420,
+          "bridge_count": null,
+          "route_geometry": null,
+          "streetlight_count": null
+        },
+        {
+          "id": "RTE-010",
+          "destination": "Réseau intérieur de la citadelle",
+          "state": "Modernisée",
+          "length_m": 6240,
+          "bridge_count": null,
+          "route_geometry": null,
+          "streetlight_count": null
+        }
+      ],
+      "source": "C23 09h09–09h19 ; longueurs exactes, métrés individuels intersections/ouvrages/lampadaires en consolidation ; coordonnées XYZ des tracés nouveaux non communiquées. ; C23 10h38–11h03",
+      "total_length_m": 63187,
+      "new_external_length_m": 10500,
+      "registry": "REG-ROUTE-001",
+      "restoration_standard": "STD-ROUTE-002",
+      "vegetalisation_standard": "STD-VEG-001",
+      "vegetalisation_status": "Standard enregistré, aucune plantation effectuée ; stocks disponibles nécessaires",
+      "automatic_connection": "Proposition et prévisualisation automatiques ; validation souveraine obligatoire",
+      "bridges": [
+        {
+          "id": "P1",
+          "x": 3500,
+          "y": 4100,
+          "z": 128,
+          "length_m": 36
+        },
+        {
+          "id": "P2",
+          "x": 7500,
+          "y": 9100,
+          "z": 310,
+          "length_m": 84
+        },
+        {
+          "id": "P3",
+          "x": 12200,
+          "y": 12600,
+          "z": 482,
+          "length_m": 52
+        },
+        {
+          "id": "P4",
+          "x": 14600,
+          "y": 17200,
+          "z": 743,
+          "length_m": 28
+        }
+      ],
+      "vegetalisation_profiles": {
+        "Rural": "Herbe, fleurs sauvages, arbres espacés",
+        "Forestier": "Arbres, arbustes, fougères",
+        "Urbain": "Alignements réguliers, massifs entretenus",
+        "Montagneux": "Herbacées et végétaux stabilisant talus"
+      },
+      "scope": "Parcelle Citadelle et route Chalet, 10 axes individuellement cotés",
+      "territorial_total_length_m": 1415187,
+      "military_extension_m": 1342400,
+      "cognitive_extension_m": 9600
+    },
+    "water": {
+      "id": "HYD-001",
+      "previous_project_id": "PROJ-HYD-001",
+      "standard": "STD-HYD-001",
+      "gallery_standard": "STD-GAL-001",
+      "state": "Construit, mise en service progressive",
+      "nominal_distribution_m3_day": 12000,
+      "nominal_storage_m3": 60000,
+      "planned_extension_distribution_m3_day": 36000,
+      "actual_storage_m3": 60,
+      "sustainable_flow_m3_day": null,
+      "supply_basins": [
+        "Plaine occidentale",
+        "Ressources souterraines orientales",
+        "Massif montagneux Chalet Nerys"
+      ],
+      "installations": [
+        {
+          "id": "HYD-001",
+          "name": "Centrale principale",
+          "x": -1800,
+          "y": 400,
+          "width_m": 160,
+          "length_m": 120,
+          "construction": "Terminée",
+          "operation": "Mise en service",
+          "z_m": null
+        },
+        {
+          "id": "HYD-002",
+          "name": "Réserve occidentale",
+          "x": -2100,
+          "y": 400,
+          "width_m": 100,
+          "length_m": 80,
+          "construction": "Terminée",
+          "operation": "Remplissage",
+          "z_m": null
+        },
+        {
+          "id": "HYD-003",
+          "name": "Réserve orientale",
+          "x": 1500,
+          "y": 400,
+          "width_m": 80,
+          "length_m": 60,
+          "construction": "Terminée",
+          "operation": "Remplissage",
+          "z_m": null
+        },
+        {
+          "id": "HYD-004",
+          "name": "Centrale agricole",
+          "x": -1650,
+          "y": 1500,
+          "width_m": 120,
+          "length_m": 100,
+          "construction": "Terminée",
+          "operation": "Mise en service",
+          "z_m": null
+        },
+        {
+          "id": "HYD-005",
+          "name": "Réserve agricole",
+          "x": -1850,
+          "y": 1500,
+          "width_m": 100,
+          "length_m": 80,
+          "construction": "Terminée",
+          "operation": "Remplissage",
+          "z_m": null
+        },
+        {
+          "id": "HYD-006",
+          "name": "Centrale artisanale",
+          "x": 900,
+          "y": -700,
+          "width_m": 100,
+          "length_m": 80,
+          "construction": "Terminée",
+          "operation": "Mise en service",
+          "z_m": null
+        },
+        {
+          "id": "HYD-007",
+          "name": "Assainissement domestique",
+          "x": -1800,
+          "y": -1600,
+          "width_m": 160,
+          "length_m": 120,
+          "construction": "Terminée",
+          "operation": "Essais",
+          "z_m": null
+        },
+        {
+          "id": "HYD-008",
+          "name": "Assainissement industriel",
+          "x": 1800,
+          "y": -900,
+          "width_m": 160,
+          "length_m": 120,
+          "construction": "Terminée",
+          "operation": "Essais",
+          "z_m": null
+        },
+        {
+          "id": "HYD-009",
+          "name": "Réservoir montagneux",
+          "x": 18200,
+          "y": 24250,
+          "width_m": 40,
+          "length_m": 30,
+          "construction": "Terminée",
+          "operation": "Remplissage",
+          "z_m": null
+        }
+      ],
+      "capacity_by_sector": [
+        {
+          "sector": "Potable et résidentiel",
+          "distribution_m3_day": 3000,
+          "reserve_m3": 15000
+        },
+        {
+          "sector": "Agriculture",
+          "distribution_m3_day": 7000,
+          "reserve_m3": 35000
+        },
+        {
+          "sector": "Artisanat",
+          "distribution_m3_day": 1800,
+          "reserve_m3": 9000
+        },
+        {
+          "sector": "Chalet / montagne",
+          "distribution_m3_day": 200,
+          "reserve_m3": 1000
+        }
+      ],
+      "circuits": [
+        {
+          "id": "HYD-POT",
+          "function": "Eau potable",
+          "status": "Premières sections opérationnelles",
+          "proposed_diameter_mm": [
+            200,
+            400
+          ],
+          "proposed_depth_m": [
+            2,
+            4
+          ],
+          "length_m": 19840
+        },
+        {
+          "id": "HYD-AGR",
+          "function": "Irrigation agricole",
+          "status": "Opérationnel",
+          "proposed_diameter_mm": [
+            400,
+            800
+          ],
+          "proposed_depth_m": [
+            2,
+            4
+          ],
+          "length_m": 8620
+        },
+        {
+          "id": "HYD-ART",
+          "function": "Alimentation artisanale",
+          "status": "Opérationnel",
+          "proposed_diameter_mm": [
+            200,
+            400
+          ],
+          "proposed_depth_m": [
+            2,
+            4
+          ],
+          "length_m": 5480
+        },
+        {
+          "id": "HYD-DOM",
+          "function": "Assainissement domestique",
+          "status": "Mise en service progressive",
+          "proposed_diameter_mm": [
+            300,
+            600
+          ],
+          "proposed_depth_m": [
+            4,
+            6
+          ],
+          "length_m": 17920
+        },
+        {
+          "id": "HYD-IND",
+          "function": "Assainissement industriel",
+          "status": "Contrôles en cours",
+          "proposed_diameter_mm": [
+            300,
+            600
+          ],
+          "proposed_depth_m": [
+            4,
+            6
+          ],
+          "length_m": 4360
+        },
+        {
+          "id": "HYD-PLU",
+          "function": "Collecte pluviale",
+          "status": "Opérationnel",
+          "proposed_diameter_mm": [
+            400,
+            1000
+          ],
+          "proposed_depth_m": "Selon relief",
+          "length_m": 11740
+        }
+      ],
+      "independent_circuits": true,
+      "nominal_pipe_dimensions_note": "Diamètres/profondeurs proposés, longueurs globales par circuit attestées ; profils et XYZ individuels non communiqués.",
+      "connections": {
+        "Palais royal": "Réalisé",
+        "Casernes": "Réalisé",
+        "Écuries": "Réalisé",
+        "Forges et ateliers": "Réalisé",
+        "Entrepôts alimentaires": "Réalisé",
+        "Jardins d’Issen": "Réalisé",
+        "Complexe botanique": "Réalisé",
+        "Laboratoire biologique": "Réalisé",
+        "Laboratoire spirituel": "Réalisé",
+        "Maison aethérienne I": "Réalisé",
+        "Chalet Nerys": "Réalisé",
+        "Sanctuaires": "Raccordement périphérique sécurisé"
+      },
+      "gallery": {
+        "outside_width_m": 6,
+        "outside_height_m": 3.6,
+        "central_passage_width_m": 2.6,
+        "maintenance_access_spacing_m": 100,
+        "additional_access": "Intersections",
+        "secondary_dimensions": "Adaptatives",
+        "compartments": "Eau propre, assainissement, énergie supérieure isolée",
+        "ventilation_light": "Automatiques",
+        "drainage": "Indépendant",
+        "incident_containment": "Automatique",
+        "royal_circuits": "Préservés, pas de contournement des protections",
+        "measured_linear_length_m": 18460,
+        "main_length_m": 12840,
+        "secondary_length_m": 5620
+      },
+      "mineral_filtration": "Active",
+      "biological_treatment": "Microorganismes spécifiques à introduire",
+      "reservoirs": "Remplissage régulé, pas instantané",
+      "energy": "Énergie native, 0 mana/h, aucun prélèvement Soleil noir",
+      "source": "C23 09h19–09h33 : 9 installations et 6 circuits construits ; longueurs globales des galeries/conduites confirmées, coordonnées individuelles non communiquées.",
+      "storage_fill_pct": 0.1,
+      "storage_measured_at_rp": "17 avril 1298 09h29–09h33",
+      "technical_registry": "REG-TECH-001",
+      "total_pipe_length_m": 67960,
+      "mountain_network_note": "Réseau local indépendant ; aucune galerie de 46 km jusqu’au Chalet Nerys.",
+      "scope": "Citadelle et réseau montagneux local, 9 ouvrages / 6 circuits",
+      "territorial_total_gallery_m": 1120460,
+      "territorial_total_conduites_m": 3966960,
+      "territorial_total_installations": 25,
+      "military_extension_note": "Réseau militaire 1094,8 km galeries, 3878,6 km conduites ; nouveau centre cognitif 7,2 km et 20,4 km. Tracés individuels non communiqués.",
+      "cognitive_gallery_extension_m": 7200,
+      "cognitive_pipe_extension_m": 20400
+    },
+    "botanical": {
+      "id": "BOT-COL-001",
+      "manager": "Issen",
+      "support": "Voss",
+      "location": "Confins · secteur sécurisé autour des Pierres Muettes",
+      "state": "Premiers lots en acheminement vers portail ; pas encore entrés en banque",
+      "first_lots": "Graines, herbes, fougères, jeunes plants ligneux prêts ; collecte arboricole poursuivie",
+      "types": [
+        "Herbacées",
+        "Graines",
+        "Jeunes plants",
+        "Boutures",
+        "Plantes sauvages",
+        "Mousses et fougères",
+        "Échantillons de sol",
+        "Arbres fruitiers adultes",
+        "Greffons",
+        "Terre d’origine",
+        "Microorganismes associés"
+      ],
+      "seed_bank_stock": 0,
+      "source": "C23 10h52–11h03"
+    },
+    "recycling": {
+      "id": "PROJ-DEC-001",
+      "state": "ÉTUDE FAVORABLE · NON CONSTRUIT",
+      "standard": "STD-DEC-001 actif",
+      "x": -3200,
+      "y": -2400,
+      "dx": 800,
+      "dy": 600,
+      "area_ha": 48,
+      "source": "C23 10h52–11h03",
+      "installations": {
+        "Centres de tri": 4,
+        "Réintégration native": 4,
+        "Métal": 4,
+        "Bois": 4,
+        "Verre/céramique": 2,
+        "Compostage": 8,
+        "Entrepôts": 8,
+        "Confinement": 12,
+        "Analyse": 4
+      },
+      "limits": "Compostage nécessite organismes compatibles ; corps, morts liés et structures spirituelles exclus ; pas de suppression de matière importée."
+    }
+  },
+  "energy": {
+    "date_rp": "17 avril 1298 · 11h03",
+    "mana_personnel": {
+      "actuel": 285,
+      "maximum": 285,
+      "regeneration_ordinaire_par_heure": 21.71
+    },
+    "portails_royaux": {
+      "actifs": 3,
+      "destinations": [
+        "Auréliane",
+        "Confins de Noire-Ronce",
+        "Nhar-Kel"
+      ],
+      "entretien_personnel_mana_par_heure": 0,
+      "ancien_entretien_personnel_mana_par_heure": 12,
+      "alimentation": "énergie native, standard actif"
+    },
+    "soleils_noirs": {
+      "reserve_unites": 197.3,
+      "affectees_unites": 100,
+      "libres_unites": 97.3,
+      "extraction_physique": false,
+      "socles": {
+        "actifs": 1,
+        "experimentation_vide": 1,
+        "restants": 8
+      },
+      "alimentation_native_autorisee": false,
+      "transfert_reel_autorise": false,
+      "essai_conservation_echeance_rp": "17 avril 1298 · 11h29"
+    },
+    "matrice_regulation": {
+      "etat": "Essai prolongé ; 26 min restantes à 11h03, échéance 11h29",
+      "validation": "Essai sans charge, zéro transfert réel autorisé"
+    },
+    "reseau": "Sous-sol principal à Z −9 m ; ramifications secondaires non métrées.",
+    "source": "C22 R411 ; C23 audit 08h00 et atlas 08h43 ; C23 09h09 : route/lampadaires et botanique 0 mana/h ; C23 09h29 réseau hydrique et galeries 0 mana/h",
+    "eclairage_routier": {
+      "standard": "STD-LUM-001",
+      "source": "Énergie native exclusivement",
+      "mana_h": 0,
+      "soleil_noir": false,
+      "state": "ACTIF",
+      "counts": "Non mesurés"
+    },
+    "hydraulic": {
+      "state": "En service progressive",
+      "energy": "Native exclusivement",
+      "mana_h": 0,
+      "soleil_noir": false,
+      "source": "C23 09h19–09h29"
+    }
+  },
+  "material_registry": {
+    "id": "REG-MAT-001",
+    "state": "ACTIF · inventaire importé en cours",
+    "source": "C23 10h38–10h44",
+    "categories": [
+      "Minerais natifs",
+      "Bois natif inerte",
+      "Pierre native",
+      "Métaux importés",
+      "Bois importé",
+      "Matériaux interdimensionnels",
+      "Composants magiques",
+      "Chutes artisanales"
+    ],
+    "note": "Quantités physiques inconnues non inventées. Travail du matériau n’altère pas son origine."
+  }
+}

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "27367262026397bb",
-  "codex_version": "10",
-  "updated_at_utc": "2026-12-28T16:10:23+00:00",
-  "date_rp": "17 avril 1298 · 10h25",
+  "revision": "8af5d659ae6a587a",
+  "codex_version": "11",
+  "updated_at_utc": "2026-12-28T16:37:04+00:00",
+  "date_rp": "17 avril 1298 · 11h03",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -308,7 +308,7 @@
           "streetlight_count": null
         }
       ],
-      "source": "C23 09h09–09h19 ; longueurs exactes, métrés individuels intersections/ouvrages/lampadaires en consolidation ; coordonnées XYZ des tracés nouveaux non communiquées.",
+      "source": "C23 09h09–09h19 ; longueurs exactes, métrés individuels intersections/ouvrages/lampadaires en consolidation ; coordonnées XYZ des tracés nouveaux non communiquées. ; C23 10h38–11h03",
       "total_length_m": 63187,
       "new_external_length_m": 10500,
       "registry": "REG-ROUTE-001",
@@ -353,8 +353,9 @@
         "Montagneux": "Herbacées et végétaux stabilisant talus"
       },
       "scope": "Parcelle Citadelle et route Chalet, 10 axes individuellement cotés",
-      "territorial_total_length_m": 1383187,
-      "military_extension_m": 1320000
+      "territorial_total_length_m": 1415187,
+      "military_extension_m": 1342400,
+      "cognitive_extension_m": 9600
     },
     "botanical_program": {
       "id": "PROJ-BOT-EXP-001",
@@ -648,10 +649,12 @@
       "total_pipe_length_m": 67960,
       "mountain_network_note": "Réseau local indépendant ; aucune galerie de 46 km jusqu’au Chalet Nerys.",
       "scope": "Citadelle et réseau montagneux local, 9 ouvrages / 6 circuits",
-      "territorial_total_gallery_m": 1098460,
-      "territorial_total_conduites_m": 3907960,
+      "territorial_total_gallery_m": 1120460,
+      "territorial_total_conduites_m": 3966960,
       "territorial_total_installations": 25,
-      "military_extension_note": "16 installations militaires indépendantes, volumes et capacités non communiqués ; 1080 km galeries / 3840 km conduites ; addition globale seulement."
+      "military_extension_note": "Réseau militaire 1094,8 km galeries, 3878,6 km conduites ; nouveau centre cognitif 7,2 km et 20,4 km. Tracés individuels non communiqués.",
+      "cognitive_gallery_extension_m": 7200,
+      "cognitive_pipe_extension_m": 20400
     },
     "sanitary_standard": {
       "id": "STD-SAN-001",
@@ -687,8 +690,8 @@
       "manager": "Issen",
       "support": "Voss",
       "location": "Confins · secteur sécurisé autour des Pierres Muettes",
-      "state": "Prélèvements en cours",
-      "first_lots": "Attendus avant fin de matinée, conditionnel",
+      "state": "Premiers lots en acheminement vers portail ; pas encore entrés en banque",
+      "first_lots": "Graines, herbes, fougères, jeunes plants ligneux prêts ; collecte arboricole poursuivie",
       "types": [
         "Herbacées",
         "Graines",
@@ -696,10 +699,14 @@
         "Boutures",
         "Plantes sauvages",
         "Mousses et fougères",
-        "Échantillons de sol"
+        "Échantillons de sol",
+        "Arbres fruitiers adultes",
+        "Greffons",
+        "Terre d’origine",
+        "Microorganismes associés"
       ],
       "seed_bank_stock": 0,
-      "source": "C23 09h09–09h29"
+      "source": "C23 10h52–11h03"
     },
     "technical_registry": {
       "id": "REG-TECH-001",
@@ -803,22 +810,27 @@
       "id": "PAR-004"
     },
     "waste_project": {
-      "state": "Faisabilité confirmée, non activé",
-      "source": "C23 09h29–09h33",
-      "treatments": {
-        "Végétal": "Compostage",
-        "Restes alimentaires compatibles": "Décomposition contrôlée",
-        "Bois natif": "Récupération/transformation",
-        "Pierre native": "Réintégration contrôlée",
-        "Métaux natifs": "Recyclage/transformation",
-        "Métaux importés": "Recyclage artisanal",
-        "Verre/céramique": "Tri/réutilisation",
-        "Substances corrosives": "Confinement spécialisé",
-        "Résidus magiques": "Analyse/isolation",
-        "Dépouilles/morts liés": "Exclusion absolue"
+      "id": "PROJ-DEC-001",
+      "state": "ÉTUDE FAVORABLE · NON CONSTRUIT",
+      "standard": "STD-DEC-001 actif",
+      "x": -3200,
+      "y": -2400,
+      "dx": 800,
+      "dy": 600,
+      "area_ha": 48,
+      "source": "C23 10h52–11h03",
+      "installations": {
+        "Centres de tri": 4,
+        "Réintégration native": 4,
+        "Métal": 4,
+        "Bois": 4,
+        "Verre/céramique": 2,
+        "Compostage": 8,
+        "Entrepôts": 8,
+        "Confinement": 12,
+        "Analyse": 4
       },
-      "transport_automatique": "À étudier",
-      "microorganismes": "Nécessaires à introduire si absents"
+      "limits": "Compostage nécessite organismes compatibles ; corps, morts liés et structures spirituelles exclus ; pas de suppression de matière importée."
     },
     "subdivisions": [
       {
@@ -893,7 +905,7 @@
         "l": 25000,
         "area_km2": 625,
         "state": "AMÉNAGÉ",
-        "installations": "24 arènes, 8 salles rituelles ; 4 chambres expérimentales isolées ; 4 chambres gravitationnelles supplémentaires",
+        "installations": "24 arènes, 8 salles rituelles ; 4 chambres expérimentales isolées ; 4 chambres gravitationnelles supplémentaires ; MIL-05-ARCANA-001 construit",
         "source": "C23 09h47–10h06"
       },
       {
@@ -998,7 +1010,7 @@
         "l": 25000,
         "area_km2": 625,
         "state": "AMÉNAGÉ",
-        "installations": "Centre stratégique, observatoires et passage territorial ; MIL-12-CAR-001, 15 destinations",
+        "installations": "Centre stratégique, observatoires et passage territorial ; MIL-12-CAR-001, 15 destinations ; MIL-12-ACAD-001 construit",
         "source": "C23 09h47–10h06"
       },
       {
@@ -1058,7 +1070,7 @@
         "l": 25000,
         "area_km2": 625,
         "state": "AMÉNAGÉ",
-        "installations": "12 entrepôts, 8 ateliers, espaces repos",
+        "installations": "12 entrepôts, 8 ateliers, espaces repos ; MIL-16-PROD-001 construit",
         "source": "C23 09h47–10h06"
       }
     ],
@@ -1074,12 +1086,18 @@
       "networks": {
         "road_main_m": 1000000,
         "road_secondary_m": 320000,
-        "road_total_m": 1320000,
-        "gallery_total_m": 1080000,
-        "pipe_total_m": 3840000,
+        "road_total_m": 1342400,
+        "gallery_total_m": 1094800,
+        "pipe_total_m": 3878600,
         "hydraulic_installations": 16,
         "independent_of_citadel": true,
-        "operation": "Remplissage et contrôles de mise en service ; tracés individuels non communiqués."
+        "operation": "Remplissage et contrôles de mise en service ; tracés individuels non communiqués.",
+        "after_10h06": {
+          "road_m": 22400,
+          "gallery_m": 14800,
+          "pipe_m": 38600
+        },
+        "note": "Routes principales et secondaires initiales (1000/320km) à 10h06 ; ventilation des raccordements ultérieurs non communiquée."
       },
       "passage": {
         "id": "PASS-TERR-002",
@@ -1107,9 +1125,9 @@
         "id": "EXP-TEMP-MIL-001",
         "rooms": 4,
         "location": "MIL-05",
-        "validated_levels": 0,
+        "validated_levels": 1,
         "levels_total": 8,
-        "state": "Premier cycle ×10 sur modèles artificiels en cours ; aucun coefficient validé",
+        "state": "×10 validé matériel et spirituel simulé ; ×25 cycles stables répétés, ×50 lancé ; aucune validation sur vrais Liens.",
         "target_factors": [
           10,
           25,
@@ -1121,12 +1139,33 @@
           10000
         ],
         "extreme_validation": false,
-        "current_factor": 10,
-        "source": "C23 10h14–10h25"
+        "current_factor": 50,
+        "source": "C23 10h52–11h03",
+        "results": [
+          {
+            "factor": 10,
+            "material": "Validé sur modèles",
+            "spirit": "Validé sur modèles",
+            "source": "C23 10h38–10h44"
+          },
+          {
+            "factor": 25,
+            "material": "Cycle stable répété",
+            "spirit": "Cycle stable répété sur modèles artificiels",
+            "source": "C23 10h52–11h03"
+          },
+          {
+            "factor": 50,
+            "material": "Essai lancé",
+            "spirit": "Non attesté",
+            "source": "C23 10h52–11h03"
+          }
+        ],
+        "note": "×25 stable mais validation formelle non annoncée ; pas de coefficient opérationnel militaire."
       },
       "prototype_instruments": {
         "id": "PROJ-MES-MIL-001",
-        "state": "10 exemplaires construits, calibration à MIL-09",
+        "state": "Trois instruments fonctionnels à ×1 sur références physiques ordinaires (IDs non précisés dans extrait) ; calibration des autres et plages maximales en cours",
         "names": {
           "MES-01": "Pilier d’impact",
           "MES-02": "Piste chronométrique",
@@ -1140,7 +1179,8 @@
           "MES-10": "Table tactique"
         },
         "operational_validated": false,
-        "automatic_rank_change": false
+        "automatic_rank_change": false,
+        "source": "C23 10h38–10h44"
       },
       "source": "C23 09h47–10h06",
       "reliefs": {
@@ -1240,8 +1280,8 @@
       },
       "simulators": {
         "id": "PROJ-SIM-MIL-001",
-        "state": "27 PROTOTYPES CONSTRUITS · validation opérationnelle en attente",
-        "source": "C23 10h14–10h25",
+        "state": "27 prototypes ; premiers mouvements et comportements défensifs programmés, validation opérationnelle en attente",
+        "source": "C23 10h52–11h03",
         "total": 27,
         "models": [
           {
@@ -1282,7 +1322,7 @@
       },
       "gravity_experiment": {
         "id": "EXP-GRAV-001",
-        "state": "LANCÉ",
+        "state": "Essais matériels initiaux stables ×0, ×0,25, ×0,5, ×1,5, ×2 ; ×3 préparation. Aucune validation complète.",
         "location": "MIL-05",
         "rooms": 4,
         "room_details": {
@@ -1302,8 +1342,50 @@
           10
         ],
         "validated_levels": 0,
-        "source": "C23 10h14–10h25",
-        "note": "Quatre chambres supplémentaires distinctes des 4 temporelles ; essais indépendants initialement. Aucun véritable mort lié ou vivant exposé."
+        "source": "C23 10h52–11h03",
+        "note": "Quatre chambres supplémentaires distinctes des 4 temporelles ; essais indépendants initialement. Aucun véritable mort lié ou vivant exposé.",
+        "results": [
+          {
+            "factor": 0,
+            "result": "Stabilité matérielle initiale",
+            "source": "C23 10h38–10h44"
+          },
+          {
+            "factor": 0.25,
+            "result": "Stabilité matérielle initiale",
+            "source": "C23 10h38–10h44"
+          },
+          {
+            "factor": 0.5,
+            "result": "Stabilité matérielle initiale",
+            "source": "C23 10h38–10h44"
+          },
+          {
+            "factor": 1.5,
+            "result": "Stabilité matérielle initiale",
+            "source": "C23 10h44–10h52"
+          },
+          {
+            "factor": 2,
+            "result": "Stabilité matérielle initiale",
+            "source": "C23 10h52–11h03"
+          },
+          {
+            "factor": 3,
+            "result": "Préparation",
+            "source": "C23 10h52–11h03"
+          },
+          {
+            "factor": 5,
+            "result": "En attente",
+            "source": "C23 10h52–11h03"
+          },
+          {
+            "factor": 10,
+            "result": "En attente",
+            "source": "C23 10h52–11h03"
+          }
+        ]
       },
       "magic_registry": {
         "id": "REG-MAG-001",
@@ -1334,6 +1416,144 @@
           "Résultats expérimentaux"
         ],
         "note": "Théorie, manifestation observée et technique maîtrisée distinctes. Pas de maîtrise automatique ni valeurs non attestées."
+      },
+      "complexes": [
+        {
+          "id": "MIL-12-ACAD-001",
+          "name": "Académie militaire",
+          "status": "CONSTRUIT",
+          "sector": "MIL-12",
+          "x": -62500,
+          "y": -11700,
+          "dx": 800,
+          "dy": 600,
+          "area_ha": 48,
+          "source": "C23 10h25–10h38",
+          "owners": "Varek / Caeldran",
+          "installations": {
+            "Amphithéâtres stratégiques": 4,
+            "Salles instruction": 24,
+            "Salles simulation": 12,
+            "Tables cartographiques": 8,
+            "Bibliothèque": 1,
+            "Archives": 1,
+            "Salles évaluation": 16,
+            "Terrains pratiques": 4,
+            "Quartiers instructeurs": 4,
+            "Espaces communautaires": 6
+          },
+          "project_id": "PROJ-ACAD-001",
+          "note": "Varek prépare les programmes ; aucune affectation automatique."
+        },
+        {
+          "id": "MIL-16-PROD-001",
+          "name": "Complexe de production et ingénierie",
+          "status": "CONSTRUIT",
+          "sector": "MIL-16",
+          "x": -62500,
+          "y": -37500,
+          "dx": 1200,
+          "dy": 800,
+          "area_ha": 96,
+          "source": "C23 10h25–10h38",
+          "owners": "Trent / Dhorim / Hadrik / Oruhn",
+          "installations": {
+            "Forges": 8,
+            "Armureries": 8,
+            "Menuiseries": 6,
+            "Ateliers mécaniques": 6,
+            "Ateliers machines de siège": 4,
+            "Ateliers runiques": 4,
+            "Stations reproduction": 12,
+            "Stations contrôle qualité": 8,
+            "Entrepôts": 16
+          },
+          "note": "Chaînes distinctes. Native : conception et matérialisation directe, exportable : artisanat conservé. Aucune matière importée consommée, aucun équipement distribué automatiquement.",
+          "project_id": "PROJ-PROD-MIL-001",
+          "native_reorganization": {
+            "Métallurgie expérimentale": 4,
+            "Conception et ergonomie": 4,
+            "Prototypage et apprentissage": 3,
+            "Recherche mécanique": 3,
+            "Développement des machines": 2,
+            "Expérimentation runique": 2,
+            "Matérialisation directe": 12,
+            "Validation des modèles": 4,
+            "Distribution et stockage": 8
+          },
+          "exportable_workshops": {
+            "Forges": 4,
+            "Armureries": 4,
+            "Menuiseries": 3,
+            "Ateliers mécaniques": 3,
+            "Ateliers de siège": 2,
+            "Ateliers runiques": 2,
+            "Contrôle qualité": 4,
+            "Entrepôts": 8
+          }
+        },
+        {
+          "id": "MIL-05-ARCANA-001",
+          "name": "Complexe de recherche magique",
+          "status": "CONSTRUIT",
+          "sector": "MIL-05",
+          "x": -137500,
+          "y": 12500,
+          "dx": 2000,
+          "dy": 1500,
+          "area_ha": 300,
+          "source": "C23 10h25–10h38",
+          "owners": "Halvek / Vor’Ghar / Sept Cercles",
+          "installations": {
+            "Sanctuaire monumental": 1,
+            "Chambres synchronisation": 8,
+            "Laboratoires anatomiques": 12,
+            "Chambres barrières": 12,
+            "Terrains géologiques": 8,
+            "Arènes entraves": 12,
+            "Chambres électriques": 8,
+            "Laboratoires polyvalents": 16,
+            "Laboratoires runiques": 12,
+            "Chambres isolation": 8
+          },
+          "note": "97 installations annoncées par MJ, 8 chambres temporelles/gravitationnelles préexistantes distinctes. La somme du détail est 97. Sanctuaire expérimental sans Huitième Cercle royal permanent, sans connexion permanente Soleil noir.",
+          "project_id": "PROJ-ARCANA-001",
+          "installations_total": 97
+        }
+      ],
+      "conductive_massif": {
+        "id": "MIL-01-REL-03",
+        "relief_id": "REL-03",
+        "state": "CONSTRUIT · isolation en calibration",
+        "x": -137000,
+        "y": 29000,
+        "dx": 10000,
+        "dy": 6000,
+        "z_peak": 1850,
+        "area_km2": 60,
+        "stations": 12,
+        "cibles": 24,
+        "restoration": "Active après sécurisation",
+        "real_tests": "Verrouillés",
+        "source": "C23 10h25–10h38",
+        "note": "Massif REL-03 existant spécialisé, pas de nouveau relief ni extension territoriale."
+      },
+      "doctrine_registry": {
+        "id": "REG-DOC-MIL-001",
+        "state": "ACTIF",
+        "source": "C23 10h38–10h44",
+        "domains": [
+          "Aethérien",
+          "Orque",
+          "Kaelrathi",
+          "Bestial",
+          "Aérien",
+          "Colossal",
+          "Dimensionnel",
+          "Sarthak",
+          "Interarmées"
+        ],
+        "limit": "Faits observés / interprétation / hypothèse / simulation distincts ; aucun pouvoir réel acquis par simulateur."
       }
     },
     "topography": {
@@ -1433,7 +1653,7 @@
         "z_base": null,
         "area_km2": 60.0,
         "source": "C23 10h06–10h14",
-        "note": "Centre et dimensions attestés. Profil exact, altitude de base et coordonnées XYZ détaillées du sommet / fond non communiqués."
+        "note": "Centre et dimensions attestés. Profil exact, altitude de base et coordonnées XYZ détaillées du sommet / fond non communiqués. ; spécialisé MIL-01-REL-03 à 10h38, géométrie conservée, aucun essai réel autorisé."
       },
       {
         "id": "REL-04",
@@ -1465,7 +1685,149 @@
         "source": "C23 10h06–10h14",
         "note": "Centre et dimensions attestés. Profil exact, altitude de base et coordonnées XYZ détaillées du sommet / fond non communiqués."
       }
-    ]
+    ],
+    "cognitive_center": {
+      "id": "COG-001",
+      "state": "CONSTRUIT · 192 ha total, accès initial actif",
+      "owner": "Saëlan",
+      "delegation": "DEL-COG-001",
+      "source": "C23 10h52–11h03",
+      "area_ha": 192,
+      "time_factor": 1,
+      "gravity": 1,
+      "units": [
+        {
+          "id": "COG-001",
+          "name": "Centre cognitif",
+          "x": -2400,
+          "y": 1000,
+          "dx": 800,
+          "dy": 600,
+          "area_ha": 48,
+          "installations": {
+            "Chambres individuelles": 120,
+            "Maisons communautaires": 20,
+            "Environnements culturels": 5,
+            "Ateliers": 24,
+            "Jardins et promenades": 6,
+            "Observation": 12,
+            "Chambres temporelles": 8,
+            "Recherche": 8,
+            "Bibliothèque": 1
+          }
+        },
+        {
+          "id": "COG-ACC-001",
+          "name": "Accueil et restauration initiale",
+          "x": -3200,
+          "y": 1000,
+          "dx": 800,
+          "dy": 600,
+          "area_ha": 48,
+          "installations": {
+            "Réception collective": 8,
+            "Diagnostic individuel": 64,
+            "Restauration collective": 24,
+            "Restauration isolée": 120,
+            "Identification et inventaire": 8,
+            "Attente et orientation": 12,
+            "Coordination militaire": 4
+          }
+        },
+        {
+          "id": "COG-MON-001",
+          "name": "Accueil monumental",
+          "x": -2800,
+          "y": 400,
+          "dx": 1600,
+          "dy": 600,
+          "area_ha": 96,
+          "installations": {
+            "Grandes terrestres": 12,
+            "Volantes": 8,
+            "Colossales": 4,
+            "Aire ouverte": 1,
+            "Diagnostic à distance": 8
+          }
+        }
+      ],
+      "cultures": {
+        "Aethérienne": "Documentée",
+        "Orque": "Partielle",
+        "Kaelrathie": "Partielle",
+        "Nhar-Kélienne": "Partielle",
+        "Sarthak et Tessari": "Documentation insuffisante"
+      },
+      "limits": "Volontaire, observation non invasive, aucune modification des consciences/Liens, chambres verrouillées ×1, aucune réaffectation automatique. Aire monumentale ouverte, sans plafond ; voies utiles 100 m.",
+      "recall_standard": {
+        "id": "STD-RAP-ACC-001",
+        "state": "ACTIF",
+        "first_recall": "COG-ACC-001",
+        "first_large_creature": "COG-MON-001",
+        "ordinary": "Destination habituelle ou choisie",
+        "emergency": "Zone sécurisée compatible",
+        "unit": "Organisation préservée",
+        "cost": "Codex V3 inchangé",
+        "source": "C23 10h52–11h03"
+      },
+      "geometry_audit": "Le MJ indique que l’implantation définitive évite les hydriques existants, mais l’emprise XY de COG-MON-001 (X −3600 à −2000, Y +100 à +700) recouvre HYD-002 (centre −2100,+400, 100×80 m). Conserver les deux métrés source, demander arbitrage de niveaux/implantation ; ne pas déplacer automatiquement."
+    },
+    "biological_export": {
+      "id": "EXP-BIO-EXPORT-001",
+      "state": "ACTIF · spécimens en attente",
+      "source": "C23 10h52–11h03",
+      "groups": [
+        {
+          "id": "BIO-A",
+          "substrat": "Importé",
+          "eau": "Importée",
+          "nutriments": "Importés"
+        },
+        {
+          "id": "BIO-B",
+          "substrat": "Natif",
+          "eau": "Native",
+          "nutriments": "Natifs"
+        },
+        {
+          "id": "BIO-C",
+          "substrat": "Importé",
+          "eau": "Native",
+          "nutriments": "Importés"
+        },
+        {
+          "id": "BIO-D",
+          "substrat": "Natif",
+          "eau": "Importée",
+          "nutriments": "Natifs"
+        },
+        {
+          "id": "BIO-E",
+          "substrat": "Natif",
+          "eau": "Native",
+          "nutriments": "Importés"
+        },
+        {
+          "id": "BIO-F",
+          "substrat": "Mixte",
+          "eau": "Mixte",
+          "nutriments": "Mixtes"
+        }
+      ],
+      "checkpoints": [
+        "Avant franchissement",
+        "Immédiatement après",
+        "+1 h",
+        "+24 h",
+        "+7 j",
+        "Cycle reproductif suivant"
+      ],
+      "result": "Aucun fruit/bois/graines exportés dans cet essai, compatibilité conditionnelle à établir.",
+      "native_free": "Réversion",
+      "incorporated": "Stabilisation incertaine",
+      "biologically_transformed": "Compatible sous conditions, non prouvé pour fruits complets.",
+      "owners": "Issen / Edric / chercheurs autorisés"
+    }
   },
   "structures": [
     {
@@ -4093,7 +4455,7 @@
       "mx": "10000",
       "my": "6000",
       "z": "Sommet 1850 m",
-      "description": "Centre et dimensions attestés. Profil exact, altitude de base et coordonnées XYZ détaillées du sommet / fond non communiqués.",
+      "description": "Centre et dimensions attestés. Profil exact, altitude de base et coordonnées XYZ détaillées du sommet / fond non communiqués. ; massif conducteur spécialisé à 10h38, non dupliqué.",
       "group": "Parcelle Entraînement • reliefs MIL-01"
     },
     {
@@ -4137,6 +4499,90 @@
       "z": "Non mesuré",
       "description": "12,57 ha ; 15 nouvelles destinations, accès Citadelle existant conservé. Arches usuelles 24×24m, MIL-02 et MIL-03 80×80m, ×1 aux extrémités, 0 mana personnel.",
       "group": "Parcelle Entraînement • secteur Commandement"
+    },
+    {
+      "id": "MIL-12-ACAD-001",
+      "name": "Académie militaire",
+      "x": -62500,
+      "y": -11700,
+      "dx": 800,
+      "dy": 600,
+      "diameter": null,
+      "mx": "800",
+      "my": "600",
+      "z": "Non mesuré",
+      "description": "48 ha construits ; Varek / Caeldran. C23 10h38.",
+      "group": "Parcelle Entraînement • MIL-12"
+    },
+    {
+      "id": "MIL-16-PROD-001",
+      "name": "Complexe de production et ingénierie",
+      "x": -62500,
+      "y": -37500,
+      "dx": 1200,
+      "dy": 800,
+      "diameter": null,
+      "mx": "1200",
+      "my": "800",
+      "z": "Non mesuré",
+      "description": "96 ha construits ; Trent / Dhorim / Hadrik / Oruhn. C23 10h38.",
+      "group": "Parcelle Entraînement • MIL-16"
+    },
+    {
+      "id": "MIL-05-ARCANA-001",
+      "name": "Complexe de recherche magique",
+      "x": -137500,
+      "y": 12500,
+      "dx": 2000,
+      "dy": 1500,
+      "diameter": null,
+      "mx": "2000",
+      "my": "1500",
+      "z": "Non mesuré",
+      "description": "300 ha construits ; Halvek / Vor’Ghar / Sept Cercles. C23 10h38.",
+      "group": "Parcelle Entraînement • MIL-05"
+    },
+    {
+      "id": "COG-001",
+      "name": "Centre cognitif",
+      "x": -2400,
+      "y": 1000,
+      "dx": 800,
+      "dy": 600,
+      "diameter": null,
+      "mx": "800",
+      "my": "600",
+      "z": "Non mesuré",
+      "description": "48 ha ; coordonnées définitives construites, C23 10h52–11h03.",
+      "group": "Extérieurs • Centre cognitif et restauration"
+    },
+    {
+      "id": "COG-ACC-001",
+      "name": "Accueil et restauration initiale",
+      "x": -3200,
+      "y": 1000,
+      "dx": 800,
+      "dy": 600,
+      "diameter": null,
+      "mx": "800",
+      "my": "600",
+      "z": "Non mesuré",
+      "description": "48 ha ; coordonnées définitives construites, C23 10h52–11h03.",
+      "group": "Extérieurs • Centre cognitif et restauration"
+    },
+    {
+      "id": "COG-MON-001",
+      "name": "Accueil monumental",
+      "x": -2800,
+      "y": 400,
+      "dx": 1600,
+      "dy": 600,
+      "diameter": null,
+      "mx": "1600",
+      "my": "600",
+      "z": "Non mesuré",
+      "description": "96 ha ; coordonnées définitives construites, C23 10h52–11h03. Le MJ indique que l’implantation définitive évite les hydriques existants, mais l’emprise XY de COG-MON-001 (X −3600 à −2000, Y +100 à +700) recouvre HYD-002 (centre −2100,+400, 100×80 m). Conserver les deux métrés source, demander arbitrage de niveaux/implantation ; ne pas déplacer automatiquement.",
+      "group": "Extérieurs • Centre cognitif et restauration"
     }
   ],
   "route": [
@@ -4527,6 +4973,89 @@
         }
       ],
       "portals": "17 territoriaux, 3 interdimensionnels ; 0 mana/h."
+    },
+    {
+      "date_rp": "17 avril 1298 · 10h38",
+      "source": "C23 10h25–10h38",
+      "changes": [
+        {
+          "id": "MIL-12-ACAD-001",
+          "state": "CONSTRUIT",
+          "detail": "800×600 m 48 ha"
+        },
+        {
+          "id": "MIL-16-PROD-001",
+          "state": "CONSTRUIT",
+          "detail": "1200×800 m 96 ha"
+        },
+        {
+          "id": "MIL-05-ARCANA-001",
+          "state": "CONSTRUIT",
+          "detail": "2000×1500 m 300 ha"
+        },
+        {
+          "id": "REL-03",
+          "state": "SPÉCIALISÉ",
+          "detail": "Massif conducteur, emprise conservée"
+        }
+      ],
+      "portals": "17 territoriaux et 3 interdimensionnels, inchangés."
+    },
+    {
+      "date_rp": "17 avril 1298 · 10h44",
+      "source": "C23 10h38–10h44",
+      "changes": [
+        {
+          "id": "PROJ-COG-001",
+          "state": "PROPOSÉ",
+          "detail": "48 ha, centre −2400,+1000"
+        }
+      ],
+      "portals": "17 territoriaux et 3 interdimensionnels, inchangés."
+    },
+    {
+      "date_rp": "17 avril 1298 · 10h52",
+      "source": "C23 10h44–10h52",
+      "changes": [
+        {
+          "id": "COG-001",
+          "state": "CONSTRUIT",
+          "detail": "800×600 m, 48 ha"
+        },
+        {
+          "id": "MIL-16-PROD-001",
+          "state": "RÉORGANISÉ",
+          "detail": "Emprise inchangée, matérialisation native"
+        }
+      ],
+      "portals": "17 territoriaux et 3 interdimensionnels, inchangés."
+    },
+    {
+      "date_rp": "17 avril 1298 · 11h03",
+      "source": "C23 10h52–11h03",
+      "changes": [
+        {
+          "id": "COG-ACC-001",
+          "state": "CONSTRUIT",
+          "detail": "−3200,+1000 ; 800×600 m"
+        },
+        {
+          "id": "COG-MON-001",
+          "state": "CONSTRUIT",
+          "detail": "−2800,+400 ; 1600×600 m"
+        },
+        {
+          "id": "PROJ-DEC-001",
+          "state": "PROPOSÉ",
+          "detail": "48 ha non construit"
+        },
+        {
+          "id": "PROJ-CAR-TERR-001",
+          "state": "PROPOSÉ",
+          "detail": "Ø2000 m, 241 emplacements non actifs"
+        }
+      ],
+      "portals": "17 territoriaux et 3 interdimensionnels, inchangés."
     }
   ],
   "historical_versions": [
@@ -4807,7 +5336,7 @@
       "note": "Les neuf ouvrages cotés ont été matérialisés aux mêmes implantations à 09h23–09h29. Emprises historiques non additionnables."
     }
   ],
-  "atlas_source": "Chapitre 23 · 17 avril 1298 10h06–10h25",
+  "atlas_source": "Chapitre 23 · 17 avril 1298 10h25–11h03",
   "territorial_passages": [
     {
       "from": "Carrefour des portails",
@@ -5141,6 +5670,54 @@
     }
   ],
   "proposals": [
+    {
+      "id": "PROJ-DEC-001",
+      "state": "ÉTUDE FAVORABLE · NON CONSTRUIT",
+      "standard": "STD-DEC-001 actif",
+      "x": -3200,
+      "y": -2400,
+      "dx": 800,
+      "dy": 600,
+      "area_ha": 48,
+      "source": "C23 10h52–11h03",
+      "installations": {
+        "Centres de tri": 4,
+        "Réintégration native": 4,
+        "Métal": 4,
+        "Bois": 4,
+        "Verre/céramique": 2,
+        "Compostage": 8,
+        "Entrepôts": 8,
+        "Confinement": 12,
+        "Analyse": 4
+      },
+      "limits": "Compostage nécessite organismes compatibles ; corps, morts liés et structures spirituelles exclus ; pas de suppression de matière importée.",
+      "name": "Complexe centralisé de traitement",
+      "status": "ÉTUDE FAVORABLE · NON CONSTRUIT",
+      "owners": "Trent / Caeldran / Issen"
+    },
+    {
+      "id": "PROJ-CAR-TERR-001",
+      "name": "Grand Carrefour territorial",
+      "status": "PRÉVISUALISATION · NON CONSTRUIT",
+      "x": 3500,
+      "y": 0,
+      "dx": 2000,
+      "dy": 2000,
+      "diameter": 2000,
+      "area_ha": 314.16,
+      "owners": "Autorité / coordination à confirmer",
+      "source": "C23 10h52–11h03",
+      "installations": {
+        "Portail central": 1,
+        "Arches monumentales 80×80 m": 16,
+        "Arches collectives 24×24 m": 64,
+        "Arches ordinaires 8×8 m": 160
+      },
+      "note": "241 emplacements proposés, aucun passage ouvert ; préserver les passages existants et MIL-12 indépendant."
+    }
+  ],
+  "proposal_history": [
     {
       "id": "PROJ-ACAD-001",
       "name": "Académie militaire",

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "27367262026397bb",
-  "codex_version": "10",
-  "updated_at_utc": "2026-12-28T16:10:23+00:00",
-  "date_rp": "17 avril 1298 · 10h25",
+  "revision": "8af5d659ae6a587a",
+  "codex_version": "11",
+  "updated_at_utc": "2026-12-28T16:37:04+00:00",
+  "date_rp": "17 avril 1298 · 11h03",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -70,6 +70,12 @@
       "version": "10",
       "event": "14 nouvelles commandes ; 5 reliefs cotés, 15 passages, REG-MIL-001/STD-APP-001/STD-SEC-MIL-001/REG-MAG-001 actifs, 27 simulateurs inertes et 4 chambres gravitationnelles ; 4 projets non exécutés. Exploration 3D, construction, coupes, entraînement, historique.",
       "type": "Canon + documentation"
+    },
+    {
+      "date_rp": "17 avril 1298 · 11h03",
+      "version": "11",
+      "event": "Académie, production, recherche magique, massif REL-03, centre cognitif/restauration 192ha ; 17 passages conservés, 1415,187km routes / 1120,460km galeries / 3966,960km conduites. Nouveaux registres et simulateur documentaire.",
+      "type": "Canon + documentation"
     }
   ],
   "military_updates": [
@@ -88,6 +94,10 @@
     [
       "17 avril 1298 · 10h25",
       "STD-APP-001 actif ; 4878 fiches de suivi en RP, aucune nouvelle compétence individualisée, perte, affectation ou conscience attestée. Simulateurs indépendants non-Liens."
+    ],
+    [
+      "17 avril 1298 · 11h03",
+      "Accueil initial COG-ACC / COG-MON, STD-RAP-ACC-001 actif ; aucun rappel exécuté, 4878 Liens inchangés."
     ]
   ]
 }

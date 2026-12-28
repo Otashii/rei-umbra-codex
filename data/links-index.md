@@ -1,6 +1,6 @@
 # Index des pages individuelles
 
-Canon : 17 avril 1298 · 10h25 · révision 27367262026397bb · actualisation 2026-12-28T16:10:23+00:00. Lecture seule.
+Canon : 17 avril 1298 · 11h03 · révision 8af5d659ae6a587a · actualisation 2026-12-28T16:37:04+00:00. Lecture seule.
 
 Les pages JSON de 100 fiches maximum permettent de consulter une partie du registre sans ingérer les 4 373 fiches à la fois. Pour les totaux et personnes nommées, consulter military.md et links.md.
 

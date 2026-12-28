@@ -1,6 +1,6 @@
 # Références historiques
 
-Canon : 17 avril 1298 · 10h25 · révision 27367262026397bb · actualisation 2026-12-28T16:10:23+00:00. Lecture seule.
+Canon : 17 avril 1298 · 11h03 · révision 8af5d659ae6a587a · actualisation 2026-12-28T16:37:04+00:00. Lecture seule.
 
 <a id="voss"></a>
 ## voss
@@ -89,3 +89,7 @@ Correction explicite du joueur du 28 décembre 2026 ; RP au 17 avril 1298 08h44.
 <a id="c23_1025"></a>
 ## c23_1025
 Chapitre 23 — 17 avril 1298, 10h06–10h25 : reliefs militaires, passages, gestion, recherche et apprentissage.
+
+<a id="c23_1103"></a>
+## c23_1103
+Chapitre 23, 17 avril 1298 10h25–11h03 : constructions et métrés, protocoles de restauration et de recherche, matériaux, équipements, essais inertes.

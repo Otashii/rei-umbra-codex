@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "27367262026397bb",
-  "codex_version": "10",
-  "updated_at_utc": "2026-12-28T16:10:23+00:00",
-  "date_rp": "17 avril 1298 · 10h25",
+  "revision": "8af5d659ae6a587a",
+  "codex_version": "11",
+  "updated_at_utc": "2026-12-28T16:37:04+00:00",
+  "date_rp": "17 avril 1298 · 11h03",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -23,12 +23,18 @@
     "networks": {
       "road_main_m": 1000000,
       "road_secondary_m": 320000,
-      "road_total_m": 1320000,
-      "gallery_total_m": 1080000,
-      "pipe_total_m": 3840000,
+      "road_total_m": 1342400,
+      "gallery_total_m": 1094800,
+      "pipe_total_m": 3878600,
       "hydraulic_installations": 16,
       "independent_of_citadel": true,
-      "operation": "Remplissage et contrôles de mise en service ; tracés individuels non communiqués."
+      "operation": "Remplissage et contrôles de mise en service ; tracés individuels non communiqués.",
+      "after_10h06": {
+        "road_m": 22400,
+        "gallery_m": 14800,
+        "pipe_m": 38600
+      },
+      "note": "Routes principales et secondaires initiales (1000/320km) à 10h06 ; ventilation des raccordements ultérieurs non communiquée."
     },
     "passage": {
       "id": "PASS-TERR-002",
@@ -56,9 +62,9 @@
       "id": "EXP-TEMP-MIL-001",
       "rooms": 4,
       "location": "MIL-05",
-      "validated_levels": 0,
+      "validated_levels": 1,
       "levels_total": 8,
-      "state": "Premier cycle ×10 sur modèles artificiels en cours ; aucun coefficient validé",
+      "state": "×10 validé matériel et spirituel simulé ; ×25 cycles stables répétés, ×50 lancé ; aucune validation sur vrais Liens.",
       "target_factors": [
         10,
         25,
@@ -70,12 +76,33 @@
         10000
       ],
       "extreme_validation": false,
-      "current_factor": 10,
-      "source": "C23 10h14–10h25"
+      "current_factor": 50,
+      "source": "C23 10h52–11h03",
+      "results": [
+        {
+          "factor": 10,
+          "material": "Validé sur modèles",
+          "spirit": "Validé sur modèles",
+          "source": "C23 10h38–10h44"
+        },
+        {
+          "factor": 25,
+          "material": "Cycle stable répété",
+          "spirit": "Cycle stable répété sur modèles artificiels",
+          "source": "C23 10h52–11h03"
+        },
+        {
+          "factor": 50,
+          "material": "Essai lancé",
+          "spirit": "Non attesté",
+          "source": "C23 10h52–11h03"
+        }
+      ],
+      "note": "×25 stable mais validation formelle non annoncée ; pas de coefficient opérationnel militaire."
     },
     "prototype_instruments": {
       "id": "PROJ-MES-MIL-001",
-      "state": "10 exemplaires construits, calibration à MIL-09",
+      "state": "Trois instruments fonctionnels à ×1 sur références physiques ordinaires (IDs non précisés dans extrait) ; calibration des autres et plages maximales en cours",
       "names": {
         "MES-01": "Pilier d’impact",
         "MES-02": "Piste chronométrique",
@@ -89,7 +116,8 @@
         "MES-10": "Table tactique"
       },
       "operational_validated": false,
-      "automatic_rank_change": false
+      "automatic_rank_change": false,
+      "source": "C23 10h38–10h44"
     },
     "source": "C23 09h47–10h06",
     "reliefs": {
@@ -189,8 +217,8 @@
     },
     "simulators": {
       "id": "PROJ-SIM-MIL-001",
-      "state": "27 PROTOTYPES CONSTRUITS · validation opérationnelle en attente",
-      "source": "C23 10h14–10h25",
+      "state": "27 prototypes ; premiers mouvements et comportements défensifs programmés, validation opérationnelle en attente",
+      "source": "C23 10h52–11h03",
       "total": 27,
       "models": [
         {
@@ -231,7 +259,7 @@
     },
     "gravity_experiment": {
       "id": "EXP-GRAV-001",
-      "state": "LANCÉ",
+      "state": "Essais matériels initiaux stables ×0, ×0,25, ×0,5, ×1,5, ×2 ; ×3 préparation. Aucune validation complète.",
       "location": "MIL-05",
       "rooms": 4,
       "room_details": {
@@ -251,8 +279,50 @@
         10
       ],
       "validated_levels": 0,
-      "source": "C23 10h14–10h25",
-      "note": "Quatre chambres supplémentaires distinctes des 4 temporelles ; essais indépendants initialement. Aucun véritable mort lié ou vivant exposé."
+      "source": "C23 10h52–11h03",
+      "note": "Quatre chambres supplémentaires distinctes des 4 temporelles ; essais indépendants initialement. Aucun véritable mort lié ou vivant exposé.",
+      "results": [
+        {
+          "factor": 0,
+          "result": "Stabilité matérielle initiale",
+          "source": "C23 10h38–10h44"
+        },
+        {
+          "factor": 0.25,
+          "result": "Stabilité matérielle initiale",
+          "source": "C23 10h38–10h44"
+        },
+        {
+          "factor": 0.5,
+          "result": "Stabilité matérielle initiale",
+          "source": "C23 10h38–10h44"
+        },
+        {
+          "factor": 1.5,
+          "result": "Stabilité matérielle initiale",
+          "source": "C23 10h44–10h52"
+        },
+        {
+          "factor": 2,
+          "result": "Stabilité matérielle initiale",
+          "source": "C23 10h52–11h03"
+        },
+        {
+          "factor": 3,
+          "result": "Préparation",
+          "source": "C23 10h52–11h03"
+        },
+        {
+          "factor": 5,
+          "result": "En attente",
+          "source": "C23 10h52–11h03"
+        },
+        {
+          "factor": 10,
+          "result": "En attente",
+          "source": "C23 10h52–11h03"
+        }
+      ]
     },
     "magic_registry": {
       "id": "REG-MAG-001",
@@ -283,6 +353,144 @@
         "Résultats expérimentaux"
       ],
       "note": "Théorie, manifestation observée et technique maîtrisée distinctes. Pas de maîtrise automatique ni valeurs non attestées."
+    },
+    "complexes": [
+      {
+        "id": "MIL-12-ACAD-001",
+        "name": "Académie militaire",
+        "status": "CONSTRUIT",
+        "sector": "MIL-12",
+        "x": -62500,
+        "y": -11700,
+        "dx": 800,
+        "dy": 600,
+        "area_ha": 48,
+        "source": "C23 10h25–10h38",
+        "owners": "Varek / Caeldran",
+        "installations": {
+          "Amphithéâtres stratégiques": 4,
+          "Salles instruction": 24,
+          "Salles simulation": 12,
+          "Tables cartographiques": 8,
+          "Bibliothèque": 1,
+          "Archives": 1,
+          "Salles évaluation": 16,
+          "Terrains pratiques": 4,
+          "Quartiers instructeurs": 4,
+          "Espaces communautaires": 6
+        },
+        "project_id": "PROJ-ACAD-001",
+        "note": "Varek prépare les programmes ; aucune affectation automatique."
+      },
+      {
+        "id": "MIL-16-PROD-001",
+        "name": "Complexe de production et ingénierie",
+        "status": "CONSTRUIT",
+        "sector": "MIL-16",
+        "x": -62500,
+        "y": -37500,
+        "dx": 1200,
+        "dy": 800,
+        "area_ha": 96,
+        "source": "C23 10h25–10h38",
+        "owners": "Trent / Dhorim / Hadrik / Oruhn",
+        "installations": {
+          "Forges": 8,
+          "Armureries": 8,
+          "Menuiseries": 6,
+          "Ateliers mécaniques": 6,
+          "Ateliers machines de siège": 4,
+          "Ateliers runiques": 4,
+          "Stations reproduction": 12,
+          "Stations contrôle qualité": 8,
+          "Entrepôts": 16
+        },
+        "note": "Chaînes distinctes. Native : conception et matérialisation directe, exportable : artisanat conservé. Aucune matière importée consommée, aucun équipement distribué automatiquement.",
+        "project_id": "PROJ-PROD-MIL-001",
+        "native_reorganization": {
+          "Métallurgie expérimentale": 4,
+          "Conception et ergonomie": 4,
+          "Prototypage et apprentissage": 3,
+          "Recherche mécanique": 3,
+          "Développement des machines": 2,
+          "Expérimentation runique": 2,
+          "Matérialisation directe": 12,
+          "Validation des modèles": 4,
+          "Distribution et stockage": 8
+        },
+        "exportable_workshops": {
+          "Forges": 4,
+          "Armureries": 4,
+          "Menuiseries": 3,
+          "Ateliers mécaniques": 3,
+          "Ateliers de siège": 2,
+          "Ateliers runiques": 2,
+          "Contrôle qualité": 4,
+          "Entrepôts": 8
+        }
+      },
+      {
+        "id": "MIL-05-ARCANA-001",
+        "name": "Complexe de recherche magique",
+        "status": "CONSTRUIT",
+        "sector": "MIL-05",
+        "x": -137500,
+        "y": 12500,
+        "dx": 2000,
+        "dy": 1500,
+        "area_ha": 300,
+        "source": "C23 10h25–10h38",
+        "owners": "Halvek / Vor’Ghar / Sept Cercles",
+        "installations": {
+          "Sanctuaire monumental": 1,
+          "Chambres synchronisation": 8,
+          "Laboratoires anatomiques": 12,
+          "Chambres barrières": 12,
+          "Terrains géologiques": 8,
+          "Arènes entraves": 12,
+          "Chambres électriques": 8,
+          "Laboratoires polyvalents": 16,
+          "Laboratoires runiques": 12,
+          "Chambres isolation": 8
+        },
+        "note": "97 installations annoncées par MJ, 8 chambres temporelles/gravitationnelles préexistantes distinctes. La somme du détail est 97. Sanctuaire expérimental sans Huitième Cercle royal permanent, sans connexion permanente Soleil noir.",
+        "project_id": "PROJ-ARCANA-001",
+        "installations_total": 97
+      }
+    ],
+    "conductive_massif": {
+      "id": "MIL-01-REL-03",
+      "relief_id": "REL-03",
+      "state": "CONSTRUIT · isolation en calibration",
+      "x": -137000,
+      "y": 29000,
+      "dx": 10000,
+      "dy": 6000,
+      "z_peak": 1850,
+      "area_km2": 60,
+      "stations": 12,
+      "cibles": 24,
+      "restoration": "Active après sécurisation",
+      "real_tests": "Verrouillés",
+      "source": "C23 10h25–10h38",
+      "note": "Massif REL-03 existant spécialisé, pas de nouveau relief ni extension territoriale."
+    },
+    "doctrine_registry": {
+      "id": "REG-DOC-MIL-001",
+      "state": "ACTIF",
+      "source": "C23 10h38–10h44",
+      "domains": [
+        "Aethérien",
+        "Orque",
+        "Kaelrathi",
+        "Bestial",
+        "Aérien",
+        "Colossal",
+        "Dimensionnel",
+        "Sarthak",
+        "Interarmées"
+      ],
+      "limit": "Faits observés / interprétation / hypothèse / simulation distincts ; aucun pouvoir réel acquis par simulateur."
     }
   },
   "formations": [
@@ -3105,7 +3313,8 @@
     "tilo": "Chapitre 20, 10 avril 1298, 10h45 : transfert de Tilo vers Projection",
     "latest_state": "Chapitre 23, 17 avril 1298 08h43 : dernier état souverain",
     "sanctuaire_correction": "Correction explicite du joueur du 28 décembre 2026 ; RP au 17 avril 1298 08h44. Audit chapitre 21, 14 avril 14h32 : liste des 35 non-affectés ne comprend pas les Orcs du Sanctuaire. État antérieur V10.2/V11 du 1 avril.",
-    "c23_1025": "Chapitre 23 — 17 avril 1298, 10h06–10h25 : reliefs militaires, passages, gestion, recherche et apprentissage."
+    "c23_1025": "Chapitre 23 — 17 avril 1298, 10h06–10h25 : reliefs militaires, passages, gestion, recherche et apprentissage.",
+    "c23_1103": "Chapitre 23, 17 avril 1298 10h25–11h03 : constructions et métrés, protocoles de restauration et de recherche, matériaux, équipements, essais inertes."
   },
   "audit_gaps": [
     {

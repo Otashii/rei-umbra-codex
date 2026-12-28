@@ -1,6 +1,6 @@
 # Projets et chantiers
 
-Canon : 17 avril 1298 · 10h25 · révision 27367262026397bb · actualisation 2026-12-28T16:10:23+00:00. Lecture seule.
+Canon : 17 avril 1298 · 11h03 · révision 8af5d659ae6a587a · actualisation 2026-12-28T16:37:04+00:00. Lecture seule.
 
 | Projet | État | Responsables | Résultats / obstacles | Échéance |
 | --- | --- | --- | --- | --- |
@@ -51,22 +51,29 @@ Canon : 17 avril 1298 · 10h25 · révision 27367262026397bb · actualisation 20
 | PROJ-ARCH-NHK | En cours | Caeldran / Maeris | Étude lancée, reconstitution à partir de souvenirs/vestiges ; ni standard ni quartier construit. | Non attesté |
 | PROJ-ARCH-ORC | En cours | Trent / Gorvakh | Étude lancée, traditions claniques et morphologie ; ni standard ni quartier construit. | Non attesté |
 | REG-COMP-001 · Recensement des compétences | En cours | Autorité / Trent | Registre actif et premier extrait 11 noms ; consolidation historique progressive, aucun éveil ni affectation forcée. | Non attesté |
-| Gestion territoriale des déchets | À lancer | Trent / Caeldran / Issen | Faisabilité étudiée ; aucun standard ou centre activé, micro-organismes nécessaires au compost. | Non attesté |
+| Gestion territoriale des déchets | En cours | Trent / Caeldran / Issen | STD-DEC-001 actif, PROJ-DEC-001 48ha proposé. | Non attesté |
 | PROJ-MIL-001 · Parcelle Entraînement | Terminé | Varek / Trent / Caeldran | PAR-004 et seize secteurs matérialisés, 1320 km routes, 1080 km galeries, 3840 km conduites et 16 hydriques ; aucun transfert d’effectif. | Non attesté |
-| PROJ-MES-MIL-001 | En cours | Trent / Halvek | 10 prototypes construits à MIL-09 ; calibration, mesures expérimentales, aucun gain de rang automatique. | Non attesté |
-| PROJ-GRAV-001 | En cours | Rei / Varek | Étude suivie par EXP-GRAV-001 ; 4 chambres inertes, aucune validation de coefficient. | Non attesté |
+| PROJ-MES-MIL-001 | En cours | Trent / Halvek | Trois instruments fonctionnels à ×1 sur références physiques ordinaires (IDs non précisés dans extrait) ; calibration des autres et plages maximales en cours | Non attesté |
+| PROJ-GRAV-001 | En cours | Rei / Varek | Essais matériels initiaux stables ×0, ×0,25, ×0,5, ×1,5, ×2 ; ×3 préparation. Aucune validation complète. | Non attesté |
 | Apprentissage et compétence cognitive | En cours | Autorité / Varek / Trent | STD-APP-001 actif, suivi des 4878 fiches ; aucun résultat individuel nouvellement attesté. | Non attesté |
 | Réseaux hydriques militaires | En cours | Trent / Caeldran | 16 ouvrages indépendants construits, remplissage et contrôles de mise en service ; capacités réelles et implantations individuelles non communiquées. | Non attesté |
 | REG-MIL-001 | Actif | Varek / commandants autorisés | REG-MIL-001 ; réservations, Varek, commandants habilités ; réserve obligatoire, aucune réaffectation automatique. | Non attesté |
-| PROJ-SIM-MIL-001 | En cours | Varek / Trent | PROJ-SIM-MIL-001 ; 27 structures artificielles construites, pas de Liens, validation avant déploiement. | Non attesté |
+| PROJ-SIM-MIL-001 | En cours | Varek / Trent | 27 prototypes ; premiers mouvements et comportements défensifs programmés, validation opérationnelle en attente | Non attesté |
 | PROJ-SEC-MIL-001 | En cours | Varek / Autorité | STD-SEC-MIL-001 ; surveillance et interruption active sur installations compatibles, barrières et immobilisation à calibrer. | Non attesté |
 | MIL-12-CAR-001 | Terminé | Autorité | MIL-12-CAR-001 Ø400m, 12,57 ha, 15 passages PASS-TERR-003..017 ; 17 territoriaux au total. | Non attesté |
 | MIL-01-REL-001 | Terminé | Autorité | MIL-01-REL-001, 3 massifs, canyon, plateau ; 246 km². Cotes attestées, courbes de niveau inconnues. | Non attesté |
 | REG-MAG-001 | Actif | Halvek / Sept Cercles | REG-MAG-001 ; fiches utilisateur, coûts, effets, limites, théorie/observé/maîtrisé distincts. | Non attesté |
-| EXP-GRAV-001 | En cours | Trent / Halvek | EXP-GRAV-001 ; 4 chambres supplémentaires MIL-05 ; aucun coefficient validé ni vrai Lien exposé. | Non attesté |
-| PROJ-ACAD-001 | Proposé | Varek / Caeldran | PRÉVISUALISATION · NON CONSTRUIT ; Académie militaire 48 ha. | Non attesté |
-| PROJ-PROD-MIL-001 | Proposé | Trent / Dhorim / Hadrik / Oruhn | ÉTUDE FAVORABLE · NON CONSTRUIT ; Complexe de production militaire 96 ha. | Non attesté |
-| PROJ-ARCANA-001 | Proposé | Halvek / Vor’Ghar / Sept Cercles | PRÉVISUALISATION · NON CONSTRUIT ; Complexe de recherche magique 300 ha. | Non attesté |
-| PROJ-FOUDRE-001 | Proposé | Tharok / Halvek | ÉTUDE FAVORABLE · NON EXÉCUTÉ ; Massif expérimental conducteur. | Non attesté |
+| EXP-GRAV-001 | En cours | Trent / Halvek | Essais matériels initiaux stables ×0, ×0,25, ×0,5, ×1,5, ×2 ; ×3 préparation. Aucune validation complète. | Non attesté |
+| PROJ-ACAD-001 | Terminé | Varek / Caeldran | 48 ha construits, MIL-12-ACAD-001 ; préparation enseignements sans affectation. | Non attesté |
+| PROJ-PROD-MIL-001 | Terminé | Trent / Dhorim / Hadrik / Oruhn | 96 ha construits puis réorganisés, chaîne native R&D et 12 stations, exportable distincte. | Non attesté |
+| PROJ-ARCANA-001 | Terminé | Halvek / Vor’Ghar / Sept Cercles | 300 ha construits, 97 installations annoncées + 8 préexistantes ; aucun Huitième Cercle royal. | Non attesté |
+| PROJ-FOUDRE-001 | En cours | Tharok / Halvek | REL-03 spécialisé 60km², essais réels verrouillés, isolation en calibration. | Non attesté |
+| PROJ-COG-001 | Terminé | Saëlan / Maeris / Caeldran | 192 ha construits et étendus ; premier Rappel à COG-ACC ou COG-MON. | Non attesté |
+| EXP-BIO-EXPORT-001 | En cours | Issen / Edric | Six groupes réservés, attente spécimens et essais. | Non attesté |
+| PROJ-DEC-001 | Proposé | Trent / Caeldran / Issen | Centre 48 ha proposé, aucun chantier. | Non attesté |
+| PROJ-CAR-TERR-001 | Proposé | Autorité | 241 emplacements projetés, aucun passage nouveau. | Non attesté |
+| REG-MAT-001 | Actif | Trent | Inventaire importé en cours. | Non attesté |
+| REG-EQUIP-001 | Actif | Trent | Modèles validés et ensembles ; aucune attribution automatique. | Non attesté |
+| REG-DOC-MIL-001 | Actif | Varek | Doctrines attestées, simulations distinctes. | Non attesté |
 
 

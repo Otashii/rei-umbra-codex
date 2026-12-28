@@ -1,0 +1,616 @@
+{
+  "schema_version": 1,
+  "revision": "8af5d659ae6a587a",
+  "codex_version": "11",
+  "updated_at_utc": "2026-12-28T16:37:04+00:00",
+  "date_rp": "17 avril 1298 · 11h03",
+  "mode": "lecture seule",
+  "rules": [
+    "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
+    "Les événements du joueur ne sont actifs qu’après validation MJ.",
+    "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis."
+  ],
+  "registry": {
+    "schema_version": 1,
+    "source_note": "Atlas documentaire non exhaustif. Les coordonnées du graphe constituent une mise en page, jamais une cosmographie. Les informations sont issues de scènes jouées et de témoignages accessibles au joueur, et ne valent pas connaissance universelle des PNJ. Les identifiants DIM/PORT/DIP/PEUP sont des clés documentaires de ce registre, pas des identifiants magiques inventés.",
+    "worlds": [
+      {
+        "id": "DIM-NECROPOLE",
+        "name": "Nécropole",
+        "status": "exploré",
+        "type": "Domaine souverain",
+        "summary": "Domaine de Rei Umbra et ancienne souveraineté de Maeris. Citadelle, parcelles et infrastructures aménagées par l'Autorité.",
+        "places": [
+          "Citadelle royale",
+          "Parcelle Citadelle",
+          "Parcelle Entraînement",
+          "Parcelle Sauvage",
+          "Terrain de jeu"
+        ],
+        "people": [
+          "Rei Umbra",
+          "Maeris",
+          "Serya Vael’Shir"
+        ],
+        "time": "Référentiel Aetharis actif ; les secteurs à modulation temporelle sont distincts.",
+        "source": "C22 16 avr. 20h51 ; C23 17 avr."
+      },
+      {
+        "id": "DIM-AETHARIS",
+        "name": "Aetharis",
+        "status": "exploré",
+        "type": "Monde d’origine de Rei",
+        "summary": "Huit grandes puissances reconnues ; principautés et États indépendants distincts. Aucune carte dimensionnelle intermondes métrique attestée.",
+        "places": [
+          "Aldren · Marche d’Onyx, Auréliane, Clairval",
+          "Veyl",
+          "Sylvaris · Menharel",
+          "Confins de Noire-Ronce",
+          "Khar-Dem"
+        ],
+        "people": [
+          "Humains et peuples d’Aetharis"
+        ],
+        "time": "Référentiel de comparaison : 1 h.",
+        "source": "TXT14–15 liste des huit puissances ; C22 16 avr. 15h51 et 20h51"
+      },
+      {
+        "id": "DIM-KAELRATH",
+        "name": "Kaelrath",
+        "status": "exploré",
+        "type": "Monde du Dominion",
+        "summary": "Dominion organisé autour de Varkhess, sous Serkhan Veld. Trois territoires soumis nommés dans les témoignages historiques ; situation actuelle de leurs passages non vérifiée. Décret de suspension des offensives visant Aetharis signé le 12 avril.",
+        "places": [
+          "Varkhess",
+          "Forteresse d’avant-garde de Menharel (côté Dominion)",
+          "Sanctuaire de la Traverse"
+        ],
+        "people": [
+          "Kaelrathi",
+          "Serkhan Veld",
+          "Kareth Voss",
+          "Azravel Tharn"
+        ],
+        "time": "19 min 30 s pour 1 h d’Aetharis, rapport retenu au C22.",
+        "source": "TXT16–19 rapport à Althéon ; C20 12 avr. 13h35 ; C22 16 avr. 15h51"
+      },
+      {
+        "id": "DIM-NHAR-KEL",
+        "name": "Nhar-Kel",
+        "status": "exploré",
+        "type": "Monde d’origine de Maeris",
+        "summary": "Monde de Maeris et Caeldran ; référentiel disponible. Anciennes campagnes contre les Sarthak. Le portail royal de la Nécropole y est maintenu.",
+        "places": [
+          "Nhar-Kel"
+        ],
+        "people": [
+          "Maeris",
+          "Caeldran"
+        ],
+        "time": "4 h pour 1 h d’Aetharis, rapport retenu au C22.",
+        "source": "C21 ; C22 16 avr. 15h51, 20h51 et 21h31"
+      },
+      {
+        "id": "DIM-THAR-VEYR",
+        "name": "Thar-Veyr",
+        "status": "exploré",
+        "type": "Monde des défenseurs locaux",
+        "summary": "Maeris a soutenu les défenseurs locaux contre les Sarthak. Le portail du Dernier Seuil est définitivement fermé le 14 avril. Adieux pacifiques à Varesh Tal. Accès ponctuel par balise MAERIS démontré ; aucun quatrième portail royal permanent attesté.",
+        "places": [
+          "Dernier Seuil",
+          "Sanctuaire des anciennes Traversées",
+          "Plateau MAERIS"
+        ],
+        "people": [
+          "Varesh Tal",
+          "Défenseurs de Thar-Veyr",
+          "Atlas (colosse lié)"
+        ],
+        "time": "Référentiel incomplet, indisponible à la consultation du C22 20h51 ; estimations historiques distinctes.",
+        "source": "C21 14 avr. 02h05 et 14h30 ; C22 16 avr. 20h51"
+      },
+      {
+        "id": "DIM-ORC",
+        "name": "Monde orc (nom non attesté)",
+        "status": "exploré",
+        "type": "Monde des Trois Crocs",
+        "summary": "Domaine des Trois Crocs et théâtre des campagnes de Varkhen et du Sanctuaire. Portail A de Veyl fermé le 5 février 1298 à 03h11 ; cela n’implique pas la disparition du monde.",
+        "places": [
+          "Varkhen",
+          "Sanctuaire",
+          "Domaine des Trois Crocs"
+        ],
+        "people": [
+          "Orcs",
+          "Trois Crocs",
+          "Varkhen",
+          "Vor’Ghar"
+        ],
+        "time": "Non attesté dans ce registre.",
+        "source": "TXT09–11 récit du domaine des Trois Crocs ; TXT12–13 5 fév. 03h11"
+      },
+      {
+        "id": "DIM-NARETH",
+        "name": "Nareth",
+        "status": "rapporté",
+        "type": "Monde dominé historiquement",
+        "summary": "Territoire déclaré sous domination kaelrathie. Peuplement, coordonnées, géographie et situation actuelle des accès non attestés.",
+        "places": [],
+        "people": [],
+        "time": "Non attesté.",
+        "source": "TXT14–15 interrogatoire de Varesh Dalkor ; TXT16–19 rapport à Althéon"
+      },
+      {
+        "id": "DIM-VELKORA",
+        "name": "Velkora",
+        "status": "rapporté",
+        "type": "Monde dominé historiquement",
+        "summary": "Territoire déclaré sous domination kaelrathie. Peuplement, coordonnées, géographie et situation actuelle des accès non attestés.",
+        "places": [],
+        "people": [],
+        "time": "Non attesté.",
+        "source": "TXT14–15 / TXT16–19 rapport à Althéon"
+      },
+      {
+        "id": "DIM-OSSANDOR",
+        "name": "Ossandor",
+        "status": "rapporté",
+        "type": "Monde dominé historiquement",
+        "summary": "Territoire déclaré sous domination kaelrathie. Peuplement, coordonnées, géographie et situation actuelle des accès non attestés.",
+        "places": [],
+        "people": [],
+        "time": "Non attesté.",
+        "source": "TXT14–15 / TXT16–19 rapport à Althéon"
+      },
+      {
+        "id": "DIM-SARTHAK",
+        "name": "Monde des Sarthak (nom non attesté)",
+        "status": "rapporté",
+        "type": "Destination historique",
+        "summary": "Peuple organisé en Maisons. Connexion du Dernier Seuil fermée ; la nature exacte et la géographie de la dimension adverse ne sont pas attestées ici. Tessari constituent un peuple distinct, pas une caste sarthak.",
+        "places": [],
+        "people": [
+          "Sarthak",
+          "Tessari (origine dimensionnelle précise non attestée)"
+        ],
+        "time": "Non attesté.",
+        "source": "C21 14 avr. 02h05, 14h58"
+      },
+      {
+        "id": "DIM-INCONNU-BISCUIT",
+        "name": "Origine de Biscuit (non identifiée)",
+        "status": "inconnu",
+        "type": "Monde d’origine rapporté",
+        "summary": "Biscuit évoque un monde au ciel rougeâtre et aux feuillages noirs. Aucun nom ni position identifiés. Ne pas confondre avec Kaelrath sur la seule base de son exploitation.",
+        "places": [],
+        "people": [
+          "Biscuit"
+        ],
+        "time": "Non attesté.",
+        "source": "TXT16–19 18h26, registre Biscuit"
+      },
+      {
+        "id": "DIM-INCONNU-CONFINS",
+        "name": "Origine du Portail des Confins (non identifiée)",
+        "status": "inconnu",
+        "type": "Destination documentaire inconnue",
+        "summary": "La rupture de 1258 est connue mais l’état physique du passage naturel et le monde de destination ne sont pas établis. À distinguer du portail royal vers les Confins.",
+        "places": [],
+        "people": [],
+        "time": "Non attesté.",
+        "source": "TXT16–19 7 avr. 08h14"
+      }
+    ],
+    "portals": [
+      {
+        "id": "PORT-ROY-AUR",
+        "from": "DIM-NECROPOLE",
+        "to": "DIM-AETHARIS",
+        "destination": "Auréliane",
+        "type": "royal",
+        "status": "actif",
+        "summary": "Portail royal maintenu à Auréliane. Alimentation naturelle du domaine ; entretien personnel 0 mana/h depuis le 16 avril 21h31. Coût de traversée non attesté dans cette fiche.",
+        "source": "C22 16 avr. 21h31 ; C23 registre"
+      },
+      {
+        "id": "PORT-ROY-CONF",
+        "from": "DIM-NECROPOLE",
+        "to": "DIM-AETHARIS",
+        "destination": "Confins de Noire-Ronce",
+        "type": "royal",
+        "status": "actif",
+        "summary": "Accès royal vers les Confins, distinct de la rupture naturelle de 1258. Alimentation native, 0 mana/h personnel.",
+        "source": "C22 16 avr. 21h31 ; C23"
+      },
+      {
+        "id": "PORT-ROY-NHAR",
+        "from": "DIM-NECROPOLE",
+        "to": "DIM-NHAR-KEL",
+        "destination": "Nhar-Kel",
+        "type": "royal",
+        "status": "actif",
+        "summary": "Passage maintenu. Alimentation native, 0 mana/h personnel.",
+        "source": "C22 16 avr. 21h31 ; C23"
+      },
+      {
+        "id": "PORT-NAT-VEY",
+        "from": "DIM-AETHARIS",
+        "to": "DIM-ORC",
+        "destination": "Veyl ↔ monde orc",
+        "type": "naturel",
+        "status": "fermé",
+        "summary": "Rang A. Fermeture constatée depuis les deux mondes le 5 fév. 1298 à 03h11. Aucun passage résiduel attesté.",
+        "source": "TXT12–13 5 fév. 03h11"
+      },
+      {
+        "id": "PORT-MENHAREL",
+        "from": "DIM-AETHARIS",
+        "to": "DIM-KAELRATH",
+        "destination": "Menharel · Sylvaris ↔ Dominion",
+        "type": "artificiel",
+        "status": "fermé",
+        "summary": "Effondrement complet de la membrane le 28 mars à 09h46 ; aucune connexion active détectée dans le rapport. Le retour par un autre passage reste une éventualité, pas une certitude.",
+        "source": "TXT14–15 bilan de Menharel, 28 mars ; TXT16–19 rapport à Althéon"
+      },
+      {
+        "id": "PORT-KHARDEM",
+        "from": "DIM-AETHARIS",
+        "to": "DIM-KAELRATH",
+        "destination": "Khar-Dem",
+        "type": "historique",
+        "status": "historique",
+        "summary": "Invasion de 1218, rang S dans le récit historique. Rôle de l’Enclume de Khar-Dem comme ancrage et implication kaelrathie établis. État moderne d'un passage au même emplacement non vérifié.",
+        "source": "TXT16–19 rapport à Althéon"
+      },
+      {
+        "id": "PORT-CONF-NAT",
+        "from": "DIM-AETHARIS",
+        "to": "DIM-INCONNU-CONFINS",
+        "destination": "Confins de Noire-Ronce",
+        "type": "naturel",
+        "status": "inconnu",
+        "summary": "Rupture historique de 1258. Saëlan précise que l’état physique du passage aujourd’hui demeure inconnu. Ne pas le compter comme ouvert.",
+        "source": "TXT16–19 7 avr. 08h14"
+      },
+      {
+        "id": "PORT-DERN-SEUIL",
+        "from": "DIM-THAR-VEYR",
+        "to": "DIM-SARTHAK",
+        "destination": "Dernier Seuil",
+        "type": "naturel",
+        "status": "fermé",
+        "summary": "Ancien scellement de Maeris ; fermeture définitive confirmée le 14 avr. 1298. Non traversable.",
+        "source": "C21 14 avr. 14h58"
+      },
+      {
+        "id": "PORT-BAL-MAERIS",
+        "from": "DIM-NECROPOLE",
+        "to": "DIM-THAR-VEYR",
+        "destination": "Plateau MAERIS",
+        "type": "balise",
+        "status": "historique",
+        "summary": "Accès ponctuel par sortie sur balise MAERIS démontré le 14 avril. N’est pas un portail permanent ; état actuel de l'accès non revérifié.",
+        "source": "C21 14 avr. 02h05"
+      },
+      {
+        "id": "PORT-DOM-NARETH",
+        "from": "DIM-KAELRATH",
+        "to": "DIM-NARETH",
+        "destination": "Nareth",
+        "type": "artificiel",
+        "status": "inconnu",
+        "summary": "Connexion permanente déclarée historiquement, état courant non vérifié.",
+        "source": "TXT14–15 rapport de Menharel"
+      },
+      {
+        "id": "PORT-DOM-VELKORA",
+        "from": "DIM-KAELRATH",
+        "to": "DIM-VELKORA",
+        "destination": "Velkora",
+        "type": "artificiel",
+        "status": "inconnu",
+        "summary": "Connexion permanente déclarée historiquement, état courant non vérifié.",
+        "source": "TXT14–15 rapport de Menharel"
+      },
+      {
+        "id": "PORT-DOM-OSSANDOR",
+        "from": "DIM-KAELRATH",
+        "to": "DIM-OSSANDOR",
+        "destination": "Ossandor",
+        "type": "artificiel",
+        "status": "inconnu",
+        "summary": "Connexion permanente déclarée historiquement, état courant non vérifié.",
+        "source": "TXT14–15 rapport de Menharel"
+      }
+    ],
+    "polities": [
+      {
+        "id": "POL-ALDREN",
+        "name": "Aldren",
+        "world": "DIM-AETHARIS",
+        "type": "Grande puissance",
+        "leader": "Émeric de Valcerne",
+        "summary": "Marche d’Onyx, Maison Umbra. Recensement des portails ordonné ; dossier historique demandé, non reçu au 12 avril selon Cassian.",
+        "source": "TXT16–19 ; C20 12 avr. 21h04"
+      },
+      {
+        "id": "POL-SYLVARIS",
+        "name": "Sylvaris",
+        "world": "DIM-AETHARIS",
+        "type": "Grande puissance",
+        "summary": "Coopération à Menharel ; recommandation de concertation entre souverains. Pas d’alliance générale attestée.",
+        "source": "TXT14–15 bilan et projet de conférence"
+      },
+      {
+        "id": "POL-DRAKENOR",
+        "name": "Drakenor",
+        "world": "DIM-AETHARIS",
+        "type": "Grande puissance",
+        "summary": "Grande puissance reconnue ; réponse à une conférence non attestée.",
+        "source": "TXT14–15 liste des puissances"
+      },
+      {
+        "id": "POL-KHARAD",
+        "name": "Kharad",
+        "world": "DIM-AETHARIS",
+        "type": "Grande puissance",
+        "summary": "Grande puissance reconnue ; aucune position diplomatique nouvelle attestée.",
+        "source": "TXT14–15 liste des puissances"
+      },
+      {
+        "id": "POL-VALORIA",
+        "name": "Valoria",
+        "world": "DIM-AETHARIS",
+        "type": "Grande puissance",
+        "summary": "Grande puissance reconnue.",
+        "source": "TXT14–15 liste des puissances"
+      },
+      {
+        "id": "POL-NORHILD",
+        "name": "Norhild",
+        "world": "DIM-AETHARIS",
+        "type": "Grande puissance",
+        "summary": "Grande puissance reconnue.",
+        "source": "TXT14–15 liste des puissances"
+      },
+      {
+        "id": "POL-ESMERAN",
+        "name": "Esméran",
+        "world": "DIM-AETHARIS",
+        "type": "Grande puissance",
+        "summary": "Grande puissance reconnue.",
+        "source": "TXT14–15 liste des puissances"
+      },
+      {
+        "id": "POL-SOLMIRE",
+        "name": "Solmire",
+        "world": "DIM-AETHARIS",
+        "type": "Grande puissance",
+        "summary": "Grande puissance reconnue.",
+        "source": "TXT14–15 liste des puissances"
+      },
+      {
+        "id": "POL-VEYL",
+        "name": "Veyl",
+        "world": "DIM-AETHARIS",
+        "type": "Principauté",
+        "leader": "Althéon",
+        "summary": "Indépendante des huit grandes puissances. Soutient le projet de concertation informative ; foyer de la famille Vael’Shir.",
+        "source": "TXT16–19 1 avr. 13h10"
+      },
+      {
+        "id": "POL-DOMINION",
+        "name": "Dominion de Kaelrath",
+        "world": "DIM-KAELRATH",
+        "type": "Dominion",
+        "leader": "Serkhan Veld",
+        "summary": "Varkhess, Haut Collège des Traverses et Hautes Maisons. Acte souverain de suspension des opérations contre Aetharis, 12 avr. 13h35.",
+        "source": "C20 12 avr. 13h35"
+      },
+      {
+        "id": "POL-NECROPOLE",
+        "name": "Couronne de la Nécropole",
+        "world": "DIM-NECROPOLE",
+        "type": "Domaine souverain",
+        "leader": "Rei Umbra",
+        "summary": "Ne pas confondre indépendance de fait, reconnaissance royale interne et reconnaissance politique par toutes les couronnes extérieures.",
+        "source": "C21–23"
+      },
+      {
+        "id": "POL-TROIS-CROCS",
+        "name": "Trois Crocs",
+        "world": "DIM-ORC",
+        "type": "Organisation orque",
+        "summary": "Entité historique ; ne pas confondre son état politique avec ses morts liés au service de Rei.",
+        "source": "TXT09–13"
+      }
+    ],
+    "peoples": [
+      {
+        "id": "PEUP-HUM",
+        "name": "Humains",
+        "worlds": [
+          "DIM-AETHARIS"
+        ],
+        "summary": "Peuple attesté sur Aetharis, non exclusif de ce monde.",
+        "source": "TXT historiques"
+      },
+      {
+        "id": "PEUP-SYL",
+        "name": "Sylvariens",
+        "worlds": [
+          "DIM-AETHARIS"
+        ],
+        "summary": "Peuple et puissance de Sylvaris ; combattants elfes mentionnés dans la campagne de Menharel.",
+        "source": "TXT14–15"
+      },
+      {
+        "id": "PEUP-ORCS",
+        "name": "Orcs",
+        "worlds": [
+          "DIM-ORC",
+          "DIM-NECROPOLE"
+        ],
+        "summary": "Trois Crocs, combattants de Varkhen et du Sanctuaire ; cohortes liées dans la Nécropole. Distinction vivants/morts liés nécessaire.",
+        "source": "TXT09–13 ; registre armées"
+      },
+      {
+        "id": "PEUP-KAEL",
+        "name": "Kaelrathi",
+        "worlds": [
+          "DIM-KAELRATH",
+          "DIM-NECROPOLE"
+        ],
+        "summary": "Peuple du Dominion ; armée kaelrathie liée à Rei distincte des institutions vivantes du Dominion.",
+        "source": "TXT14–19 ; C20"
+      },
+      {
+        "id": "PEUP-SAR",
+        "name": "Sarthak",
+        "worlds": [
+          "DIM-SARTHAK",
+          "DIM-THAR-VEYR",
+          "DIM-NECROPOLE"
+        ],
+        "summary": "Peuple organisé en Maisons. Les anciens combattants liés à Rei ne représentent pas l’activité actuelle des Maisons ; toute généralisation des aptitudes est à éviter.",
+        "source": "C21 14 avr. 02h05"
+      },
+      {
+        "id": "PEUP-TES",
+        "name": "Tessari",
+        "worlds": [
+          "DIM-THAR-VEYR",
+          "DIM-NECROPOLE"
+        ],
+        "summary": "Peuple distinct des Sarthak. Issen jardinier enrôlé ; ni vocation agricole universelle ni provenance dimensionnelle exacte déduite.",
+        "source": "C21 14 avr. 02h05"
+      },
+      {
+        "id": "PEUP-THAR",
+        "name": "Défenseurs de Thar-Veyr",
+        "worlds": [
+          "DIM-THAR-VEYR"
+        ],
+        "summary": "Varesh Tal et ses soldats ; identité ethnonymique exacte non attestée dans cette fiche.",
+        "source": "C21 14 avr. 14h30"
+      },
+      {
+        "id": "PEUP-NHAR",
+        "name": "Habitants de Nhar-Kel",
+        "worlds": [
+          "DIM-NHAR-KEL"
+        ],
+        "summary": "Origine de Maeris et Caeldran ; ethnonymique exacte non attestée dans cette fiche.",
+        "source": "C21–22"
+      }
+    ],
+    "diplomacy": [
+      {
+        "id": "DIP-KAEL-AETH",
+        "name": "Décret du Dominarch",
+        "parties": [
+          "DIM-KAELRATH",
+          "DIM-AETHARIS"
+        ],
+        "status": "actif",
+        "date": "12 avril 1298 · 13h35",
+        "summary": "Acte unilatéral signé par Serkhan Veld : suspension et interdiction des opérations offensives et clandestines contre Aetharis, y compris reconnaissances offensives et financement d’intermédiaires. Inventaire des archives, suppression des coordonnées et vérifications restent à établir ; réception générale non confirmée. Pas encore de traité permanent ni d’engagement réciproque des huit couronnes.",
+        "source": "C20 12 avr. 13h32–13h41, acte souverain"
+      },
+      {
+        "id": "DIP-THAR",
+        "name": "Entente et libération de Thar-Veyr",
+        "parties": [
+          "DIM-NECROPOLE",
+          "DIM-THAR-VEYR"
+        ],
+        "status": "historique",
+        "date": "14 avril 1298",
+        "summary": "Coopération avec Varesh Tal et les défenseurs locaux. Portail fermé ; adieux et souhait de paix. Aucun traité permanent ou obligation d’assistance ultérieure attestés.",
+        "source": "C21 14 avr. 14h30"
+      },
+      {
+        "id": "DIP-SYLVARIS",
+        "name": "Coopération de Menharel",
+        "parties": [
+          "POL-ALDREN",
+          "POL-SYLVARIS"
+        ],
+        "status": "historique",
+        "date": "28 mars 1298",
+        "summary": "Coopération opérationnelle de Rei et des forces sylvariennes lors de Menharel ; leurs prisonniers ont été libérés avant retrait. Ne constitue pas une alliance générale.",
+        "source": "TXT14–15 bilan de Menharel"
+      },
+      {
+        "id": "DIP-CONFERENCE",
+        "name": "Conférence des huit grandes puissances",
+        "parties": [
+          "POL-ALDREN",
+          "POL-SYLVARIS",
+          "POL-VEYL",
+          "DIM-AETHARIS"
+        ],
+        "status": "projet",
+        "date": "1–12 avril 1298",
+        "summary": "Information des dirigeants, preuves et sensibilisation sur les portails et les invasions. Huit grandes puissances et principautés concernées ; aucun commandement commun ni engagement militaire. Préparation et coordination diplomatique, conférence tenue non attestée.",
+        "source": "TXT14–19 ; C20 12 avr. 21h04"
+      },
+      {
+        "id": "DIP-NARETH",
+        "name": "Domination déclarée de Nareth",
+        "parties": [
+          "DIM-KAELRATH",
+          "DIM-NARETH"
+        ],
+        "status": "rapporté",
+        "date": "Mars 1298",
+        "summary": "Domination kaelrathie attestée par le témoignage historique ; situation contemporaine et autonomie locale non établies.",
+        "source": "TXT14–15 rapport de Menharel"
+      },
+      {
+        "id": "DIP-VELKORA",
+        "name": "Domination déclarée de Velkora",
+        "parties": [
+          "DIM-KAELRATH",
+          "DIM-VELKORA"
+        ],
+        "status": "rapporté",
+        "date": "Mars 1298",
+        "summary": "Domination kaelrathie déclarée ; situation contemporaine non établie.",
+        "source": "TXT14–15 rapport de Menharel"
+      },
+      {
+        "id": "DIP-OSSANDOR",
+        "name": "Domination déclarée d’Ossandor",
+        "parties": [
+          "DIM-KAELRATH",
+          "DIM-OSSANDOR"
+        ],
+        "status": "rapporté",
+        "date": "Mars 1298",
+        "summary": "Domination kaelrathie déclarée ; situation contemporaine non établie.",
+        "source": "TXT14–15 rapport de Menharel"
+      }
+    ],
+    "travel_notes": [
+      {
+        "name": "Entretien des 3 portails royaux",
+        "value": "0 mana/h personnel depuis 16 avril 21h31 ; 12 mana/h auparavant",
+        "source": "C22 16 avr. 21h31",
+        "note": "Entretien, pas coût de traversée."
+      },
+      {
+        "name": "Retour personnel Thar-Veyr → Nécropole → Auréliane",
+        "value": "Deux transits personnels pour 8 mana, observation historique",
+        "source": "C21 14 avr. 14h30",
+        "note": "Un exemple joué, ne pas généraliser à tous les modes de passage."
+      },
+      {
+        "name": "Rappel de cohorte Thar-Veyr",
+        "value": "100 Liens rappelés pour 4 mana",
+        "source": "C21 14 avr. 14h30",
+        "note": "Rappel de cohorte V3 ; pas un tarif de portail."
+      }
+    ]
+  }
+}

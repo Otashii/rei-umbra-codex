@@ -1,0 +1,57 @@
+# Journal souverain
+
+Canon : 17 avril 1298 · 11h03 · révision 8af5d659ae6a587a · actualisation 2026-12-28T16:37:04+00:00. Lecture seule.
+
+| Dossier | Type | État | Responsable | Échéance RP | Source | Note |
+| --- | --- | --- | --- | --- | --- | --- |
+| Essai de conservation Soleil noir | Échéance | En cours | Halvek / Sept Cercles | 17 avril 1298 · 11h29 | C23 10h52–11h03 | 26 minutes restantes à 11h03. |
+| Préserver Huitième Cercle royal au Sanctuaire | Engagement | Confirmé | Rei / Halvek | Non attesté | C23 10h25–10h38 | MIL-05 exclusivement expérimental ; aucun stockage Soleil noir ni recharge native. |
+| Collecte botanique et fruitiers | Mission | Acheminement | Issen / Voss | Non attesté | C23 10h52–11h03 | Accord de tiers nécessaire pour arbres cultivés leur appartenant. |
+| Grand Carrefour territorial | Proposition | Non construit | Rei / Autorité | Non attesté | C23 10h52–11h03 | Prévisualisation 241 emplacements ; validation souveraine avant ouverture. |
+| Complexe de recyclage | Proposition | Non construit | Trent / Caeldran / Issen | Non attesté | C23 10h52–11h03 | Étude favorable, aucun traitement centralisé construit. |
+| Accueil initial et accompagnement volontaires | Engagement | Actif | Saëlan | Non attesté | C23 10h52–11h03 | Volontariat et préservation de l’identité ; premier Rappel vers COG-ACC-001 ou COG-MON-001, aucun éveil forcé. |
+| Programmes académiques | Mission | Préparation | Varek | Non attesté | C23 10h25–10h38 | Voss et Gorvakh souhaités, aucune affectation nouvelle. |
+| Préserver les 20 Sarthaks de l’usage contre leur peuple | Engagement | Promesse attestée | Rei | Non attesté | C21 Dernier Seuil | Affectations et volonté à confirmer, aucun ordre automatique. |
+| Intersection apparente COG-MON-001 / HYD-002 | Contrôle métrique | À arbitrer | Autorité / Caeldran | Non attesté | C23 11h03 et 09h23 | Le MJ indique que l’implantation définitive évite les hydriques existants, mais l’emprise XY de COG-MON-001 (X −3600 à −2000, Y +100 à +700) recouvre HYD-002 (centre −2100,+400, 100×80 m). Conserver les deux métrés source, demander arbitrage de niveaux/implantation ; ne pas déplacer automatiquement. |
+
+
+## Chronologie
+| Date | Événement | Résultat | Source |
+| --- | --- | --- | --- |
+| 18 déc. 1297 | Embuscade de Serya | Quatre gardes veylis perdus. | V16.1 – historique |
+| 26 déc. 1297 | Sauvetage de Nerys / conscience de Dren | Événements distincts : Nerys ignore initialement l’identité du sauveur. | V16.1 – historique |
+| 21 janv. 1298 | Révélation familiale | Nerys puis famille Vael’Shir visitent la Nécropole ; 323 liens à 21 h 55. | V16.1 – historique |
+| 29 janv. 1298 | Éveil royal | Maximum personnel passe de 107 à 285 mana. | V16.1 – historique |
+| 31 janv. 1298 | Trois Crocs | 916 liens à 17 h 12 ; chiffre historique, non actuel. | V16.1 – historique |
+| 14 avr. 1298 · 13 h 34 | Transfert des liens de Maeris | 63 anciens liens existants transférés, 4 814 à 4 877. | C22 audit historique |
+| 14 avr. 1298 · 22 h 43 | Atlas | Rang SS, 4 878e lien ; conscience confirmée après restauration. | C21 |
+| 15 avr. 1298 · 08 h 33 | Nom Atlas | Nom choisi, proposé par Serya. | C21 |
+| 16 avr. 1298 · 22 h 27 | Plan dynamique | Standard Plan de la Nécropole ; cotes détaillées non transcrites avant nouveau relevé. | C22 |
+| 17 avr. 1298 · 08 h 00 | Audit nocturne | 4 878 liens ; Soleil noir 197,3 ; diagnostic et essais spirituels en cours. | C23 |
+| 17 avr. 1298 · 08 h 43 | Atlas souverain v01 | Enceinte 1 200 × 900 m ; palais 240 × 160 m ; 24 catégories consultées. Nouvelle fixation MJ, sans construction. | C23 |
+| 17 avr. 1298 · 08h44 | Naturalisation du secteur expérimental | X1/X2/X6 supprimés, X3 naturalisée, X4 intégré, X5 préservée, X désaffecté. Passage Carrefour–Chalet conservé. | C23 · réorganisation territoriale |
+| 17 avr. 1298 · 08h45 | Salle cartographique souveraine | PAL-CART-001 aménagée au +16 m, 30×24 m ; table 12×8 m. | C23 |
+| 17 avr. 1298 · 08h46 | Standard de table cartographique | STD-CART-001 enregistré ; aucune table supplémentaire. | C23 |
+| 17 avr. 1298 · 08h48 | Délégation et registre de projets | DEL-CART-001 actif pour Trent/Caeldran, REG-PROJ-001 actif. | C23 |
+| 17 avr. 1298 · 08h49 | Standard de subdivisions territoriales | STD-TERR-002 actif ; 0 régions, 0 districts, aucune subdivision créée. | C23 |
+| 17 avr. 1298 · 08h51–08h55 | Études botaniques et temporelles | Prévisualisation 48 ha ; coefficients végétaux étudiés, pas encore validés. | C23 |
+| 17 avr. 1298 · 09h01–09h09 | Complexe botanique et banque | BOT-001 construit, banque 2 ha active sans stock, programme prêt, délégation Issen. | C23 |
+| 17 avr. 1298 · 09h09 | Voirie territoriale | 10 axes connectés/modernisés, éclairage natif activé, métrés nouveaux en attente. | C23 |
+| 17 avr. 1298 · 09h09–09h13 | Registre routier et collecte | REG-ROUTE-001, 63 187 m et mission BOT-COL-001. | C23 |
+| 17 avr. 1298 · 09h13–09h19 | Entretien et végétalisation | STD-ROUTE-002, STD-VEG-001 et STD-ARCH-REST-001 actifs ; aucune plantation. | C23 |
+| 17 avr. 1298 · 09h19–09h23 | Dimensionnement hydrique | STD-HYD-001 et projet neuf ouvrages, nominal 12 000 m³/j. | C23 |
+| 17 avr. 1298 · 09h23–09h29 | Réseau hydrique et assainissement | HYD-001 exécuté, neuf ouvrages, six circuits, galeries et sanitaires. Remplissage et contrôles. | C23 |
+| 17 avr. 1298 · 09h29–09h33 | Registre technique et plan directeur | 18,460 km galeries, 67,960 km conduites, 60 m³ stockés ; configurations urbaines proposées, aucun quartier créé. | C23 |
+| 17 avr. 1298 · 09h33–09h36 | Cité militaire et quartiers culturels | Études trilatérales ; 4e parcelle d’entraînement intention souveraine, non exécutée. | C23 |
+| 17 avr. 1298 · 09h36–09h41 | Protocoles cognitifs et compétences | PROTO-COG-001 généralisé, STD-COG-002 et REG-COMP-001 actifs, 0 éveil. | C23 |
+| 17 avr. 1298 · 09h41–09h44 | Registre compétences et apprentissage | REG-COMP-001 étendu ; deux études théoriques cognitives sans expérimentation réelle. | C23 |
+| 17 avr. 1298 · 09h47–09h54 | PAR-004 créée | 40 000 km², 4 parcelles ; étude 16 secteurs de 625 km². | C23 |
+| 17 avr. 1298 · 09h54–10h06 | Complexe militaire construit | 16 secteurs, réseaux globaux, passage territorial et prototypes ; temporel expérimental inerte, aucun vrai Lien. | C23 |
+| 17 avr. 1298 · 10h06–10h14 | Reliefs et administration militaire | Cinq reliefs 246 km², quinze passages militaires, gestion des terrains et apprentissage actifs. | C23 |
+| 17 avr. 1298 · 10h14–10h25 | Recherche et entraînement | 27 prototypes artificiels, sécurité et registre magique actifs, quatre chambres gravitationnelles inertes ; quatre projets non construits. | C23 |
+| 17 avr. 1298 · 10h38 | MIL-12-ACAD-001 | MIL-12-ACAD-001 : 800×600 m 48 ha; MIL-16-PROD-001 : 1200×800 m 96 ha; MIL-05-ARCANA-001 : 2000×1500 m 300 ha; REL-03 : Massif conducteur, emprise conservée | C23 |
+| 17 avr. 1298 · 10h44 | PROJ-COG-001 | PROJ-COG-001 : 48 ha, centre −2400,+1000 | C23 |
+| 17 avr. 1298 · 10h52 | COG-001 | COG-001 : 800×600 m, 48 ha; MIL-16-PROD-001 : Emprise inchangée, matérialisation native | C23 |
+| 17 avr. 1298 · 11h03 | COG-ACC-001 | COG-ACC-001 : −3200,+1000 ; 800×600 m; COG-MON-001 : −2800,+400 ; 1600×600 m; PROJ-DEC-001 : 48 ha non construit; PROJ-CAR-TERR-001 : Ø2000 m, 241 emplacements non actifs | C23 |
+
+

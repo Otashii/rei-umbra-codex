@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "27367262026397bb",
-  "codex_version": "10",
-  "updated_at_utc": "2026-12-28T16:10:23+00:00",
-  "date_rp": "17 avril 1298 · 10h25",
+  "revision": "8af5d659ae6a587a",
+  "codex_version": "11",
+  "updated_at_utc": "2026-12-28T16:37:04+00:00",
+  "date_rp": "17 avril 1298 · 11h03",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -342,9 +342,9 @@
     },
     {
       "name": "Gestion territoriale des déchets",
-      "state": "À lancer",
+      "state": "En cours",
       "owners": "Trent / Caeldran / Issen",
-      "result_and_blocker": "Faisabilité étudiée ; aucun standard ou centre activé, micro-organismes nécessaires au compost.",
+      "result_and_blocker": "STD-DEC-001 actif, PROJ-DEC-001 48ha proposé.",
       "deadline_rp": null
     },
     {
@@ -358,14 +358,14 @@
       "name": "PROJ-MES-MIL-001",
       "state": "En cours",
       "owners": "Trent / Halvek",
-      "result_and_blocker": "10 prototypes construits à MIL-09 ; calibration, mesures expérimentales, aucun gain de rang automatique.",
+      "result_and_blocker": "Trois instruments fonctionnels à ×1 sur références physiques ordinaires (IDs non précisés dans extrait) ; calibration des autres et plages maximales en cours",
       "deadline_rp": null
     },
     {
       "name": "PROJ-GRAV-001",
       "state": "En cours",
       "owners": "Rei / Varek",
-      "result_and_blocker": "Étude suivie par EXP-GRAV-001 ; 4 chambres inertes, aucune validation de coefficient.",
+      "result_and_blocker": "Essais matériels initiaux stables ×0, ×0,25, ×0,5, ×1,5, ×2 ; ×3 préparation. Aucune validation complète.",
       "deadline_rp": null
     },
     {
@@ -393,7 +393,7 @@
       "name": "PROJ-SIM-MIL-001",
       "state": "En cours",
       "owners": "Varek / Trent",
-      "result_and_blocker": "PROJ-SIM-MIL-001 ; 27 structures artificielles construites, pas de Liens, validation avant déploiement.",
+      "result_and_blocker": "27 prototypes ; premiers mouvements et comportements défensifs programmés, validation opérationnelle en attente",
       "deadline_rp": null
     },
     {
@@ -428,133 +428,133 @@
       "name": "EXP-GRAV-001",
       "state": "En cours",
       "owners": "Trent / Halvek",
-      "result_and_blocker": "EXP-GRAV-001 ; 4 chambres supplémentaires MIL-05 ; aucun coefficient validé ni vrai Lien exposé.",
+      "result_and_blocker": "Essais matériels initiaux stables ×0, ×0,25, ×0,5, ×1,5, ×2 ; ×3 préparation. Aucune validation complète.",
       "deadline_rp": null
     },
     {
       "name": "PROJ-ACAD-001",
-      "state": "Proposé",
+      "state": "Terminé",
       "owners": "Varek / Caeldran",
-      "result_and_blocker": "PRÉVISUALISATION · NON CONSTRUIT ; Académie militaire 48 ha.",
+      "result_and_blocker": "48 ha construits, MIL-12-ACAD-001 ; préparation enseignements sans affectation.",
       "deadline_rp": null
     },
     {
       "name": "PROJ-PROD-MIL-001",
-      "state": "Proposé",
+      "state": "Terminé",
       "owners": "Trent / Dhorim / Hadrik / Oruhn",
-      "result_and_blocker": "ÉTUDE FAVORABLE · NON CONSTRUIT ; Complexe de production militaire 96 ha.",
+      "result_and_blocker": "96 ha construits puis réorganisés, chaîne native R&D et 12 stations, exportable distincte.",
       "deadline_rp": null
     },
     {
       "name": "PROJ-ARCANA-001",
-      "state": "Proposé",
+      "state": "Terminé",
       "owners": "Halvek / Vor’Ghar / Sept Cercles",
-      "result_and_blocker": "PRÉVISUALISATION · NON CONSTRUIT ; Complexe de recherche magique 300 ha.",
+      "result_and_blocker": "300 ha construits, 97 installations annoncées + 8 préexistantes ; aucun Huitième Cercle royal.",
       "deadline_rp": null
     },
     {
       "name": "PROJ-FOUDRE-001",
-      "state": "Proposé",
+      "state": "En cours",
       "owners": "Tharok / Halvek",
-      "result_and_blocker": "ÉTUDE FAVORABLE · NON EXÉCUTÉ ; Massif expérimental conducteur.",
+      "result_and_blocker": "REL-03 spécialisé 60km², essais réels verrouillés, isolation en calibration.",
+      "deadline_rp": null
+    },
+    {
+      "name": "PROJ-COG-001",
+      "state": "Terminé",
+      "owners": "Saëlan / Maeris / Caeldran",
+      "result_and_blocker": "192 ha construits et étendus ; premier Rappel à COG-ACC ou COG-MON.",
+      "deadline_rp": null
+    },
+    {
+      "name": "EXP-BIO-EXPORT-001",
+      "state": "En cours",
+      "owners": "Issen / Edric",
+      "result_and_blocker": "Six groupes réservés, attente spécimens et essais.",
+      "deadline_rp": null
+    },
+    {
+      "name": "PROJ-DEC-001",
+      "state": "Proposé",
+      "owners": "Trent / Caeldran / Issen",
+      "result_and_blocker": "Centre 48 ha proposé, aucun chantier.",
+      "deadline_rp": null
+    },
+    {
+      "name": "PROJ-CAR-TERR-001",
+      "state": "Proposé",
+      "owners": "Autorité",
+      "result_and_blocker": "241 emplacements projetés, aucun passage nouveau.",
+      "deadline_rp": null
+    },
+    {
+      "name": "REG-MAT-001",
+      "state": "Actif",
+      "owners": "Trent",
+      "result_and_blocker": "Inventaire importé en cours.",
+      "deadline_rp": null
+    },
+    {
+      "name": "REG-EQUIP-001",
+      "state": "Actif",
+      "owners": "Trent",
+      "result_and_blocker": "Modèles validés et ensembles ; aucune attribution automatique.",
+      "deadline_rp": null
+    },
+    {
+      "name": "REG-DOC-MIL-001",
+      "state": "Actif",
+      "owners": "Varek",
+      "result_and_blocker": "Doctrines attestées, simulations distinctes.",
       "deadline_rp": null
     }
   ],
   "proposals": [
     {
-      "id": "PROJ-ACAD-001",
-      "name": "Académie militaire",
-      "status": "PRÉVISUALISATION · NON CONSTRUIT",
-      "sector": "MIL-12",
-      "x": -62500,
-      "y": -11700,
+      "id": "PROJ-DEC-001",
+      "state": "ÉTUDE FAVORABLE · NON CONSTRUIT",
+      "standard": "STD-DEC-001 actif",
+      "x": -3200,
+      "y": -2400,
       "dx": 800,
       "dy": 600,
       "area_ha": 48,
-      "source": "C23 10h14–10h25",
-      "owners": "Varek / Caeldran",
+      "source": "C23 10h52–11h03",
       "installations": {
-        "Amphithéâtres stratégiques": 4,
-        "Salles instruction": 24,
-        "Salles simulation": 12,
-        "Tables cartographiques": 8,
-        "Bibliothèque": 1,
-        "Archives": 1,
-        "Salles évaluation": 16,
-        "Terrains pratiques": 4,
-        "Quartiers instructeurs": 4,
-        "Espaces communautaires": 6
-      }
-    },
-    {
-      "id": "PROJ-PROD-MIL-001",
-      "name": "Complexe de production militaire",
+        "Centres de tri": 4,
+        "Réintégration native": 4,
+        "Métal": 4,
+        "Bois": 4,
+        "Verre/céramique": 2,
+        "Compostage": 8,
+        "Entrepôts": 8,
+        "Confinement": 12,
+        "Analyse": 4
+      },
+      "limits": "Compostage nécessite organismes compatibles ; corps, morts liés et structures spirituelles exclus ; pas de suppression de matière importée.",
+      "name": "Complexe centralisé de traitement",
       "status": "ÉTUDE FAVORABLE · NON CONSTRUIT",
-      "sector": "MIL-16",
-      "x": -62500,
-      "y": -37500,
-      "dx": 1200,
-      "dy": 800,
-      "area_ha": 96,
-      "source": "C23 10h14–10h25",
-      "owners": "Trent / Dhorim / Hadrik / Oruhn",
-      "installations": {
-        "Forges": 8,
-        "Armureries": 8,
-        "Menuiseries": 6,
-        "Ateliers mécaniques": 6,
-        "Ateliers machines de siège": 4,
-        "Ateliers runiques": 4,
-        "Stations reproduction": 12,
-        "Stations contrôle qualité": 8,
-        "Entrepôts": 16
-      },
-      "note": "Ateliers existants conservés, aucun nouvel équipement produit ; équipements uniques, pouvoirs et matériaux importés inconnus exclus."
+      "owners": "Trent / Caeldran / Issen"
     },
     {
-      "id": "PROJ-ARCANA-001",
-      "name": "Complexe de recherche magique",
+      "id": "PROJ-CAR-TERR-001",
+      "name": "Grand Carrefour territorial",
       "status": "PRÉVISUALISATION · NON CONSTRUIT",
-      "sector": "MIL-05",
-      "x": -137500,
-      "y": 12500,
+      "x": 3500,
+      "y": 0,
       "dx": 2000,
-      "dy": 1500,
-      "area_ha": 300,
-      "source": "C23 10h14–10h25",
-      "owners": "Halvek / Vor’Ghar / Sept Cercles",
+      "dy": 2000,
+      "diameter": 2000,
+      "area_ha": 314.16,
+      "owners": "Autorité / coordination à confirmer",
+      "source": "C23 10h52–11h03",
       "installations": {
-        "Sanctuaire monumental": 1,
-        "Chambres synchronisation": 8,
-        "Laboratoires anatomiques": 12,
-        "Chambres barrières": 12,
-        "Terrains géologiques": 8,
-        "Arènes entraves": 12,
-        "Chambres électriques": 8,
-        "Laboratoires polyvalents": 16,
-        "Laboratoires runiques": 12,
-        "Chambres isolation": 8
+        "Portail central": 1,
+        "Arches monumentales 80×80 m": 16,
+        "Arches collectives 24×24 m": 64,
+        "Arches ordinaires 8×8 m": 160
       },
-      "note": "7 plateformes périphériques, 1 centrale ; 4 chambres temporelles existantes distinctes. Aucun transfert de mana automatique."
-    },
-    {
-      "id": "PROJ-FOUDRE-001",
-      "name": "Massif expérimental conducteur",
-      "status": "ÉTUDE FAVORABLE · NON EXÉCUTÉ",
-      "sector": "MIL-01",
-      "relief": "REL-03",
-      "x": -137000,
-      "y": 29000,
-      "dx": 10000,
-      "dy": 6000,
-      "z_peak": 1850,
-      "source": "C23 10h14–10h25",
-      "owners": "Tharok / Halvek",
-      "installations": {
-        "Stations mesure": 12,
-        "Cibles électriques": 24
-      },
-      "note": "Spécialisation proposée du relief REL-03 existant, pas de quatrième montagne. Isolation à calibrer."
+      "note": "241 emplacements proposés, aucun passage ouvert ; préserver les passages existants et MIL-12 indépendant."
     }
   ],
   "registration": {
@@ -628,6 +628,131 @@
       ],
       "revocable": "Sur ordre souverain",
       "source": "C23 09h01–09h09"
+    },
+    {
+      "id": "DEL-ACAD-001",
+      "beneficiaries": [
+        "Varek"
+      ],
+      "duration": "Permanente et nominative",
+      "status": "ACTIF",
+      "scope": "MIL-12-ACAD-001",
+      "allowed": [
+        "Gestion",
+        "Réservation",
+        "Consultation",
+        "Propositions",
+        "Activités ou expériences autorisées"
+      ],
+      "denied": [
+        "Modifier standards",
+        "Dépasser seuils autorisés",
+        "Modifier Liens",
+        "Sous-délégation",
+        "Accès aux réserves royales sans autorisation"
+      ],
+      "revocable": "Sur ordre souverain",
+      "source": "C23 10h38–10h44"
+    },
+    {
+      "id": "DEL-PROD-001",
+      "beneficiaries": [
+        "Trent"
+      ],
+      "duration": "Permanente et nominative",
+      "status": "ACTIF",
+      "scope": "MIL-16-PROD-001",
+      "allowed": [
+        "Gestion",
+        "Réservation",
+        "Consultation",
+        "Propositions",
+        "Activités ou expériences autorisées"
+      ],
+      "denied": [
+        "Modifier standards",
+        "Dépasser seuils autorisés",
+        "Modifier Liens",
+        "Sous-délégation",
+        "Accès aux réserves royales sans autorisation"
+      ],
+      "revocable": "Sur ordre souverain",
+      "source": "C23 10h38–10h44"
+    },
+    {
+      "id": "DEL-ARCANA-001",
+      "beneficiaries": [
+        "Halvek"
+      ],
+      "duration": "Permanente et nominative",
+      "status": "ACTIF",
+      "scope": "MIL-05-ARCANA-001",
+      "allowed": [
+        "Gestion",
+        "Réservation",
+        "Consultation",
+        "Propositions",
+        "Activités ou expériences autorisées"
+      ],
+      "denied": [
+        "Modifier standards",
+        "Dépasser seuils autorisés",
+        "Modifier Liens",
+        "Sous-délégation",
+        "Accès aux réserves royales sans autorisation"
+      ],
+      "revocable": "Sur ordre souverain",
+      "source": "C23 10h38–10h44"
+    },
+    {
+      "id": "DEL-ARCANA-002",
+      "beneficiaries": [
+        "Vor’Ghar"
+      ],
+      "duration": "Permanente et nominative",
+      "status": "ACTIF",
+      "scope": "MIL-05-ARCANA-001",
+      "allowed": [
+        "Gestion",
+        "Réservation",
+        "Consultation",
+        "Propositions",
+        "Activités ou expériences autorisées"
+      ],
+      "denied": [
+        "Modifier standards",
+        "Dépasser seuils autorisés",
+        "Modifier Liens",
+        "Sous-délégation",
+        "Accès aux réserves royales sans autorisation"
+      ],
+      "revocable": "Sur ordre souverain",
+      "source": "C23 10h38–10h44"
+    },
+    {
+      "id": "DEL-COG-001",
+      "beneficiaries": [
+        "Saëlan"
+      ],
+      "duration": "Permanente et nominative",
+      "status": "ACTIF",
+      "scope": "COG-001",
+      "allowed": [
+        "Gestion",
+        "Réservation",
+        "Consultation",
+        "Propositions",
+        "Activités ou expériences autorisées"
+      ],
+      "denied": [
+        "Modifier standards",
+        "Dépasser seuils autorisés",
+        "Modifier Liens",
+        "Sous-délégation",
+        "Accès aux réserves royales sans autorisation"
+      ],
+      "revocable": "Sur ordre souverain",
+      "source": "C23 10h52–11h03"
     }
   ]
 }
