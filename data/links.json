@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "44188cd58fc3918c",
-  "codex_version": "9",
-  "updated_at_utc": "2026-12-28T15:53:34+00:00",
-  "date_rp": "17 avril 1298 · 10h06",
+  "revision": "27367262026397bb",
+  "codex_version": "10",
+  "updated_at_utc": "2026-12-28T16:10:23+00:00",
+  "date_rp": "17 avril 1298 · 10h25",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -66684,6 +66684,25 @@
       "automatic_reassignment": false,
       "existing_permissions_only": true,
       "source": "C23 09h41–09h44"
+    },
+    "learning_standard": {
+      "id": "STD-APP-001",
+      "state": "ACTIF",
+      "source": "C23 10h06–10h14",
+      "fiches": 4878,
+      "fields": [
+        "Niveau initial attesté",
+        "Temps réel",
+        "Temps vécu sous accélération distinct",
+        "Techniques pratiquées",
+        "Résultats instrumentaux historiques",
+        "Compétences après vérification",
+        "Conservation des acquis",
+        "Évolution de rang confirmée",
+        "Progression cognitive"
+      ],
+      "performance_data": [],
+      "note": "Conditions équivalentes de gravité, temporalité, équipement. Aucune compétence fictive ou automatique."
     }
   },
   "cognitive_diagnostics": {
@@ -68731,7 +68750,8 @@
     "sar_rank": "Chapitre 21, 13 avril 1298, 21h31 : registre des 20 dépouilles du Dernier Seuil",
     "tilo": "Chapitre 20, 10 avril 1298, 10h45 : transfert de Tilo vers Projection",
     "latest_state": "Chapitre 23, 17 avril 1298 08h43 : dernier état souverain",
-    "sanctuaire_correction": "Correction explicite du joueur du 28 décembre 2026 ; RP au 17 avril 1298 08h44. Audit chapitre 21, 14 avril 14h32 : liste des 35 non-affectés ne comprend pas les Orcs du Sanctuaire. État antérieur V10.2/V11 du 1 avril."
+    "sanctuaire_correction": "Correction explicite du joueur du 28 décembre 2026 ; RP au 17 avril 1298 08h44. Audit chapitre 21, 14 avril 14h32 : liste des 35 non-affectés ne comprend pas les Orcs du Sanctuaire. État antérieur V10.2/V11 du 1 avril.",
+    "c23_1025": "Chapitre 23 — 17 avril 1298, 10h06–10h25 : reliefs militaires, passages, gestion, recherche et apprentissage."
   },
   "note": "Fiches historiques et refusées incluses ; ne pas confondre nombre de fiches avec Liens actifs. Positions seulement si attestées dans notes, aucune localisation inventée."
 }

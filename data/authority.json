@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "44188cd58fc3918c",
-  "codex_version": "9",
-  "updated_at_utc": "2026-12-28T15:53:34+00:00",
-  "date_rp": "17 avril 1298 · 10h06",
+  "revision": "27367262026397bb",
+  "codex_version": "10",
+  "updated_at_utc": "2026-12-28T16:10:23+00:00",
+  "date_rp": "17 avril 1298 · 10h25",
   "mode": "lecture seule",
   "rules": "CONSULTÉ ne signifie pas ACTIF. Les standards créés sans secteur désigné ne s’appliquent pas globalement.",
   "categories": [
@@ -4073,6 +4073,299 @@
       "historical": false,
       "copy_text": "Autorité de Nécropole, lancement d'un programme expérimental de validation temporelle militaire sur modèles artificiels inertes et structures spirituelles simulées, coefficients x10 à x10000 puis supérieurs si compatibles, mesure de stabilité, synchronisation, confinement et restauration, arrêt automatique en cas d'anomalie, aucune expérimentation sur les morts liés sans validation souveraine.",
       "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-188",
+      "group": "Administration et recherches militaires du 17 avril",
+      "name": "Créer la gestion permanente des terrains militaires",
+      "status": "ACTIF",
+      "detail": "REG-MIL-001 ; réservations, Varek, commandants habilités ; réserve obligatoire, aucune réaffectation automatique.",
+      "source": "C23 10h06–10h14",
+      "category_ids": [
+        "16",
+        "17",
+        "18",
+        "19"
+      ],
+      "topics": [
+        "securite",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un système permanent de réservation et de gestion des secteurs militaires, délégation aux commandants autorisés pour leurs formations respectives, coordination interarmées sous Varek, maintien d'une réserve opérationnelle, suivi des présences et interdiction de dépasser les paramètres de sécurité validés.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-189",
+      "group": "Administration et recherches militaires du 17 avril",
+      "name": "Étudier les adversaires artificiels",
+      "status": "ÉTUDE FAVORABLE",
+      "detail": "PROJ-SIM-MIL-001 ; quatre modèles proposés, aucune conscience. Prototypes ensuite construits à 10h25.",
+      "source": "C23 10h06–10h14",
+      "category_ids": [
+        "03",
+        "12",
+        "18"
+      ],
+      "topics": [
+        "architecture",
+        "esprit",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude de faisabilité de cibles mobiles, mannequins articulés et adversaires artificiels d'entraînement dépourvus de conscience, comportements tactiques configurables, reproduction de morphologies et techniques attestées, résistance réglable, restauration native et mesure des performances, sans création d'âme ni de nouveau Lien.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-190",
+      "group": "Administration et recherches militaires du 17 avril",
+      "name": "Étudier la sécurité des duels",
+      "status": "ÉTUDE CONDITIONNELLE",
+      "detail": "PROJ-SEC-MIL-001 ; quatre niveaux d’intervention envisagés, pas de garantie contre destruction spirituelle. Standard actif à 10h25.",
+      "source": "C23 10h06–10h14",
+      "category_ids": [
+        "12",
+        "13",
+        "16"
+      ],
+      "topics": [
+        "esprit",
+        "securite"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude de faisabilité d'un standard de sécurité des duels et entraînements militaires, surveillance des dommages corporels et spirituels, seuils individuels, interruption automatique, séparation des combattants, protection contre la destruction définitive des Liens et restauration compatible après exercice.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-191",
+      "group": "Administration et recherches militaires du 17 avril",
+      "name": "Créer le suivi permanent de l’apprentissage",
+      "status": "ACTIF",
+      "detail": "STD-APP-001 ; 4878 fiches, temps réel/vécu distincts, résultats attestés, rang après confirmation.",
+      "source": "C23 10h06–10h14",
+      "category_ids": [
+        "14",
+        "15",
+        "18",
+        "19"
+      ],
+      "topics": [
+        "savoir",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de suivi de l'apprentissage des morts liés, évaluation initiale, observation des pratiques, mesure des progrès, consolidation mémorielle compatible, vérification de la conservation des acquis et actualisation du registre REG-COMP-001, sans implantation artificielle de compétences.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-192",
+      "group": "Administration et recherches militaires du 17 avril",
+      "name": "Créer le carrefour des passages militaires",
+      "status": "EXÉCUTÉ / ACTIF",
+      "detail": "MIL-12-CAR-001 Ø400m, 12,57 ha, 15 passages PASS-TERR-003..017 ; 17 territoriaux au total.",
+      "source": "C23 10h06–10h14",
+      "category_ids": [
+        "03",
+        "10",
+        "11"
+      ],
+      "topics": [
+        "architecture",
+        "dimension"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de nécropole, création d'un carrefour de portail au sein du secteur militaire 12, distribuant une portail bidirectionnelle a chaque autre secteur militaire, création des portails",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-193",
+      "group": "Administration et recherches militaires du 17 avril",
+      "name": "Façonner les reliefs du secteur destructif",
+      "status": "EXÉCUTÉ",
+      "detail": "MIL-01-REL-001, 3 massifs, canyon, plateau ; 246 km². Cotes attestées, courbes de niveau inconnues.",
+      "source": "C23 10h06–10h14",
+      "category_ids": [
+        "01",
+        "02",
+        "04",
+        "21"
+      ],
+      "topics": [
+        "territoire",
+        "geologie"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de nécropole, création de montagne et relief dans le secteur militaire d'essai destructifs",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-194",
+      "group": "Administration et recherches militaires du 17 avril",
+      "name": "Construire les prototypes artificiels",
+      "status": "EXÉCUTÉ / CALIBRATION",
+      "detail": "PROJ-SIM-MIL-001 ; 27 structures artificielles construites, pas de Liens, validation avant déploiement.",
+      "source": "C23 10h14–10h25",
+      "category_ids": [
+        "03",
+        "12",
+        "18"
+      ],
+      "topics": [
+        "architecture",
+        "esprit",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, lancement du projet PROJ-SIM-MIL-001, création de prototypes SIM-A humanoïde, SIM-B bestial, SIM-C formation et SIM-D colossal, animation native, comportements configurables, résistance progressive, restauration automatique, absence de conscience et de Lien, validation avant déploiement.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-195",
+      "group": "Administration et recherches militaires du 17 avril",
+      "name": "Créer le standard de sécurité militaire",
+      "status": "ACTIF / CALIBRATION",
+      "detail": "STD-SEC-MIL-001 ; surveillance et interruption active sur installations compatibles, barrières et immobilisation à calibrer.",
+      "source": "C23 10h14–10h25",
+      "category_ids": [
+        "12",
+        "13",
+        "16"
+      ],
+      "topics": [
+        "esprit",
+        "securite"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création du standard permanent STD-SEC-MIL-001 selon PROJ-SEC-MIL-001, surveillance corporelle et spirituelle, seuils individuels, alertes, interruption automatique, séparation sécurisée, restauration compatible et validation progressive des mécanismes, sans prétention d'immunité absolue.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-196",
+      "group": "Administration et recherches militaires du 17 avril",
+      "name": "Prévisualiser une académie militaire",
+      "status": "PROPOSÉ / NON CONSTRUIT",
+      "detail": "PROJ-ACAD-001 ; MIL-12 800×600 m (48 ha), centre −62500,−11700 proposé.",
+      "source": "C23 10h14–10h25",
+      "category_ids": [
+        "03",
+        "14",
+        "19"
+      ],
+      "topics": [
+        "architecture",
+        "savoir",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude et prévisualisation d'une académie militaire dans MIL-12, formation des officiers, stratégie, commandement, simulations tactiques à informations partielles, doctrines interarmées, bibliothèque militaire et suivi des compétences, coordination avec Varek.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-197",
+      "group": "Administration et recherches militaires du 17 avril",
+      "name": "Étudier la production militaire",
+      "status": "ÉTUDE FAVORABLE / NON CONSTRUIT",
+      "detail": "PROJ-PROD-MIL-001 ; MIL-16 1200×800 m (96 ha), centre −62500,−37500 proposé.",
+      "source": "C23 10h14–10h25",
+      "category_ids": [
+        "03",
+        "18",
+        "19"
+      ],
+      "topics": [
+        "architecture",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude de faisabilité d'un complexe de production militaire dans MIL-16, reproduction des équipements natifs selon modèles validés, ateliers, stockage, maintenance, contrôle qualité et exclusion de toute duplication de pouvoirs uniques ou de matériaux importés incompatibles.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-198",
+      "group": "Administration et recherches militaires du 17 avril",
+      "name": "Créer le registre des manifestations magiques",
+      "status": "ACTIF",
+      "detail": "REG-MAG-001 ; fiches utilisateur, coûts, effets, limites, théorie/observé/maîtrisé distincts.",
+      "source": "C23 10h14–10h25",
+      "category_ids": [
+        "14",
+        "15",
+        "19",
+        "20"
+      ],
+      "topics": [
+        "savoir",
+        "automatisation",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un registre dynamique des manifestations magiques attestées, sorts, techniques, rituels, coûts, effets, limites, conditions d'utilisation, résultats expérimentaux, classification par spécialité et intégration aux registres de compétences, consultation selon délégations.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-199",
+      "group": "Administration et recherches militaires du 17 avril",
+      "name": "Prévisualiser le complexe de recherche magique",
+      "status": "PROPOSÉ / NON CONSTRUIT",
+      "detail": "PROJ-ARCANA-001 ; MIL-05 2000×1500 m (300 ha), centre −137500,+12500 proposé.",
+      "source": "C23 10h14–10h25",
+      "category_ids": [
+        "03",
+        "14",
+        "20"
+      ],
+      "topics": [
+        "architecture",
+        "savoir",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude et prévisualisation d'un complexe de recherche magique dans MIL-05, sanctuaire rituel monumental, chambres de synchronisation collective, modèles anatomiques inertes, laboratoires de barrières, terrains géologiques configurables, cibles mobiles et instruments de mesure, coordination avec Halvek, Vor'Ghar et les Sept Cercles.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-200",
+      "group": "Administration et recherches militaires du 17 avril",
+      "name": "Étudier le massif conducteur",
+      "status": "ÉTUDE FAVORABLE / NON EXÉCUTÉ",
+      "detail": "PROJ-FOUDRE-001 ; REL-03 existant, 1850m, 10×6km ; spécialisation proposée seulement.",
+      "source": "C23 10h14–10h25",
+      "category_ids": [
+        "02",
+        "04",
+        "16"
+      ],
+      "topics": [
+        "geologie",
+        "securite"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude de faisabilité d'un massif expérimental conducteur dans MIL-01, manifestations électriques, composition minérale configurable, mesure des décharges, isolation territoriale, mise à la terre, confinement et restauration native.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-201",
+      "group": "Administration et recherches militaires du 17 avril",
+      "name": "Lancer validation gravitationnelle inerte",
+      "status": "EXÉCUTÉ / EN COURS",
+      "detail": "EXP-GRAV-001 ; 4 chambres supplémentaires MIL-05 ; aucun coefficient validé ni vrai Lien exposé.",
+      "source": "C23 10h14–10h25",
+      "category_ids": [
+        "07",
+        "08",
+        "12",
+        "16",
+        "20"
+      ],
+      "topics": [
+        "temps",
+        "esprit",
+        "securite",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un programme expérimental de validation gravitationnelle sur modèles matériels et spirituels artificiels, coefficients x0, x0,25, x0,5, x1,5, x2, x3, x5, x10 et supérieurs si compatibles, mesure des contraintes, stabilité des structures, retour automatique à x1 et étude progressive de compatibilité temporelle.",
+      "copy_kind": "Originale"
     }
   ],
   "standards": [
@@ -4912,6 +5205,76 @@
         "AU-182"
       ],
       "copy_text": "Autorité de Nécropole, création d'un passage territorial permanent bidirectionnel entre le Carrefour des Portails de la Citadelle et le secteur MIL-12 Commandement, temporalité normale aux deux extrémités, transport compatible des vivants, morts liés et marchandises, alimentation native et signalétique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "REG-MIL-001",
+      "name": "Gestion des terrains militaires",
+      "type": "Registre permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "REG-MIL-001 ; réservations, Varek, commandants habilités ; réserve obligatoire, aucune réaffectation automatique.",
+      "category": "Administration",
+      "source": "C23 10h06–10h14",
+      "related_commands": [
+        "AU-188"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un système permanent de réservation et de gestion des secteurs militaires, délégation aux commandants autorisés pour leurs formations respectives, coordination interarmées sous Varek, maintien d'une réserve opérationnelle, suivi des présences et interdiction de dépasser les paramètres de sécurité validés.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-APP-001",
+      "name": "Suivi permanent de l’apprentissage",
+      "type": "Standard permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "STD-APP-001 ; 4878 fiches, temps réel/vécu distincts, résultats attestés, rang après confirmation.",
+      "category": "Compétences",
+      "source": "C23 10h06–10h14",
+      "related_commands": [
+        "AU-191"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de suivi de l'apprentissage des morts liés, évaluation initiale, observation des pratiques, mesure des progrès, consolidation mémorielle compatible, vérification de la conservation des acquis et actualisation du registre REG-COMP-001, sans implantation artificielle de compétences.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "MIL-12-CAR-001",
+      "name": "Passages militaires",
+      "type": "Infrastructure permanente",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "MIL-12-CAR-001 Ø400m, 12,57 ha, 15 passages PASS-TERR-003..017 ; 17 territoriaux au total.",
+      "category": "Transport territorial",
+      "source": "C23 10h06–10h14",
+      "related_commands": [
+        "AU-192"
+      ],
+      "copy_text": "Autorité de nécropole, création d'un carrefour de portail au sein du secteur militaire 12, distribuant une portail bidirectionnelle a chaque autre secteur militaire, création des portails",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-SEC-MIL-001",
+      "name": "Sécurité des entraînements",
+      "type": "Standard permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "STD-SEC-MIL-001 ; surveillance et interruption active sur installations compatibles, barrières et immobilisation à calibrer.",
+      "category": "Protection",
+      "source": "C23 10h14–10h25",
+      "related_commands": [
+        "AU-195"
+      ],
+      "copy_text": "Autorité de Nécropole, création du standard permanent STD-SEC-MIL-001 selon PROJ-SEC-MIL-001, surveillance corporelle et spirituelle, seuils individuels, alertes, interruption automatique, séparation sécurisée, restauration compatible et validation progressive des mécanismes, sans prétention d'immunité absolue.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "REG-MAG-001",
+      "name": "Manifestations magiques",
+      "type": "Registre permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "REG-MAG-001 ; fiches utilisateur, coûts, effets, limites, théorie/observé/maîtrisé distincts.",
+      "category": "Connaissances",
+      "source": "C23 10h14–10h25",
+      "related_commands": [
+        "AU-198"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un registre dynamique des manifestations magiques attestées, sorts, techniques, rituels, coûts, effets, limites, conditions d'utilisation, résultats expérimentaux, classification par spécialité et intégration aux registres de compétences, consultation selon délégations.",
       "copy_kind": "Originale"
     }
   ],
@@ -6006,8 +6369,94 @@
     {
       "title": "C23 09h54–10h06 · commande joueur (EN COURS / EXÉCUTÉ)",
       "text": "Autorité de Nécropole, lancement d'un programme expérimental de validation temporelle militaire sur modèles artificiels inertes et structures spirituelles simulées, coefficients x10 à x10000 puis supérieurs si compatibles, mesure de stabilité, synchronisation, confinement et restauration, arrêt automatique en cas d'anomalie, aucune expérimentation sur les morts liés sans validation souveraine."
+    },
+    {
+      "title": "C23 10h06–10h14 · commande joueur (ACTIF)",
+      "text": "Autorité de Nécropole, création d'un système permanent de réservation et de gestion des secteurs militaires, délégation aux commandants autorisés pour leurs formations respectives, coordination interarmées sous Varek, maintien d'une réserve opérationnelle, suivi des présences et interdiction de dépasser les paramètres de sécurité validés."
+    },
+    {
+      "title": "C23 10h06–10h14 · commande joueur (ÉTUDE FAVORABLE)",
+      "text": "Autorité de Nécropole, étude de faisabilité de cibles mobiles, mannequins articulés et adversaires artificiels d'entraînement dépourvus de conscience, comportements tactiques configurables, reproduction de morphologies et techniques attestées, résistance réglable, restauration native et mesure des performances, sans création d'âme ni de nouveau Lien."
+    },
+    {
+      "title": "C23 10h06–10h14 · commande joueur (ÉTUDE CONDITIONNELLE)",
+      "text": "Autorité de Nécropole, étude de faisabilité d'un standard de sécurité des duels et entraînements militaires, surveillance des dommages corporels et spirituels, seuils individuels, interruption automatique, séparation des combattants, protection contre la destruction définitive des Liens et restauration compatible après exercice."
+    },
+    {
+      "title": "C23 10h06–10h14 · commande joueur (ACTIF)",
+      "text": "Autorité de Nécropole, création d'un standard permanent de suivi de l'apprentissage des morts liés, évaluation initiale, observation des pratiques, mesure des progrès, consolidation mémorielle compatible, vérification de la conservation des acquis et actualisation du registre REG-COMP-001, sans implantation artificielle de compétences."
+    },
+    {
+      "title": "C23 10h06–10h14 · commande joueur (EXÉCUTÉ / ACTIF)",
+      "text": "Autorité de nécropole, création d'un carrefour de portail au sein du secteur militaire 12, distribuant une portail bidirectionnelle a chaque autre secteur militaire, création des portails"
+    },
+    {
+      "title": "C23 10h06–10h14 · commande joueur (EXÉCUTÉ)",
+      "text": "Autorité de nécropole, création de montagne et relief dans le secteur militaire d'essai destructifs"
+    },
+    {
+      "title": "C23 10h14–10h25 · commande joueur (EXÉCUTÉ / CALIBRATION)",
+      "text": "Autorité de Nécropole, lancement du projet PROJ-SIM-MIL-001, création de prototypes SIM-A humanoïde, SIM-B bestial, SIM-C formation et SIM-D colossal, animation native, comportements configurables, résistance progressive, restauration automatique, absence de conscience et de Lien, validation avant déploiement."
+    },
+    {
+      "title": "C23 10h14–10h25 · commande joueur (ACTIF / CALIBRATION)",
+      "text": "Autorité de Nécropole, création du standard permanent STD-SEC-MIL-001 selon PROJ-SEC-MIL-001, surveillance corporelle et spirituelle, seuils individuels, alertes, interruption automatique, séparation sécurisée, restauration compatible et validation progressive des mécanismes, sans prétention d'immunité absolue."
+    },
+    {
+      "title": "C23 10h14–10h25 · commande joueur (PROPOSÉ / NON CONSTRUIT)",
+      "text": "Autorité de Nécropole, étude et prévisualisation d'une académie militaire dans MIL-12, formation des officiers, stratégie, commandement, simulations tactiques à informations partielles, doctrines interarmées, bibliothèque militaire et suivi des compétences, coordination avec Varek."
+    },
+    {
+      "title": "C23 10h14–10h25 · commande joueur (ÉTUDE FAVORABLE / NON CONSTRUIT)",
+      "text": "Autorité de Nécropole, étude de faisabilité d'un complexe de production militaire dans MIL-16, reproduction des équipements natifs selon modèles validés, ateliers, stockage, maintenance, contrôle qualité et exclusion de toute duplication de pouvoirs uniques ou de matériaux importés incompatibles."
+    },
+    {
+      "title": "C23 10h14–10h25 · commande joueur (ACTIF)",
+      "text": "Autorité de Nécropole, création d'un registre dynamique des manifestations magiques attestées, sorts, techniques, rituels, coûts, effets, limites, conditions d'utilisation, résultats expérimentaux, classification par spécialité et intégration aux registres de compétences, consultation selon délégations."
+    },
+    {
+      "title": "C23 10h14–10h25 · commande joueur (PROPOSÉ / NON CONSTRUIT)",
+      "text": "Autorité de Nécropole, étude et prévisualisation d'un complexe de recherche magique dans MIL-05, sanctuaire rituel monumental, chambres de synchronisation collective, modèles anatomiques inertes, laboratoires de barrières, terrains géologiques configurables, cibles mobiles et instruments de mesure, coordination avec Halvek, Vor'Ghar et les Sept Cercles."
+    },
+    {
+      "title": "C23 10h14–10h25 · commande joueur (ÉTUDE FAVORABLE / NON EXÉCUTÉ)",
+      "text": "Autorité de Nécropole, étude de faisabilité d'un massif expérimental conducteur dans MIL-01, manifestations électriques, composition minérale configurable, mesure des décharges, isolation territoriale, mise à la terre, confinement et restauration native."
+    },
+    {
+      "title": "C23 10h14–10h25 · commande joueur (EXÉCUTÉ / EN COURS)",
+      "text": "Autorité de Nécropole, création d'un programme expérimental de validation gravitationnelle sur modèles matériels et spirituels artificiels, coefficients x0, x0,25, x0,5, x1,5, x2, x3, x5, x10 et supérieurs si compatibles, mesure des contraintes, stabilité des structures, retour automatique à x1 et étude progressive de compatibilité temporelle."
     }
   ],
+  "magic_registry": {
+    "id": "REG-MAG-001",
+    "state": "ACTIF",
+    "source": "C23 10h14–10h25",
+    "classifications": {
+      "Magie souveraine": "Rei",
+      "Nécromancie": "Capacités souveraines documentées",
+      "Magie dimensionnelle": "Portails, transits, ancrages",
+      "Magie runique": "Falko et spécialistes",
+      "Magie chamanique": "Sept Cercles",
+      "Renforcement": "Mogra",
+      "Barrières": "Zharok",
+      "Synchronisation": "Nargul",
+      "Terre": "Drogash",
+      "Entraves": "Vezra",
+      "Foudre": "Tharok",
+      "Rituels collectifs": "Vor’Ghar",
+      "Capacités individuelles": "Manifestations attestées des morts liés"
+    },
+    "fields": [
+      "Utilisateur",
+      "Effets",
+      "Coûts connus",
+      "Portée",
+      "Conditions",
+      "Limites",
+      "Résultats expérimentaux"
+    ],
+    "note": "Théorie, manifestation observée et technique maîtrisée distinctes. Pas de maîtrise automatique ni valeurs non attestées."
+  },
   "active_standards": [
     {
       "id": "STD-01",
@@ -6812,6 +7261,76 @@
         "AU-182"
       ],
       "copy_text": "Autorité de Nécropole, création d'un passage territorial permanent bidirectionnel entre le Carrefour des Portails de la Citadelle et le secteur MIL-12 Commandement, temporalité normale aux deux extrémités, transport compatible des vivants, morts liés et marchandises, alimentation native et signalétique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "REG-MIL-001",
+      "name": "Gestion des terrains militaires",
+      "type": "Registre permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "REG-MIL-001 ; réservations, Varek, commandants habilités ; réserve obligatoire, aucune réaffectation automatique.",
+      "category": "Administration",
+      "source": "C23 10h06–10h14",
+      "related_commands": [
+        "AU-188"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un système permanent de réservation et de gestion des secteurs militaires, délégation aux commandants autorisés pour leurs formations respectives, coordination interarmées sous Varek, maintien d'une réserve opérationnelle, suivi des présences et interdiction de dépasser les paramètres de sécurité validés.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-APP-001",
+      "name": "Suivi permanent de l’apprentissage",
+      "type": "Standard permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "STD-APP-001 ; 4878 fiches, temps réel/vécu distincts, résultats attestés, rang après confirmation.",
+      "category": "Compétences",
+      "source": "C23 10h06–10h14",
+      "related_commands": [
+        "AU-191"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de suivi de l'apprentissage des morts liés, évaluation initiale, observation des pratiques, mesure des progrès, consolidation mémorielle compatible, vérification de la conservation des acquis et actualisation du registre REG-COMP-001, sans implantation artificielle de compétences.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "MIL-12-CAR-001",
+      "name": "Passages militaires",
+      "type": "Infrastructure permanente",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "MIL-12-CAR-001 Ø400m, 12,57 ha, 15 passages PASS-TERR-003..017 ; 17 territoriaux au total.",
+      "category": "Transport territorial",
+      "source": "C23 10h06–10h14",
+      "related_commands": [
+        "AU-192"
+      ],
+      "copy_text": "Autorité de nécropole, création d'un carrefour de portail au sein du secteur militaire 12, distribuant une portail bidirectionnelle a chaque autre secteur militaire, création des portails",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-SEC-MIL-001",
+      "name": "Sécurité des entraînements",
+      "type": "Standard permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "STD-SEC-MIL-001 ; surveillance et interruption active sur installations compatibles, barrières et immobilisation à calibrer.",
+      "category": "Protection",
+      "source": "C23 10h14–10h25",
+      "related_commands": [
+        "AU-195"
+      ],
+      "copy_text": "Autorité de Nécropole, création du standard permanent STD-SEC-MIL-001 selon PROJ-SEC-MIL-001, surveillance corporelle et spirituelle, seuils individuels, alertes, interruption automatique, séparation sécurisée, restauration compatible et validation progressive des mécanismes, sans prétention d'immunité absolue.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "REG-MAG-001",
+      "name": "Manifestations magiques",
+      "type": "Registre permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "REG-MAG-001 ; fiches utilisateur, coûts, effets, limites, théorie/observé/maîtrisé distincts.",
+      "category": "Connaissances",
+      "source": "C23 10h14–10h25",
+      "related_commands": [
+        "AU-198"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un registre dynamique des manifestations magiques attestées, sorts, techniques, rituels, coûts, effets, limites, conditions d'utilisation, résultats expérimentaux, classification par spécialité et intégration aux registres de compétences, consultation selon délégations.",
       "copy_kind": "Originale"
     }
   ]

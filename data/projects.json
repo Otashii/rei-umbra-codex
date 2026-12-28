@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "44188cd58fc3918c",
-  "codex_version": "9",
-  "updated_at_utc": "2026-12-28T15:53:34+00:00",
-  "date_rp": "17 avril 1298 · 10h06",
+  "revision": "27367262026397bb",
+  "codex_version": "10",
+  "updated_at_utc": "2026-12-28T16:10:23+00:00",
+  "date_rp": "17 avril 1298 · 10h25",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -363,16 +363,16 @@
     },
     {
       "name": "PROJ-GRAV-001",
-      "state": "À lancer",
+      "state": "En cours",
       "owners": "Rei / Varek",
-      "result_and_blocker": "Faisabilité conditionnelle, aucune modification gravitationnelle.",
+      "result_and_blocker": "Étude suivie par EXP-GRAV-001 ; 4 chambres inertes, aucune validation de coefficient.",
       "deadline_rp": null
     },
     {
       "name": "Apprentissage et compétence cognitive",
-      "state": "À lancer",
+      "state": "En cours",
       "owners": "Autorité / Varek / Trent",
-      "result_and_blocker": "Études théoriques : capacités individuelles variables, aucune nouvelle compétence artificielle ni expérimentation réelle.",
+      "result_and_blocker": "STD-APP-001 actif, suivi des 4878 fiches ; aucun résultat individuel nouvellement attesté.",
       "deadline_rp": null
     },
     {
@@ -381,6 +381,180 @@
       "owners": "Trent / Caeldran",
       "result_and_blocker": "16 ouvrages indépendants construits, remplissage et contrôles de mise en service ; capacités réelles et implantations individuelles non communiquées.",
       "deadline_rp": null
+    },
+    {
+      "name": "REG-MIL-001",
+      "state": "Actif",
+      "owners": "Varek / commandants autorisés",
+      "result_and_blocker": "REG-MIL-001 ; réservations, Varek, commandants habilités ; réserve obligatoire, aucune réaffectation automatique.",
+      "deadline_rp": null
+    },
+    {
+      "name": "PROJ-SIM-MIL-001",
+      "state": "En cours",
+      "owners": "Varek / Trent",
+      "result_and_blocker": "PROJ-SIM-MIL-001 ; 27 structures artificielles construites, pas de Liens, validation avant déploiement.",
+      "deadline_rp": null
+    },
+    {
+      "name": "PROJ-SEC-MIL-001",
+      "state": "En cours",
+      "owners": "Varek / Autorité",
+      "result_and_blocker": "STD-SEC-MIL-001 ; surveillance et interruption active sur installations compatibles, barrières et immobilisation à calibrer.",
+      "deadline_rp": null
+    },
+    {
+      "name": "MIL-12-CAR-001",
+      "state": "Terminé",
+      "owners": "Autorité",
+      "result_and_blocker": "MIL-12-CAR-001 Ø400m, 12,57 ha, 15 passages PASS-TERR-003..017 ; 17 territoriaux au total.",
+      "deadline_rp": null
+    },
+    {
+      "name": "MIL-01-REL-001",
+      "state": "Terminé",
+      "owners": "Autorité",
+      "result_and_blocker": "MIL-01-REL-001, 3 massifs, canyon, plateau ; 246 km². Cotes attestées, courbes de niveau inconnues.",
+      "deadline_rp": null
+    },
+    {
+      "name": "REG-MAG-001",
+      "state": "Actif",
+      "owners": "Halvek / Sept Cercles",
+      "result_and_blocker": "REG-MAG-001 ; fiches utilisateur, coûts, effets, limites, théorie/observé/maîtrisé distincts.",
+      "deadline_rp": null
+    },
+    {
+      "name": "EXP-GRAV-001",
+      "state": "En cours",
+      "owners": "Trent / Halvek",
+      "result_and_blocker": "EXP-GRAV-001 ; 4 chambres supplémentaires MIL-05 ; aucun coefficient validé ni vrai Lien exposé.",
+      "deadline_rp": null
+    },
+    {
+      "name": "PROJ-ACAD-001",
+      "state": "Proposé",
+      "owners": "Varek / Caeldran",
+      "result_and_blocker": "PRÉVISUALISATION · NON CONSTRUIT ; Académie militaire 48 ha.",
+      "deadline_rp": null
+    },
+    {
+      "name": "PROJ-PROD-MIL-001",
+      "state": "Proposé",
+      "owners": "Trent / Dhorim / Hadrik / Oruhn",
+      "result_and_blocker": "ÉTUDE FAVORABLE · NON CONSTRUIT ; Complexe de production militaire 96 ha.",
+      "deadline_rp": null
+    },
+    {
+      "name": "PROJ-ARCANA-001",
+      "state": "Proposé",
+      "owners": "Halvek / Vor’Ghar / Sept Cercles",
+      "result_and_blocker": "PRÉVISUALISATION · NON CONSTRUIT ; Complexe de recherche magique 300 ha.",
+      "deadline_rp": null
+    },
+    {
+      "name": "PROJ-FOUDRE-001",
+      "state": "Proposé",
+      "owners": "Tharok / Halvek",
+      "result_and_blocker": "ÉTUDE FAVORABLE · NON EXÉCUTÉ ; Massif expérimental conducteur.",
+      "deadline_rp": null
+    }
+  ],
+  "proposals": [
+    {
+      "id": "PROJ-ACAD-001",
+      "name": "Académie militaire",
+      "status": "PRÉVISUALISATION · NON CONSTRUIT",
+      "sector": "MIL-12",
+      "x": -62500,
+      "y": -11700,
+      "dx": 800,
+      "dy": 600,
+      "area_ha": 48,
+      "source": "C23 10h14–10h25",
+      "owners": "Varek / Caeldran",
+      "installations": {
+        "Amphithéâtres stratégiques": 4,
+        "Salles instruction": 24,
+        "Salles simulation": 12,
+        "Tables cartographiques": 8,
+        "Bibliothèque": 1,
+        "Archives": 1,
+        "Salles évaluation": 16,
+        "Terrains pratiques": 4,
+        "Quartiers instructeurs": 4,
+        "Espaces communautaires": 6
+      }
+    },
+    {
+      "id": "PROJ-PROD-MIL-001",
+      "name": "Complexe de production militaire",
+      "status": "ÉTUDE FAVORABLE · NON CONSTRUIT",
+      "sector": "MIL-16",
+      "x": -62500,
+      "y": -37500,
+      "dx": 1200,
+      "dy": 800,
+      "area_ha": 96,
+      "source": "C23 10h14–10h25",
+      "owners": "Trent / Dhorim / Hadrik / Oruhn",
+      "installations": {
+        "Forges": 8,
+        "Armureries": 8,
+        "Menuiseries": 6,
+        "Ateliers mécaniques": 6,
+        "Ateliers machines de siège": 4,
+        "Ateliers runiques": 4,
+        "Stations reproduction": 12,
+        "Stations contrôle qualité": 8,
+        "Entrepôts": 16
+      },
+      "note": "Ateliers existants conservés, aucun nouvel équipement produit ; équipements uniques, pouvoirs et matériaux importés inconnus exclus."
+    },
+    {
+      "id": "PROJ-ARCANA-001",
+      "name": "Complexe de recherche magique",
+      "status": "PRÉVISUALISATION · NON CONSTRUIT",
+      "sector": "MIL-05",
+      "x": -137500,
+      "y": 12500,
+      "dx": 2000,
+      "dy": 1500,
+      "area_ha": 300,
+      "source": "C23 10h14–10h25",
+      "owners": "Halvek / Vor’Ghar / Sept Cercles",
+      "installations": {
+        "Sanctuaire monumental": 1,
+        "Chambres synchronisation": 8,
+        "Laboratoires anatomiques": 12,
+        "Chambres barrières": 12,
+        "Terrains géologiques": 8,
+        "Arènes entraves": 12,
+        "Chambres électriques": 8,
+        "Laboratoires polyvalents": 16,
+        "Laboratoires runiques": 12,
+        "Chambres isolation": 8
+      },
+      "note": "7 plateformes périphériques, 1 centrale ; 4 chambres temporelles existantes distinctes. Aucun transfert de mana automatique."
+    },
+    {
+      "id": "PROJ-FOUDRE-001",
+      "name": "Massif expérimental conducteur",
+      "status": "ÉTUDE FAVORABLE · NON EXÉCUTÉ",
+      "sector": "MIL-01",
+      "relief": "REL-03",
+      "x": -137000,
+      "y": 29000,
+      "dx": 10000,
+      "dy": 6000,
+      "z_peak": 1850,
+      "source": "C23 10h14–10h25",
+      "owners": "Tharok / Halvek",
+      "installations": {
+        "Stations mesure": 12,
+        "Cibles électriques": 24
+      },
+      "note": "Spécialisation proposée du relief REL-03 existant, pas de quatrième montagne. Isolation à calibrer."
     }
   ],
   "registration": {

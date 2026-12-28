@@ -1,6 +1,6 @@
 # Atlas souverain
 
-Canon : 17 avril 1298 · 10h06 · révision 44188cd58fc3918c · actualisation 2026-12-28T15:53:34+00:00. Lecture seule.
+Canon : 17 avril 1298 · 10h25 · révision 27367262026397bb · actualisation 2026-12-28T16:10:23+00:00. Lecture seule.
 
 ## Territoire
 | Parcelle | Centre X | Centre Y | Bornes X | Bornes Y | km² |
@@ -190,6 +190,12 @@ Canon : 17 avril 1298 · 10h06 · révision 44188cd58fc3918c · actualisation 20
 | MIL-01-EXP-001 | Complexe d’expérimentation destructive | Parcelle Entraînement • complexe expérimental | -137500 | 37500 | Ø 6000 | — | 6000 | Non mesuré | Emprise 28,27 km² incluse dans MIL-01. Zone centrale Ø2000 m. Ouvrage fictif construit ; essais réels verrouillés avant validation, résistance maximale non attestée. Aucun vrai Lien impliqué. |
 | PASS-TERR-002-DEP | Arche de passage militaire | Enceinte, accès et cours | -440 | -45 | — | — | Non attesté | Non mesuré | PASS-TERR-002 ↔ MIL-12, ouverture utile 24 × 24 m (pas une emprise au sol attestée) ; ×1, 0 mana/h. |
 | PASS-TERR-002-DST | Sortie du passage militaire | Parcelle Entraînement • secteur Commandement | -62500 | -12500 | — | — | Non attesté | Non mesuré | PASS-TERR-002, MIL-12 Commandement ↔ Carrefour, ouverture utile 24 × 24 m ; ×1, 0 mana/h. |
+| REL-01 | Massif occidental | Parcelle Entraînement • reliefs MIL-01 | -145000 | 38000 | 8000 | 12000 | Non attesté | Sommet 3200 m | Centre et dimensions attestés. Profil exact, altitude de base et coordonnées XYZ détaillées du sommet / fond non communiqués. |
+| REL-02 | Massif septentrional | Parcelle Entraînement • reliefs MIL-01 | -136000 | 46000 | 9000 | 6000 | Non attesté | Sommet 2650 m | Centre et dimensions attestés. Profil exact, altitude de base et coordonnées XYZ détaillées du sommet / fond non communiqués. |
+| REL-03 | Massif méridional | Parcelle Entraînement • reliefs MIL-01 | -137000 | 29000 | 10000 | 6000 | Non attesté | Sommet 1850 m | Centre et dimensions attestés. Profil exact, altitude de base et coordonnées XYZ détaillées du sommet / fond non communiqués. |
+| REL-04 | Canyon expérimental | Parcelle Entraînement • reliefs MIL-01 | -129000 | 39000 | 2000 | 8000 | Non attesté | Profondeur maximale 480 m | Centre et dimensions attestés. Profil exact, altitude de base et coordonnées XYZ détaillées du sommet / fond non communiqués. |
+| REL-05 | Plateau rocheux | Parcelle Entraînement • reliefs MIL-01 | -129000 | 30000 | 4000 | 5000 | Non attesté | Altitude 720 m | Centre et dimensions attestés. Profil exact, altitude de base et coordonnées XYZ détaillées du sommet / fond non communiqués. |
+| MIL-12-CAR-001 | Carrefour des portails militaires | Parcelle Entraînement • secteur Commandement | -62500 | -12500 | Ø400 | Ø400 | 400 | Non mesuré | 12,57 ha ; 15 nouvelles destinations, accès Citadelle existant conservé. Arches usuelles 24×24m, MIL-02 et MIL-03 80×80m, ×1 aux extrémités, 0 mana personnel. |
 
 ## Route du chalet
 | X départ | Y départ | X arrivée | Y arrivée |
@@ -248,6 +254,18 @@ Canon : 17 avril 1298 · 10h06 · révision 44188cd58fc3918c · actualisation 20
 | 17 avril 1298 · 10h06 | MIL-01 à MIL-16 | AMÉNAGÉ | 16 secteurs de 625 km², coordonnées métriques ; réseaux globalement cotés, infrastructures individuelles sans XYZ. |
 | 17 avril 1298 · 10h06 | MIL-01-EXP-001 | CONSTRUIT | Ø6000m, centre −137500,+37500, emprise 28,27 km² incluse dans MIL-01. |
 | 17 avril 1298 · 10h06 | PASS-TERR-002 | ACTIF | Carrefour (−440,−45) ↔ MIL-12 (−62500,−12500), 24×24m utile. |
+| 17 avril 1298 · 10h14 | MIL-12-CAR-001 | CONSTRUIT / ACTIF | MIL-12-CAR-001 Ø400m, 12,57 ha, 15 passages PASS-TERR-003..017 ; 17 territoriaux au total. |
+| 17 avril 1298 · 10h14 | MIL-01-REL-001 | FAÇONNAGE TERMINÉ | MIL-01-REL-001, 3 massifs, canyon, plateau ; 246 km². Cotes attestées, courbes de niveau inconnues. |
+| 17 avril 1298 · 10h14 | REL-01 | COTÉ | Massif occidental : X -145000 Y 38000 ; 8000×12000 m ; sommet 3200 m |
+| 17 avril 1298 · 10h14 | REL-02 | COTÉ | Massif septentrional : X -136000 Y 46000 ; 9000×6000 m ; sommet 2650 m |
+| 17 avril 1298 · 10h14 | REL-03 | COTÉ | Massif méridional : X -137000 Y 29000 ; 10000×6000 m ; sommet 1850 m |
+| 17 avril 1298 · 10h14 | REL-04 | COTÉ | Canyon expérimental : X -129000 Y 39000 ; 2000×8000 m ; profondeur maximale 480 m |
+| 17 avril 1298 · 10h14 | REL-05 | COTÉ | Plateau rocheux : X -129000 Y 30000 ; 4000×5000 m ; altitude 720 m |
+| 17 avril 1298 · 10h25 | EXP-GRAV-001 | CONSTRUIT / EXPÉRIMENTAL | EXP-GRAV-001 ; 4 chambres supplémentaires MIL-05 ; aucun coefficient validé ni vrai Lien exposé. |
+| 17 avril 1298 · 10h25 | PROJ-ACAD-001 | PRÉVISUALISATION · NON CONSTRUIT | Académie militaire ; projet distinct des emprises construites. |
+| 17 avril 1298 · 10h25 | PROJ-PROD-MIL-001 | ÉTUDE FAVORABLE · NON CONSTRUIT | Complexe de production militaire ; projet distinct des emprises construites. |
+| 17 avril 1298 · 10h25 | PROJ-ARCANA-001 | PRÉVISUALISATION · NON CONSTRUIT | Complexe de recherche magique ; projet distinct des emprises construites. |
+| 17 avril 1298 · 10h25 | PROJ-FOUDRE-001 | ÉTUDE FAVORABLE · NON EXÉCUTÉ | Massif expérimental conducteur ; projet distinct des emprises construites. |
 
 
 [Plan original PDF historique](/atlas-original.pdf) · [Plan de masse PNG historique](/citadelle-original.png)
@@ -302,7 +320,7 @@ Banque (incluse dans 48 ha) : {"area_ha":2,"center_x":-1300,"center_y":1250,"com
 Les longueurs individuelles de la Citadelle sont attestées à 09h13 ; coordonnées des nouveaux tracés et décompte des lampadaires non communiqués. Le total de domaine inclut séparément le réseau militaire. Ne pas inventer.
 
 ## Relief et hydrologie naturelle
-Relief territorial et hydrologie existants, relevé XY/Z complet non communiqué
+Reliefs MIL-01 façonnés et cotés (5 emprises, sommets/profondeur/plateau). Relief territorial et hydrologie naturelle sans relevé XY/Z complet communiqué.
 
 | Repère | Altitude / coordonnées attestées |
 | --- | --- |
@@ -312,23 +330,23 @@ Relief territorial et hydrologie existants, relevé XY/Z complet non communiqué
 
 Les cours d’eau et lacs existent ; coordonnées et profils individuels non communiqués. Le bassin I4 et le repère historique de la mare X3 sont dans le registre des structures.
 
-Relief procédural et fragments d’eau en pointillés sur la vue 3D = illustration non métrique, aucune localisation ou altitude ajoutée au canon.
+Les 5 relevés de MIL-01 sont attestés ; forme des pentes, base, contours et eau illustratifs, pas un modèle topographique exhaustif. Les fragments d’eau en pointillés ne sont pas des tracés mesurés.
 
 ## Parcelle Entraînement — PAR-004
 | ID | Secteur | X | Y | Largeur | Longueur | Superficie | État | Installations |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| MIL-01 | Essais destructifs | -137500 | 37500 | 25000 | 25000 | 625 | AMÉNAGÉ | Complexe expérimental multicouche |
+| MIL-01 | Essais destructifs | -137500 | 37500 | 25000 | 25000 | 625 | AMÉNAGÉ | Complexe expérimental multicouche ; cinq reliefs REL-01..05 (246 km²) |
 | MIL-02 | Colosses | -112500 | 37500 | 25000 | 25000 | 625 | AMÉNAGÉ | 4 plaines monumentales, reliefs massifs |
 | MIL-03 | Combat aérien | -87500 | 37500 | 25000 | 25000 | 625 | AMÉNAGÉ | 8 plateformes, parcours aériens |
 | MIL-04 | Créatures terrestres | -62500 | 37500 | 25000 | 25000 | 625 | AMÉNAGÉ | 12 parcours adaptés aux morphologies |
-| MIL-05 | Corps de Magie | -137500 | 12500 | 25000 | 25000 | 625 | AMÉNAGÉ | 24 arènes, 8 salles rituelles ; 4 chambres expérimentales isolées |
+| MIL-05 | Corps de Magie | -137500 | 12500 | 25000 | 25000 | 625 | AMÉNAGÉ | 24 arènes, 8 salles rituelles ; 4 chambres expérimentales isolées ; 4 chambres gravitationnelles supplémentaires |
 | MIL-06 | Armées historiques | -112500 | 12500 | 25000 | 25000 | 625 | AMÉNAGÉ | 12 terrains, 4 fortifications |
 | MIL-07 | Armée orque | -87500 | 12500 | 25000 | 25000 | 625 | AMÉNAGÉ | 12 terrains, 4 fortifications |
 | MIL-08 | Armée kaelrathie | -62500 | 12500 | 25000 | 25000 | 625 | AMÉNAGÉ | 12 terrains, 4 fortifications |
 | MIL-09 | Duels | -137500 | -12500 | 25000 | 25000 | 625 | AMÉNAGÉ | 64 arènes individuelles ; prototypes MES-01 à MES-10 |
 | MIL-10 | Manœuvres communes | -112500 | -12500 | 25000 | 25000 | 625 | AMÉNAGÉ | 8 champs de bataille polyvalents |
 | MIL-11 | Petites formations | -87500 | -12500 | 25000 | 25000 | 625 | AMÉNAGÉ | 48 terrains spécialisés |
-| MIL-12 | Commandement | -62500 | -12500 | 25000 | 25000 | 625 | AMÉNAGÉ | Centre stratégique, observatoires et passage territorial |
+| MIL-12 | Commandement | -62500 | -12500 | 25000 | 25000 | 625 | AMÉNAGÉ | Centre stratégique, observatoires et passage territorial ; MIL-12-CAR-001, 15 destinations |
 | MIL-13 | Réserve occidentale | -137500 | -37500 | 25000 | 25000 | 625 | RÉSERVE NATURELLE | Terrain naturel disponible |
 | MIL-14 | Sièges et villes | -112500 | -37500 | 25000 | 25000 | 625 | AMÉNAGÉ | 4 villes d’exercice sans habitants, 6 forteresses |
 | MIL-15 | Réserve méridionale | -87500 | -37500 | 25000 | 25000 | 625 | RÉSERVE NATURELLE | Terrain naturel disponible |
@@ -345,6 +363,52 @@ Les 16 secteurs totalisent 10 000 km², routes et emprises incluses. Tous ×1 et
 25 installations hydriques dont 16 militaires indépendantes. Les capacités des ouvrages militaires et tracés individuels ne sont pas communiqués.
 
 Passage territorial : {"direction":"Bidirectionnelle","distance_km_approx":63.3,"from":"Carrefour des Portails","from_xy":[-440,-45],"id":"PASS-TERR-002","mana_cost":0,"opening_m":[24,24],"state":"ACTIF","time_factor":1,"to":"MIL-12 Commandement","to_xy":[-62500,-12500]}
+
+## Relevés métriques de MIL-01 (10h14)
+| ID | Nom | Centre X m | Centre Y m | Largeur m | Longueur m | Sommet m | Profondeur maximale m | Altitude plateau m | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| REL-01 | Massif occidental | -145000 | 38000 | 8000 | 12000 | 3200 | Non attesté | Non attesté | C23 10h06–10h14 |
+| REL-02 | Massif septentrional | -136000 | 46000 | 9000 | 6000 | 2650 | Non attesté | Non attesté | C23 10h06–10h14 |
+| REL-03 | Massif méridional | -137000 | 29000 | 10000 | 6000 | 1850 | Non attesté | Non attesté | C23 10h06–10h14 |
+| REL-04 | Canyon expérimental | -129000 | 39000 | 2000 | 8000 | Non attesté | 480 | Non attesté | C23 10h06–10h14 |
+| REL-05 | Plateau rocheux | -129000 | 30000 | 4000 | 5000 | Non attesté | Non attesté | 720 | C23 10h06–10h14 |
+
+Surface brute : 246 km². Altitudes de base, points culminants XY, contours et courbes de niveau non communiqués. Les pentes et l’eau schématiques ne constituent pas des cotations.
+
+## Passages territoriaux actifs
+| ID | Origine | Destination | Ouverture | État | Source |
+| --- | --- | --- | --- | --- | --- |
+| Passage initial | Carrefour des portails | Chalet Nerys | Non attesté | ACTIF | Non attesté |
+| PASS-TERR-002 | Carrefour des portails | MIL-12 Commandement | Non attesté | ACTIF | Non attesté |
+| PASS-TERR-003 | MIL-12-CAR-001 | MIL-01 Essais destructifs | [24, 24] | ACTIF | C23 10h06–10h14 |
+| PASS-TERR-004 | MIL-12-CAR-001 | MIL-02 Colosses | [80, 80] | ACTIF | C23 10h06–10h14 |
+| PASS-TERR-005 | MIL-12-CAR-001 | MIL-03 Combat aérien | [80, 80] | ACTIF | C23 10h06–10h14 |
+| PASS-TERR-006 | MIL-12-CAR-001 | MIL-04 Créatures terrestres | [24, 24] | ACTIF | C23 10h06–10h14 |
+| PASS-TERR-007 | MIL-12-CAR-001 | MIL-05 Corps de Magie | [24, 24] | ACTIF | C23 10h06–10h14 |
+| PASS-TERR-008 | MIL-12-CAR-001 | MIL-06 Armées historiques | [24, 24] | ACTIF | C23 10h06–10h14 |
+| PASS-TERR-009 | MIL-12-CAR-001 | MIL-07 Armée orque | [24, 24] | ACTIF | C23 10h06–10h14 |
+| PASS-TERR-010 | MIL-12-CAR-001 | MIL-08 Armée kaelrathie | [24, 24] | ACTIF | C23 10h06–10h14 |
+| PASS-TERR-011 | MIL-12-CAR-001 | MIL-09 Duels | [24, 24] | ACTIF | C23 10h06–10h14 |
+| PASS-TERR-012 | MIL-12-CAR-001 | MIL-10 Manœuvres communes | [24, 24] | ACTIF | C23 10h06–10h14 |
+| PASS-TERR-013 | MIL-12-CAR-001 | MIL-11 Petites formations | [24, 24] | ACTIF | C23 10h06–10h14 |
+| PASS-TERR-014 | MIL-12-CAR-001 | MIL-13 Réserve occidentale | [24, 24] | ACTIF | C23 10h06–10h14 |
+| PASS-TERR-015 | MIL-12-CAR-001 | MIL-14 Sièges et villes | [24, 24] | ACTIF | C23 10h06–10h14 |
+| PASS-TERR-016 | MIL-12-CAR-001 | MIL-15 Réserve méridionale | [24, 24] | ACTIF | C23 10h06–10h14 |
+| PASS-TERR-017 | MIL-12-CAR-001 | MIL-16 Logistique | [24, 24] | ACTIF | C23 10h06–10h14 |
+
+Les coordonnées exactes des nouvelles arches individuelles ne sont pas communiquées.
+
+## Projets et prévisualisations (NON CONSTRUITS)
+| ID | Nom | État | X proposé | Y proposé | Dimensions proposées | Responsables | Détails |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PROJ-ACAD-001 | Académie militaire | PRÉVISUALISATION · NON CONSTRUIT | -62500 | -11700 | 800 × 600 m | Varek / Caeldran | {"area_ha":48,"dx":800,"dy":600,"id":"PROJ-ACAD-001","installations":{"Amphithéâtres stratégiques":4,"Archives":1,"Bibliothèque":1,"Espaces communautaires":6,"Quartiers instructeurs":4,"Salles instruction":24,"Salles simulation":12,"Salles évaluation":16,"Tables cartographiques":8,"Terrains pratiques":4},"name":"Académie militaire","owners":"Varek / Caeldran","sector":"MIL-12","source":"C23 10h14–10h25","status":"PRÉVISUALISATION · NON CONSTRUIT","x":-62500,"y":-11700} |
+| PROJ-PROD-MIL-001 | Complexe de production militaire | ÉTUDE FAVORABLE · NON CONSTRUIT | -62500 | -37500 | 1200 × 800 m | Trent / Dhorim / Hadrik / Oruhn | {"area_ha":96,"dx":1200,"dy":800,"id":"PROJ-PROD-MIL-001","installations":{"Armureries":8,"Ateliers machines de siège":4,"Ateliers mécaniques":6,"Ateliers runiques":4,"Entrepôts":16,"Forges":8,"Menuiseries":6,"Stations contrôle qualité":8,"Stations reproduction":12},"name":"Complexe de production militaire","note":"Ateliers existants conservés, aucun nouvel équipement produit ; équipements uniques, pouvoirs et matériaux importés inconnus exclus.","owners":"Trent / Dhorim / Hadrik / Oruhn","sector":"MIL-16","source":"C23 10h14–10h25","status":"ÉTUDE FAVORABLE · NON CONSTRUIT","x":-62500,"y":-37500} |
+| PROJ-ARCANA-001 | Complexe de recherche magique | PRÉVISUALISATION · NON CONSTRUIT | -137500 | 12500 | 2000 × 1500 m | Halvek / Vor’Ghar / Sept Cercles | {"area_ha":300,"dx":2000,"dy":1500,"id":"PROJ-ARCANA-001","installations":{"Arènes entraves":12,"Chambres barrières":12,"Chambres isolation":8,"Chambres synchronisation":8,"Chambres électriques":8,"Laboratoires anatomiques":12,"Laboratoires polyvalents":16,"Laboratoires runiques":12,"Sanctuaire monumental":1,"Terrains géologiques":8},"name":"Complexe de recherche magique","note":"7 plateformes périphériques, 1 centrale ; 4 chambres temporelles existantes distinctes. Aucun transfert de mana automatique.","owners":"Halvek / Vor’Ghar / Sept Cercles","sector":"MIL-05","source":"C23 10h14–10h25","status":"PRÉVISUALISATION · NON CONSTRUIT","x":-137500,"y":12500} |
+| PROJ-FOUDRE-001 | Massif expérimental conducteur | ÉTUDE FAVORABLE · NON EXÉCUTÉ | -137000 | 29000 | 10000 × 6000 m | Tharok / Halvek | {"dx":10000,"dy":6000,"id":"PROJ-FOUDRE-001","installations":{"Cibles électriques":24,"Stations mesure":12},"name":"Massif expérimental conducteur","note":"Spécialisation proposée du relief REL-03 existant, pas de quatrième montagne. Isolation à calibrer.","owners":"Tharok / Halvek","relief":"REL-03","sector":"MIL-01","source":"C23 10h14–10h25","status":"ÉTUDE FAVORABLE · NON EXÉCUTÉ","x":-137000,"y":29000,"z_peak":1850} |
+
+
+## Commande de consultation des mesures manquantes – non exécutée
+Autorité de Nécropole, consultation et export du référentiel topographique et hydrologique intégral des quatre parcelles, sans modification du territoire : pour chaque relief, massif, sommet, vallée, canyon, plateau, cours d’eau, lac, bassin et nappe, fournir ID stable, parcelle et secteur, limites XY métriques, points XYZ cotés et courbes de niveau, altitudes min/max et du terrain de base, coordonnées des sommets et fonds, tracé des rives et axes d’écoulement, sens, largeur, profondeur, profil longitudinal et débits lorsqu’attestés ; distinguer mesures exactes, approximations, lacunes et références historiques. Relever également les implantations, altitudes de base, hauteurs, niveaux et emprises des bâtiments, routes, ponts, galeries, conduites, passages et installations non encore cotés. Synchroniser ces relevés avec l’Atlas dynamique, sans construction, façonnage, changement de standard ou progression du temps RP ; fournir tableaux structurés et points de relevé exportables.
 
 ## Réseau hydrique territorial — construit
 **12 000 m³/j et 60 000 m³ nominaux ; 60 m³ stockés au dernier relevé. Débits durables et coordonnées individuelles non communiqués.**

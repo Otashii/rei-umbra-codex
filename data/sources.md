@@ -1,6 +1,6 @@
 # Références historiques
 
-Canon : 17 avril 1298 · 10h06 · révision 44188cd58fc3918c · actualisation 2026-12-28T15:53:34+00:00. Lecture seule.
+Canon : 17 avril 1298 · 10h25 · révision 27367262026397bb · actualisation 2026-12-28T16:10:23+00:00. Lecture seule.
 
 <a id="voss"></a>
 ## voss
@@ -85,3 +85,7 @@ Chapitre 23, 17 avril 1298 08h43 : dernier état souverain
 <a id="sanctuaire_correction"></a>
 ## sanctuaire_correction
 Correction explicite du joueur du 28 décembre 2026 ; RP au 17 avril 1298 08h44. Audit chapitre 21, 14 avril 14h32 : liste des 35 non-affectés ne comprend pas les Orcs du Sanctuaire. État antérieur V10.2/V11 du 1 avril.
+
+<a id="c23_1025"></a>
+## c23_1025
+Chapitre 23 — 17 avril 1298, 10h06–10h25 : reliefs militaires, passages, gestion, recherche et apprentissage.

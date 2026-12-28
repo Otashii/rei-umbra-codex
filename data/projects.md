@@ -1,6 +1,6 @@
 # Projets et chantiers
 
-Canon : 17 avril 1298 · 10h06 · révision 44188cd58fc3918c · actualisation 2026-12-28T15:53:34+00:00. Lecture seule.
+Canon : 17 avril 1298 · 10h25 · révision 27367262026397bb · actualisation 2026-12-28T16:10:23+00:00. Lecture seule.
 
 | Projet | État | Responsables | Résultats / obstacles | Échéance |
 | --- | --- | --- | --- | --- |
@@ -54,8 +54,19 @@ Canon : 17 avril 1298 · 10h06 · révision 44188cd58fc3918c · actualisation 20
 | Gestion territoriale des déchets | À lancer | Trent / Caeldran / Issen | Faisabilité étudiée ; aucun standard ou centre activé, micro-organismes nécessaires au compost. | Non attesté |
 | PROJ-MIL-001 · Parcelle Entraînement | Terminé | Varek / Trent / Caeldran | PAR-004 et seize secteurs matérialisés, 1320 km routes, 1080 km galeries, 3840 km conduites et 16 hydriques ; aucun transfert d’effectif. | Non attesté |
 | PROJ-MES-MIL-001 | En cours | Trent / Halvek | 10 prototypes construits à MIL-09 ; calibration, mesures expérimentales, aucun gain de rang automatique. | Non attesté |
-| PROJ-GRAV-001 | À lancer | Rei / Varek | Faisabilité conditionnelle, aucune modification gravitationnelle. | Non attesté |
-| Apprentissage et compétence cognitive | À lancer | Autorité / Varek / Trent | Études théoriques : capacités individuelles variables, aucune nouvelle compétence artificielle ni expérimentation réelle. | Non attesté |
+| PROJ-GRAV-001 | En cours | Rei / Varek | Étude suivie par EXP-GRAV-001 ; 4 chambres inertes, aucune validation de coefficient. | Non attesté |
+| Apprentissage et compétence cognitive | En cours | Autorité / Varek / Trent | STD-APP-001 actif, suivi des 4878 fiches ; aucun résultat individuel nouvellement attesté. | Non attesté |
 | Réseaux hydriques militaires | En cours | Trent / Caeldran | 16 ouvrages indépendants construits, remplissage et contrôles de mise en service ; capacités réelles et implantations individuelles non communiquées. | Non attesté |
+| REG-MIL-001 | Actif | Varek / commandants autorisés | REG-MIL-001 ; réservations, Varek, commandants habilités ; réserve obligatoire, aucune réaffectation automatique. | Non attesté |
+| PROJ-SIM-MIL-001 | En cours | Varek / Trent | PROJ-SIM-MIL-001 ; 27 structures artificielles construites, pas de Liens, validation avant déploiement. | Non attesté |
+| PROJ-SEC-MIL-001 | En cours | Varek / Autorité | STD-SEC-MIL-001 ; surveillance et interruption active sur installations compatibles, barrières et immobilisation à calibrer. | Non attesté |
+| MIL-12-CAR-001 | Terminé | Autorité | MIL-12-CAR-001 Ø400m, 12,57 ha, 15 passages PASS-TERR-003..017 ; 17 territoriaux au total. | Non attesté |
+| MIL-01-REL-001 | Terminé | Autorité | MIL-01-REL-001, 3 massifs, canyon, plateau ; 246 km². Cotes attestées, courbes de niveau inconnues. | Non attesté |
+| REG-MAG-001 | Actif | Halvek / Sept Cercles | REG-MAG-001 ; fiches utilisateur, coûts, effets, limites, théorie/observé/maîtrisé distincts. | Non attesté |
+| EXP-GRAV-001 | En cours | Trent / Halvek | EXP-GRAV-001 ; 4 chambres supplémentaires MIL-05 ; aucun coefficient validé ni vrai Lien exposé. | Non attesté |
+| PROJ-ACAD-001 | Proposé | Varek / Caeldran | PRÉVISUALISATION · NON CONSTRUIT ; Académie militaire 48 ha. | Non attesté |
+| PROJ-PROD-MIL-001 | Proposé | Trent / Dhorim / Hadrik / Oruhn | ÉTUDE FAVORABLE · NON CONSTRUIT ; Complexe de production militaire 96 ha. | Non attesté |
+| PROJ-ARCANA-001 | Proposé | Halvek / Vor’Ghar / Sept Cercles | PRÉVISUALISATION · NON CONSTRUIT ; Complexe de recherche magique 300 ha. | Non attesté |
+| PROJ-FOUDRE-001 | Proposé | Tharok / Halvek | ÉTUDE FAVORABLE · NON EXÉCUTÉ ; Massif expérimental conducteur. | Non attesté |
 
 

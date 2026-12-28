@@ -1,6 +1,6 @@
 # Chronologie
 
-Canon : 17 avril 1298 · 10h06 · révision 44188cd58fc3918c · actualisation 2026-12-28T15:53:34+00:00. Lecture seule.
+Canon : 17 avril 1298 · 10h25 · révision 27367262026397bb · actualisation 2026-12-28T16:10:23+00:00. Lecture seule.
 
 | Date | Événement | Résultat | Source |
 | --- | --- | --- | --- |
@@ -33,6 +33,8 @@ Canon : 17 avril 1298 · 10h06 · révision 44188cd58fc3918c · actualisation 20
 | 17 avr. 1298 · 09h41–09h44 | Registre compétences et apprentissage | REG-COMP-001 étendu ; deux études théoriques cognitives sans expérimentation réelle. | C23 |
 | 17 avr. 1298 · 09h47–09h54 | PAR-004 créée | 40 000 km², 4 parcelles ; étude 16 secteurs de 625 km². | C23 |
 | 17 avr. 1298 · 09h54–10h06 | Complexe militaire construit | 16 secteurs, réseaux globaux, passage territorial et prototypes ; temporel expérimental inerte, aucun vrai Lien. | C23 |
+| 17 avr. 1298 · 10h06–10h14 | Reliefs et administration militaire | Cinq reliefs 246 km², quinze passages militaires, gestion des terrains et apprentissage actifs. | C23 |
+| 17 avr. 1298 · 10h14–10h25 | Recherche et entraînement | 27 prototypes artificiels, sécurité et registre magique actifs, quatre chambres gravitationnelles inertes ; quatre projets non construits. | C23 |
 
 ## Journal des Liens
 | Date | Total | Événement | Source |

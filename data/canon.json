@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "44188cd58fc3918c",
-  "codex_version": "9",
-  "updated_at_utc": "2026-12-28T15:53:34+00:00",
-  "date_rp": "17 avril 1298 · 10h06",
+  "revision": "27367262026397bb",
+  "codex_version": "10",
+  "updated_at_utc": "2026-12-28T16:10:23+00:00",
+  "date_rp": "17 avril 1298 · 10h25",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -58,14 +58,329 @@
       "bidirectional": true,
       "status": "ACTIF",
       "entretien_mana_h": 0
+    },
+    {
+      "id": "PASS-TERR-003",
+      "from": "MIL-12-CAR-001",
+      "to": "MIL-01 Essais destructifs",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "from_hub_xy": [
+        -62500,
+        -12500
+      ],
+      "from_arch_xy": null,
+      "to_xy": null,
+      "source": "C23 10h06–10h14",
+      "note": "Destinations dans zones d’accueil sécurisées, XYZ précis des arches non communiqués."
+    },
+    {
+      "id": "PASS-TERR-004",
+      "from": "MIL-12-CAR-001",
+      "to": "MIL-02 Colosses",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        80,
+        80
+      ],
+      "time_factor": 1,
+      "from_hub_xy": [
+        -62500,
+        -12500
+      ],
+      "from_arch_xy": null,
+      "to_xy": null,
+      "source": "C23 10h06–10h14",
+      "note": "Destinations dans zones d’accueil sécurisées, XYZ précis des arches non communiqués."
+    },
+    {
+      "id": "PASS-TERR-005",
+      "from": "MIL-12-CAR-001",
+      "to": "MIL-03 Combat aérien",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        80,
+        80
+      ],
+      "time_factor": 1,
+      "from_hub_xy": [
+        -62500,
+        -12500
+      ],
+      "from_arch_xy": null,
+      "to_xy": null,
+      "source": "C23 10h06–10h14",
+      "note": "Destinations dans zones d’accueil sécurisées, XYZ précis des arches non communiqués."
+    },
+    {
+      "id": "PASS-TERR-006",
+      "from": "MIL-12-CAR-001",
+      "to": "MIL-04 Créatures terrestres",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "from_hub_xy": [
+        -62500,
+        -12500
+      ],
+      "from_arch_xy": null,
+      "to_xy": null,
+      "source": "C23 10h06–10h14",
+      "note": "Destinations dans zones d’accueil sécurisées, XYZ précis des arches non communiqués."
+    },
+    {
+      "id": "PASS-TERR-007",
+      "from": "MIL-12-CAR-001",
+      "to": "MIL-05 Corps de Magie",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "from_hub_xy": [
+        -62500,
+        -12500
+      ],
+      "from_arch_xy": null,
+      "to_xy": null,
+      "source": "C23 10h06–10h14",
+      "note": "Destinations dans zones d’accueil sécurisées, XYZ précis des arches non communiqués."
+    },
+    {
+      "id": "PASS-TERR-008",
+      "from": "MIL-12-CAR-001",
+      "to": "MIL-06 Armées historiques",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "from_hub_xy": [
+        -62500,
+        -12500
+      ],
+      "from_arch_xy": null,
+      "to_xy": null,
+      "source": "C23 10h06–10h14",
+      "note": "Destinations dans zones d’accueil sécurisées, XYZ précis des arches non communiqués."
+    },
+    {
+      "id": "PASS-TERR-009",
+      "from": "MIL-12-CAR-001",
+      "to": "MIL-07 Armée orque",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "from_hub_xy": [
+        -62500,
+        -12500
+      ],
+      "from_arch_xy": null,
+      "to_xy": null,
+      "source": "C23 10h06–10h14",
+      "note": "Destinations dans zones d’accueil sécurisées, XYZ précis des arches non communiqués."
+    },
+    {
+      "id": "PASS-TERR-010",
+      "from": "MIL-12-CAR-001",
+      "to": "MIL-08 Armée kaelrathie",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "from_hub_xy": [
+        -62500,
+        -12500
+      ],
+      "from_arch_xy": null,
+      "to_xy": null,
+      "source": "C23 10h06–10h14",
+      "note": "Destinations dans zones d’accueil sécurisées, XYZ précis des arches non communiqués."
+    },
+    {
+      "id": "PASS-TERR-011",
+      "from": "MIL-12-CAR-001",
+      "to": "MIL-09 Duels",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "from_hub_xy": [
+        -62500,
+        -12500
+      ],
+      "from_arch_xy": null,
+      "to_xy": null,
+      "source": "C23 10h06–10h14",
+      "note": "Destinations dans zones d’accueil sécurisées, XYZ précis des arches non communiqués."
+    },
+    {
+      "id": "PASS-TERR-012",
+      "from": "MIL-12-CAR-001",
+      "to": "MIL-10 Manœuvres communes",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "from_hub_xy": [
+        -62500,
+        -12500
+      ],
+      "from_arch_xy": null,
+      "to_xy": null,
+      "source": "C23 10h06–10h14",
+      "note": "Destinations dans zones d’accueil sécurisées, XYZ précis des arches non communiqués."
+    },
+    {
+      "id": "PASS-TERR-013",
+      "from": "MIL-12-CAR-001",
+      "to": "MIL-11 Petites formations",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "from_hub_xy": [
+        -62500,
+        -12500
+      ],
+      "from_arch_xy": null,
+      "to_xy": null,
+      "source": "C23 10h06–10h14",
+      "note": "Destinations dans zones d’accueil sécurisées, XYZ précis des arches non communiqués."
+    },
+    {
+      "id": "PASS-TERR-014",
+      "from": "MIL-12-CAR-001",
+      "to": "MIL-13 Réserve occidentale",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "from_hub_xy": [
+        -62500,
+        -12500
+      ],
+      "from_arch_xy": null,
+      "to_xy": null,
+      "source": "C23 10h06–10h14",
+      "note": "Destinations dans zones d’accueil sécurisées, XYZ précis des arches non communiqués."
+    },
+    {
+      "id": "PASS-TERR-015",
+      "from": "MIL-12-CAR-001",
+      "to": "MIL-14 Sièges et villes",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "from_hub_xy": [
+        -62500,
+        -12500
+      ],
+      "from_arch_xy": null,
+      "to_xy": null,
+      "source": "C23 10h06–10h14",
+      "note": "Destinations dans zones d’accueil sécurisées, XYZ précis des arches non communiqués."
+    },
+    {
+      "id": "PASS-TERR-016",
+      "from": "MIL-12-CAR-001",
+      "to": "MIL-15 Réserve méridionale",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "from_hub_xy": [
+        -62500,
+        -12500
+      ],
+      "from_arch_xy": null,
+      "to_xy": null,
+      "source": "C23 10h06–10h14",
+      "note": "Destinations dans zones d’accueil sécurisées, XYZ précis des arches non communiqués."
+    },
+    {
+      "id": "PASS-TERR-017",
+      "from": "MIL-12-CAR-001",
+      "to": "MIL-16 Logistique",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "from_hub_xy": [
+        -62500,
+        -12500
+      ],
+      "from_arch_xy": null,
+      "to_xy": null,
+      "source": "C23 10h06–10h14",
+      "note": "Destinations dans zones d’accueil sécurisées, XYZ précis des arches non communiqués."
     }
   ],
-  "source": "Chapitre 23 · 17 avril 1298 09h54–10h06",
+  "source": "Chapitre 23 · 17 avril 1298 10h06–10h25",
   "links_actifs": 4878,
   "liens_registre_fiches": 4373,
   "morts_nommes_index": 79,
   "energy": {
-    "date_rp": "17 avril 1298 · 10h06",
+    "date_rp": "17 avril 1298 · 10h25",
     "mana_personnel": {
       "actuel": 285,
       "maximum": 285,
@@ -941,7 +1256,7 @@
         "l": 25000,
         "area_km2": 625,
         "state": "AMÉNAGÉ",
-        "installations": "Complexe expérimental multicouche",
+        "installations": "Complexe expérimental multicouche ; cinq reliefs REL-01..05 (246 km²)",
         "source": "C23 09h47–10h06"
       },
       {
@@ -1001,7 +1316,7 @@
         "l": 25000,
         "area_km2": 625,
         "state": "AMÉNAGÉ",
-        "installations": "24 arènes, 8 salles rituelles ; 4 chambres expérimentales isolées",
+        "installations": "24 arènes, 8 salles rituelles ; 4 chambres expérimentales isolées ; 4 chambres gravitationnelles supplémentaires",
         "source": "C23 09h47–10h06"
       },
       {
@@ -1106,7 +1421,7 @@
         "l": 25000,
         "area_km2": 625,
         "state": "AMÉNAGÉ",
-        "installations": "Centre stratégique, observatoires et passage territorial",
+        "installations": "Centre stratégique, observatoires et passage territorial ; MIL-12-CAR-001, 15 destinations",
         "source": "C23 09h47–10h06"
       },
       {
@@ -1217,7 +1532,7 @@
         "location": "MIL-05",
         "validated_levels": 0,
         "levels_total": 8,
-        "state": "Lancé sur modèles artificiels inertes, vrais Liens exclus",
+        "state": "Premier cycle ×10 sur modèles artificiels en cours ; aucun coefficient validé",
         "target_factors": [
           10,
           25,
@@ -1228,7 +1543,9 @@
           1000,
           10000
         ],
-        "extreme_validation": false
+        "extreme_validation": false,
+        "current_factor": 10,
+        "source": "C23 10h14–10h25"
       },
       "prototype_instruments": {
         "id": "PROJ-MES-MIL-001",
@@ -1248,11 +1565,203 @@
         "operational_validated": false,
         "automatic_rank_change": false
       },
-      "source": "C23 09h47–10h06"
+      "source": "C23 09h47–10h06",
+      "reliefs": {
+        "id": "MIL-01-REL-001",
+        "state": "FAÇONNAGE TERMINÉ",
+        "area_km2": 246,
+        "ids": [
+          "REL-01",
+          "REL-02",
+          "REL-03",
+          "REL-04",
+          "REL-05"
+        ],
+        "source": "C23 10h06–10h14",
+        "limit": "Pas d’essais destructifs extérieurs au complexe confiné avant validation correspondante ; restauration à intégrer au protocole."
+      },
+      "portal_hub": {
+        "id": "MIL-12-CAR-001",
+        "state": "OPÉRATIONNEL",
+        "center_xy": [
+          -62500,
+          -12500
+        ],
+        "diameter_m": 400,
+        "area_ha": 12.57,
+        "new_passage_count": 15,
+        "passage_ids": [
+          "PASS-TERR-003",
+          "PASS-TERR-004",
+          "PASS-TERR-005",
+          "PASS-TERR-006",
+          "PASS-TERR-007",
+          "PASS-TERR-008",
+          "PASS-TERR-009",
+          "PASS-TERR-010",
+          "PASS-TERR-011",
+          "PASS-TERR-012",
+          "PASS-TERR-013",
+          "PASS-TERR-014",
+          "PASS-TERR-015",
+          "PASS-TERR-016",
+          "PASS-TERR-017"
+        ],
+        "citadel_passage": "PASS-TERR-002",
+        "source": "C23 10h06–10h14"
+      },
+      "management": {
+        "id": "REG-MIL-001",
+        "state": "ACTIF",
+        "source": "C23 10h06–10h14",
+        "coordinator": "Varek",
+        "authorized": "Commandants autorisés pour leurs formations respectives",
+        "functions": [
+          "Réservations",
+          "Calendrier dynamique",
+          "Présences individuelles",
+          "Réserve opérationnelle obligatoire",
+          "Contrôle automatique des paramètres validés",
+          "Historique permanent"
+        ],
+        "limits": "Modification des limites validées sur autorisation souveraine ; aucune affectation automatique."
+      },
+      "learning": {
+        "id": "STD-APP-001",
+        "state": "ACTIF",
+        "source": "C23 10h06–10h14",
+        "fiches": 4878,
+        "fields": [
+          "Niveau initial attesté",
+          "Temps réel",
+          "Temps vécu sous accélération distinct",
+          "Techniques pratiquées",
+          "Résultats instrumentaux historiques",
+          "Compétences après vérification",
+          "Conservation des acquis",
+          "Évolution de rang confirmée",
+          "Progression cognitive"
+        ],
+        "performance_data": [],
+        "note": "Conditions équivalentes de gravité, temporalité, équipement. Aucune compétence fictive ou automatique."
+      },
+      "safety": {
+        "id": "STD-SEC-MIL-001",
+        "state": "ACTIF",
+        "source": "C23 10h14–10h25",
+        "functions": {
+          "Surveillance corporelle et spirituelle": "Active",
+          "Seuils individuels": "Configurables",
+          "Alertes et notification incidents": "Actives",
+          "Interruption automatique": "Active sur installations compatibles",
+          "Barrières de séparation": "Calibration",
+          "Immobilisation d’urgence": "Calibration",
+          "Restauration": "Selon mécanismes canoniques",
+          "Historique individuel": "Permanent"
+        },
+        "note": "Protection absolue non garantie. Destruction spirituelle interdite lors des duels ; rappel automatique d’urgence dépend de la matrice énergétique."
+      },
+      "simulators": {
+        "id": "PROJ-SIM-MIL-001",
+        "state": "27 PROTOTYPES CONSTRUITS · validation opérationnelle en attente",
+        "source": "C23 10h14–10h25",
+        "total": 27,
+        "models": [
+          {
+            "id": "SIM-A-001",
+            "model": "Humanoïde articulé",
+            "count": 1,
+            "sector": "MIL-09"
+          },
+          {
+            "id": "SIM-B-001",
+            "model": "Quadrupède articulé",
+            "count": 1,
+            "sector": "MIL-04"
+          },
+          {
+            "id": "SIM-C-001 à 024",
+            "model": "Formation d’infanterie",
+            "count": 24,
+            "sector": "MIL-10"
+          },
+          {
+            "id": "SIM-D-001",
+            "model": "Colosse articulé",
+            "count": 1,
+            "sector": "MIL-02"
+          }
+        ],
+        "functions": {
+          "Animation native": "Active",
+          "Comportements configurables": "Actifs",
+          "Résistance réglable": "Calibration",
+          "Restauration automatique": "Active après sécurisation",
+          "Enregistrement des performances": "Actif",
+          "Reproduction des doctrines": "Programmation nécessaire",
+          "Déploiement opérationnel": "Validation en attente"
+        },
+        "note": "Aucune âme, conscience, rang, réserve de mana personnelle ou nouveau Lien."
+      },
+      "gravity_experiment": {
+        "id": "EXP-GRAV-001",
+        "state": "LANCÉ",
+        "location": "MIL-05",
+        "rooms": 4,
+        "room_details": {
+          "GRAV-CH-01": "Contraintes matérielles",
+          "GRAV-CH-02": "Structures anatomiques artificielles",
+          "GRAV-CH-03": "Structures spirituelles simulées",
+          "GRAV-CH-04": "Transitions et retour à ×1"
+        },
+        "target_factors": [
+          0,
+          0.25,
+          0.5,
+          1.5,
+          2,
+          3,
+          5,
+          10
+        ],
+        "validated_levels": 0,
+        "source": "C23 10h14–10h25",
+        "note": "Quatre chambres supplémentaires distinctes des 4 temporelles ; essais indépendants initialement. Aucun véritable mort lié ou vivant exposé."
+      },
+      "magic_registry": {
+        "id": "REG-MAG-001",
+        "state": "ACTIF",
+        "source": "C23 10h14–10h25",
+        "classifications": {
+          "Magie souveraine": "Rei",
+          "Nécromancie": "Capacités souveraines documentées",
+          "Magie dimensionnelle": "Portails, transits, ancrages",
+          "Magie runique": "Falko et spécialistes",
+          "Magie chamanique": "Sept Cercles",
+          "Renforcement": "Mogra",
+          "Barrières": "Zharok",
+          "Synchronisation": "Nargul",
+          "Terre": "Drogash",
+          "Entraves": "Vezra",
+          "Foudre": "Tharok",
+          "Rituels collectifs": "Vor’Ghar",
+          "Capacités individuelles": "Manifestations attestées des morts liés"
+        },
+        "fields": [
+          "Utilisateur",
+          "Effets",
+          "Coûts connus",
+          "Portée",
+          "Conditions",
+          "Limites",
+          "Résultats expérimentaux"
+        ],
+        "note": "Théorie, manifestation observée et technique maîtrisée distinctes. Pas de maîtrise automatique ni valeurs non attestées."
+      }
     },
     "topography": {
-      "source": "C22 R343,R371–374 ; C23 atlas souverain 08h43 ; C23 09h54–10h06",
-      "status": "Relief territorial et hydrologie existants, relevé XY/Z complet non communiqué",
+      "source": "C22 R343,R371–374 ; C23 atlas souverain 08h43 ; C23 09h54–10h06 ; C23 10h06–10h14",
+      "status": "Reliefs MIL-01 façonnés et cotés (5 emprises, sommets/profondeur/plateau). Relief territorial et hydrologie naturelle sans relevé XY/Z complet communiqué.",
       "features": [
         "Plaines",
         "Vallons",
@@ -1300,8 +1809,86 @@
       },
       "historic_massif_estimate": "8–12 km de largeur, sommets estimés 800–1200m au C22 R343 ; référence historique non cotée, pas de correspondance automatique avec le sommet 1935m.",
       "water_note": "Les cours d’eau et lacs existent ; coordonnées et profils individuels non communiqués. Le bassin I4 et le repère historique de la mare X3 sont dans le registre des structures.",
-      "visual_policy": "Relief procédural et fragments d’eau en pointillés sur la vue 3D = illustration non métrique, aucune localisation ou altitude ajoutée au canon."
-    }
+      "visual_policy": "Les 5 relevés de MIL-01 sont attestés ; forme des pentes, base, contours et eau illustratifs, pas un modèle topographique exhaustif. Les fragments d’eau en pointillés ne sont pas des tracés mesurés.",
+      "survey_request": "Autorité de Nécropole, consultation et export du référentiel topographique et hydrologique intégral des quatre parcelles, sans modification du territoire : pour chaque relief, massif, sommet, vallée, canyon, plateau, cours d’eau, lac, bassin et nappe, fournir ID stable, parcelle et secteur, limites XY métriques, points XYZ cotés et courbes de niveau, altitudes min/max et du terrain de base, coordonnées des sommets et fonds, tracé des rives et axes d’écoulement, sens, largeur, profondeur, profil longitudinal et débits lorsqu’attestés ; distinguer mesures exactes, approximations, lacunes et références historiques. Relever également les implantations, altitudes de base, hauteurs, niveaux et emprises des bâtiments, routes, ponts, galeries, conduites, passages et installations non encore cotés. Synchroniser ces relevés avec l’Atlas dynamique, sans construction, façonnage, changement de standard ou progression du temps RP ; fournir tableaux structurés et points de relevé exportables."
+    },
+    "surveyed_reliefs": [
+      {
+        "id": "REL-01",
+        "name": "Massif occidental",
+        "x": -145000,
+        "y": 38000,
+        "dx": 8000,
+        "dy": 12000,
+        "z_peak": 3200,
+        "z_depth": null,
+        "z_plateau": null,
+        "z_base": null,
+        "area_km2": 96.0,
+        "source": "C23 10h06–10h14",
+        "note": "Centre et dimensions attestés. Profil exact, altitude de base et coordonnées XYZ détaillées du sommet / fond non communiqués."
+      },
+      {
+        "id": "REL-02",
+        "name": "Massif septentrional",
+        "x": -136000,
+        "y": 46000,
+        "dx": 9000,
+        "dy": 6000,
+        "z_peak": 2650,
+        "z_depth": null,
+        "z_plateau": null,
+        "z_base": null,
+        "area_km2": 54.0,
+        "source": "C23 10h06–10h14",
+        "note": "Centre et dimensions attestés. Profil exact, altitude de base et coordonnées XYZ détaillées du sommet / fond non communiqués."
+      },
+      {
+        "id": "REL-03",
+        "name": "Massif méridional",
+        "x": -137000,
+        "y": 29000,
+        "dx": 10000,
+        "dy": 6000,
+        "z_peak": 1850,
+        "z_depth": null,
+        "z_plateau": null,
+        "z_base": null,
+        "area_km2": 60.0,
+        "source": "C23 10h06–10h14",
+        "note": "Centre et dimensions attestés. Profil exact, altitude de base et coordonnées XYZ détaillées du sommet / fond non communiqués."
+      },
+      {
+        "id": "REL-04",
+        "name": "Canyon expérimental",
+        "x": -129000,
+        "y": 39000,
+        "dx": 2000,
+        "dy": 8000,
+        "z_peak": null,
+        "z_depth": 480,
+        "z_plateau": null,
+        "z_base": null,
+        "area_km2": 16.0,
+        "source": "C23 10h06–10h14",
+        "note": "Centre et dimensions attestés. Profil exact, altitude de base et coordonnées XYZ détaillées du sommet / fond non communiqués."
+      },
+      {
+        "id": "REL-05",
+        "name": "Plateau rocheux",
+        "x": -129000,
+        "y": 30000,
+        "dx": 4000,
+        "dy": 5000,
+        "z_peak": null,
+        "z_depth": null,
+        "z_plateau": 720,
+        "z_base": null,
+        "area_km2": 20.0,
+        "source": "C23 10h06–10h14",
+        "note": "Centre et dimensions attestés. Profil exact, altitude de base et coordonnées XYZ détaillées du sommet / fond non communiqués."
+      }
+    ]
   },
   "people": [
     [
@@ -1704,6 +2291,25 @@
       "automatic_reassignment": false,
       "existing_permissions_only": true,
       "source": "C23 09h41–09h44"
+    },
+    "learning_standard": {
+      "id": "STD-APP-001",
+      "state": "ACTIF",
+      "source": "C23 10h06–10h14",
+      "fiches": 4878,
+      "fields": [
+        "Niveau initial attesté",
+        "Temps réel",
+        "Temps vécu sous accélération distinct",
+        "Techniques pratiquées",
+        "Résultats instrumentaux historiques",
+        "Compétences après vérification",
+        "Conservation des acquis",
+        "Évolution de rang confirmée",
+        "Progression cognitive"
+      ],
+      "performance_data": [],
+      "note": "Conditions équivalentes de gravité, temporalité, équipement. Aucune compétence fictive ou automatique."
     }
   }
 }

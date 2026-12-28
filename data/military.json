@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "44188cd58fc3918c",
-  "codex_version": "9",
-  "updated_at_utc": "2026-12-28T15:53:34+00:00",
-  "date_rp": "17 avril 1298 · 10h06",
+  "revision": "27367262026397bb",
+  "codex_version": "10",
+  "updated_at_utc": "2026-12-28T16:10:23+00:00",
+  "date_rp": "17 avril 1298 · 10h25",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -11,6 +11,280 @@
     "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis."
   ],
   "total": 4878,
+  "training": {
+    "id": "PROJ-MIL-001",
+    "parcel": "PAR-004",
+    "state": "EXÉCUTÉ",
+    "area_km2": 10000,
+    "sector_count": 16,
+    "sector_area_km2": 625,
+    "time_factor": 1,
+    "gravity": "Normale",
+    "networks": {
+      "road_main_m": 1000000,
+      "road_secondary_m": 320000,
+      "road_total_m": 1320000,
+      "gallery_total_m": 1080000,
+      "pipe_total_m": 3840000,
+      "hydraulic_installations": 16,
+      "independent_of_citadel": true,
+      "operation": "Remplissage et contrôles de mise en service ; tracés individuels non communiqués."
+    },
+    "passage": {
+      "id": "PASS-TERR-002",
+      "from": "Carrefour des Portails",
+      "from_xy": [
+        -440,
+        -45
+      ],
+      "to": "MIL-12 Commandement",
+      "to_xy": [
+        -62500,
+        -12500
+      ],
+      "opening_m": [
+        24,
+        24
+      ],
+      "distance_km_approx": 63.3,
+      "state": "ACTIF",
+      "direction": "Bidirectionnelle",
+      "time_factor": 1,
+      "mana_cost": 0
+    },
+    "experiment": {
+      "id": "EXP-TEMP-MIL-001",
+      "rooms": 4,
+      "location": "MIL-05",
+      "validated_levels": 0,
+      "levels_total": 8,
+      "state": "Premier cycle ×10 sur modèles artificiels en cours ; aucun coefficient validé",
+      "target_factors": [
+        10,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000,
+        10000
+      ],
+      "extreme_validation": false,
+      "current_factor": 10,
+      "source": "C23 10h14–10h25"
+    },
+    "prototype_instruments": {
+      "id": "PROJ-MES-MIL-001",
+      "state": "10 exemplaires construits, calibration à MIL-09",
+      "names": {
+        "MES-01": "Pilier d’impact",
+        "MES-02": "Piste chronométrique",
+        "MES-03": "Arène réflexe",
+        "MES-04": "Cibles adaptatives",
+        "MES-05": "Chambre de résistance",
+        "MES-06": "Parcours d’endurance",
+        "MES-07": "Analyseur de mana",
+        "MES-08": "Analyseur magique",
+        "MES-09": "Analyseur spirituel",
+        "MES-10": "Table tactique"
+      },
+      "operational_validated": false,
+      "automatic_rank_change": false
+    },
+    "source": "C23 09h47–10h06",
+    "reliefs": {
+      "id": "MIL-01-REL-001",
+      "state": "FAÇONNAGE TERMINÉ",
+      "area_km2": 246,
+      "ids": [
+        "REL-01",
+        "REL-02",
+        "REL-03",
+        "REL-04",
+        "REL-05"
+      ],
+      "source": "C23 10h06–10h14",
+      "limit": "Pas d’essais destructifs extérieurs au complexe confiné avant validation correspondante ; restauration à intégrer au protocole."
+    },
+    "portal_hub": {
+      "id": "MIL-12-CAR-001",
+      "state": "OPÉRATIONNEL",
+      "center_xy": [
+        -62500,
+        -12500
+      ],
+      "diameter_m": 400,
+      "area_ha": 12.57,
+      "new_passage_count": 15,
+      "passage_ids": [
+        "PASS-TERR-003",
+        "PASS-TERR-004",
+        "PASS-TERR-005",
+        "PASS-TERR-006",
+        "PASS-TERR-007",
+        "PASS-TERR-008",
+        "PASS-TERR-009",
+        "PASS-TERR-010",
+        "PASS-TERR-011",
+        "PASS-TERR-012",
+        "PASS-TERR-013",
+        "PASS-TERR-014",
+        "PASS-TERR-015",
+        "PASS-TERR-016",
+        "PASS-TERR-017"
+      ],
+      "citadel_passage": "PASS-TERR-002",
+      "source": "C23 10h06–10h14"
+    },
+    "management": {
+      "id": "REG-MIL-001",
+      "state": "ACTIF",
+      "source": "C23 10h06–10h14",
+      "coordinator": "Varek",
+      "authorized": "Commandants autorisés pour leurs formations respectives",
+      "functions": [
+        "Réservations",
+        "Calendrier dynamique",
+        "Présences individuelles",
+        "Réserve opérationnelle obligatoire",
+        "Contrôle automatique des paramètres validés",
+        "Historique permanent"
+      ],
+      "limits": "Modification des limites validées sur autorisation souveraine ; aucune affectation automatique."
+    },
+    "learning": {
+      "id": "STD-APP-001",
+      "state": "ACTIF",
+      "source": "C23 10h06–10h14",
+      "fiches": 4878,
+      "fields": [
+        "Niveau initial attesté",
+        "Temps réel",
+        "Temps vécu sous accélération distinct",
+        "Techniques pratiquées",
+        "Résultats instrumentaux historiques",
+        "Compétences après vérification",
+        "Conservation des acquis",
+        "Évolution de rang confirmée",
+        "Progression cognitive"
+      ],
+      "performance_data": [],
+      "note": "Conditions équivalentes de gravité, temporalité, équipement. Aucune compétence fictive ou automatique."
+    },
+    "safety": {
+      "id": "STD-SEC-MIL-001",
+      "state": "ACTIF",
+      "source": "C23 10h14–10h25",
+      "functions": {
+        "Surveillance corporelle et spirituelle": "Active",
+        "Seuils individuels": "Configurables",
+        "Alertes et notification incidents": "Actives",
+        "Interruption automatique": "Active sur installations compatibles",
+        "Barrières de séparation": "Calibration",
+        "Immobilisation d’urgence": "Calibration",
+        "Restauration": "Selon mécanismes canoniques",
+        "Historique individuel": "Permanent"
+      },
+      "note": "Protection absolue non garantie. Destruction spirituelle interdite lors des duels ; rappel automatique d’urgence dépend de la matrice énergétique."
+    },
+    "simulators": {
+      "id": "PROJ-SIM-MIL-001",
+      "state": "27 PROTOTYPES CONSTRUITS · validation opérationnelle en attente",
+      "source": "C23 10h14–10h25",
+      "total": 27,
+      "models": [
+        {
+          "id": "SIM-A-001",
+          "model": "Humanoïde articulé",
+          "count": 1,
+          "sector": "MIL-09"
+        },
+        {
+          "id": "SIM-B-001",
+          "model": "Quadrupède articulé",
+          "count": 1,
+          "sector": "MIL-04"
+        },
+        {
+          "id": "SIM-C-001 à 024",
+          "model": "Formation d’infanterie",
+          "count": 24,
+          "sector": "MIL-10"
+        },
+        {
+          "id": "SIM-D-001",
+          "model": "Colosse articulé",
+          "count": 1,
+          "sector": "MIL-02"
+        }
+      ],
+      "functions": {
+        "Animation native": "Active",
+        "Comportements configurables": "Actifs",
+        "Résistance réglable": "Calibration",
+        "Restauration automatique": "Active après sécurisation",
+        "Enregistrement des performances": "Actif",
+        "Reproduction des doctrines": "Programmation nécessaire",
+        "Déploiement opérationnel": "Validation en attente"
+      },
+      "note": "Aucune âme, conscience, rang, réserve de mana personnelle ou nouveau Lien."
+    },
+    "gravity_experiment": {
+      "id": "EXP-GRAV-001",
+      "state": "LANCÉ",
+      "location": "MIL-05",
+      "rooms": 4,
+      "room_details": {
+        "GRAV-CH-01": "Contraintes matérielles",
+        "GRAV-CH-02": "Structures anatomiques artificielles",
+        "GRAV-CH-03": "Structures spirituelles simulées",
+        "GRAV-CH-04": "Transitions et retour à ×1"
+      },
+      "target_factors": [
+        0,
+        0.25,
+        0.5,
+        1.5,
+        2,
+        3,
+        5,
+        10
+      ],
+      "validated_levels": 0,
+      "source": "C23 10h14–10h25",
+      "note": "Quatre chambres supplémentaires distinctes des 4 temporelles ; essais indépendants initialement. Aucun véritable mort lié ou vivant exposé."
+    },
+    "magic_registry": {
+      "id": "REG-MAG-001",
+      "state": "ACTIF",
+      "source": "C23 10h14–10h25",
+      "classifications": {
+        "Magie souveraine": "Rei",
+        "Nécromancie": "Capacités souveraines documentées",
+        "Magie dimensionnelle": "Portails, transits, ancrages",
+        "Magie runique": "Falko et spécialistes",
+        "Magie chamanique": "Sept Cercles",
+        "Renforcement": "Mogra",
+        "Barrières": "Zharok",
+        "Synchronisation": "Nargul",
+        "Terre": "Drogash",
+        "Entraves": "Vezra",
+        "Foudre": "Tharok",
+        "Rituels collectifs": "Vor’Ghar",
+        "Capacités individuelles": "Manifestations attestées des morts liés"
+      },
+      "fields": [
+        "Utilisateur",
+        "Effets",
+        "Coûts connus",
+        "Portée",
+        "Conditions",
+        "Limites",
+        "Résultats expérimentaux"
+      ],
+      "note": "Théorie, manifestation observée et technique maîtrisée distinctes. Pas de maîtrise automatique ni valeurs non attestées."
+    }
+  },
   "formations": [
     {
       "name": "Trois Crocs",
@@ -2741,6 +3015,25 @@
       "automatic_reassignment": false,
       "existing_permissions_only": true,
       "source": "C23 09h41–09h44"
+    },
+    "learning_standard": {
+      "id": "STD-APP-001",
+      "state": "ACTIF",
+      "source": "C23 10h06–10h14",
+      "fiches": 4878,
+      "fields": [
+        "Niveau initial attesté",
+        "Temps réel",
+        "Temps vécu sous accélération distinct",
+        "Techniques pratiquées",
+        "Résultats instrumentaux historiques",
+        "Compétences après vérification",
+        "Conservation des acquis",
+        "Évolution de rang confirmée",
+        "Progression cognitive"
+      ],
+      "performance_data": [],
+      "note": "Conditions équivalentes de gravité, temporalité, équipement. Aucune compétence fictive ou automatique."
     }
   },
   "cognitive_diagnostics": {
@@ -2811,7 +3104,8 @@
     "sar_rank": "Chapitre 21, 13 avril 1298, 21h31 : registre des 20 dépouilles du Dernier Seuil",
     "tilo": "Chapitre 20, 10 avril 1298, 10h45 : transfert de Tilo vers Projection",
     "latest_state": "Chapitre 23, 17 avril 1298 08h43 : dernier état souverain",
-    "sanctuaire_correction": "Correction explicite du joueur du 28 décembre 2026 ; RP au 17 avril 1298 08h44. Audit chapitre 21, 14 avril 14h32 : liste des 35 non-affectés ne comprend pas les Orcs du Sanctuaire. État antérieur V10.2/V11 du 1 avril."
+    "sanctuaire_correction": "Correction explicite du joueur du 28 décembre 2026 ; RP au 17 avril 1298 08h44. Audit chapitre 21, 14 avril 14h32 : liste des 35 non-affectés ne comprend pas les Orcs du Sanctuaire. État antérieur V10.2/V11 du 1 avril.",
+    "c23_1025": "Chapitre 23 — 17 avril 1298, 10h06–10h25 : reliefs militaires, passages, gestion, recherche et apprentissage."
   },
   "audit_gaps": [
     {
