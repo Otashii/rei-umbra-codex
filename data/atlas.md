@@ -1,6 +1,6 @@
 # Atlas souverain
 
-Canon : 17 avril 1298 · 09h09 · révision f7a8f97a863a880a · actualisation 2026-12-28T14:51:24+00:00. Lecture seule.
+Canon : 17 avril 1298 · 09h29 · révision 4add7d4fccf6088a · actualisation 2026-12-28T15:10:27+00:00. Lecture seule.
 
 ## Territoire
 | Parcelle | Centre X | Centre Y | Bornes X | Bornes Y | km² |
@@ -86,7 +86,7 @@ Canon : 17 avril 1298 · 09h09 · révision f7a8f97a863a880a · actualisation 20
 | A7 | Galerie de l’aile orientale | Palais • niveau de la cour | 43.0 | 0.0 | 10 | 140 | Non attesté | 0 | Salles de l’est et escalier ancien |
 | A8 | Galerie ouest | Palais • niveau de la cour | -42.0 | 0.0 | 10 | 140 | Non attesté | 0 | Accès à A3 et A4 |
 | A9 | Escalier résidentiel | Palais • niveau de la cour | 82.0 | -46.0 | 24 | 32 | Non attesté | 0 | Dégagement sud-est |
-| R0 | Appartements royaux | Palais • niveaux supérieurs | -50.0 | 25.0 | 120 | 80 | Non attesté | 8 | Galerie privée au sud |
+| R0 | Appartements royaux | Palais • niveaux supérieurs | -50.0 | 25.0 | 120 | 80 | Non attesté | 8 | Galerie privée au sud Appartements résidentiels adaptés au standard sanitaire 09h29, archives et salon Maeris exclus. |
 | R1 | Chambre royale | Palais • niveaux supérieurs | -83.0 | 39.0 | 54 | 52 | Non attesté | 8 | Salon attenant |
 | R2 | Salon privé | Palais • niveaux supérieurs | -23.0 | 39.0 | 66 | 52 | Non attesté | 8 | Depuis la galerie privée |
 | R3 | Garde-robe | Palais • niveaux supérieurs | -83.0 | -1.0 | 54 | 28 | Non attesté | 8 | Chambre |
@@ -129,19 +129,19 @@ Canon : 17 avril 1298 · 09h09 · révision f7a8f97a863a880a · actualisation 20
 | I3 | Témoin 3 | Jardins, témoins et maison | -834.0 | 672.0 | 54 | 76 | Non attesté | 2 | Issen • ×1 |
 | I4 | Bassin expérimental | Jardins, témoins et maison | -900.0 | 607.0 | 80 | 30 | Non attesté | 2 | Au sud des témoins |
 | X3 | Mare naturalisée | Jardins, témoins et maison | -1120.0 | -895.0 | — | — | Non attesté | non remesuré | Intégrée au réseau hydrologique local. Ancien centre indicatif, nouvelle forme des berges et cote non mesurées. |
-| X5 | Maison aethérienne I | Jardins, témoins et maison | -1150.0 | -964.0 | 10 | 8 | Non attesté | -6 | Plain-pied, entrée sud ; conservée, coordonnées inchangées après naturalisation du secteur. |
+| X5 | Maison aethérienne I | Jardins, témoins et maison | -1150.0 | -964.0 | 10 | 8 | Non attesté | -6 | Plain-pied, entrée sud ; conservée, coordonnées inchangées après naturalisation du secteur. Sanitaires intégrés 09h29, surface 80 m² inchangée. |
 | P1 | Pont en pierre | Route du chalet • points de franchissement | 3500.0 | 4100.0 | L 36 | l 5 | Non attesté | 128 | Axe de la route • PK 5168 m |
 | P2 | Pont en pierre | Route du chalet • points de franchissement | 7500.0 | 9100.0 | L 84 | l 5 | Non attesté | 310 | Axe de la route • PK 11698 m |
 | P3 | Pont en pierre | Route du chalet • points de franchissement | 12200.0 | 12600.0 | L 52 | l 5 | Non attesté | 482 | Axe de la route • PK 17571 m |
 | P4 | Pont en pierre | Route du chalet • points de franchissement | 14600.0 | 17200.0 | L 28 | l 5 | Non attesté | 743 | Axe de la route • PK 23152 m |
-| N | Chalet initial | Chalet • surfaces de plancher brutes | 18000.0 | 24000.0 | 12 | 10 | Non attesté | 1860 | Façade sud • deux niveaux de 120 m² |
+| N | Chalet initial | Chalet • surfaces de plancher brutes | 18000.0 | 24000.0 | 12 | 10 | Non attesté | 1860 | Façade sud • deux niveaux de 120 m² Sanitaires STD-SAN-001 installés 09h29 ; 252 m² inchangés, confidentialité et mobilier préservés, eau chaude après validation locale. |
 | N0 | Passage permanent • sortie | Chalet • surfaces de plancher brutes | 18018.0 | 23978.0 | — | — | Non attesté | 1859 | Accès libre extérieur |
 | N00 | Décroché du parvis | Chalet • surfaces de plancher brutes | 18000.0 | 23980.0 | — | — | Non attesté | 1859 | Fin de la chaussée |
 | N1 | Grand salon | Chalet • surfaces de plancher brutes | 17998.0 | 23998.0 | 8 | 6 | Non attesté | 1860 | Terrasse sud et cheminée |
 | N2 | Salle à manger | Chalet • surfaces de plancher brutes | 18004.0 | 23998.0 | 4 | 6 | Non attesté | 1860 | Entre salon et cuisine |
-| N3 | Cuisine | Chalet • surfaces de plancher brutes | 18004.0 | 24003.0 | 4 | 4 | Non attesté | 1860 | Accès direct à N4 |
+| N3 | Cuisine | Chalet • surfaces de plancher brutes | 18004.0 | 24003.0 | 4 | 4 | Non attesté | 1860 | Accès direct à N4 Évier actualisé, eau chaude/froide après validation locale. |
 | N4 | Garde- manger | Chalet • surfaces de plancher brutes | 18007.5 | 24003.0 | 3 | 4 | Non attesté | 1860 | Extension est, conservation active |
-| N5 | Bains | Chalet • surfaces de plancher brutes | 17995.5 | 24003.0 | 3 | 4 | Non attesté | 1860 | Accès intérieur |
+| N5 | Bains | Chalet • surfaces de plancher brutes | 17995.5 | 24003.0 | 3 | 4 | Non attesté | 1860 | Accès intérieur Baignoire, douche, lavabo, toilettes installés ; aucun métrage intérieur révisé. |
 | N6 | Bois et rangements | Chalet • surfaces de plancher brutes | 17998.5 | 24003.0 | 3 | 4 | Non attesté | 1860 | Réserve de bois sec |
 | N7 | Terrasse | Chalet • surfaces de plancher brutes | 17998.0 | 23994.3 | 8 | 1,4 | Non attesté | 1860 | Extérieur, hors plancher clos |
 | N8 | Chambre principale | Chalet • surfaces de plancher brutes | 17997.0 | 23997.0 | 6 | 4 | Non attesté | 1863,4 | Balcon sud |
@@ -161,6 +161,15 @@ Canon : 17 avril 1298 · 09h09 · révision f7a8f97a863a880a · actualisation 20
 | PAL-CART-001 | Salle cartographique souveraine | Palais • niveaux supérieurs | 65 | -35 | 30 | 24 | Non attesté | 16 | Salle existante aménagée aile orientale du deuxième étage. 720 m² ; table 12 × 8 × 1,10 m, pierre noire native ; énergie native, entretien personnel 0. Coordonnées internes précises de la table non mesurées. Aucun agrandissement du palais. |
 | BOT-001 | Complexe botanique interdimensionnel | Extérieurs • parcelle Citadelle | -1000 | 1500 | 800 | 600 | Non attesté | Non mesuré | 48 ha ; temporalité ×1 ; neuf secteurs, serres, réseaux hydriques locaux, bassins, voies et protections installés. Centre et emprise confirmés C23 09h01–09h09. Responsable Issen. Les centres des secteurs hors banque restent non mesurés. Aucun végétal créé. |
 | BOT-001-BAN | Banque centrale de semences | Complexe botanique • détail des volumes | -1300 | 1250 | 200 | 100 | Non attesté | Non mesuré | 2 ha INCLUS dans 48 ha ; conservation permanente active, ×1, stock 0, compartiments patrimonial/reproductif/distributif. Extension souterraine possible, non créée. C23 09h01–09h09. |
+| HYD-001 | Centrale principale | Réseau hydrique territorial | -1800 | 400 | 160 | 120 | Non attesté | Non mesuré | Construction confirmée 09h23–09h29 à l’implantation dimensionnée 09h19. Exploitation : Mise en service. Altitude et métrage linéaire des conduites non communiqués. |
+| HYD-002 | Réserve occidentale | Réseau hydrique territorial | -2100 | 400 | 100 | 80 | Non attesté | Non mesuré | Construction confirmée 09h23–09h29 à l’implantation dimensionnée 09h19. Exploitation : Remplissage. Altitude et métrage linéaire des conduites non communiqués. |
+| HYD-003 | Réserve orientale | Réseau hydrique territorial | 1500 | 400 | 80 | 60 | Non attesté | Non mesuré | Construction confirmée 09h23–09h29 à l’implantation dimensionnée 09h19. Exploitation : Remplissage. Altitude et métrage linéaire des conduites non communiqués. |
+| HYD-004 | Centrale agricole | Réseau hydrique territorial | -1650 | 1500 | 120 | 100 | Non attesté | Non mesuré | Construction confirmée 09h23–09h29 à l’implantation dimensionnée 09h19. Exploitation : Mise en service. Altitude et métrage linéaire des conduites non communiqués. |
+| HYD-005 | Réserve agricole | Réseau hydrique territorial | -1850 | 1500 | 100 | 80 | Non attesté | Non mesuré | Construction confirmée 09h23–09h29 à l’implantation dimensionnée 09h19. Exploitation : Remplissage. Altitude et métrage linéaire des conduites non communiqués. |
+| HYD-006 | Centrale artisanale | Réseau hydrique territorial | 900 | -700 | 100 | 80 | Non attesté | Non mesuré | Construction confirmée 09h23–09h29 à l’implantation dimensionnée 09h19. Exploitation : Mise en service. Altitude et métrage linéaire des conduites non communiqués. |
+| HYD-007 | Assainissement domestique | Réseau hydrique territorial | -1800 | -1600 | 160 | 120 | Non attesté | Non mesuré | Construction confirmée 09h23–09h29 à l’implantation dimensionnée 09h19. Exploitation : Essais. Altitude et métrage linéaire des conduites non communiqués. |
+| HYD-008 | Assainissement industriel | Réseau hydrique territorial | 1800 | -900 | 160 | 120 | Non attesté | Non mesuré | Construction confirmée 09h23–09h29 à l’implantation dimensionnée 09h19. Exploitation : Essais. Altitude et métrage linéaire des conduites non communiqués. |
+| HYD-009 | Réservoir montagneux | Réseau hydrique territorial | 18200 | 24250 | 40 | 30 | Non attesté | Non mesuré | Construction confirmée 09h23–09h29 à l’implantation dimensionnée 09h19. Exploitation : Remplissage. Altitude et métrage linéaire des conduites non communiqués. |
 
 ## Route du chalet
 | X départ | Y départ | X arrivée | Y arrivée |
@@ -199,6 +208,20 @@ Canon : 17 avril 1298 · 09h09 · révision f7a8f97a863a880a · actualisation 20
 | 17 avril 1298 · 09h09 | BOT-001 | CONSTRUIT | 48 ha (800×600 m), X −1000 Y +1500, neuf secteurs, réseaux locaux et serres opérationnels. |
 | 17 avril 1298 · 09h09 | BOT-001-BAN | CONSTRUIT | 2 ha inclus, X −1300 Y +1250, stock nul, conservation permanente active. |
 | 17 avril 1298 · 09h09 | RTE-001 à RTE-010 | CONNECTÉ / MODERNISÉ | Réseau et lampadaires achevés ; métrage des nouveaux axes et positions des lampadaires non consolidés. |
+| 17 avril 1298 · 09h13 | RTE-001 à RTE-010 | MÉTRÉS CONFIRMÉS | 63 187 m au total, 10,5 km nouvelles voies extérieures. REG-ROUTE-001 actif ; intersections et lampadaires encore à détailler. |
+| 17 avril 1298 · 09h29 | HYD-001 | CONSTRUIT | Centrale principale : centre X -1800 / Y 400 ; 160 × 120 m ; Mise en service. |
+| 17 avril 1298 · 09h29 | HYD-002 | CONSTRUIT | Réserve occidentale : centre X -2100 / Y 400 ; 100 × 80 m ; Remplissage. |
+| 17 avril 1298 · 09h29 | HYD-003 | CONSTRUIT | Réserve orientale : centre X 1500 / Y 400 ; 80 × 60 m ; Remplissage. |
+| 17 avril 1298 · 09h29 | HYD-004 | CONSTRUIT | Centrale agricole : centre X -1650 / Y 1500 ; 120 × 100 m ; Mise en service. |
+| 17 avril 1298 · 09h29 | HYD-005 | CONSTRUIT | Réserve agricole : centre X -1850 / Y 1500 ; 100 × 80 m ; Remplissage. |
+| 17 avril 1298 · 09h29 | HYD-006 | CONSTRUIT | Centrale artisanale : centre X 900 / Y -700 ; 100 × 80 m ; Mise en service. |
+| 17 avril 1298 · 09h29 | HYD-007 | CONSTRUIT | Assainissement domestique : centre X -1800 / Y -1600 ; 160 × 120 m ; Essais. |
+| 17 avril 1298 · 09h29 | HYD-008 | CONSTRUIT | Assainissement industriel : centre X 1800 / Y -900 ; 160 × 120 m ; Essais. |
+| 17 avril 1298 · 09h29 | HYD-009 | CONSTRUIT | Réservoir montagneux : centre X 18200 / Y 24250 ; 40 × 30 m ; Remplissage. |
+| 17 avril 1298 · 09h29 | HYD-001 (réseau territorial) | CONSTRUIT / MISE EN SERVICE | Six circuits indépendants, neuf ouvrages, raccordements réalisés, galeries installées. 12 000 m³/j et 60 000 m³ nominaux ; débits durables, potabilité, volumes réels, métrés en consolidation. |
+| 17 avril 1298 · 09h29 | N | AMÉNAGÉ | Chalet Nerys sanitaire installé, surface 252 m² préservée. Eau chaude après validation locale. |
+| 17 avril 1298 · 09h29 | X5 | AMÉNAGÉ | Maison aethérienne I adaptée sans changement de surface 80 m². |
+| 17 avril 1298 · 09h29 | R0 | AMÉNAGÉ | Appartements résidentiels identifiés adaptés sans transformer salles historiques, archives ni salon Maeris. |
 
 
 [Plan original PDF historique](/atlas-original.pdf) · [Plan de masse PNG historique](/citadelle-original.png)
@@ -240,14 +263,51 @@ Banque (incluse dans 48 ha) : {"area_ha":2,"center_x":-1300,"center_y":1250,"com
 | ID | Destination | État | Longueur (m) | Ponts | Lampadaires |
 | --- | --- | --- | --- | --- | --- |
 | RTE-001 | Chalet Nerys | Modernisée | 46447 | 4 | Non attesté |
-| RTE-002 | Complexe alimentaire | Connecté | Non attesté | Non attesté | Non attesté |
-| RTE-003 | Jardins d’Issen | Connecté | Non attesté | Non attesté | Non attesté |
-| RTE-004 | Complexe botanique | Connecté | Non attesté | Non attesté | Non attesté |
-| RTE-005 | Laboratoire biologique | Connecté | Non attesté | Non attesté | Non attesté |
-| RTE-006 | Laboratoire spirituel | Connecté | Non attesté | Non attesté | Non attesté |
-| RTE-007 | Sanctuaire des Soleils noirs | Connecté | Non attesté | Non attesté | Non attesté |
-| RTE-008 | Sanctuaire spirituel souverain | Connecté | Non attesté | Non attesté | Non attesté |
-| RTE-009 | Maison aethérienne I | Connecté | Non attesté | Non attesté | Non attesté |
-| RTE-010 | Réseau intérieur de la citadelle | Modernisée | Non attesté | Non attesté | Non attesté |
+| RTE-002 | Complexe alimentaire | Connecté | 310 | Non attesté | Non attesté |
+| RTE-003 | Jardins d’Issen | Connecté | 560 | Non attesté | Non attesté |
+| RTE-004 | Complexe botanique | Connecté | 620 | Non attesté | Non attesté |
+| RTE-005 | Laboratoire biologique | Connecté | 910 | Non attesté | Non attesté |
+| RTE-006 | Laboratoire spirituel | Connecté | 1040 | Non attesté | Non attesté |
+| RTE-007 | Sanctuaire des Soleils noirs | Connecté | 2860 | Non attesté | Non attesté |
+| RTE-008 | Sanctuaire spirituel souverain | Connecté | 2780 | Non attesté | Non attesté |
+| RTE-009 | Maison aethérienne I | Connecté | 1420 | Non attesté | Non attesté |
+| RTE-010 | Réseau intérieur de la citadelle | Modernisée | 6240 | Non attesté | Non attesté |
 
-Les tracés des nouvelles voies et le décompte individuel des lampadaires ne sont pas attestés ; ne pas inventer.
+Les longueurs individuelles sont attestées à 09h13 ; coordonnées des nouveaux tracés et décompte des lampadaires non communiqués. Ne pas inventer.
+
+## Réseau hydrique territorial — construit
+**12 000 m³/j et 60 000 m³ nominaux ; débits durables, volumes réels et métrés linéaires non communiqués.**
+
+| ID | Installation | X (m) | Y (m) | largeur (m) | longueur (m) | Exploitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| HYD-001 | Centrale principale | -1800 | 400 | 160 | 120 | Mise en service |
+| HYD-002 | Réserve occidentale | -2100 | 400 | 100 | 80 | Remplissage |
+| HYD-003 | Réserve orientale | 1500 | 400 | 80 | 60 | Remplissage |
+| HYD-004 | Centrale agricole | -1650 | 1500 | 120 | 100 | Mise en service |
+| HYD-005 | Réserve agricole | -1850 | 1500 | 100 | 80 | Remplissage |
+| HYD-006 | Centrale artisanale | 900 | -700 | 100 | 80 | Mise en service |
+| HYD-007 | Assainissement domestique | -1800 | -1600 | 160 | 120 | Essais |
+| HYD-008 | Assainissement industriel | 1800 | -900 | 160 | 120 | Essais |
+| HYD-009 | Réservoir montagneux | 18200 | 24250 | 40 | 30 | Remplissage |
+
+| Circuit | Fonction | État | Diamètre proposé (mm) | Profondeur proposée (m) |
+| --- | --- | --- | --- | --- |
+| HYD-POT | Eau potable | Premières sections opérationnelles | [200, 400] | [2, 4] |
+| HYD-AGR | Irrigation agricole | Opérationnel | [400, 800] | [2, 4] |
+| HYD-ART | Alimentation artisanale | Opérationnel | [200, 400] | [2, 4] |
+| HYD-DOM | Assainissement domestique | Mise en service progressive | [300, 600] | [4, 6] |
+| HYD-IND | Assainissement industriel | Contrôles en cours | [300, 600] | [4, 6] |
+| HYD-PLU | Collecte pluviale | Opérationnel | [400, 1000] | Selon relief |
+
+| Secteur | Distribution nominale m³/j | Réserve nominale m³ |
+| --- | --- | --- |
+| Potable et résidentiel | 3000 | 15000 |
+| Agriculture | 7000 | 35000 |
+| Artisanat | 1800 | 9000 |
+| Chalet / montagne | 200 | 1000 |
+
+Galeries : {"additional_access":"Intersections","central_passage_width_m":2.6,"compartments":"Eau propre, assainissement, énergie supérieure isolée","drainage":"Indépendant","incident_containment":"Automatique","maintenance_access_spacing_m":100,"measured_linear_length_m":null,"outside_height_m":3.6,"outside_width_m":6,"royal_circuits":"Préservés, pas de contournement des protections","secondary_dimensions":"Adaptatives","ventilation_light":"Automatiques"}
+
+Raccordements : {"Casernes":"Réalisé","Chalet Nerys":"Réalisé","Complexe botanique":"Réalisé","Entrepôts alimentaires":"Réalisé","Forges et ateliers":"Réalisé","Jardins d’Issen":"Réalisé","Laboratoire biologique":"Réalisé","Laboratoire spirituel":"Réalisé","Maison aethérienne I":"Réalisé","Palais royal":"Réalisé","Sanctuaires":"Raccordement périphérique sécurisé","Écuries":"Réalisé"}
+
+Sanitaires : {"automatic_connection":"Proposition routes, eau, énergie, assainissement ; validation souveraine obligatoire.","equipment":["Eau chaude/froide","Lavabo","Baignoire","Douche","Toilettes hydrauliques","Évier","Prévention brûlures/fuites","Restauration native"],"existing_adaptations":{"Appartements résidentiels du palais":"Adaptations compatibles ; salles historiques/archives/salon Maeris préservés","Chalet Nerys":"252 m² inchangés ; équipements installés, mobilier, garde-manger et confidentialité préservés","Maison aethérienne I":"80 m² inchangés"},"hot_water_note":"Disponible après validation locale potabilité et évacuation","id":"STD-SAN-001","public_buildings_created":false,"public_standards":{"STD-PUB-001":"Bains publics","STD-PUB-002":"Lavoirs","STD-PUB-003":"Sanitaires collectifs","STD-PUB-004":"Fontaines publiques"},"source":"C23 09h23–09h29","status":"ACTIF / INSTANCIÉ"}

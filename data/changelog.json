@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "f7a8f97a863a880a",
-  "codex_version": "6",
-  "updated_at_utc": "2026-12-28T14:51:24+00:00",
-  "date_rp": "17 avril 1298 · 09h09",
+  "revision": "4add7d4fccf6088a",
+  "codex_version": "7",
+  "updated_at_utc": "2026-12-28T15:10:27+00:00",
+  "date_rp": "17 avril 1298 · 09h29",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -45,6 +45,12 @@
       "date_rp": "17 avril 1298 · 09h09",
       "version": "06",
       "event": "18 commandes ; BOT-001, BOT-001-BAN et réseau RTE-001–010 confirmés ; standards routes/lampes et botanique, délégation Issen, programme prêt sans spécimens. Outils Atlas.",
+      "type": "Canon + documentation"
+    },
+    {
+      "date_rp": "17 avril 1298 · 09h29",
+      "version": "07",
+      "event": "19 commandes ; 10 standards et 1 registre ; réseau routier 63,187 km mesuré, 9 ouvrages hydriques et 6 circuits construits, galeries et sanitaires, collecte Issen en cours. Aucun métrage non communiqué inventé.",
       "type": "Canon + documentation"
     }
   ],

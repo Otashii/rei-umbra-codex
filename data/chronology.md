@@ -1,6 +1,6 @@
 # Chronologie
 
-Canon : 17 avril 1298 · 09h09 · révision f7a8f97a863a880a · actualisation 2026-12-28T14:51:24+00:00. Lecture seule.
+Canon : 17 avril 1298 · 09h29 · révision 4add7d4fccf6088a · actualisation 2026-12-28T15:10:27+00:00. Lecture seule.
 
 | Date | Événement | Résultat | Source |
 | --- | --- | --- | --- |
@@ -23,6 +23,10 @@ Canon : 17 avril 1298 · 09h09 · révision f7a8f97a863a880a · actualisation 20
 | 17 avr. 1298 · 08h51–08h55 | Études botaniques et temporelles | Prévisualisation 48 ha ; coefficients végétaux étudiés, pas encore validés. | C23 |
 | 17 avr. 1298 · 09h01–09h09 | Complexe botanique et banque | BOT-001 construit, banque 2 ha active sans stock, programme prêt, délégation Issen. | C23 |
 | 17 avr. 1298 · 09h09 | Voirie territoriale | 10 axes connectés/modernisés, éclairage natif activé, métrés nouveaux en attente. | C23 |
+| 17 avr. 1298 · 09h09–09h13 | Registre routier et collecte | REG-ROUTE-001, 63 187 m et mission BOT-COL-001. | C23 |
+| 17 avr. 1298 · 09h13–09h19 | Entretien et végétalisation | STD-ROUTE-002, STD-VEG-001 et STD-ARCH-REST-001 actifs ; aucune plantation. | C23 |
+| 17 avr. 1298 · 09h19–09h23 | Dimensionnement hydrique | STD-HYD-001 et projet neuf ouvrages, nominal 12 000 m³/j. | C23 |
+| 17 avr. 1298 · 09h23–09h29 | Réseau hydrique et assainissement | HYD-001 exécuté, neuf ouvrages, six circuits, galeries et sanitaires. Remplissage et contrôles. | C23 |
 
 ## Journal des Liens
 | Date | Total | Événement | Source |

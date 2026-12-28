@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "f7a8f97a863a880a",
-  "codex_version": "6",
-  "updated_at_utc": "2026-12-28T14:51:24+00:00",
-  "date_rp": "17 avril 1298 · 09h09",
+  "revision": "4add7d4fccf6088a",
+  "codex_version": "7",
+  "updated_at_utc": "2026-12-28T15:10:27+00:00",
+  "date_rp": "17 avril 1298 · 09h29",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -211,7 +211,7 @@
           "id": "RTE-002",
           "destination": "Complexe alimentaire",
           "state": "Connecté",
-          "length_m": null,
+          "length_m": 310,
           "bridge_count": null,
           "route_geometry": null,
           "streetlight_count": null
@@ -220,7 +220,7 @@
           "id": "RTE-003",
           "destination": "Jardins d’Issen",
           "state": "Connecté",
-          "length_m": null,
+          "length_m": 560,
           "bridge_count": null,
           "route_geometry": null,
           "streetlight_count": null
@@ -229,7 +229,7 @@
           "id": "RTE-004",
           "destination": "Complexe botanique",
           "state": "Connecté",
-          "length_m": null,
+          "length_m": 620,
           "bridge_count": null,
           "route_geometry": null,
           "streetlight_count": null
@@ -238,7 +238,7 @@
           "id": "RTE-005",
           "destination": "Laboratoire biologique",
           "state": "Connecté",
-          "length_m": null,
+          "length_m": 910,
           "bridge_count": null,
           "route_geometry": null,
           "streetlight_count": null
@@ -247,7 +247,7 @@
           "id": "RTE-006",
           "destination": "Laboratoire spirituel",
           "state": "Connecté",
-          "length_m": null,
+          "length_m": 1040,
           "bridge_count": null,
           "route_geometry": null,
           "streetlight_count": null
@@ -256,7 +256,7 @@
           "id": "RTE-007",
           "destination": "Sanctuaire des Soleils noirs",
           "state": "Connecté",
-          "length_m": null,
+          "length_m": 2860,
           "bridge_count": null,
           "route_geometry": null,
           "streetlight_count": null
@@ -265,7 +265,7 @@
           "id": "RTE-008",
           "destination": "Sanctuaire spirituel souverain",
           "state": "Connecté",
-          "length_m": null,
+          "length_m": 2780,
           "bridge_count": null,
           "route_geometry": null,
           "streetlight_count": null
@@ -274,7 +274,7 @@
           "id": "RTE-009",
           "destination": "Maison aethérienne I",
           "state": "Connecté",
-          "length_m": null,
+          "length_m": 1420,
           "bridge_count": null,
           "route_geometry": null,
           "streetlight_count": null
@@ -283,13 +283,56 @@
           "id": "RTE-010",
           "destination": "Réseau intérieur de la citadelle",
           "state": "Modernisée",
-          "length_m": null,
+          "length_m": 6240,
           "bridge_count": null,
           "route_geometry": null,
           "streetlight_count": null
         }
       ],
-      "source": "C23 09h01–09h09 ; tracés nouveaux et quantité de lampadaires non mesurés"
+      "source": "C23 09h09–09h19 ; longueurs exactes, métrés individuels intersections/ouvrages/lampadaires en consolidation ; coordonnées XYZ des tracés nouveaux non communiquées.",
+      "total_length_m": 63187,
+      "new_external_length_m": 10500,
+      "registry": "REG-ROUTE-001",
+      "restoration_standard": "STD-ROUTE-002",
+      "vegetalisation_standard": "STD-VEG-001",
+      "vegetalisation_status": "Standard enregistré, aucune plantation effectuée ; stocks disponibles nécessaires",
+      "automatic_connection": "Proposition et prévisualisation automatiques ; validation souveraine obligatoire",
+      "bridges": [
+        {
+          "id": "P1",
+          "x": 3500,
+          "y": 4100,
+          "z": 128,
+          "length_m": 36
+        },
+        {
+          "id": "P2",
+          "x": 7500,
+          "y": 9100,
+          "z": 310,
+          "length_m": 84
+        },
+        {
+          "id": "P3",
+          "x": 12200,
+          "y": 12600,
+          "z": 482,
+          "length_m": 52
+        },
+        {
+          "id": "P4",
+          "x": 14600,
+          "y": 17200,
+          "z": 743,
+          "length_m": 28
+        }
+      ],
+      "vegetalisation_profiles": {
+        "Rural": "Herbe, fleurs sauvages, arbres espacés",
+        "Forestier": "Arbres, arbustes, fougères",
+        "Urbain": "Alignements réguliers, massifs entretenus",
+        "Montagneux": "Herbacées et végétaux stabilisant talus"
+      }
     },
     "botanical_program": {
       "id": "PROJ-BOT-EXP-001",
@@ -317,6 +360,306 @@
         "Maturation ornementale": "Taille ou floraison souhaitée",
         "Multiplication végétative": "Bouture enracinée et viable"
       }
+    },
+    "hydraulic_network": {
+      "id": "HYD-001",
+      "previous_project_id": "PROJ-HYD-001",
+      "standard": "STD-HYD-001",
+      "gallery_standard": "STD-GAL-001",
+      "state": "Construit, mise en service progressive",
+      "nominal_distribution_m3_day": 12000,
+      "nominal_storage_m3": 60000,
+      "planned_extension_distribution_m3_day": 36000,
+      "actual_storage_m3": null,
+      "sustainable_flow_m3_day": null,
+      "supply_basins": [
+        "Plaine occidentale",
+        "Ressources souterraines orientales",
+        "Massif montagneux Chalet Nerys"
+      ],
+      "installations": [
+        {
+          "id": "HYD-001",
+          "name": "Centrale principale",
+          "x": -1800,
+          "y": 400,
+          "width_m": 160,
+          "length_m": 120,
+          "construction": "Terminée",
+          "operation": "Mise en service",
+          "z_m": null
+        },
+        {
+          "id": "HYD-002",
+          "name": "Réserve occidentale",
+          "x": -2100,
+          "y": 400,
+          "width_m": 100,
+          "length_m": 80,
+          "construction": "Terminée",
+          "operation": "Remplissage",
+          "z_m": null
+        },
+        {
+          "id": "HYD-003",
+          "name": "Réserve orientale",
+          "x": 1500,
+          "y": 400,
+          "width_m": 80,
+          "length_m": 60,
+          "construction": "Terminée",
+          "operation": "Remplissage",
+          "z_m": null
+        },
+        {
+          "id": "HYD-004",
+          "name": "Centrale agricole",
+          "x": -1650,
+          "y": 1500,
+          "width_m": 120,
+          "length_m": 100,
+          "construction": "Terminée",
+          "operation": "Mise en service",
+          "z_m": null
+        },
+        {
+          "id": "HYD-005",
+          "name": "Réserve agricole",
+          "x": -1850,
+          "y": 1500,
+          "width_m": 100,
+          "length_m": 80,
+          "construction": "Terminée",
+          "operation": "Remplissage",
+          "z_m": null
+        },
+        {
+          "id": "HYD-006",
+          "name": "Centrale artisanale",
+          "x": 900,
+          "y": -700,
+          "width_m": 100,
+          "length_m": 80,
+          "construction": "Terminée",
+          "operation": "Mise en service",
+          "z_m": null
+        },
+        {
+          "id": "HYD-007",
+          "name": "Assainissement domestique",
+          "x": -1800,
+          "y": -1600,
+          "width_m": 160,
+          "length_m": 120,
+          "construction": "Terminée",
+          "operation": "Essais",
+          "z_m": null
+        },
+        {
+          "id": "HYD-008",
+          "name": "Assainissement industriel",
+          "x": 1800,
+          "y": -900,
+          "width_m": 160,
+          "length_m": 120,
+          "construction": "Terminée",
+          "operation": "Essais",
+          "z_m": null
+        },
+        {
+          "id": "HYD-009",
+          "name": "Réservoir montagneux",
+          "x": 18200,
+          "y": 24250,
+          "width_m": 40,
+          "length_m": 30,
+          "construction": "Terminée",
+          "operation": "Remplissage",
+          "z_m": null
+        }
+      ],
+      "capacity_by_sector": [
+        {
+          "sector": "Potable et résidentiel",
+          "distribution_m3_day": 3000,
+          "reserve_m3": 15000
+        },
+        {
+          "sector": "Agriculture",
+          "distribution_m3_day": 7000,
+          "reserve_m3": 35000
+        },
+        {
+          "sector": "Artisanat",
+          "distribution_m3_day": 1800,
+          "reserve_m3": 9000
+        },
+        {
+          "sector": "Chalet / montagne",
+          "distribution_m3_day": 200,
+          "reserve_m3": 1000
+        }
+      ],
+      "circuits": [
+        {
+          "id": "HYD-POT",
+          "function": "Eau potable",
+          "status": "Premières sections opérationnelles",
+          "proposed_diameter_mm": [
+            200,
+            400
+          ],
+          "proposed_depth_m": [
+            2,
+            4
+          ]
+        },
+        {
+          "id": "HYD-AGR",
+          "function": "Irrigation agricole",
+          "status": "Opérationnel",
+          "proposed_diameter_mm": [
+            400,
+            800
+          ],
+          "proposed_depth_m": [
+            2,
+            4
+          ]
+        },
+        {
+          "id": "HYD-ART",
+          "function": "Alimentation artisanale",
+          "status": "Opérationnel",
+          "proposed_diameter_mm": [
+            200,
+            400
+          ],
+          "proposed_depth_m": [
+            2,
+            4
+          ]
+        },
+        {
+          "id": "HYD-DOM",
+          "function": "Assainissement domestique",
+          "status": "Mise en service progressive",
+          "proposed_diameter_mm": [
+            300,
+            600
+          ],
+          "proposed_depth_m": [
+            4,
+            6
+          ]
+        },
+        {
+          "id": "HYD-IND",
+          "function": "Assainissement industriel",
+          "status": "Contrôles en cours",
+          "proposed_diameter_mm": [
+            300,
+            600
+          ],
+          "proposed_depth_m": [
+            4,
+            6
+          ]
+        },
+        {
+          "id": "HYD-PLU",
+          "function": "Collecte pluviale",
+          "status": "Opérationnel",
+          "proposed_diameter_mm": [
+            400,
+            1000
+          ],
+          "proposed_depth_m": "Selon relief"
+        }
+      ],
+      "independent_circuits": true,
+      "nominal_pipe_dimensions_note": "Diamètres et profondeurs proposés à 09h19 ; longueurs et profils réels restent non communiqués après construction.",
+      "connections": {
+        "Palais royal": "Réalisé",
+        "Casernes": "Réalisé",
+        "Écuries": "Réalisé",
+        "Forges et ateliers": "Réalisé",
+        "Entrepôts alimentaires": "Réalisé",
+        "Jardins d’Issen": "Réalisé",
+        "Complexe botanique": "Réalisé",
+        "Laboratoire biologique": "Réalisé",
+        "Laboratoire spirituel": "Réalisé",
+        "Maison aethérienne I": "Réalisé",
+        "Chalet Nerys": "Réalisé",
+        "Sanctuaires": "Raccordement périphérique sécurisé"
+      },
+      "gallery": {
+        "outside_width_m": 6,
+        "outside_height_m": 3.6,
+        "central_passage_width_m": 2.6,
+        "maintenance_access_spacing_m": 100,
+        "additional_access": "Intersections",
+        "secondary_dimensions": "Adaptatives",
+        "compartments": "Eau propre, assainissement, énergie supérieure isolée",
+        "ventilation_light": "Automatiques",
+        "drainage": "Indépendant",
+        "incident_containment": "Automatique",
+        "royal_circuits": "Préservés, pas de contournement des protections",
+        "measured_linear_length_m": null
+      },
+      "mineral_filtration": "Active",
+      "biological_treatment": "Microorganismes spécifiques à introduire",
+      "reservoirs": "Remplissage régulé, pas instantané",
+      "energy": "Énergie native, 0 mana/h, aucun prélèvement Soleil noir",
+      "source": "C23 09h19–09h29"
+    },
+    "sanitary_standard": {
+      "id": "STD-SAN-001",
+      "status": "ACTIF / INSTANCIÉ",
+      "equipment": [
+        "Eau chaude/froide",
+        "Lavabo",
+        "Baignoire",
+        "Douche",
+        "Toilettes hydrauliques",
+        "Évier",
+        "Prévention brûlures/fuites",
+        "Restauration native"
+      ],
+      "existing_adaptations": {
+        "Chalet Nerys": "252 m² inchangés ; équipements installés, mobilier, garde-manger et confidentialité préservés",
+        "Maison aethérienne I": "80 m² inchangés",
+        "Appartements résidentiels du palais": "Adaptations compatibles ; salles historiques/archives/salon Maeris préservés"
+      },
+      "hot_water_note": "Disponible après validation locale potabilité et évacuation",
+      "public_standards": {
+        "STD-PUB-001": "Bains publics",
+        "STD-PUB-002": "Lavoirs",
+        "STD-PUB-003": "Sanitaires collectifs",
+        "STD-PUB-004": "Fontaines publiques"
+      },
+      "public_buildings_created": false,
+      "automatic_connection": "Proposition routes, eau, énergie, assainissement ; validation souveraine obligatoire.",
+      "source": "C23 09h23–09h29"
+    },
+    "botanical_collection": {
+      "id": "BOT-COL-001",
+      "manager": "Issen",
+      "support": "Voss",
+      "location": "Confins · secteur sécurisé autour des Pierres Muettes",
+      "state": "Prélèvements en cours",
+      "first_lots": "Attendus avant fin de matinée, conditionnel",
+      "types": [
+        "Herbacées",
+        "Graines",
+        "Jeunes plants",
+        "Boutures",
+        "Plantes sauvages",
+        "Mousses et fougères",
+        "Échantillons de sol"
+      ],
+      "seed_bank_stock": 0,
+      "source": "C23 09h09–09h29"
     }
   },
   "structures": [
@@ -1367,7 +1710,7 @@
       "mx": "120",
       "my": "80",
       "z": "8",
-      "description": "Galerie privée au sud",
+      "description": "Galerie privée au sud Appartements résidentiels adaptés au standard sanitaire 09h29, archives et salon Maeris exclus.",
       "group": "Palais • niveaux supérieurs"
     },
     {
@@ -1971,7 +2314,7 @@
       "mx": "10",
       "my": "8",
       "z": "-6",
-      "description": "Plain-pied, entrée sud ; conservée, coordonnées inchangées après naturalisation du secteur.",
+      "description": "Plain-pied, entrée sud ; conservée, coordonnées inchangées après naturalisation du secteur. Sanitaires intégrés 09h29, surface 80 m² inchangée.",
       "group": "Jardins, témoins et maison"
     },
     {
@@ -2041,7 +2384,7 @@
       "mx": "12",
       "my": "10",
       "z": "1860",
-      "description": "Façade sud • deux niveaux de 120 m²",
+      "description": "Façade sud • deux niveaux de 120 m² Sanitaires STD-SAN-001 installés 09h29 ; 252 m² inchangés, confidentialité et mobilier préservés, eau chaude après validation locale.",
       "group": "Chalet • surfaces de plancher brutes"
     },
     {
@@ -2111,7 +2454,7 @@
       "mx": "4",
       "my": "4",
       "z": "1860",
-      "description": "Accès direct à N4",
+      "description": "Accès direct à N4 Évier actualisé, eau chaude/froide après validation locale.",
       "group": "Chalet • surfaces de plancher brutes"
     },
     {
@@ -2139,7 +2482,7 @@
       "mx": "3",
       "my": "4",
       "z": "1860",
-      "description": "Accès intérieur",
+      "description": "Accès intérieur Baignoire, douche, lavabo, toilettes installés ; aucun métrage intérieur révisé.",
       "group": "Chalet • surfaces de plancher brutes"
     },
     {
@@ -2417,6 +2760,132 @@
       "z": "Non mesuré",
       "description": "2 ha INCLUS dans 48 ha ; conservation permanente active, ×1, stock 0, compartiments patrimonial/reproductif/distributif. Extension souterraine possible, non créée. C23 09h01–09h09.",
       "group": "Complexe botanique • détail des volumes"
+    },
+    {
+      "id": "HYD-001",
+      "name": "Centrale principale",
+      "x": -1800,
+      "y": 400,
+      "dx": 160,
+      "dy": 120,
+      "diameter": null,
+      "mx": "160",
+      "my": "120",
+      "z": "Non mesuré",
+      "description": "Construction confirmée 09h23–09h29 à l’implantation dimensionnée 09h19. Exploitation : Mise en service. Altitude et métrage linéaire des conduites non communiqués.",
+      "group": "Réseau hydrique territorial"
+    },
+    {
+      "id": "HYD-002",
+      "name": "Réserve occidentale",
+      "x": -2100,
+      "y": 400,
+      "dx": 100,
+      "dy": 80,
+      "diameter": null,
+      "mx": "100",
+      "my": "80",
+      "z": "Non mesuré",
+      "description": "Construction confirmée 09h23–09h29 à l’implantation dimensionnée 09h19. Exploitation : Remplissage. Altitude et métrage linéaire des conduites non communiqués.",
+      "group": "Réseau hydrique territorial"
+    },
+    {
+      "id": "HYD-003",
+      "name": "Réserve orientale",
+      "x": 1500,
+      "y": 400,
+      "dx": 80,
+      "dy": 60,
+      "diameter": null,
+      "mx": "80",
+      "my": "60",
+      "z": "Non mesuré",
+      "description": "Construction confirmée 09h23–09h29 à l’implantation dimensionnée 09h19. Exploitation : Remplissage. Altitude et métrage linéaire des conduites non communiqués.",
+      "group": "Réseau hydrique territorial"
+    },
+    {
+      "id": "HYD-004",
+      "name": "Centrale agricole",
+      "x": -1650,
+      "y": 1500,
+      "dx": 120,
+      "dy": 100,
+      "diameter": null,
+      "mx": "120",
+      "my": "100",
+      "z": "Non mesuré",
+      "description": "Construction confirmée 09h23–09h29 à l’implantation dimensionnée 09h19. Exploitation : Mise en service. Altitude et métrage linéaire des conduites non communiqués.",
+      "group": "Réseau hydrique territorial"
+    },
+    {
+      "id": "HYD-005",
+      "name": "Réserve agricole",
+      "x": -1850,
+      "y": 1500,
+      "dx": 100,
+      "dy": 80,
+      "diameter": null,
+      "mx": "100",
+      "my": "80",
+      "z": "Non mesuré",
+      "description": "Construction confirmée 09h23–09h29 à l’implantation dimensionnée 09h19. Exploitation : Remplissage. Altitude et métrage linéaire des conduites non communiqués.",
+      "group": "Réseau hydrique territorial"
+    },
+    {
+      "id": "HYD-006",
+      "name": "Centrale artisanale",
+      "x": 900,
+      "y": -700,
+      "dx": 100,
+      "dy": 80,
+      "diameter": null,
+      "mx": "100",
+      "my": "80",
+      "z": "Non mesuré",
+      "description": "Construction confirmée 09h23–09h29 à l’implantation dimensionnée 09h19. Exploitation : Mise en service. Altitude et métrage linéaire des conduites non communiqués.",
+      "group": "Réseau hydrique territorial"
+    },
+    {
+      "id": "HYD-007",
+      "name": "Assainissement domestique",
+      "x": -1800,
+      "y": -1600,
+      "dx": 160,
+      "dy": 120,
+      "diameter": null,
+      "mx": "160",
+      "my": "120",
+      "z": "Non mesuré",
+      "description": "Construction confirmée 09h23–09h29 à l’implantation dimensionnée 09h19. Exploitation : Essais. Altitude et métrage linéaire des conduites non communiqués.",
+      "group": "Réseau hydrique territorial"
+    },
+    {
+      "id": "HYD-008",
+      "name": "Assainissement industriel",
+      "x": 1800,
+      "y": -900,
+      "dx": 160,
+      "dy": 120,
+      "diameter": null,
+      "mx": "160",
+      "my": "120",
+      "z": "Non mesuré",
+      "description": "Construction confirmée 09h23–09h29 à l’implantation dimensionnée 09h19. Exploitation : Essais. Altitude et métrage linéaire des conduites non communiqués.",
+      "group": "Réseau hydrique territorial"
+    },
+    {
+      "id": "HYD-009",
+      "name": "Réservoir montagneux",
+      "x": 18200,
+      "y": 24250,
+      "dx": 40,
+      "dy": 30,
+      "diameter": null,
+      "mx": "40",
+      "my": "30",
+      "z": "Non mesuré",
+      "description": "Construction confirmée 09h23–09h29 à l’implantation dimensionnée 09h19. Exploitation : Remplissage. Altitude et métrage linéaire des conduites non communiqués.",
+      "group": "Réseau hydrique territorial"
     }
   ],
   "route": [
@@ -2605,6 +3074,90 @@
         }
       ],
       "portals": "3 interdimensionnels + 1 territorial inchangés, entretien 0."
+    },
+    {
+      "date_rp": "17 avril 1298 · 09h13",
+      "source": "C23 09h09–09h13",
+      "changes": [
+        {
+          "id": "RTE-001 à RTE-010",
+          "state": "MÉTRÉS CONFIRMÉS",
+          "detail": "63 187 m au total, 10,5 km nouvelles voies extérieures. REG-ROUTE-001 actif ; intersections et lampadaires encore à détailler."
+        }
+      ],
+      "portals": "Inchangés."
+    },
+    {
+      "date_rp": "17 avril 1298 · 09h29",
+      "source": "C23 09h19–09h29",
+      "changes": [
+        {
+          "id": "HYD-001",
+          "state": "CONSTRUIT",
+          "detail": "Centrale principale : centre X -1800 / Y 400 ; 160 × 120 m ; Mise en service."
+        },
+        {
+          "id": "HYD-002",
+          "state": "CONSTRUIT",
+          "detail": "Réserve occidentale : centre X -2100 / Y 400 ; 100 × 80 m ; Remplissage."
+        },
+        {
+          "id": "HYD-003",
+          "state": "CONSTRUIT",
+          "detail": "Réserve orientale : centre X 1500 / Y 400 ; 80 × 60 m ; Remplissage."
+        },
+        {
+          "id": "HYD-004",
+          "state": "CONSTRUIT",
+          "detail": "Centrale agricole : centre X -1650 / Y 1500 ; 120 × 100 m ; Mise en service."
+        },
+        {
+          "id": "HYD-005",
+          "state": "CONSTRUIT",
+          "detail": "Réserve agricole : centre X -1850 / Y 1500 ; 100 × 80 m ; Remplissage."
+        },
+        {
+          "id": "HYD-006",
+          "state": "CONSTRUIT",
+          "detail": "Centrale artisanale : centre X 900 / Y -700 ; 100 × 80 m ; Mise en service."
+        },
+        {
+          "id": "HYD-007",
+          "state": "CONSTRUIT",
+          "detail": "Assainissement domestique : centre X -1800 / Y -1600 ; 160 × 120 m ; Essais."
+        },
+        {
+          "id": "HYD-008",
+          "state": "CONSTRUIT",
+          "detail": "Assainissement industriel : centre X 1800 / Y -900 ; 160 × 120 m ; Essais."
+        },
+        {
+          "id": "HYD-009",
+          "state": "CONSTRUIT",
+          "detail": "Réservoir montagneux : centre X 18200 / Y 24250 ; 40 × 30 m ; Remplissage."
+        },
+        {
+          "id": "HYD-001 (réseau territorial)",
+          "state": "CONSTRUIT / MISE EN SERVICE",
+          "detail": "Six circuits indépendants, neuf ouvrages, raccordements réalisés, galeries installées. 12 000 m³/j et 60 000 m³ nominaux ; débits durables, potabilité, volumes réels, métrés en consolidation."
+        },
+        {
+          "id": "N",
+          "state": "AMÉNAGÉ",
+          "detail": "Chalet Nerys sanitaire installé, surface 252 m² préservée. Eau chaude après validation locale."
+        },
+        {
+          "id": "X5",
+          "state": "AMÉNAGÉ",
+          "detail": "Maison aethérienne I adaptée sans changement de surface 80 m²."
+        },
+        {
+          "id": "R0",
+          "state": "AMÉNAGÉ",
+          "detail": "Appartements résidentiels identifiés adaptés sans transformer salles historiques, archives ni salon Maeris."
+        }
+      ],
+      "portals": "3 interdimensionnels + 1 territorial inchangés ; entretien 0."
     }
   ],
   "historical_versions": [
@@ -2749,8 +3302,142 @@
       ],
       "source": "Chapitre 23 · 08h51",
       "note": "Propositions devenues BOT-001 et BOT-001-BAN lors de l’exécution à 09h01–09h09. Ne pas additionner."
+    },
+    {
+      "date_rp": "17 avril 1298 · 09h19",
+      "version": "Prévisualisation hydraulique",
+      "structures": [
+        {
+          "id": "HYD-001",
+          "name": "Centrale principale",
+          "x": -1800,
+          "y": 400,
+          "dx": 160,
+          "dy": 120,
+          "diameter": null,
+          "mx": "160",
+          "my": "120",
+          "z": "Non mesuré",
+          "description": "Prévisualisation avant construction (09h19)",
+          "group": "Réseau hydrique territorial"
+        },
+        {
+          "id": "HYD-002",
+          "name": "Réserve occidentale",
+          "x": -2100,
+          "y": 400,
+          "dx": 100,
+          "dy": 80,
+          "diameter": null,
+          "mx": "100",
+          "my": "80",
+          "z": "Non mesuré",
+          "description": "Prévisualisation avant construction (09h19)",
+          "group": "Réseau hydrique territorial"
+        },
+        {
+          "id": "HYD-003",
+          "name": "Réserve orientale",
+          "x": 1500,
+          "y": 400,
+          "dx": 80,
+          "dy": 60,
+          "diameter": null,
+          "mx": "80",
+          "my": "60",
+          "z": "Non mesuré",
+          "description": "Prévisualisation avant construction (09h19)",
+          "group": "Réseau hydrique territorial"
+        },
+        {
+          "id": "HYD-004",
+          "name": "Centrale agricole",
+          "x": -1650,
+          "y": 1500,
+          "dx": 120,
+          "dy": 100,
+          "diameter": null,
+          "mx": "120",
+          "my": "100",
+          "z": "Non mesuré",
+          "description": "Prévisualisation avant construction (09h19)",
+          "group": "Réseau hydrique territorial"
+        },
+        {
+          "id": "HYD-005",
+          "name": "Réserve agricole",
+          "x": -1850,
+          "y": 1500,
+          "dx": 100,
+          "dy": 80,
+          "diameter": null,
+          "mx": "100",
+          "my": "80",
+          "z": "Non mesuré",
+          "description": "Prévisualisation avant construction (09h19)",
+          "group": "Réseau hydrique territorial"
+        },
+        {
+          "id": "HYD-006",
+          "name": "Centrale artisanale",
+          "x": 900,
+          "y": -700,
+          "dx": 100,
+          "dy": 80,
+          "diameter": null,
+          "mx": "100",
+          "my": "80",
+          "z": "Non mesuré",
+          "description": "Prévisualisation avant construction (09h19)",
+          "group": "Réseau hydrique territorial"
+        },
+        {
+          "id": "HYD-007",
+          "name": "Assainissement domestique",
+          "x": -1800,
+          "y": -1600,
+          "dx": 160,
+          "dy": 120,
+          "diameter": null,
+          "mx": "160",
+          "my": "120",
+          "z": "Non mesuré",
+          "description": "Prévisualisation avant construction (09h19)",
+          "group": "Réseau hydrique territorial"
+        },
+        {
+          "id": "HYD-008",
+          "name": "Assainissement industriel",
+          "x": 1800,
+          "y": -900,
+          "dx": 160,
+          "dy": 120,
+          "diameter": null,
+          "mx": "160",
+          "my": "120",
+          "z": "Non mesuré",
+          "description": "Prévisualisation avant construction (09h19)",
+          "group": "Réseau hydrique territorial"
+        },
+        {
+          "id": "HYD-009",
+          "name": "Réservoir montagneux",
+          "x": 18200,
+          "y": 24250,
+          "dx": 40,
+          "dy": 30,
+          "diameter": null,
+          "mx": "40",
+          "my": "30",
+          "z": "Non mesuré",
+          "description": "Prévisualisation avant construction (09h19)",
+          "group": "Réseau hydrique territorial"
+        }
+      ],
+      "source": "C23 09h19–09h23",
+      "note": "Les neuf ouvrages cotés ont été matérialisés aux mêmes implantations à 09h23–09h29. Emprises historiques non additionnables."
     }
   ],
-  "atlas_source": "Chapitre 23 · 17 avril 1298 09h01–09h09",
+  "atlas_source": "Chapitre 23 · 17 avril 1298 09h23–09h29",
   "proposals": []
 }

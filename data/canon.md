@@ -1,6 +1,6 @@
 # État canonique général
 
-Canon : 17 avril 1298 · 09h09 · révision f7a8f97a863a880a · actualisation 2026-12-28T14:51:24+00:00. Lecture seule.
+Canon : 17 avril 1298 · 09h29 · révision 4add7d4fccf6088a · actualisation 2026-12-28T15:10:27+00:00. Lecture seule.
 
 **4878 Liens actifs · Mana 285/285 · Souverain : Rei Umbra.**
 

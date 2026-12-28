@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "f7a8f97a863a880a",
-  "codex_version": "6",
-  "updated_at_utc": "2026-12-28T14:51:24+00:00",
-  "date_rp": "17 avril 1298 · 09h09",
+  "revision": "4add7d4fccf6088a",
+  "codex_version": "7",
+  "updated_at_utc": "2026-12-28T15:10:27+00:00",
+  "date_rp": "17 avril 1298 · 09h29",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -45,7 +45,7 @@
     "validation": "Essai sans charge, zéro transfert réel autorisé"
   },
   "reseau": "Sous-sol principal à Z −9 m ; ramifications secondaires non métrées.",
-  "source": "C22 R411 ; C23 audit 08h00 et atlas 08h43 ; C23 09h09 : route/lampadaires et botanique 0 mana/h",
+  "source": "C22 R411 ; C23 audit 08h00 et atlas 08h43 ; C23 09h09 : route/lampadaires et botanique 0 mana/h ; C23 09h29 réseau hydrique et galeries 0 mana/h",
   "eclairage_routier": {
     "standard": "STD-LUM-001",
     "source": "Énergie native exclusivement",
@@ -53,5 +53,12 @@
     "soleil_noir": false,
     "state": "ACTIF",
     "counts": "Non mesurés"
+  },
+  "hydraulic": {
+    "state": "En service progressive",
+    "energy": "Native exclusivement",
+    "mana_h": 0,
+    "soleil_noir": false,
+    "source": "C23 09h19–09h29"
   }
 }

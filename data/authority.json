@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "f7a8f97a863a880a",
-  "codex_version": "6",
-  "updated_at_utc": "2026-12-28T14:51:24+00:00",
-  "date_rp": "17 avril 1298 · 09h09",
+  "revision": "4add7d4fccf6088a",
+  "codex_version": "7",
+  "updated_at_utc": "2026-12-28T15:10:27+00:00",
+  "date_rp": "17 avril 1298 · 09h29",
   "mode": "lecture seule",
   "rules": "CONSULTÉ ne signifie pas ACTIF. Les standards créés sans secteur désigné ne s’appliquent pas globalement.",
   "categories": [
@@ -3093,6 +3093,433 @@
       "historical": false,
       "copy_text": "Autorité de nécropole, connecter les infrastructures actuellement présente dans la parcelle Citadelle par le standard des routes de la nécropole",
       "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-143",
+      "group": "Voirie, hydraulique et urbanisme du 17 avril",
+      "name": "Créer registre routier dynamique intégral",
+      "status": "ACTIF / ENREGISTRÉ",
+      "detail": "REG-ROUTE-001 créé ; 10 axes, 63 187 m mesurés sans double comptage. Inventaire intersections, ouvrages secondaires et lampadaires encore en consolidation.",
+      "source": "C23 09h09–09h13",
+      "category_ids": [
+        "01",
+        "15",
+        "18",
+        "21"
+      ],
+      "topics": [
+        "territoire",
+        "architecture",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un registre routier dynamique intégral, identification individuelle des axes, coordonnées tridimensionnelles des tracés, longueurs exactes, intersections, altitudes, ponts, ouvrages, lampadaires, emprises et destinations, synchronisation avec l'Atlas dynamique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-144",
+      "group": "Voirie, hydraulique et urbanisme du 17 avril",
+      "name": "Étudier entretien permanent des routes",
+      "status": "CONSULTÉ",
+      "detail": "Faisabilité confirmée, 3 niveaux (usure, dégradation, destruction). Activation ultérieure STD-ROUTE-002.",
+      "source": "C23 09h09–09h13",
+      "category_ids": [
+        "03",
+        "09",
+        "13"
+      ],
+      "topics": [
+        "architecture",
+        "energie"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude de faisabilité d'un standard permanent d'entretien et de restauration des infrastructures routières natives, chaussées, fondations, ponts, drainage, signalisation et lampadaires, détection des dégradations, protection des occupants durant les interventions et alimentation énergétique native.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-145",
+      "group": "Voirie, hydraulique et urbanisme du 17 avril",
+      "name": "Préparer raccordement routier des futures constructions",
+      "status": "ACTIF / ENREGISTRÉ",
+      "detail": "Proposition automatique et prévisualisation ; modification possible Trent/Caeldran ; validation souveraine avant construction.",
+      "source": "C23 09h09–09h13",
+      "category_ids": [
+        "01",
+        "03",
+        "17",
+        "18"
+      ],
+      "topics": [
+        "territoire",
+        "architecture",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, intégration au standard architectural des futures infrastructures d'une proposition automatique de raccordement au réseau routier existant, optimisation des tracés, protection des installations, prévisualisation dans l'Atlas et validation souveraine avant construction.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-146",
+      "group": "Voirie, hydraulique et urbanisme du 17 avril",
+      "name": "Activer entretien routier permanent",
+      "status": "ACTIF / EXÉCUTÉ",
+      "detail": "STD-ROUTE-002 appliqué aux 10 axes et futures routes ; pavés, fondations, ponts, drainage, lampadaires, sécurité occupants ; 0 mana/h ; matériaux importés exclus si non compatibles.",
+      "source": "C23 09h13–09h16",
+      "category_ids": [
+        "03",
+        "09",
+        "13",
+        "18"
+      ],
+      "topics": [
+        "architecture",
+        "energie",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création et application permanente du standard d'entretien et de restauration des infrastructures routières natives, détection des dégradations, restauration des chaussées, fondations, ponts, drainage, signalisation et lampadaires, sécurisation préalable des interventions, protection des occupants, alimentation énergétique native, application aux réseaux actuels et futurs.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-147",
+      "group": "Voirie, hydraulique et urbanisme du 17 avril",
+      "name": "Étudier végétalisation des routes",
+      "status": "CONSULTÉ",
+      "detail": "4 profils compatibles ; végétaux issus de stocks disponibles, coefficients validés, protection racines/luminaires. Aucune plantation ; standard créé ensuite.",
+      "source": "C23 09h13–09h16",
+      "category_ids": [
+        "04",
+        "06",
+        "07"
+      ],
+      "topics": [
+        "biologie",
+        "climat",
+        "architecture"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude de faisabilité d'un standard de végétalisation des abords routiers, couverture herbacée, plantations florales et alignements d'arbres, protection des chaussées contre les racines, maintien de la visibilité, compatibilité avec les lampadaires et utilisation des végétaux disponibles dans le complexe botanique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-148",
+      "group": "Voirie, hydraulique et urbanisme du 17 avril",
+      "name": "Étudier entretien architectural permanent",
+      "status": "CONSULTÉ",
+      "detail": "Faisabilité confirmée pour ouvrages natifs, dernière version autorisée, historique protégé, vivants exclus ; activation ultérieure.",
+      "source": "C23 09h13–09h16",
+      "category_ids": [
+        "03",
+        "13",
+        "15"
+      ],
+      "topics": [
+        "architecture",
+        "savoir"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude de faisabilité d'un standard permanent d'entretien et de restauration des infrastructures architecturales natives, détection de l'usure, restauration selon les plans enregistrés, préservation des modifications autorisées, protection des occupants et alimentation énergétique native.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-149",
+      "group": "Voirie, hydraulique et urbanisme du 17 avril",
+      "name": "Créer standard végétalisation routière",
+      "status": "ACTIF / ENREGISTRÉ",
+      "detail": "STD-VEG-001, profils rural, forestier, urbain, montagneux ; irrigation et prévisualisation ; plantations en attente de stocks.",
+      "source": "C23 09h16–09h19",
+      "category_ids": [
+        "03",
+        "04",
+        "06",
+        "18"
+      ],
+      "topics": [
+        "biologie",
+        "architecture",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création du standard permanent de végétalisation routière, profils rural, forestier, urbain et montagneux, protection des fondations contre les racines, maintien de la visibilité et des dégagements lumineux, irrigation adaptative, utilisation exclusive des stocks végétaux disponibles, accélération selon les coefficients validés et prévisualisation des plantations dans l'Atlas dynamique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-150",
+      "group": "Voirie, hydraulique et urbanisme du 17 avril",
+      "name": "Activer restauration architecturale native",
+      "status": "ACTIF / EXÉCUTÉ",
+      "detail": "STD-ARCH-REST-001 appliqué aux constructions actuelles/futures ; plans autorisés, modifications historiques préservées, exclusion vivants, Liens, importés incompatibles ; pas invulnérable ; 0 mana/h.",
+      "source": "C23 09h16–09h19",
+      "category_ids": [
+        "03",
+        "09",
+        "13",
+        "15",
+        "18"
+      ],
+      "topics": [
+        "architecture",
+        "energie",
+        "automatisation",
+        "savoir"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création et application permanente du standard d'entretien et de restauration des infrastructures architecturales natives, restauration selon la dernière version autorisée des plans, préservation des modifications validées, références historiques protégées, sécurisation des interventions, exclusion des organismes vivants, des morts liés et des objets importés non compatibles, alimentation énergétique native.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-151",
+      "group": "Voirie, hydraulique et urbanisme du 17 avril",
+      "name": "Étudier réseau hydrique territorial intégral",
+      "status": "CONSULTÉ",
+      "detail": "PROJ-HYD-001 faisable ; six circuits séparés, captage, filtration, distribution, station de traitement. Biologie dépend des organismes importés. Aucun ouvrage à cet instant.",
+      "source": "C23 09h16–09h19",
+      "category_ids": [
+        "01",
+        "04",
+        "06",
+        "09",
+        "21"
+      ],
+      "topics": [
+        "territoire",
+        "geologie",
+        "architecture",
+        "energie"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude de faisabilité d'un réseau hydrique territorial intégral, captage, réserves, filtration, distribution d'eau potable, irrigation agricole, alimentation artisanale, évacuation et traitement des eaux usées, séparation des circuits, entretien natif et prévisualisation dans l'Atlas dynamique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-152",
+      "group": "Voirie, hydraulique et urbanisme du 17 avril",
+      "name": "Créer standard hydrique territorial",
+      "status": "ACTIF / ENREGISTRÉ",
+      "detail": "STD-HYD-001 : six circuits indépendants, pression, potabilité, fuites et contamination, restauration native ; ne mélange pas eaux usées et potable.",
+      "source": "C23 09h19–09h23",
+      "category_ids": [
+        "03",
+        "04",
+        "09",
+        "18"
+      ],
+      "topics": [
+        "architecture",
+        "geologie",
+        "energie",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de réseau hydrique territorial, séparation des circuits potables, agricoles, artisanaux, d'assainissement domestique, d'assainissement industriel et pluviaux, captage régulé, filtration, contrôle de potabilité, régulation de pression, détection des fuites, isolation des contaminations, restauration des conduites natives et alimentation énergétique native.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-153",
+      "group": "Voirie, hydraulique et urbanisme du 17 avril",
+      "name": "Dimensionner réseau PROJ-HYD-001",
+      "status": "CONSULTÉ / ENREGISTRÉ",
+      "detail": "9 implantations cotées, 12 000 m³/j nominal, 60 000 m³ stockage, extension envisagée 36 000 m³/j. Tracés et débits durables à consolider. Exécution ultérieure.",
+      "source": "C23 09h19–09h23",
+      "category_ids": [
+        "01",
+        "03",
+        "04",
+        "21"
+      ],
+      "topics": [
+        "territoire",
+        "geologie",
+        "architecture"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, dimensionnement intégral du projet PROJ-HYD-001, identification des ressources hydriques disponibles, implantation des centrales, réservoirs et stations de traitement, calcul des capacités actuelles et extensibles, tracés tridimensionnels des conduites, raccordement des infrastructures existantes, protection des fondations et circuits magiques, prévisualisation métrique dans l'Atlas dynamique sans construction.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-154",
+      "group": "Voirie, hydraulique et urbanisme du 17 avril",
+      "name": "Étudier galeries techniques souterraines",
+      "status": "CONSULTÉ",
+      "detail": "Modèle 6×3,60 m, passage 2,60 m ; compartimentation, accès 100 m, drainage, protection circuits royaux. Créé ultérieurement STD-GAL-001.",
+      "source": "C23 09h19–09h23",
+      "category_ids": [
+        "03",
+        "04",
+        "09",
+        "21"
+      ],
+      "topics": [
+        "architecture",
+        "geologie",
+        "energie"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude de faisabilité d'un standard de galeries techniques souterraines accessibles, compartimentation des réseaux hydriques, énergétiques et d'assainissement, ventilation, drainage, éclairage, accès de maintenance, protection des occupants et des fondations, compatibilité avec les infrastructures existantes et futures.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-155",
+      "group": "Voirie, hydraulique et urbanisme du 17 avril",
+      "name": "Étudier équipements sanitaires",
+      "status": "CONSULTÉ",
+      "detail": "Eau chaude/froide, équipements résidentiels et publics, ventilation, raccordement, chauffage natif compatibles. Aucune matérialisation à ce stade.",
+      "source": "C23 09h19–09h23",
+      "category_ids": [
+        "03",
+        "04",
+        "06",
+        "09"
+      ],
+      "topics": [
+        "architecture",
+        "geologie",
+        "energie"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude de faisabilité de standards d'équipements sanitaires résidentiels et publics, eau courante, lavabos, bains, douches, toilettes, cuisines, lavoirs, fontaines et production d'eau chaude par énergie native, raccordement aux réseaux hydriques et d'assainissement.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-156",
+      "group": "Voirie, hydraulique et urbanisme du 17 avril",
+      "name": "Créer standard de galeries techniques",
+      "status": "ACTIF / EXÉCUTÉ",
+      "detail": "STD-GAL-001 : 6 m ×3,60 m, passage 2,60 m, accès 100 m/intersections, compartimentation et confinement, restauration et énergie native.",
+      "source": "C23 09h23–09h29",
+      "category_ids": [
+        "03",
+        "09",
+        "13",
+        "18",
+        "21"
+      ],
+      "topics": [
+        "architecture",
+        "energie",
+        "automatisation",
+        "geologie"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création du standard permanent de galeries techniques souterraines, galerie principale de 6 mètres de largeur extérieure et 3,60 mètres de hauteur, galeries secondaires adaptatives, compartimentation des réseaux, accès de maintenance, ventilation, éclairage, drainage, confinement des incidents, protection des occupants, restauration native et synchronisation avec l'Atlas dynamique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-157",
+      "group": "Voirie, hydraulique et urbanisme du 17 avril",
+      "name": "Construire réseau hydrique HYD-001",
+      "status": "EXÉCUTÉ / EN COURS",
+      "detail": "Neuf ouvrages matérialisés aux coordonnées enregistrées ; six circuits indépendants. Remplissage, potabilité, débit durable et métrage linéaire en cours. 12 000 m³/j et 60 000 m³ nominaux.",
+      "source": "C23 09h23–09h29",
+      "category_ids": [
+        "01",
+        "03",
+        "04",
+        "09",
+        "21"
+      ],
+      "topics": [
+        "territoire",
+        "architecture",
+        "geologie",
+        "energie"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, validation et exécution du projet PROJ-HYD-001, construction des neuf installations hydriques selon les implantations enregistrées, création des galeries techniques et des six réseaux indépendants, raccordement des infrastructures existantes, vérification des ressources et débits, contrôle de potabilité, mise en service progressive des installations compatibles, protection des circuits royaux et actualisation intégrale de l'Atlas dynamique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-158",
+      "group": "Voirie, hydraulique et urbanisme du 17 avril",
+      "name": "Créer standard sanitaire résidentiel",
+      "status": "ACTIF / ENREGISTRÉ",
+      "detail": "STD-SAN-001 : eau chaude et froide, douche, baignoire, toilettes, lavabo, évier ; régulation, prévention fuites/brûlures, restauration native.",
+      "source": "C23 09h23–09h29",
+      "category_ids": [
+        "03",
+        "04",
+        "09",
+        "13",
+        "18"
+      ],
+      "topics": [
+        "architecture",
+        "geologie",
+        "energie",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent d'équipements sanitaires résidentiels, eau courante chaude et froide, lavabos, baignoires, douches, toilettes à évacuation hydraulique, éviers, régulation thermique, prévention des brûlures, raccordement aux réseaux hydriques et d'assainissement, alimentation énergétique native et restauration des équipements compatibles.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-159",
+      "group": "Voirie, hydraulique et urbanisme du 17 avril",
+      "name": "Actualiser les standards et habitations existantes",
+      "status": "EXÉCUTÉ / ACTIF",
+      "detail": "Maisons, chalet, appartements résidentiels : sanitaire intégré ; Chalet Nerys 252 m² et Maison I 80 m² inchangés. Eau chaude après potabilité/évacuation validées localement.",
+      "source": "C23 09h23–09h29",
+      "category_ids": [
+        "03",
+        "04",
+        "09",
+        "15"
+      ],
+      "topics": [
+        "architecture",
+        "geologie",
+        "energie"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, intégration du standard sanitaire résidentiel aux standards architecturaux des maisons aethériennes, du Chalet de Norhild et des appartements résidentiels, adaptation des installations existantes, préservation des surfaces, du mobilier, de la confidentialité et des structures historiques, raccordement aux réseaux opérationnels et actualisation de l'Atlas dynamique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-160",
+      "group": "Voirie, hydraulique et urbanisme du 17 avril",
+      "name": "Créer quatre standards sanitaires publics",
+      "status": "ACTIF / ENREGISTRÉ",
+      "detail": "STD-PUB-001 bains, -002 lavoirs, -003 sanitaires, -004 fontaines ; dimensions personnalisables, aucun bâtiment public matérialisé.",
+      "source": "C23 09h23–09h29",
+      "category_ids": [
+        "03",
+        "04",
+        "09",
+        "18"
+      ],
+      "topics": [
+        "architecture",
+        "geologie",
+        "energie",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création des standards architecturaux de bains publics, lavoirs, sanitaires collectifs et fontaines publiques, capacités personnalisables, hygiène, ventilation, régulation thermique, filtration, raccordements hydriques, assainissement et entretien natif, enregistrement sans matérialisation immédiate.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-161",
+      "group": "Voirie, hydraulique et urbanisme du 17 avril",
+      "name": "Proposer automatiquement raccordements techniques",
+      "status": "ACTIF / ENREGISTRÉ",
+      "detail": "Standard architectural général inclut propositions routières, hydriques, énergétiques, assainissement ; prévisualisation et contrôle conflits, validation souveraine obligatoire.",
+      "source": "C23 09h23–09h29",
+      "category_ids": [
+        "01",
+        "03",
+        "17",
+        "18",
+        "21"
+      ],
+      "topics": [
+        "territoire",
+        "architecture",
+        "automatisation",
+        "energie"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, intégration aux standards architecturaux d'une proposition automatique de raccordement aux réseaux routiers, hydriques, énergétiques et d'assainissement, dimensionnement selon les besoins, protection des infrastructures existantes, prévisualisation cartographique et validation souveraine avant exécution.",
+      "copy_kind": "Originale"
     }
   ],
   "standards": [
@@ -3174,9 +3601,11 @@
       "source": "C22 R382",
       "related_commands": [
         "AU-039",
-        "AU-040"
+        "AU-040",
+        "AU-159",
+        "AU-161"
       ],
-      "scope": "Maison I 10 × 8 m, préservée après naturalisation du terrain le 17 avril 08h44.",
+      "scope": "Maison I 10 × 8 m, préservée après naturalisation du terrain le 17 avril 08h44. STD-SAN-001 intégré à 09h29 ; proposition automatique de raccordement routes, eau, énergie, assainissement sous validation souveraine.",
       "copy_text": "Autorité de nécropole, création de deux standard, maison aetherienne, comprenant des fondations solides, une entrée avec une porte, des fenêtres, un étage où plein pied, toit a double pente avec tuile d'ardoise",
       "copy_kind": "Originale"
     },
@@ -3188,9 +3617,11 @@
       "category": "Architecture",
       "source": "C22 R382",
       "related_commands": [
-        "AU-039"
+        "AU-039",
+        "AU-159",
+        "AU-161"
       ],
-      "scope": "Type à étage, fondations, porte, vitrage, toit ardoise ; pas d’instance supplémentaire attestée.",
+      "scope": "Type à étage, fondations, porte, vitrage, toit ardoise ; pas d’instance supplémentaire attestée. STD-SAN-001 intégré à 09h29 ; proposition automatique de raccordement routes, eau, énergie, assainissement sous validation souveraine.",
       "copy_text": "Autorité de nécropole, création de deux standard, maison aetherienne, comprenant des fondations solides, une entrée avec une porte, des fenêtres, un étage où plein pied, toit a double pente avec tuile d'ardoise",
       "copy_kind": "Originale"
     },
@@ -3205,9 +3636,11 @@
         "AU-041",
         "AU-042",
         "AU-043",
-        "AU-052"
+        "AU-052",
+        "AU-159",
+        "AU-161"
       ],
-      "scope": "Chalet Nerys ; deux niveaux, bois/pierre, isolation, équipements, mobilier et garde-manger ajoutés au standard.",
+      "scope": "Chalet Nerys ; deux niveaux, bois/pierre, isolation, équipements, mobilier et garde-manger ajoutés au standard. STD-SAN-001 intégré à 09h29 ; proposition automatique de raccordement routes, eau, énergie, assainissement sous validation souveraine.",
       "copy_text": "Autorité de Nécropole, création du standard architectural Chalet de Norhild, habitation montagneuse de deux niveaux, fondations profondes et rez-de-chaussée en pierre naturelle, étage en bois massif, isolation thermique renforcée, toiture à double pente fortement inclinée en ardoise, larges débords de toiture, balcon couvert, terrasse panoramique, fenêtres à double vitrage avec volets, cheminée centrale fonctionnelle, pièce commune spacieuse et chambres à l'étage, adaptation structurelle au relief et aux conditions climatiques locales.",
       "copy_kind": "Originale"
     },
@@ -3351,12 +3784,12 @@
       "type": "Standard",
       "status": "ACTIF",
       "category": "Mémoire du domaine",
-      "source": "C23 08h43–09h09",
+      "source": "C23 08h43–09h29",
       "related_commands": [
         "AU-103",
         "AU-019"
       ],
-      "scope": "Registre souverain, métrés et versions ; dernier changement confirmé 09h09 (BOT-001, BOT-001-BAN, RTE-001–010).",
+      "scope": "Registre souverain, métrés et versions ; dernier changement confirmé 09h29 : réseau HYD-001 et sanitaires.",
       "copy_text": "Autorité de Nécropole, création d’un Atlas dynamique intégral du domaine, cartographie territoriale, topographie, géologie, hydrologie, architecture, installations, réseaux, cotations métriques, coupes verticales, représentations 2D et 3D, actualisation automatique et conservation des versions historiques, sans modification du territoire.",
       "copy_kind": "Formulation réutilisable"
     },
@@ -3670,6 +4103,163 @@
         "AU-140"
       ],
       "copy_text": "Autorité de Nécropole, délégation permanente et révocable à Issen de la gestion botanique du complexe PROJ-BOT-001, consultation des registres, organisation des cultures, sélection des profils et coefficients validés, gestion des semences, surveillance des expérimentations, suspension des accélérations, interdiction de modifier les standards souverains ou de dépasser les limites validées.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "REG-ROUTE-001",
+      "name": "Registre routier dynamique",
+      "type": "Protocole permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "10 axes, 63 187 m, métrés/XYZ/intersections/ouvrages/lampadaires, historique et synchronisation. Inventaire détaillé en cours.",
+      "category": "Territoire / mémoire",
+      "source": "C23 09h09–09h29",
+      "related_commands": [
+        "AU-143"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un registre routier dynamique intégral, identification individuelle des axes, coordonnées tridimensionnelles des tracés, longueurs exactes, intersections, altitudes, ponts, ouvrages, lampadaires, emprises et destinations, synchronisation avec l'Atlas dynamique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-ROUTE-002",
+      "name": "Entretien routier permanent",
+      "type": "Standard",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Restauration native des dix axes actuels et futures routes ; suspension en destruction majeure ; sécurité occupants et importés, 0 mana/h.",
+      "category": "Architecture / restauration",
+      "source": "C23 09h09–09h29",
+      "related_commands": [
+        "AU-146"
+      ],
+      "copy_text": "Autorité de Nécropole, création et application permanente du standard d'entretien et de restauration des infrastructures routières natives, détection des dégradations, restauration des chaussées, fondations, ponts, drainage, signalisation et lampadaires, sécurisation préalable des interventions, protection des occupants, alimentation énergétique native, application aux réseaux actuels et futurs.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-VEG-001",
+      "name": "Végétalisation routière",
+      "type": "Standard",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Quatre profils, protection racines et lampadaires, stocks disponibles, irrigation, prévisualisation. Aucune plantation.",
+      "category": "Biologie / territoire",
+      "source": "C23 09h09–09h29",
+      "related_commands": [
+        "AU-149"
+      ],
+      "copy_text": "Autorité de Nécropole, création du standard permanent de végétalisation routière, profils rural, forestier, urbain et montagneux, protection des fondations contre les racines, maintien de la visibilité et des dégagements lumineux, irrigation adaptative, utilisation exclusive des stocks végétaux disponibles, accélération selon les coefficients validés et prévisualisation des plantations dans l'Atlas dynamique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-ARCH-REST-001",
+      "name": "Entretien architectural permanent",
+      "type": "Standard",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Dernier plan autorisé, usure et dégâts corrigés après sécurisation, protection occupants et éléments historiques, travaux/versions conservés. Exclus vivants, morts liés et importés incompatibles. Pas invulnérable. 0 mana/h.",
+      "category": "Architecture / restauration",
+      "source": "C23 09h09–09h29",
+      "related_commands": [
+        "AU-150"
+      ],
+      "copy_text": "Autorité de Nécropole, création et application permanente du standard d'entretien et de restauration des infrastructures architecturales natives, restauration selon la dernière version autorisée des plans, préservation des modifications validées, références historiques protégées, sécurisation des interventions, exclusion des organismes vivants, des morts liés et des objets importés non compatibles, alimentation énergétique native.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-HYD-001",
+      "name": "Réseau hydrique territorial",
+      "type": "Standard",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Six circuits séparés, régulation pression, filtration, potabilité, détection fuites, isolement contamination, restauration native.",
+      "category": "Hydrologie / architecture",
+      "source": "C23 09h09–09h29",
+      "related_commands": [
+        "AU-152",
+        "AU-157"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de réseau hydrique territorial, séparation des circuits potables, agricoles, artisanaux, d'assainissement domestique, d'assainissement industriel et pluviaux, captage régulé, filtration, contrôle de potabilité, régulation de pression, détection des fuites, isolation des contaminations, restauration des conduites natives et alimentation énergétique native.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-GAL-001",
+      "name": "Galeries techniques souterraines",
+      "type": "Standard",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "6 × 3,60 m ; 2,60 m passage, secondaires adaptatives, accès tous 100 m/intersections, compartiments, protection royale et confinement.",
+      "category": "Architecture / sous-sols",
+      "source": "C23 09h09–09h29",
+      "related_commands": [
+        "AU-156",
+        "AU-157"
+      ],
+      "copy_text": "Autorité de Nécropole, création du standard permanent de galeries techniques souterraines, galerie principale de 6 mètres de largeur extérieure et 3,60 mètres de hauteur, galeries secondaires adaptatives, compartimentation des réseaux, accès de maintenance, ventilation, éclairage, drainage, confinement des incidents, protection des occupants, restauration native et synchronisation avec l'Atlas dynamique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-SAN-001",
+      "name": "Équipements sanitaires résidentiels",
+      "type": "Standard",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Eau froide/chaude, lavabos, baignoires, douches, toilettes et éviers, régulation, anti-fuites/brûlures, restauration. Résidences actuelles adaptées.",
+      "category": "Architecture / hygiène",
+      "source": "C23 09h09–09h29",
+      "related_commands": [
+        "AU-158",
+        "AU-159"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent d'équipements sanitaires résidentiels, eau courante chaude et froide, lavabos, baignoires, douches, toilettes à évacuation hydraulique, éviers, régulation thermique, prévention des brûlures, raccordement aux réseaux hydriques et d'assainissement, alimentation énergétique native et restauration des équipements compatibles.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-PUB-001",
+      "name": "Bains publics",
+      "type": "Standard",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Bassins chauds/froids, vestiaires, douche, ventilation ; capacités personnalisables ; aucune construction matérialisée.",
+      "category": "Architecture / sanitaire public",
+      "source": "C23 09h09–09h29",
+      "related_commands": [
+        "AU-160"
+      ],
+      "copy_text": "Autorité de Nécropole, création des standards architecturaux de bains publics, lavoirs, sanitaires collectifs et fontaines publiques, capacités personnalisables, hygiène, ventilation, régulation thermique, filtration, raccordements hydriques, assainissement et entretien natif, enregistrement sans matérialisation immédiate.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-PUB-002",
+      "name": "Lavoirs",
+      "type": "Standard",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Bassins de lavage, rinçage et évacuation ; capacités personnalisables ; aucune construction matérialisée.",
+      "category": "Architecture / sanitaire public",
+      "source": "C23 09h09–09h29",
+      "related_commands": [
+        "AU-160"
+      ],
+      "copy_text": "Autorité de Nécropole, création des standards architecturaux de bains publics, lavoirs, sanitaires collectifs et fontaines publiques, capacités personnalisables, hygiène, ventilation, régulation thermique, filtration, raccordements hydriques, assainissement et entretien natif, enregistrement sans matérialisation immédiate.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-PUB-003",
+      "name": "Sanitaires collectifs",
+      "type": "Standard",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Cabines individuelles, lavabos et ventilation ; capacités personnalisables ; aucune construction matérialisée.",
+      "category": "Architecture / sanitaire public",
+      "source": "C23 09h09–09h29",
+      "related_commands": [
+        "AU-160"
+      ],
+      "copy_text": "Autorité de Nécropole, création des standards architecturaux de bains publics, lavoirs, sanitaires collectifs et fontaines publiques, capacités personnalisables, hygiène, ventilation, régulation thermique, filtration, raccordements hydriques, assainissement et entretien natif, enregistrement sans matérialisation immédiate.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-PUB-004",
+      "name": "Fontaines publiques",
+      "type": "Standard",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Décoratives ou distribution potable ; capacités personnalisables ; aucune construction matérialisée.",
+      "category": "Architecture / sanitaire public",
+      "source": "C23 09h09–09h29",
+      "related_commands": [
+        "AU-160"
+      ],
+      "copy_text": "Autorité de Nécropole, création des standards architecturaux de bains publics, lavoirs, sanitaires collectifs et fontaines publiques, capacités personnalisables, hygiène, ventilation, régulation thermique, filtration, raccordements hydriques, assainissement et entretien natif, enregistrement sans matérialisation immédiate.",
       "copy_kind": "Originale"
     }
   ],
@@ -4584,6 +5174,82 @@
     {
       "title": "C23 09h01–09h09 · commande joueur (EXÉCUTÉ)",
       "text": "Autorité de nécropole, connecter les infrastructures actuellement présente dans la parcelle Citadelle par le standard des routes de la nécropole"
+    },
+    {
+      "title": "C23 09h09–09h13 · commande joueur (ACTIF / ENREGISTRÉ)",
+      "text": "Autorité de Nécropole, création d'un registre routier dynamique intégral, identification individuelle des axes, coordonnées tridimensionnelles des tracés, longueurs exactes, intersections, altitudes, ponts, ouvrages, lampadaires, emprises et destinations, synchronisation avec l'Atlas dynamique."
+    },
+    {
+      "title": "C23 09h09–09h13 · commande joueur (CONSULTÉ)",
+      "text": "Autorité de Nécropole, étude de faisabilité d'un standard permanent d'entretien et de restauration des infrastructures routières natives, chaussées, fondations, ponts, drainage, signalisation et lampadaires, détection des dégradations, protection des occupants durant les interventions et alimentation énergétique native."
+    },
+    {
+      "title": "C23 09h09–09h13 · commande joueur (ACTIF / ENREGISTRÉ)",
+      "text": "Autorité de Nécropole, intégration au standard architectural des futures infrastructures d'une proposition automatique de raccordement au réseau routier existant, optimisation des tracés, protection des installations, prévisualisation dans l'Atlas et validation souveraine avant construction."
+    },
+    {
+      "title": "C23 09h13–09h16 · commande joueur (ACTIF / EXÉCUTÉ)",
+      "text": "Autorité de Nécropole, création et application permanente du standard d'entretien et de restauration des infrastructures routières natives, détection des dégradations, restauration des chaussées, fondations, ponts, drainage, signalisation et lampadaires, sécurisation préalable des interventions, protection des occupants, alimentation énergétique native, application aux réseaux actuels et futurs."
+    },
+    {
+      "title": "C23 09h13–09h16 · commande joueur (CONSULTÉ)",
+      "text": "Autorité de Nécropole, étude de faisabilité d'un standard de végétalisation des abords routiers, couverture herbacée, plantations florales et alignements d'arbres, protection des chaussées contre les racines, maintien de la visibilité, compatibilité avec les lampadaires et utilisation des végétaux disponibles dans le complexe botanique."
+    },
+    {
+      "title": "C23 09h13–09h16 · commande joueur (CONSULTÉ)",
+      "text": "Autorité de Nécropole, étude de faisabilité d'un standard permanent d'entretien et de restauration des infrastructures architecturales natives, détection de l'usure, restauration selon les plans enregistrés, préservation des modifications autorisées, protection des occupants et alimentation énergétique native."
+    },
+    {
+      "title": "C23 09h16–09h19 · commande joueur (ACTIF / ENREGISTRÉ)",
+      "text": "Autorité de Nécropole, création du standard permanent de végétalisation routière, profils rural, forestier, urbain et montagneux, protection des fondations contre les racines, maintien de la visibilité et des dégagements lumineux, irrigation adaptative, utilisation exclusive des stocks végétaux disponibles, accélération selon les coefficients validés et prévisualisation des plantations dans l'Atlas dynamique."
+    },
+    {
+      "title": "C23 09h16–09h19 · commande joueur (ACTIF / EXÉCUTÉ)",
+      "text": "Autorité de Nécropole, création et application permanente du standard d'entretien et de restauration des infrastructures architecturales natives, restauration selon la dernière version autorisée des plans, préservation des modifications validées, références historiques protégées, sécurisation des interventions, exclusion des organismes vivants, des morts liés et des objets importés non compatibles, alimentation énergétique native."
+    },
+    {
+      "title": "C23 09h16–09h19 · commande joueur (CONSULTÉ)",
+      "text": "Autorité de Nécropole, étude de faisabilité d'un réseau hydrique territorial intégral, captage, réserves, filtration, distribution d'eau potable, irrigation agricole, alimentation artisanale, évacuation et traitement des eaux usées, séparation des circuits, entretien natif et prévisualisation dans l'Atlas dynamique."
+    },
+    {
+      "title": "C23 09h19–09h23 · commande joueur (ACTIF / ENREGISTRÉ)",
+      "text": "Autorité de Nécropole, création d'un standard permanent de réseau hydrique territorial, séparation des circuits potables, agricoles, artisanaux, d'assainissement domestique, d'assainissement industriel et pluviaux, captage régulé, filtration, contrôle de potabilité, régulation de pression, détection des fuites, isolation des contaminations, restauration des conduites natives et alimentation énergétique native."
+    },
+    {
+      "title": "C23 09h19–09h23 · commande joueur (CONSULTÉ / ENREGISTRÉ)",
+      "text": "Autorité de Nécropole, dimensionnement intégral du projet PROJ-HYD-001, identification des ressources hydriques disponibles, implantation des centrales, réservoirs et stations de traitement, calcul des capacités actuelles et extensibles, tracés tridimensionnels des conduites, raccordement des infrastructures existantes, protection des fondations et circuits magiques, prévisualisation métrique dans l'Atlas dynamique sans construction."
+    },
+    {
+      "title": "C23 09h19–09h23 · commande joueur (CONSULTÉ)",
+      "text": "Autorité de Nécropole, étude de faisabilité d'un standard de galeries techniques souterraines accessibles, compartimentation des réseaux hydriques, énergétiques et d'assainissement, ventilation, drainage, éclairage, accès de maintenance, protection des occupants et des fondations, compatibilité avec les infrastructures existantes et futures."
+    },
+    {
+      "title": "C23 09h19–09h23 · commande joueur (CONSULTÉ)",
+      "text": "Autorité de Nécropole, étude de faisabilité de standards d'équipements sanitaires résidentiels et publics, eau courante, lavabos, bains, douches, toilettes, cuisines, lavoirs, fontaines et production d'eau chaude par énergie native, raccordement aux réseaux hydriques et d'assainissement."
+    },
+    {
+      "title": "C23 09h23–09h29 · commande joueur (ACTIF / EXÉCUTÉ)",
+      "text": "Autorité de Nécropole, création du standard permanent de galeries techniques souterraines, galerie principale de 6 mètres de largeur extérieure et 3,60 mètres de hauteur, galeries secondaires adaptatives, compartimentation des réseaux, accès de maintenance, ventilation, éclairage, drainage, confinement des incidents, protection des occupants, restauration native et synchronisation avec l'Atlas dynamique."
+    },
+    {
+      "title": "C23 09h23–09h29 · commande joueur (EXÉCUTÉ / EN COURS)",
+      "text": "Autorité de Nécropole, validation et exécution du projet PROJ-HYD-001, construction des neuf installations hydriques selon les implantations enregistrées, création des galeries techniques et des six réseaux indépendants, raccordement des infrastructures existantes, vérification des ressources et débits, contrôle de potabilité, mise en service progressive des installations compatibles, protection des circuits royaux et actualisation intégrale de l'Atlas dynamique."
+    },
+    {
+      "title": "C23 09h23–09h29 · commande joueur (ACTIF / ENREGISTRÉ)",
+      "text": "Autorité de Nécropole, création d'un standard permanent d'équipements sanitaires résidentiels, eau courante chaude et froide, lavabos, baignoires, douches, toilettes à évacuation hydraulique, éviers, régulation thermique, prévention des brûlures, raccordement aux réseaux hydriques et d'assainissement, alimentation énergétique native et restauration des équipements compatibles."
+    },
+    {
+      "title": "C23 09h23–09h29 · commande joueur (EXÉCUTÉ / ACTIF)",
+      "text": "Autorité de Nécropole, intégration du standard sanitaire résidentiel aux standards architecturaux des maisons aethériennes, du Chalet de Norhild et des appartements résidentiels, adaptation des installations existantes, préservation des surfaces, du mobilier, de la confidentialité et des structures historiques, raccordement aux réseaux opérationnels et actualisation de l'Atlas dynamique."
+    },
+    {
+      "title": "C23 09h23–09h29 · commande joueur (ACTIF / ENREGISTRÉ)",
+      "text": "Autorité de Nécropole, création des standards architecturaux de bains publics, lavoirs, sanitaires collectifs et fontaines publiques, capacités personnalisables, hygiène, ventilation, régulation thermique, filtration, raccordements hydriques, assainissement et entretien natif, enregistrement sans matérialisation immédiate."
+    },
+    {
+      "title": "C23 09h23–09h29 · commande joueur (ACTIF / ENREGISTRÉ)",
+      "text": "Autorité de Nécropole, intégration aux standards architecturaux d'une proposition automatique de raccordement aux réseaux routiers, hydriques, énergétiques et d'assainissement, dimensionnement selon les besoins, protection des infrastructures existantes, prévisualisation cartographique et validation souveraine avant exécution."
     }
   ],
   "active_standards": [
@@ -4667,9 +5333,11 @@
         "AU-041",
         "AU-042",
         "AU-043",
-        "AU-052"
+        "AU-052",
+        "AU-159",
+        "AU-161"
       ],
-      "scope": "Chalet Nerys ; deux niveaux, bois/pierre, isolation, équipements, mobilier et garde-manger ajoutés au standard.",
+      "scope": "Chalet Nerys ; deux niveaux, bois/pierre, isolation, équipements, mobilier et garde-manger ajoutés au standard. STD-SAN-001 intégré à 09h29 ; proposition automatique de raccordement routes, eau, énergie, assainissement sous validation souveraine.",
       "copy_text": "Autorité de Nécropole, création du standard architectural Chalet de Norhild, habitation montagneuse de deux niveaux, fondations profondes et rez-de-chaussée en pierre naturelle, étage en bois massif, isolation thermique renforcée, toiture à double pente fortement inclinée en ardoise, larges débords de toiture, balcon couvert, terrasse panoramique, fenêtres à double vitrage avec volets, cheminée centrale fonctionnelle, pièce commune spacieuse et chambres à l'étage, adaptation structurelle au relief et aux conditions climatiques locales.",
       "copy_kind": "Originale"
     },
@@ -4813,12 +5481,12 @@
       "type": "Standard",
       "status": "ACTIF",
       "category": "Mémoire du domaine",
-      "source": "C23 08h43–09h09",
+      "source": "C23 08h43–09h29",
       "related_commands": [
         "AU-103",
         "AU-019"
       ],
-      "scope": "Registre souverain, métrés et versions ; dernier changement confirmé 09h09 (BOT-001, BOT-001-BAN, RTE-001–010).",
+      "scope": "Registre souverain, métrés et versions ; dernier changement confirmé 09h29 : réseau HYD-001 et sanitaires.",
       "copy_text": "Autorité de Nécropole, création d’un Atlas dynamique intégral du domaine, cartographie territoriale, topographie, géologie, hydrologie, architecture, installations, réseaux, cotations métriques, coupes verticales, représentations 2D et 3D, actualisation automatique et conservation des versions historiques, sans modification du territoire.",
       "copy_kind": "Formulation réutilisable"
     },
@@ -5132,6 +5800,163 @@
         "AU-140"
       ],
       "copy_text": "Autorité de Nécropole, délégation permanente et révocable à Issen de la gestion botanique du complexe PROJ-BOT-001, consultation des registres, organisation des cultures, sélection des profils et coefficients validés, gestion des semences, surveillance des expérimentations, suspension des accélérations, interdiction de modifier les standards souverains ou de dépasser les limites validées.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "REG-ROUTE-001",
+      "name": "Registre routier dynamique",
+      "type": "Protocole permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "10 axes, 63 187 m, métrés/XYZ/intersections/ouvrages/lampadaires, historique et synchronisation. Inventaire détaillé en cours.",
+      "category": "Territoire / mémoire",
+      "source": "C23 09h09–09h29",
+      "related_commands": [
+        "AU-143"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un registre routier dynamique intégral, identification individuelle des axes, coordonnées tridimensionnelles des tracés, longueurs exactes, intersections, altitudes, ponts, ouvrages, lampadaires, emprises et destinations, synchronisation avec l'Atlas dynamique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-ROUTE-002",
+      "name": "Entretien routier permanent",
+      "type": "Standard",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Restauration native des dix axes actuels et futures routes ; suspension en destruction majeure ; sécurité occupants et importés, 0 mana/h.",
+      "category": "Architecture / restauration",
+      "source": "C23 09h09–09h29",
+      "related_commands": [
+        "AU-146"
+      ],
+      "copy_text": "Autorité de Nécropole, création et application permanente du standard d'entretien et de restauration des infrastructures routières natives, détection des dégradations, restauration des chaussées, fondations, ponts, drainage, signalisation et lampadaires, sécurisation préalable des interventions, protection des occupants, alimentation énergétique native, application aux réseaux actuels et futurs.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-VEG-001",
+      "name": "Végétalisation routière",
+      "type": "Standard",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Quatre profils, protection racines et lampadaires, stocks disponibles, irrigation, prévisualisation. Aucune plantation.",
+      "category": "Biologie / territoire",
+      "source": "C23 09h09–09h29",
+      "related_commands": [
+        "AU-149"
+      ],
+      "copy_text": "Autorité de Nécropole, création du standard permanent de végétalisation routière, profils rural, forestier, urbain et montagneux, protection des fondations contre les racines, maintien de la visibilité et des dégagements lumineux, irrigation adaptative, utilisation exclusive des stocks végétaux disponibles, accélération selon les coefficients validés et prévisualisation des plantations dans l'Atlas dynamique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-ARCH-REST-001",
+      "name": "Entretien architectural permanent",
+      "type": "Standard",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Dernier plan autorisé, usure et dégâts corrigés après sécurisation, protection occupants et éléments historiques, travaux/versions conservés. Exclus vivants, morts liés et importés incompatibles. Pas invulnérable. 0 mana/h.",
+      "category": "Architecture / restauration",
+      "source": "C23 09h09–09h29",
+      "related_commands": [
+        "AU-150"
+      ],
+      "copy_text": "Autorité de Nécropole, création et application permanente du standard d'entretien et de restauration des infrastructures architecturales natives, restauration selon la dernière version autorisée des plans, préservation des modifications validées, références historiques protégées, sécurisation des interventions, exclusion des organismes vivants, des morts liés et des objets importés non compatibles, alimentation énergétique native.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-HYD-001",
+      "name": "Réseau hydrique territorial",
+      "type": "Standard",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Six circuits séparés, régulation pression, filtration, potabilité, détection fuites, isolement contamination, restauration native.",
+      "category": "Hydrologie / architecture",
+      "source": "C23 09h09–09h29",
+      "related_commands": [
+        "AU-152",
+        "AU-157"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de réseau hydrique territorial, séparation des circuits potables, agricoles, artisanaux, d'assainissement domestique, d'assainissement industriel et pluviaux, captage régulé, filtration, contrôle de potabilité, régulation de pression, détection des fuites, isolation des contaminations, restauration des conduites natives et alimentation énergétique native.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-GAL-001",
+      "name": "Galeries techniques souterraines",
+      "type": "Standard",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "6 × 3,60 m ; 2,60 m passage, secondaires adaptatives, accès tous 100 m/intersections, compartiments, protection royale et confinement.",
+      "category": "Architecture / sous-sols",
+      "source": "C23 09h09–09h29",
+      "related_commands": [
+        "AU-156",
+        "AU-157"
+      ],
+      "copy_text": "Autorité de Nécropole, création du standard permanent de galeries techniques souterraines, galerie principale de 6 mètres de largeur extérieure et 3,60 mètres de hauteur, galeries secondaires adaptatives, compartimentation des réseaux, accès de maintenance, ventilation, éclairage, drainage, confinement des incidents, protection des occupants, restauration native et synchronisation avec l'Atlas dynamique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-SAN-001",
+      "name": "Équipements sanitaires résidentiels",
+      "type": "Standard",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Eau froide/chaude, lavabos, baignoires, douches, toilettes et éviers, régulation, anti-fuites/brûlures, restauration. Résidences actuelles adaptées.",
+      "category": "Architecture / hygiène",
+      "source": "C23 09h09–09h29",
+      "related_commands": [
+        "AU-158",
+        "AU-159"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent d'équipements sanitaires résidentiels, eau courante chaude et froide, lavabos, baignoires, douches, toilettes à évacuation hydraulique, éviers, régulation thermique, prévention des brûlures, raccordement aux réseaux hydriques et d'assainissement, alimentation énergétique native et restauration des équipements compatibles.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-PUB-001",
+      "name": "Bains publics",
+      "type": "Standard",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Bassins chauds/froids, vestiaires, douche, ventilation ; capacités personnalisables ; aucune construction matérialisée.",
+      "category": "Architecture / sanitaire public",
+      "source": "C23 09h09–09h29",
+      "related_commands": [
+        "AU-160"
+      ],
+      "copy_text": "Autorité de Nécropole, création des standards architecturaux de bains publics, lavoirs, sanitaires collectifs et fontaines publiques, capacités personnalisables, hygiène, ventilation, régulation thermique, filtration, raccordements hydriques, assainissement et entretien natif, enregistrement sans matérialisation immédiate.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-PUB-002",
+      "name": "Lavoirs",
+      "type": "Standard",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Bassins de lavage, rinçage et évacuation ; capacités personnalisables ; aucune construction matérialisée.",
+      "category": "Architecture / sanitaire public",
+      "source": "C23 09h09–09h29",
+      "related_commands": [
+        "AU-160"
+      ],
+      "copy_text": "Autorité de Nécropole, création des standards architecturaux de bains publics, lavoirs, sanitaires collectifs et fontaines publiques, capacités personnalisables, hygiène, ventilation, régulation thermique, filtration, raccordements hydriques, assainissement et entretien natif, enregistrement sans matérialisation immédiate.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-PUB-003",
+      "name": "Sanitaires collectifs",
+      "type": "Standard",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Cabines individuelles, lavabos et ventilation ; capacités personnalisables ; aucune construction matérialisée.",
+      "category": "Architecture / sanitaire public",
+      "source": "C23 09h09–09h29",
+      "related_commands": [
+        "AU-160"
+      ],
+      "copy_text": "Autorité de Nécropole, création des standards architecturaux de bains publics, lavoirs, sanitaires collectifs et fontaines publiques, capacités personnalisables, hygiène, ventilation, régulation thermique, filtration, raccordements hydriques, assainissement et entretien natif, enregistrement sans matérialisation immédiate.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-PUB-004",
+      "name": "Fontaines publiques",
+      "type": "Standard",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Décoratives ou distribution potable ; capacités personnalisables ; aucune construction matérialisée.",
+      "category": "Architecture / sanitaire public",
+      "source": "C23 09h09–09h29",
+      "related_commands": [
+        "AU-160"
+      ],
+      "copy_text": "Autorité de Nécropole, création des standards architecturaux de bains publics, lavoirs, sanitaires collectifs et fontaines publiques, capacités personnalisables, hygiène, ventilation, régulation thermique, filtration, raccordements hydriques, assainissement et entretien natif, enregistrement sans matérialisation immédiate.",
       "copy_kind": "Originale"
     }
   ]

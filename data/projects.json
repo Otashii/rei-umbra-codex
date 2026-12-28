@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "f7a8f97a863a880a",
-  "codex_version": "6",
-  "updated_at_utc": "2026-12-28T14:51:24+00:00",
-  "date_rp": "17 avril 1298 · 09h09",
+  "revision": "4add7d4fccf6088a",
+  "codex_version": "7",
+  "updated_at_utc": "2026-12-28T15:10:27+00:00",
+  "date_rp": "17 avril 1298 · 09h29",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -55,9 +55,9 @@
     },
     {
       "name": "Végétalisation / reboisement",
-      "state": "À lancer",
+      "state": "En cours",
       "owners": "Issen / Serya / Mirelya",
-      "result_and_blocker": "Mirelya s’occupe des premières semences ; importations et désignation de zones à confirmer.",
+      "result_and_blocker": "STD-VEG-001 actif, 4 profils ; plantations en attente des stocks, aucun végétal créé.",
       "deadline_rp": null
     },
     {
@@ -85,7 +85,7 @@
       "name": "Éclairage et réseau routier",
       "state": "En cours",
       "owners": "Trent / Caeldran",
-      "result_and_blocker": "Standards STD-ROUTE-001 et STD-LUM-001 actifs, 10 axes connectés / modernisés. Métrés nouveaux, intersections et décompte lampadaires attendus.",
+      "result_and_blocker": "63,187 km mesurés, REG-ROUTE-001 actif, STD-ROUTE-002 appliqué ; intersections, ouvrages secondaires et décompte lampadaires à consolider.",
       "deadline_rp": null
     },
     {
@@ -260,7 +260,7 @@
       "name": "PROJ-BOT-EXP-001",
       "state": "En cours",
       "owners": "Issen",
-      "result_and_blocker": "Huit groupes prêts ×1,10,25,50,100,250,500,1000 ; aucun spécimen introduit, essais conditionnels et coefficients non validés.",
+      "result_and_blocker": "Huit groupes prêts ; premiers lots en attente des prélèvements BOT-COL-001, aucun coefficient validé sur plantes.",
       "deadline_rp": null
     },
     {
@@ -268,6 +268,48 @@
       "state": "À lancer",
       "owners": "Issen / Trent",
       "result_and_blocker": "Récolte, tri et plantation nécessitent dispositifs ; aucun cycle lancé.",
+      "deadline_rp": null
+    },
+    {
+      "name": "BOT-COL-001 · Collecte dans les Confins",
+      "state": "En cours",
+      "owners": "Issen / Voss",
+      "result_and_blocker": "Issen aux Confins, prélèvements herbacées, graines, plants, boutures et sol, Voss sécurise secteur (Pierres Muettes). Premiers lots espérés avant fin de matinée ; banque encore vide.",
+      "deadline_rp": null
+    },
+    {
+      "name": "HYD-001 · Réseau hydrique territorial",
+      "state": "En cours",
+      "owners": "Trent / Caeldran",
+      "result_and_blocker": "Neuf ouvrages construits, raccordements réalisés, six circuits, 12 000 m³/j et stockage 60 000 m³ nominaux. Remplissage/contrôles potabilité/débits durables, métrés réels des conduites/galeries à consolider.",
+      "deadline_rp": null
+    },
+    {
+      "name": "STD-GAL-001 · Galeries techniques",
+      "state": "En cours",
+      "owners": "Trent / Caeldran",
+      "result_and_blocker": "Galeries construites ; longueur totale, profils et raccordements détaillés non communiqués. Réseaux royaux protégés.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Équipements sanitaires résidentiels",
+      "state": "Terminé",
+      "owners": "Rei / Autorité",
+      "result_and_blocker": "Chalet, Maison I et appartements résidentiels adaptés ; eau chaude disponible après validation locale potabilité/évacuation.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Bains publics, lavoirs, toilettes collectives, fontaines",
+      "state": "À lancer",
+      "owners": "Rei / Trent / Caeldran",
+      "result_and_blocker": "STD-PUB-001 à -004 enregistrés, aucun bâtiment créé.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Plan directeur de la capitale",
+      "state": "À lancer",
+      "owners": "Rei / Trent / Caeldran",
+      "result_and_blocker": "Demandé par Caeldran/Trent à 09h29, proposition de quartiers à préparer, aucune nouvelle subdivision créée.",
       "deadline_rp": null
     }
   ],
