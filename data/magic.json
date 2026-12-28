@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "8af5d659ae6a587a",
-  "codex_version": "11",
-  "updated_at_utc": "2026-12-28T16:37:04+00:00",
-  "date_rp": "17 avril 1298 · 11h03",
+  "revision": "dca17033053f4cb0",
+  "codex_version": "12",
+  "updated_at_utc": "2026-12-28T16:51:51+00:00",
+  "date_rp": "17 avril 1298 · 11h46",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -316,9 +316,9 @@
         "name": "Restauration en Nécropole",
         "category": "Nécromancie",
         "status": "Référence canonique",
-        "description": "Restauration automatique au sein du domaine ; destruction définitive irréversible.",
+        "description": "Restauration automatique au référentiel temporel normal : légères quelques secondes–2min, moyennes 2–10min, graves 10–30min, humanoïdes extrêmes 30–90min, créatures massives extrêmes 1–4h. Immédiatement disponible après restauration complète. Accélération désactivée, EXP-REST-001 suspendu ; destruction définitive irréversible.",
         "cost_label": "0 mana personnel",
-        "source": "C10 · Codex Mana V3, validé le 15 nov. 2026 à 22h58 ; activé le 30 janvier 1298 ; C16 · 2 avril, expérience du portail",
+        "source": "C10 · Codex Mana V3, validé le 15 nov. 2026 à 22h58 ; activé le 30 janvier 1298 ; C16 · 2 avril, expérience du portail ; C23 11h31–11h46",
         "cost_fixed": 0
       }
     ],
@@ -451,7 +451,7 @@
     "note": "Théorie, manifestation observée et technique maîtrisée distinctes. Pas de maîtrise automatique ni valeurs non attestées."
   },
   "energy": {
-    "date_rp": "17 avril 1298 · 11h03",
+    "date_rp": "17 avril 1298 · 11h46",
     "mana_personnel": {
       "actuel": 285,
       "maximum": 285,
@@ -469,10 +469,10 @@
       "alimentation": "énergie native, standard actif"
     },
     "soleils_noirs": {
-      "reserve_unites": 197.3,
+      "reserve_unites": 197.1,
       "affectees_unites": 100,
-      "libres_unites": 97.3,
-      "extraction_physique": false,
+      "libres_unites": 97.1,
+      "extraction_physique": true,
       "socles": {
         "actifs": 1,
         "experimentation_vide": 1,
@@ -480,14 +480,41 @@
       },
       "alimentation_native_autorisee": false,
       "transfert_reel_autorise": false,
-      "essai_conservation_echeance_rp": "17 avril 1298 · 11h29"
+      "essai_conservation_echeance_rp": "17 avril 1298 · 11h29",
+      "second_socle_mana": 0,
+      "conservation_status": "Validée sur la durée observée 11h29, pas éternelle.",
+      "experiment": {
+        "id": "EXP-SOL-001",
+        "source": "C23 11h31–11h46",
+        "first_transfer": {
+          "time": "11h33",
+          "withdrawn": 5,
+          "received": 4.9,
+          "loss": 0.1,
+          "duration_seconds": 20,
+          "efficiency_pct": 98
+        },
+        "return": {
+          "time": "11h43",
+          "withdrawn": 4.9,
+          "received": 4.8,
+          "loss": 0.1,
+          "efficiency_pct": 97.96
+        },
+        "total_loss": 0.2,
+        "round_trip_efficiency_pct": 96,
+        "observed_isolation_minutes": 10,
+        "emergency_reserve_untouched": 100,
+        "scope": "Faible charge uniquement ; autorisation expérimentale achevée. Transfert massif et rappel réel non testés, alimentation native interdite."
+      }
     },
     "matrice_regulation": {
-      "etat": "Essai prolongé ; 26 min restantes à 11h03, échéance 11h29",
-      "validation": "Essai sans charge, zéro transfert réel autorisé"
+      "etat": "Calibration inerte terminée ; aller-retour à faible charge validé",
+      "validation": "Transfert 5→4,9 puis 4,9→4,8 ; rendement aller-retour 96%, aucune extrapolation. Rappel d’urgence alimenté non testé, transfert Rei à expérimenter.",
+      "source": "C23 11h31–11h46"
     },
     "reseau": "Sous-sol principal à Z −9 m ; ramifications secondaires non métrées.",
-    "source": "C22 R411 ; C23 audit 08h00 et atlas 08h43 ; C23 09h09 : route/lampadaires et botanique 0 mana/h ; C23 09h29 réseau hydrique et galeries 0 mana/h",
+    "source": "C22 R411 ; C23 audit 08h00 et atlas 08h43 ; C23 09h09 : route/lampadaires et botanique 0 mana/h ; C23 09h29 réseau hydrique et galeries 0 mana/h ; C23 11h29–11h46",
     "eclairage_routier": {
       "standard": "STD-LUM-001",
       "source": "Énergie native exclusivement",
@@ -502,6 +529,14 @@
       "mana_h": 0,
       "soleil_noir": false,
       "source": "C23 09h19–09h29"
+    },
+    "emergency_recall": {
+      "state": "Détection active, alimentation énergétique réelle verrouillée",
+      "all_links": 4878,
+      "estimated_cost_mana": 58,
+      "reserved": 100,
+      "source": "C23 11h18–11h31",
+      "note": "Simulation comptable uniquement ; aucun prélèvement ni Rappel exécuté."
     }
   }
 }

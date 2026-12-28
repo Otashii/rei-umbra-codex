@@ -1,6 +1,6 @@
 # Historique des modifications
 
-Canon : 17 avril 1298 · 11h03 · révision 8af5d659ae6a587a · actualisation 2026-12-28T16:37:04+00:00. Lecture seule.
+Canon : 17 avril 1298 · 11h46 · révision dca17033053f4cb0 · actualisation 2026-12-28T16:51:51+00:00. Lecture seule.
 
 | Date RP | Version | Événement | Type |
 | --- | --- | --- | --- |
@@ -15,6 +15,7 @@ Canon : 17 avril 1298 · 11h03 · révision 8af5d659ae6a587a · actualisation 20
 | 17 avril 1298 · 10h06 | 09 | 17 commandes : PAR-004, 16 secteurs MIL et PASS-TERR-002 ; réseau territorial 1 383,187 km routes, 1 098,460 km galeries, 3 907,960 km conduites, 25 ouvrages hydriques. Vue 3D tactile et topographique schématique séparée des mesures. | Canon + documentation |
 | 17 avril 1298 · 10h25 | 10 | 14 nouvelles commandes ; 5 reliefs cotés, 15 passages, REG-MIL-001/STD-APP-001/STD-SEC-MIL-001/REG-MAG-001 actifs, 27 simulateurs inertes et 4 chambres gravitationnelles ; 4 projets non exécutés. Exploration 3D, construction, coupes, entraînement, historique. | Canon + documentation |
 | 17 avril 1298 · 11h03 | 11 | Académie, production, recherche magique, massif REL-03, centre cognitif/restauration 192ha ; 17 passages conservés, 1415,187km routes / 1120,460km galeries / 3966,960km conduites. Nouveaux registres et simulateur documentaire. | Canon + documentation |
+| 17 avril 1298 · 11h46 | 12 | CAR-TERR-001 et DEC-001 construits, 88 passages ; 1501,587km routes, 1149,060km galeries, 4031,760km conduites. Audit XY GEO-001/002 ; transfert Soleil noir 197,1, restauration naturelle inchangée. | Canon + audit |
 
 | Date RP | Registre militaire |
 | --- | --- |
@@ -23,5 +24,6 @@ Canon : 17 avril 1298 · 11h03 · révision 8af5d659ae6a587a · actualisation 20
 | 17 avril 1298 · 08h44 | Correction joueur : 66 Orcs du Sanctuaire déjà affectés, retrait de la pseudo-formation sans affectation ; conservation de l’instantané historique V10.2 et des rangs. |
 | 17 avril 1298 · 10h25 | STD-APP-001 actif ; 4878 fiches de suivi en RP, aucune nouvelle compétence individualisée, perte, affectation ou conscience attestée. Simulateurs indépendants non-Liens. |
 | 17 avril 1298 · 11h03 | Accueil initial COG-ACC / COG-MON, STD-RAP-ACC-001 actif ; aucun rappel exécuté, 4878 Liens inchangés. |
+| 17 avril 1298 · 11h46 | REG-REST-001 actif, durées naturelles conservées ; aucun nouveau Rappel, perte, rang, affectation ou éveil. |
 
 

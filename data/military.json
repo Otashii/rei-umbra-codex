@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "8af5d659ae6a587a",
-  "codex_version": "11",
-  "updated_at_utc": "2026-12-28T16:37:04+00:00",
-  "date_rp": "17 avril 1298 · 11h03",
+  "revision": "dca17033053f4cb0",
+  "codex_version": "12",
+  "updated_at_utc": "2026-12-28T16:51:51+00:00",
+  "date_rp": "17 avril 1298 · 11h46",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -64,7 +64,7 @@
       "location": "MIL-05",
       "validated_levels": 1,
       "levels_total": 8,
-      "state": "×10 validé matériel et spirituel simulé ; ×25 cycles stables répétés, ×50 lancé ; aucune validation sur vrais Liens.",
+      "state": "×10 validé sur modèles, ×25 répété stable, ×50 premier cycle matériel stable ; anomalie de synchronisation localisée aux instruments, expérimental.",
       "target_factors": [
         10,
         25,
@@ -77,7 +77,7 @@
       ],
       "extreme_validation": false,
       "current_factor": 50,
-      "source": "C23 10h52–11h03",
+      "source": "C23 11h31–11h46",
       "results": [
         {
           "factor": 10,
@@ -217,8 +217,8 @@
     },
     "simulators": {
       "id": "PROJ-SIM-MIL-001",
-      "state": "27 prototypes ; premiers mouvements et comportements défensifs programmés, validation opérationnelle en attente",
-      "source": "C23 10h52–11h03",
+      "state": "27 prototypes ; premières adaptations défensives conditionnelles, non déployés",
+      "source": "C23 11h31–11h46",
       "total": 27,
       "models": [
         {
@@ -259,7 +259,7 @@
     },
     "gravity_experiment": {
       "id": "EXP-GRAV-001",
-      "state": "Essais matériels initiaux stables ×0, ×0,25, ×0,5, ×1,5, ×2 ; ×3 préparation. Aucune validation complète.",
+      "state": "×0, .25, .5, 1.5, 2, 3 et 5 premières stabilités matérielles observées ; ×10 préparation. Pas de validation complète.",
       "location": "MIL-05",
       "rooms": 4,
       "room_details": {
@@ -279,7 +279,7 @@
         10
       ],
       "validated_levels": 0,
-      "source": "C23 10h52–11h03",
+      "source": "C23 11h31–11h46",
       "note": "Quatre chambres supplémentaires distinctes des 4 temporelles ; essais indépendants initialement. Aucun véritable mort lié ou vivant exposé.",
       "results": [
         {
@@ -461,7 +461,7 @@
     "conductive_massif": {
       "id": "MIL-01-REL-03",
       "relief_id": "REL-03",
-      "state": "CONSTRUIT · isolation en calibration",
+      "state": "CONSTRUIT · essais inertes concluants, manifestations réelles en attente",
       "x": -137000,
       "y": 29000,
       "dx": 10000,
@@ -472,7 +472,7 @@
       "cibles": 24,
       "restoration": "Active après sécurisation",
       "real_tests": "Verrouillés",
-      "source": "C23 10h25–10h38",
+      "source": "C23 11h31–11h46",
       "note": "Massif REL-03 existant spécialisé, pas de nouveau relief ni extension territoriale."
     },
     "doctrine_registry": {
@@ -3314,7 +3314,8 @@
     "latest_state": "Chapitre 23, 17 avril 1298 08h43 : dernier état souverain",
     "sanctuaire_correction": "Correction explicite du joueur du 28 décembre 2026 ; RP au 17 avril 1298 08h44. Audit chapitre 21, 14 avril 14h32 : liste des 35 non-affectés ne comprend pas les Orcs du Sanctuaire. État antérieur V10.2/V11 du 1 avril.",
     "c23_1025": "Chapitre 23 — 17 avril 1298, 10h06–10h25 : reliefs militaires, passages, gestion, recherche et apprentissage.",
-    "c23_1103": "Chapitre 23, 17 avril 1298 10h25–11h03 : constructions et métrés, protocoles de restauration et de recherche, matériaux, équipements, essais inertes."
+    "c23_1103": "Chapitre 23, 17 avril 1298 10h25–11h03 : constructions et métrés, protocoles de restauration et de recherche, matériaux, équipements, essais inertes.",
+    "c23_1146": "Chapitre 23 — 17 avril 1298 11h03–11h46 : Grand Carrefour, recyclage, restauration, passages et expérience Soleil noir."
   },
   "audit_gaps": [
     {

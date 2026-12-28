@@ -1,6 +1,6 @@
 # Atlas souverain
 
-Canon : 17 avril 1298 · 11h03 · révision 8af5d659ae6a587a · actualisation 2026-12-28T16:37:04+00:00. Lecture seule.
+Canon : 17 avril 1298 · 11h46 · révision dca17033053f4cb0 · actualisation 2026-12-28T16:51:51+00:00. Lecture seule.
 
 ## Territoire
 | Parcelle | Centre X | Centre Y | Bornes X | Bornes Y | km² |
@@ -202,6 +202,8 @@ Canon : 17 avril 1298 · 11h03 · révision 8af5d659ae6a587a · actualisation 20
 | COG-001 | Centre cognitif | Extérieurs • Centre cognitif et restauration | -2400 | 1000 | 800 | 600 | Non attesté | Non mesuré | 48 ha ; coordonnées définitives construites, C23 10h52–11h03. |
 | COG-ACC-001 | Accueil et restauration initiale | Extérieurs • Centre cognitif et restauration | -3200 | 1000 | 800 | 600 | Non attesté | Non mesuré | 48 ha ; coordonnées définitives construites, C23 10h52–11h03. |
 | COG-MON-001 | Accueil monumental | Extérieurs • Centre cognitif et restauration | -2800 | 400 | 1600 | 600 | Non attesté | Non mesuré | 96 ha ; coordonnées définitives construites, C23 10h52–11h03. Le MJ indique que l’implantation définitive évite les hydriques existants, mais l’emprise XY de COG-MON-001 (X −3600 à −2000, Y +100 à +700) recouvre HYD-002 (centre −2100,+400, 100×80 m). Conserver les deux métrés source, demander arbitrage de niveaux/implantation ; ne pas déplacer automatiquement. |
+| CAR-TERR-001 | Grand Carrefour territorial | Extérieurs • parcelle Citadelle | 3500 | 0 | Ø2000 | Ø2000 | 2000 | Non mesuré | Construit 314,16 ha ; 241 emplacements dont 71 utilisés, 170 libres. 4 anneaux, 8 axes radiaux, 16 postes surveillance, 8 tables et 8 zones logistiques. C23 11h18. |
+| DEC-001 | Complexe de recyclage | Extérieurs • parcelle Citadelle | -3200 | -2400 | 800 | 600 | Non attesté | Non mesuré | Construit 48 ha, 50 installations. 4 stations expérimentales supplémentaires à l’intérieur sans agrandissement (11h46). |
 
 ## Route du chalet
 | X départ | Y départ | X arrivée | Y arrivée |
@@ -283,6 +285,11 @@ Canon : 17 avril 1298 · 11h03 · révision 8af5d659ae6a587a · actualisation 20
 | 17 avril 1298 · 11h03 | COG-MON-001 | CONSTRUIT | −2800,+400 ; 1600×600 m |
 | 17 avril 1298 · 11h03 | PROJ-DEC-001 | PROPOSÉ | 48 ha non construit |
 | 17 avril 1298 · 11h03 | PROJ-CAR-TERR-001 | PROPOSÉ | Ø2000 m, 241 emplacements non actifs |
+| 17 avril 1298 · 11h18 | CAR-TERR-001 | CONSTRUIT | X3500 Y0 Ø2000m, 314,16ha, 241 emplacements |
+| 17 avril 1298 · 11h18 | DEC-001 | CONSTRUIT | X−3200 Y−2400, 800×600m, 48ha, 50 installations |
+| 17 avril 1298 · 11h18 | PASS-TERR-018..088 | ACTIF | 71 nouveaux, 88 au total ; centres de réception et secteurs ne sont pas tous XYZ exacts des arches. |
+| 17 avril 1298 · 11h46 | DEC-EXP-01..04 | AMÉNAGÉ INTERNE | 4 stations internes DEC-001, aucune nouvelle emprise |
+| 17 avril 1298 · 11h46 | EXP-REST-001 | SUSPENDU | 4 chambres réintégrées au centre, délais naturels verrouillés |
 
 
 [Plan original PDF historique](/atlas-original.pdf) · [Plan de masse PNG historique](/citadelle-original.png)
@@ -318,7 +325,7 @@ Canon : 17 avril 1298 · 11h03 · révision 8af5d659ae6a587a · actualisation 20
 | Contrôle biologique | 2 |
 | Logistique et ressources hydriques | 4 |
 
-Banque (incluse dans 48 ha) : {"area_ha":2,"center_x":-1300,"center_y":1250,"compartments":["Patrimonial","Reproductif","Distributif"],"conservation":"active","id":"BOT-001-BAN","included_in_complex":true,"length_m":100,"previous_id":"PROJ-BOT-001-BAN","stock":0,"width_m":200}
+Banque (incluse dans 48 ha) : {"area_ha":2,"center_x":-1300,"center_y":1250,"compartments":["Patrimonial","Reproductif","Distributif"],"conservation":"active","id":"BOT-001-BAN","included_in_complex":true,"length_m":100,"previous_id":"PROJ-BOT-001-BAN","source":"C23 11h18–11h46","stock":null,"stock_last_known":0,"stock_status":"Premiers lots reçus et inventaire en cours, quantité bancaire non attestée.","width_m":200}
 
 ## Réseau routier — Citadelle et Chalet
 | ID | Destination | État | Longueur (m) | Ponts | Lampadaires |
@@ -373,9 +380,9 @@ Les 16 secteurs totalisent 10 000 km², routes et emprises incluses. Tous ×1 et
 
 | Réseaux | Ajout militaire (m) | Total domaine (m) |
 | --- | --- | --- |
-| Routes | 1342400 | 1415187 |
-| Galeries | 1094800 | 1120460 |
-| Conduites | 3878600 | 3966960 |
+| Routes | 1342400 | 1501587 |
+| Galeries | 1094800 | 1149060 |
+| Conduites | 3878600 | 4031760 |
 
 25 installations hydriques dont 16 militaires indépendantes. Les capacités des ouvrages militaires et tracés individuels ne sont pas communiqués.
 
@@ -412,18 +419,98 @@ Surface brute : 246 km². Altitudes de base, points culminants XY, contours et c
 | PASS-TERR-015 | MIL-12-CAR-001 | MIL-14 Sièges et villes | [24, 24] | ACTIF | C23 10h06–10h14 |
 | PASS-TERR-016 | MIL-12-CAR-001 | MIL-15 Réserve méridionale | [24, 24] | ACTIF | C23 10h06–10h14 |
 | PASS-TERR-017 | MIL-12-CAR-001 | MIL-16 Logistique | [24, 24] | ACTIF | C23 10h06–10h14 |
+| PASS-TERR-018 | Carrefour de la Citadelle | CAR-TERR-001 | [24, 24] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-019 | CAR-TERR-001 | Parcelle Citadelle | Non attesté | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-020 | CAR-TERR-001 | Parcelle Sauvage | Non attesté | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-021 | CAR-TERR-001 | Terrain de jeu | Non attesté | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-022 | CAR-TERR-001 | Parcelle Entraînement | Non attesté | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-023 | CAR-TERR-001 | MIL-01 Essais destructifs | [80, 80] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-024 | CAR-TERR-001 | MIL-02 Colosses | [80, 80] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-025 | CAR-TERR-001 | MIL-03 Combat aérien | [80, 80] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-026 | CAR-TERR-001 | MIL-04 Créatures terrestres | [80, 80] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-027 | CAR-TERR-001 | MIL-05 Corps de Magie | [24, 24] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-028 | CAR-TERR-001 | MIL-06 Armées historiques | [24, 24] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-029 | CAR-TERR-001 | MIL-07 Armée orque | [24, 24] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-030 | CAR-TERR-001 | MIL-08 Armée kaelrathie | [24, 24] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-031 | CAR-TERR-001 | MIL-09 Duels | [24, 24] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-032 | CAR-TERR-001 | MIL-10 Manœuvres communes | [24, 24] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-033 | CAR-TERR-001 | MIL-11 Petites formations | [24, 24] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-034 | CAR-TERR-001 | MIL-12 Commandement | [24, 24] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-035 | CAR-TERR-001 | MIL-13 Réserve occidentale | [24, 24] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-036 | CAR-TERR-001 | MIL-14 Sièges et villes | [80, 80] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-037 | CAR-TERR-001 | MIL-15 Réserve méridionale | [24, 24] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-038 | CAR-TERR-001 | MIL-16 Logistique | [24, 24] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-039 | CAR-TERR-001 | Académie militaire | [24, 24] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-040 | CAR-TERR-001 | Complexe de production | [24, 24] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-041 | CAR-TERR-001 | Complexe de recherche magique | [24, 24] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-042 | CAR-TERR-001 | Complexe de destruction | [80, 80] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-043 | CAR-TERR-001 | Massif REL-01 | [80, 80] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-044 | CAR-TERR-001 | Massif REL-02 | [80, 80] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-045 | CAR-TERR-001 | Massif conducteur REL-03 | [24, 24] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-046 | CAR-TERR-001 | Canyon REL-04 | [24, 24] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-047 | CAR-TERR-001 | Plateau REL-05 | [24, 24] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-048 | CAR-TERR-001 | Centre cognitif | [24, 24] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-049 | CAR-TERR-001 | Centre de restauration initiale | [24, 24] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-050 | CAR-TERR-001 | Aire monumentale de restauration | [80, 80] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-051 | CAR-TERR-001 | Complexe botanique | [24, 24] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-052 | CAR-TERR-001 | Jardins d’Issen | [8, 8] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-053 | CAR-TERR-001 | Entrepôts alimentaires | [24, 24] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-054 | CAR-TERR-001 | Laboratoire biologique | [8, 8] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-055 | CAR-TERR-001 | Laboratoire spirituel | [8, 8] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-056 | CAR-TERR-001 | Périmètre du Sanctuaire des Soleils noirs | [8, 8] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-057 | CAR-TERR-001 | Périmètre du Chalet Nerys | [8, 8] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-058 | CAR-TERR-001 | Maison aethérienne I | [8, 8] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-059 | CAR-TERR-001 | Complexe de recyclage | [24, 24] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-060 | CAR-TERR-001 | Ateliers de la Citadelle | [24, 24] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-061 | CAR-TERR-001 | Casernes de la Citadelle | [24, 24] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-062 | CAR-TERR-001 | Aire des colosses de la Citadelle | [80, 80] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-063 | CAR-TERR-001 | Écuries de la Citadelle | [24, 24] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-064 | CAR-TERR-001 | HYD-001 | [8, 8] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-065 | CAR-TERR-001 | HYD-002 | [8, 8] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-066 | CAR-TERR-001 | HYD-003 | [8, 8] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-067 | CAR-TERR-001 | HYD-004 | [8, 8] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-068 | CAR-TERR-001 | HYD-005 | [8, 8] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-069 | CAR-TERR-001 | HYD-006 | [8, 8] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-070 | CAR-TERR-001 | HYD-007 | [8, 8] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-071 | CAR-TERR-001 | HYD-008 | [8, 8] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-072 | CAR-TERR-001 | HYD-009 | [8, 8] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-073 | CAR-TERR-001 | Installation hydraulique MIL-01 | [8, 8] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-074 | CAR-TERR-001 | Installation hydraulique MIL-02 | [8, 8] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-075 | CAR-TERR-001 | Installation hydraulique MIL-03 | [8, 8] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-076 | CAR-TERR-001 | Installation hydraulique MIL-04 | [8, 8] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-077 | CAR-TERR-001 | Installation hydraulique MIL-05 | [8, 8] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-078 | CAR-TERR-001 | Installation hydraulique MIL-06 | [8, 8] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-079 | CAR-TERR-001 | Installation hydraulique MIL-07 | [8, 8] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-080 | CAR-TERR-001 | Installation hydraulique MIL-08 | [8, 8] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-081 | CAR-TERR-001 | Installation hydraulique MIL-09 | [8, 8] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-082 | CAR-TERR-001 | Installation hydraulique MIL-10 | [8, 8] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-083 | CAR-TERR-001 | Installation hydraulique MIL-11 | [8, 8] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-084 | CAR-TERR-001 | Installation hydraulique MIL-12 | [8, 8] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-085 | CAR-TERR-001 | Installation hydraulique MIL-13 | [8, 8] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-086 | CAR-TERR-001 | Installation hydraulique MIL-14 | [8, 8] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-087 | CAR-TERR-001 | Installation hydraulique MIL-15 | [8, 8] | ACTIF | C23 11h03–11h18 |
+| PASS-TERR-088 | CAR-TERR-001 | Installation hydraulique MIL-16 | [8, 8] | ACTIF | C23 11h03–11h18 |
 
 Les coordonnées exactes des nouvelles arches individuelles ne sont pas communiquées.
 
-## Projets et prévisualisations (NON CONSTRUITS)
-| ID | Nom | État | X proposé | Y proposé | Dimensions proposées | Responsables | Détails |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| PROJ-DEC-001 | Complexe centralisé de traitement | ÉTUDE FAVORABLE · NON CONSTRUIT | -3200 | -2400 | 800 × 600 m | Trent / Caeldran / Issen | {"area_ha":48,"dx":800,"dy":600,"id":"PROJ-DEC-001","installations":{"Analyse":4,"Bois":4,"Centres de tri":4,"Compostage":8,"Confinement":12,"Entrepôts":8,"Métal":4,"Réintégration native":4,"Verre/céramique":2},"limits":"Compostage nécessite organismes compatibles ; corps, morts liés et structures spirituelles exclus ; pas de suppression de matière importée.","name":"Complexe centralisé de traitement","owners":"Trent / Caeldran / Issen","source":"C23 10h52–11h03","standard":"STD-DEC-001 actif","state":"ÉTUDE FAVORABLE · NON CONSTRUIT","status":"ÉTUDE FAVORABLE · NON CONSTRUIT","x":-3200,"y":-2400} |
-| PROJ-CAR-TERR-001 | Grand Carrefour territorial | PRÉVISUALISATION · NON CONSTRUIT | 3500 | 0 | 2000 × 2000 m | Autorité / coordination à confirmer | {"area_ha":314.16,"diameter":2000,"dx":2000,"dy":2000,"id":"PROJ-CAR-TERR-001","installations":{"Arches collectives 24×24 m":64,"Arches monumentales 80×80 m":16,"Arches ordinaires 8×8 m":160,"Portail central":1},"name":"Grand Carrefour territorial","note":"241 emplacements proposés, aucun passage ouvert ; préserver les passages existants et MIL-12 indépendant.","owners":"Autorité / coordination à confirmer","source":"C23 10h52–11h03","status":"PRÉVISUALISATION · NON CONSTRUIT","x":3500,"y":0} |
-
-
 ## Commande de consultation des mesures manquantes – non exécutée
 Autorité de Nécropole, consultation et export du référentiel topographique et hydrologique intégral des quatre parcelles, sans modification du territoire : pour chaque relief, massif, sommet, vallée, canyon, plateau, cours d’eau, lac, bassin et nappe, fournir ID stable, parcelle et secteur, limites XY métriques, points XYZ cotés et courbes de niveau, altitudes min/max et du terrain de base, coordonnées des sommets et fonds, tracé des rives et axes d’écoulement, sens, largeur, profondeur, profil longitudinal et débits lorsqu’attestés ; distinguer mesures exactes, approximations, lacunes et références historiques. Relever également les implantations, altitudes de base, hauteurs, niveaux et emprises des bâtiments, routes, ponts, galeries, conduites, passages et installations non encore cotés. Synchroniser ces relevés avec l’Atlas dynamique, sans construction, façonnage, changement de standard ou progression du temps RP ; fournir tableaux structurés et points de relevé exportables.
+
+## Audit géométrique — 17 avril 1298 · 11h46
+191 entrées cartographiques après ajout des 2 complexes (bâtiments et repères, pas 191 bâtiments distincts). Audit XY des emprises indépendantes cotées et chevauchements du même niveau ; tracés et altitudes inconnus non vérifiables.
+| ID | Structures | État | Intersection m² | Source | Détail |
+| --- | --- | --- | --- | --- | --- |
+| GEO-001 | COG-MON-001, HYD-002 | CHEVAUCHEMENT XY · À ARBITRER | 8000 | C23 11h03 (coordonnées définitives) ; C23 09h23 (HYD-002) | COG-MON X −3600 à −2000, Y +100 à +700 ; réserve HYD-002 X −2150 à −2050, Y +360 à +440 entièrement incluse. Le MJ disait éviter les ouvrages ; altitude non cotée, collision 3D non démontrée. |
+| GEO-002 | A5, A8 | INTERSECTION AU MÊME NIVEAU · À VÉRIFIER | 90 | C23 Atlas souverain 08h43 ; niveau Z0 | Archives A5 X −42 à +10 Y +52 à +74 ; galerie ouest A8 X −47 à −37 Y −70 à +70. Intersection X −42 à −37, Y +52 à +70, 5×18m. Peut être jonction volontaire. |
+
+
+- BOT-001 contient banque BOT-001-BAN 2ha ; pas un doublon.
+- Centres identiques secteur MIL-01 et MIL-01-EXP-001, MIL-05 et MIL-05-ARCANA-001, MIL-12 et MIL-12-CAR-001, MIL-16 et MIL-16-PROD-001 : secteurs incluent complexes ; point de passage n’est pas bâtiment.
+- Enceinte et palais, cour et monument, complexes et salles internes, galeries techniques jointives, niveaux différents (N3/N11) : chevauchements de fonction ou de niveau non assimilables à fusion.
+- CAR-TERR-001 et DEC-001 ne recouvrent aucun bâtiment indépendant coté dans l’état actuel.
+Les centres militaires ou de réception des portails ne sont pas les XYZ des arches ; hauteurs, tracés de conduites et détails internes incomplets. Ne pas déplacer ni fusionner automatiquement.
+
+Commande de consultation (non exécutée) : Autorité de Nécropole, consultation et audit de cohérence géométrique de l’Atlas dynamique sans exécution : vérifier les emprises XYZ réellement construites de COG-MON-001 et HYD-002, actuellement superposées sur 8 000 m² en XY malgré la correction précédente ; vérifier Archives A5 et galerie ouest A8 au niveau Z0, intersection de 90 m². Distinguer jonction, niveau différent, inclusion volontaire et collision réelle ; fournir plans, cotes et propositions de correction sans déplacement ni construction, avec conservation des identifiants et historique.
 
 ## Réseau hydrique territorial — construit
 **12 000 m³/j et 60 000 m³ nominaux ; 60 m³ stockés au dernier relevé. Débits durables et coordonnées individuelles non communiqués.**

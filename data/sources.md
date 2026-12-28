@@ -1,6 +1,6 @@
 # Références historiques
 
-Canon : 17 avril 1298 · 11h03 · révision 8af5d659ae6a587a · actualisation 2026-12-28T16:37:04+00:00. Lecture seule.
+Canon : 17 avril 1298 · 11h46 · révision dca17033053f4cb0 · actualisation 2026-12-28T16:51:51+00:00. Lecture seule.
 
 <a id="voss"></a>
 ## voss
@@ -93,3 +93,7 @@ Chapitre 23 — 17 avril 1298, 10h06–10h25 : reliefs militaires, passages, ges
 <a id="c23_1103"></a>
 ## c23_1103
 Chapitre 23, 17 avril 1298 10h25–11h03 : constructions et métrés, protocoles de restauration et de recherche, matériaux, équipements, essais inertes.
+
+<a id="c23_1146"></a>
+## c23_1146
+Chapitre 23 — 17 avril 1298 11h03–11h46 : Grand Carrefour, recyclage, restauration, passages et expérience Soleil noir.

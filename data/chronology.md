@@ -1,6 +1,6 @@
 # Chronologie
 
-Canon : 17 avril 1298 · 11h03 · révision 8af5d659ae6a587a · actualisation 2026-12-28T16:37:04+00:00. Lecture seule.
+Canon : 17 avril 1298 · 11h46 · révision dca17033053f4cb0 · actualisation 2026-12-28T16:51:51+00:00. Lecture seule.
 
 | Date | Événement | Résultat | Source |
 | --- | --- | --- | --- |
@@ -39,6 +39,9 @@ Canon : 17 avril 1298 · 11h03 · révision 8af5d659ae6a587a · actualisation 20
 | 17 avr. 1298 · 10h44 | PROJ-COG-001 | PROJ-COG-001 : 48 ha, centre −2400,+1000 | C23 |
 | 17 avr. 1298 · 10h52 | COG-001 | COG-001 : 800×600 m, 48 ha; MIL-16-PROD-001 : Emprise inchangée, matérialisation native | C23 |
 | 17 avr. 1298 · 11h03 | COG-ACC-001 | COG-ACC-001 : −3200,+1000 ; 800×600 m; COG-MON-001 : −2800,+400 ; 1600×600 m; PROJ-DEC-001 : 48 ha non construit; PROJ-CAR-TERR-001 : Ø2000 m, 241 emplacements non actifs | C23 |
+| 17 avr. 1298 · 11h18 | Grand Carrefour et recyclage construits | 71 passages ajoutés ; DEC-001 48 ha ; CAR-TERR-001 314,16 ha. | C23 |
+| 17 avr. 1298 · 11h29–11h31 | Conservation et calibration | Soleil I 197,3, épreuve à vide achevée, délais restauration retrouvés. | C23 |
+| 17 avr. 1298 · 11h46 | Transfert aller-retour et restauration | Soleil I 197,1, II vide ; 100 urgence intactes. Restauration accélérée suspendue. | C23 |
 
 ## Journal des Liens
 | Date | Total | Événement | Source |

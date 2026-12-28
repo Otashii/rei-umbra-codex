@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "8af5d659ae6a587a",
-  "codex_version": "11",
-  "updated_at_utc": "2026-12-28T16:37:04+00:00",
-  "date_rp": "17 avril 1298 · 11h03",
+  "revision": "dca17033053f4cb0",
+  "codex_version": "12",
+  "updated_at_utc": "2026-12-28T16:51:51+00:00",
+  "date_rp": "17 avril 1298 · 11h46",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -43,7 +43,7 @@
       "name": "Complexe botanique BOT-001",
       "state": "Terminé",
       "owners": "Issen / Rei",
-      "result_and_blocker": "48 ha créés ; neuf secteurs, infrastructures opérationnelles et temporalité ×1. Cultures absentes ; expérimentation distincte.",
+      "result_and_blocker": "48 ha créés, premiers végétaux témoins installés ; stock individuel en inventaire, ×1.",
       "deadline_rp": null
     },
     {
@@ -120,14 +120,14 @@
       "name": "Sanctuaire des Soleils noirs",
       "state": "En cours",
       "owners": "Falko / Halvek",
-      "result_and_blocker": "1 socle actif, 1 expérimental à vide, 8 restants. 197,3 unités.",
+      "result_and_blocker": "Soleil I 197,1 dont 100 réservés, socle II vide après transfert expérimental ; transfert Rei et Rappel autonomes encore non testés.",
       "deadline_rp": null
     },
     {
       "name": "Conservation Soleil noir",
-      "state": "Échéance",
-      "owners": "Falko",
-      "result_and_blocker": "Essai prolongé attendu le 17 avril à 11 h 29 RP.",
+      "state": "Terminé",
+      "owners": "Halvek / Sept Cercles",
+      "result_and_blocker": "11h29 conservation stabilité observée ; EXP-SOL-001 197,1 mana après aller-retour.",
       "deadline_rp": "17 avril 1298 · 11h29"
     },
     {
@@ -274,7 +274,7 @@
       "name": "BOT-COL-001 · Collecte dans les Confins",
       "state": "En cours",
       "owners": "Issen / Voss",
-      "result_and_blocker": "Premiers lots herbacés conditionnés pour transport 09h33, arbres et collecte poursuivis, aucune livraison/stock bancaire confirmé.",
+      "result_and_blocker": "Premiers lots reçus et début d’installation dans parcelles témoins ; quantités définitives inconnues",
       "deadline_rp": null
     },
     {
@@ -470,21 +470,21 @@
       "name": "EXP-BIO-EXPORT-001",
       "state": "En cours",
       "owners": "Issen / Edric",
-      "result_and_blocker": "Six groupes réservés, attente spécimens et essais.",
+      "result_and_blocker": "Premiers végétaux témoins installés ; aucun fruit exporté ni résultat d’export validé.",
       "deadline_rp": null
     },
     {
       "name": "PROJ-DEC-001",
-      "state": "Proposé",
+      "state": "Terminé",
       "owners": "Trent / Caeldran / Issen",
-      "result_and_blocker": "Centre 48 ha proposé, aucun chantier.",
+      "result_and_blocker": "Réintégration native compatible opérationnelle ; recyclage physique importé, compostage en attente microorganismes.",
       "deadline_rp": null
     },
     {
       "name": "PROJ-CAR-TERR-001",
-      "state": "Proposé",
+      "state": "Terminé",
       "owners": "Autorité",
-      "result_and_blocker": "241 emplacements projetés, aucun passage nouveau.",
+      "result_and_blocker": "Construit 314,16ha. 71 nouveaux passages, 88 au total, 170 libres.",
       "deadline_rp": null
     },
     {
@@ -507,56 +507,37 @@
       "owners": "Varek",
       "result_and_blocker": "Doctrines attestées, simulations distinctes.",
       "deadline_rp": null
-    }
-  ],
-  "proposals": [
-    {
-      "id": "PROJ-DEC-001",
-      "state": "ÉTUDE FAVORABLE · NON CONSTRUIT",
-      "standard": "STD-DEC-001 actif",
-      "x": -3200,
-      "y": -2400,
-      "dx": 800,
-      "dy": 600,
-      "area_ha": 48,
-      "source": "C23 10h52–11h03",
-      "installations": {
-        "Centres de tri": 4,
-        "Réintégration native": 4,
-        "Métal": 4,
-        "Bois": 4,
-        "Verre/céramique": 2,
-        "Compostage": 8,
-        "Entrepôts": 8,
-        "Confinement": 12,
-        "Analyse": 4
-      },
-      "limits": "Compostage nécessite organismes compatibles ; corps, morts liés et structures spirituelles exclus ; pas de suppression de matière importée.",
-      "name": "Complexe centralisé de traitement",
-      "status": "ÉTUDE FAVORABLE · NON CONSTRUIT",
-      "owners": "Trent / Caeldran / Issen"
     },
     {
-      "id": "PROJ-CAR-TERR-001",
-      "name": "Grand Carrefour territorial",
-      "status": "PRÉVISUALISATION · NON CONSTRUIT",
-      "x": 3500,
-      "y": 0,
-      "dx": 2000,
-      "dy": 2000,
-      "diameter": 2000,
-      "area_ha": 314.16,
-      "owners": "Autorité / coordination à confirmer",
-      "source": "C23 10h52–11h03",
-      "installations": {
-        "Portail central": 1,
-        "Arches monumentales 80×80 m": 16,
-        "Arches collectives 24×24 m": 64,
-        "Arches ordinaires 8×8 m": 160
-      },
-      "note": "241 emplacements proposés, aucun passage ouvert ; préserver les passages existants et MIL-12 indépendant."
+      "name": "EXP-SOL-001",
+      "state": "Terminé",
+      "owners": "Halvek / Sept Cercles",
+      "result_and_blocker": "Aller-retour 96% faible charge ; 197,1, urgence 100 ; Rei et Rappel autonomes non testés.",
+      "deadline_rp": null
+    },
+    {
+      "name": "REG-REST-001",
+      "state": "Actif",
+      "owners": "Saëlan / Autorité",
+      "result_and_blocker": "Délais naturels verrouillés.",
+      "deadline_rp": null
+    },
+    {
+      "name": "EXP-REST-001",
+      "state": "Suspendu",
+      "owners": "Halvek / Saëlan",
+      "result_and_blocker": "Accélération refusée par le joueur ; chambres libérées.",
+      "deadline_rp": null
+    },
+    {
+      "name": "EXP-DEC-TRANS-001",
+      "state": "En cours",
+      "owners": "Trent",
+      "result_and_blocker": "4 stations expérimentales internes, pas de généralisation.",
+      "deadline_rp": null
     }
   ],
+  "proposals": [],
   "registration": {
     "id": "REG-PROJ-001",
     "status": "ACTIF",

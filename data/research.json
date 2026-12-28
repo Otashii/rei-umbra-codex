@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "8af5d659ae6a587a",
-  "codex_version": "11",
-  "updated_at_utc": "2026-12-28T16:37:04+00:00",
-  "date_rp": "17 avril 1298 · 11h03",
+  "revision": "dca17033053f4cb0",
+  "codex_version": "12",
+  "updated_at_utc": "2026-12-28T16:51:51+00:00",
+  "date_rp": "17 avril 1298 · 11h46",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -21,28 +21,9 @@
         "domain": "Temps",
         "state": "Expérimental",
         "owner": "Halvek / Trent",
-        "source": "C23 10h52–11h03",
+        "source": "C23 11h31–11h46",
         "location": "MIL-05",
-        "results": [
-          {
-            "factor": 10,
-            "material": "Validé sur modèles",
-            "spirit": "Validé sur modèles",
-            "source": "C23 10h38–10h44"
-          },
-          {
-            "factor": 25,
-            "material": "Cycle stable répété",
-            "spirit": "Cycle stable répété sur modèles artificiels",
-            "source": "C23 10h52–11h03"
-          },
-          {
-            "factor": 50,
-            "material": "Essai lancé",
-            "spirit": "Non attesté",
-            "source": "C23 10h52–11h03"
-          }
-        ],
+        "results": "×10 validé sur modèles, ×25 répété stable, ×50 premier cycle matériel stable ; anomalie de synchronisation localisée aux instruments, expérimental.",
         "criteria": "Stabilité matérielle, spirituelle simulée, transition ×1 ; aucun vrai Lien",
         "limits": "×25 stable mais validation formelle non annoncée ; pas de coefficient opérationnel militaire."
       },
@@ -52,50 +33,9 @@
         "domain": "Gravité",
         "state": "Expérimental",
         "owner": "Halvek / Trent",
-        "source": "C23 10h52–11h03",
+        "source": "C23 11h31–11h46",
         "location": "MIL-05",
-        "results": [
-          {
-            "factor": 0,
-            "result": "Stabilité matérielle initiale",
-            "source": "C23 10h38–10h44"
-          },
-          {
-            "factor": 0.25,
-            "result": "Stabilité matérielle initiale",
-            "source": "C23 10h38–10h44"
-          },
-          {
-            "factor": 0.5,
-            "result": "Stabilité matérielle initiale",
-            "source": "C23 10h38–10h44"
-          },
-          {
-            "factor": 1.5,
-            "result": "Stabilité matérielle initiale",
-            "source": "C23 10h44–10h52"
-          },
-          {
-            "factor": 2,
-            "result": "Stabilité matérielle initiale",
-            "source": "C23 10h52–11h03"
-          },
-          {
-            "factor": 3,
-            "result": "Préparation",
-            "source": "C23 10h52–11h03"
-          },
-          {
-            "factor": 5,
-            "result": "En attente",
-            "source": "C23 10h52–11h03"
-          },
-          {
-            "factor": 10,
-            "result": "En attente",
-            "source": "C23 10h52–11h03"
-          }
-        ],
+        "results": "×0, .25, .5, 1.5, 2, 3 et 5 premières stabilités matérielles observées ; ×10 préparation. Pas de validation complète.",
         "limits": "Masse conservée, essai combiné temps/gravité non réalisé."
       },
       {
@@ -104,7 +44,7 @@
         "domain": "Confinement",
         "state": "Expérimental",
         "owner": "Halvek / Trent",
-        "source": "C23 10h52–11h03",
+        "source": "C23 11h31–11h46",
         "results": [
           {
             "charge_relative": 1,
@@ -121,9 +61,13 @@
           {
             "charge_relative": 8,
             "result": "Confinement stable / contenu"
+          },
+          {
+            "charge_relative": 16,
+            "result": "Confinement stable / contenu"
           }
         ],
-        "limits": "Charges artificielles relatives, pas des rangs ; vraie destruction spirituelle non validée."
+        "limits": "Charges artificielles relatives, pas des rangs ; vraie destruction spirituelle non validée. Inspection charge 16 : barrières intactes."
       },
       {
         "id": "PROJ-SIM-MIL-001",
@@ -131,17 +75,17 @@
         "domain": "Simulation",
         "state": "Calibration",
         "owner": "Varek / Trent",
-        "source": "C23 10h52–11h03",
-        "results": "27 modèles artificiels, premiers mouvements et comportements défensifs programmés. Aucun déploiement opérationnel.",
+        "source": "C23 11h31–11h46",
+        "results": "27 prototypes ; premières adaptations défensives conditionnelles, non déployés",
         "limits": "Pas d’âme, rang ou Lien."
       },
       {
         "id": "EXP-BIO-EXPORT-001",
         "name": "Export biologique",
         "domain": "Biologie",
-        "state": "Attente spécimens",
+        "state": "ACTIF · premiers prélèvements reçus, attente spécimens fruitiers et essais",
         "owner": "Issen / Edric",
-        "source": "C23 10h52–11h03",
+        "source": "C23 11h31–11h46",
         "location": "BOT-001",
         "results": [
           {
@@ -189,7 +133,7 @@
           "+7 j",
           "Cycle reproductif suivant"
         ],
-        "limits": "Aucun fruit/bois/graines exportés dans cet essai, compatibilité conditionnelle à établir."
+        "limits": "Premiers végétaux témoins installés ; aucun fruit exporté ni résultat d’export validé."
       },
       {
         "id": "PROJ-FOUDRE-001",
@@ -197,8 +141,8 @@
         "domain": "Magie",
         "state": "Calibration",
         "owner": "Tharok / Halvek",
-        "source": "C23 10h52–11h03",
-        "results": "Premier contrôle de mise à la terre satisfaisant ; isolation territoriale à calibrer",
+        "source": "C23 11h31–11h46",
+        "results": "CONSTRUIT · essais inertes concluants, manifestations réelles en attente",
         "limits": "Manifestations réelles verrouillées."
       },
       {
@@ -225,11 +169,36 @@
         "id": "Matrice régulation",
         "name": "Matrice Soleil noir",
         "domain": "Mana",
-        "state": "Essai prolongé",
+        "state": "Faible charge validée",
         "owner": "Halvek / Sept Cercles",
-        "source": "C23 10h52–11h03",
-        "results": "197,3 mana, aucun transfert ; échéance 11h29",
-        "limits": "Pas de transfert réel autorisé."
+        "source": "C23 11h31–11h46",
+        "results": "Transfert 5→4,9 puis 4,9→4,8 ; rendement aller-retour 96%, aucune extrapolation. Rappel d’urgence alimenté non testé, transfert Rei à expérimenter.",
+        "limits": "Transfert massif, Rei et Rappel non testés, native interdite."
+      },
+      {
+        "id": "EXP-REST-001",
+        "name": "Restauration accélérée",
+        "domain": "Restauration",
+        "state": "Suspendu",
+        "owner": "Autorité / Saëlan",
+        "source": "C23 11h31–11h46",
+        "results": "Programme abandonné sur décision joueur ; délais naturels verrouillés, quatre chambres libérées.",
+        "limits": "Aucune accélération sur véritables Liens."
+      },
+      {
+        "id": "EXP-DEC-TRANS-001",
+        "name": "Transport automatisé déchets importés",
+        "domain": "Logistique",
+        "state": "Expérimental",
+        "owner": "Trent",
+        "source": "C23 11h31–11h46",
+        "results": {
+          "DEC-EXP-01": "Transport mécanique",
+          "DEC-EXP-02": "Conduits",
+          "DEC-EXP-03": "Transfert territorial",
+          "DEC-EXP-04": "Masse et intégrité"
+        },
+        "limits": "Pas de généralisation ni transfert de vivant."
       }
     ]
   },
@@ -286,7 +255,7 @@
       "location": "MIL-05",
       "validated_levels": 1,
       "levels_total": 8,
-      "state": "×10 validé matériel et spirituel simulé ; ×25 cycles stables répétés, ×50 lancé ; aucune validation sur vrais Liens.",
+      "state": "×10 validé sur modèles, ×25 répété stable, ×50 premier cycle matériel stable ; anomalie de synchronisation localisée aux instruments, expérimental.",
       "target_factors": [
         10,
         25,
@@ -299,7 +268,7 @@
       ],
       "extreme_validation": false,
       "current_factor": 50,
-      "source": "C23 10h52–11h03",
+      "source": "C23 11h31–11h46",
       "results": [
         {
           "factor": 10,
@@ -439,8 +408,8 @@
     },
     "simulators": {
       "id": "PROJ-SIM-MIL-001",
-      "state": "27 prototypes ; premiers mouvements et comportements défensifs programmés, validation opérationnelle en attente",
-      "source": "C23 10h52–11h03",
+      "state": "27 prototypes ; premières adaptations défensives conditionnelles, non déployés",
+      "source": "C23 11h31–11h46",
       "total": 27,
       "models": [
         {
@@ -481,7 +450,7 @@
     },
     "gravity_experiment": {
       "id": "EXP-GRAV-001",
-      "state": "Essais matériels initiaux stables ×0, ×0,25, ×0,5, ×1,5, ×2 ; ×3 préparation. Aucune validation complète.",
+      "state": "×0, .25, .5, 1.5, 2, 3 et 5 premières stabilités matérielles observées ; ×10 préparation. Pas de validation complète.",
       "location": "MIL-05",
       "rooms": 4,
       "room_details": {
@@ -501,7 +470,7 @@
         10
       ],
       "validated_levels": 0,
-      "source": "C23 10h52–11h03",
+      "source": "C23 11h31–11h46",
       "note": "Quatre chambres supplémentaires distinctes des 4 temporelles ; essais indépendants initialement. Aucun véritable mort lié ou vivant exposé.",
       "results": [
         {
@@ -683,7 +652,7 @@
     "conductive_massif": {
       "id": "MIL-01-REL-03",
       "relief_id": "REL-03",
-      "state": "CONSTRUIT · isolation en calibration",
+      "state": "CONSTRUIT · essais inertes concluants, manifestations réelles en attente",
       "x": -137000,
       "y": 29000,
       "dx": 10000,
@@ -694,7 +663,7 @@
       "cibles": 24,
       "restoration": "Active après sécurisation",
       "real_tests": "Verrouillés",
-      "source": "C23 10h25–10h38",
+      "source": "C23 11h31–11h46",
       "note": "Massif REL-03 existant spécialisé, pas de nouveau relief ni extension territoriale."
     },
     "doctrine_registry": {
@@ -717,7 +686,7 @@
   },
   "biology": {
     "id": "EXP-BIO-EXPORT-001",
-    "state": "ACTIF · spécimens en attente",
+    "state": "ACTIF · premiers prélèvements reçus, attente spécimens fruitiers et essais",
     "source": "C23 10h52–11h03",
     "groups": [
       {
@@ -765,7 +734,7 @@
       "+7 j",
       "Cycle reproductif suivant"
     ],
-    "result": "Aucun fruit/bois/graines exportés dans cet essai, compatibilité conditionnelle à établir.",
+    "result": "Premiers végétaux témoins installés ; aucun fruit exporté ni résultat d’export validé.",
     "native_free": "Réversion",
     "incorporated": "Stabilisation incertaine",
     "biologically_transformed": "Compatible sous conditions, non prouvé pour fruits complets.",

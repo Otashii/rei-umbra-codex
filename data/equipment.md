@@ -1,6 +1,6 @@
 # Arsenal et matériaux
 
-Canon : 17 avril 1298 · 11h03 · révision 8af5d659ae6a587a · actualisation 2026-12-28T16:37:04+00:00. Lecture seule.
+Canon : 17 avril 1298 · 11h46 · révision dca17033053f4cb0 · actualisation 2026-12-28T16:51:51+00:00. Lecture seule.
 
 | ID documentaire | Nom | Type | Propriétaire | État | Source | Note |
 | --- | --- | --- | --- | --- | --- | --- |

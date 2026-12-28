@@ -1,18 +1,19 @@
 # Journal souverain
 
-Canon : 17 avril 1298 · 11h03 · révision 8af5d659ae6a587a · actualisation 2026-12-28T16:37:04+00:00. Lecture seule.
+Canon : 17 avril 1298 · 11h46 · révision dca17033053f4cb0 · actualisation 2026-12-28T16:51:51+00:00. Lecture seule.
 
 | Dossier | Type | État | Responsable | Échéance RP | Source | Note |
 | --- | --- | --- | --- | --- | --- | --- |
-| Essai de conservation Soleil noir | Échéance | En cours | Halvek / Sept Cercles | 17 avril 1298 · 11h29 | C23 10h52–11h03 | 26 minutes restantes à 11h03. |
+| Essai de conservation Soleil noir | Échéance | Terminé · conservation et transfert faible charge | Halvek / Sept Cercles | 17 avril 1298 · 11h29 | C23 11h31–11h46 | Échéance atteinte 11h29 ; aller-retour 197,1 conservés, 100 réservés. Aucun Rappel réel. |
 | Préserver Huitième Cercle royal au Sanctuaire | Engagement | Confirmé | Rei / Halvek | Non attesté | C23 10h25–10h38 | MIL-05 exclusivement expérimental ; aucun stockage Soleil noir ni recharge native. |
-| Collecte botanique et fruitiers | Mission | Acheminement | Issen / Voss | Non attesté | C23 10h52–11h03 | Accord de tiers nécessaire pour arbres cultivés leur appartenant. |
-| Grand Carrefour territorial | Proposition | Non construit | Rei / Autorité | Non attesté | C23 10h52–11h03 | Prévisualisation 241 emplacements ; validation souveraine avant ouverture. |
-| Complexe de recyclage | Proposition | Non construit | Trent / Caeldran / Issen | Non attesté | C23 10h52–11h03 | Étude favorable, aucun traitement centralisé construit. |
+| Collecte botanique et fruitiers | Mission | Réception / inventaire | Issen / Voss | Non attesté | C23 11h31–11h46 | Premiers lots reçus ; arboriculture fruitière accord propriétaire attendu. |
+| Grand Carrefour territorial | Proposition | Construit / actif | Rei / Autorité | Non attesté | C23 11h03–11h18 | CAR-TERR-001 241 emplacements, 71 ouverts ; 88 passages territoriaux au total. |
+| Complexe de recyclage | Proposition | Construit / mise en service | Trent / Caeldran / Issen | Non attesté | C23 11h31–11h46 | DEC-001 48ha, 50 installations ; 4 stations transport inertes, pas de déploiement général. |
 | Accueil initial et accompagnement volontaires | Engagement | Actif | Saëlan | Non attesté | C23 10h52–11h03 | Volontariat et préservation de l’identité ; premier Rappel vers COG-ACC-001 ou COG-MON-001, aucun éveil forcé. |
 | Programmes académiques | Mission | Préparation | Varek | Non attesté | C23 10h25–10h38 | Voss et Gorvakh souhaités, aucune affectation nouvelle. |
 | Préserver les 20 Sarthaks de l’usage contre leur peuple | Engagement | Promesse attestée | Rei | Non attesté | C21 Dernier Seuil | Affectations et volonté à confirmer, aucun ordre automatique. |
 | Intersection apparente COG-MON-001 / HYD-002 | Contrôle métrique | À arbitrer | Autorité / Caeldran | Non attesté | C23 11h03 et 09h23 | Le MJ indique que l’implantation définitive évite les hydriques existants, mais l’emprise XY de COG-MON-001 (X −3600 à −2000, Y +100 à +700) recouvre HYD-002 (centre −2100,+400, 100×80 m). Conserver les deux métrés source, demander arbitrage de niveaux/implantation ; ne pas déplacer automatiquement. |
+| Archives A5 / galerie ouest A8 | Contrôle métrique | À arbitrer | Caeldran / Autorité | Non attesté | C23 08h43 | Archives A5 X −42 à +10 Y +52 à +74 ; galerie ouest A8 X −47 à −37 Y −70 à +70. Intersection X −42 à −37, Y +52 à +70, 5×18m. Peut être jonction volontaire. |
 
 
 ## Chronologie
@@ -53,5 +54,8 @@ Canon : 17 avril 1298 · 11h03 · révision 8af5d659ae6a587a · actualisation 20
 | 17 avr. 1298 · 10h44 | PROJ-COG-001 | PROJ-COG-001 : 48 ha, centre −2400,+1000 | C23 |
 | 17 avr. 1298 · 10h52 | COG-001 | COG-001 : 800×600 m, 48 ha; MIL-16-PROD-001 : Emprise inchangée, matérialisation native | C23 |
 | 17 avr. 1298 · 11h03 | COG-ACC-001 | COG-ACC-001 : −3200,+1000 ; 800×600 m; COG-MON-001 : −2800,+400 ; 1600×600 m; PROJ-DEC-001 : 48 ha non construit; PROJ-CAR-TERR-001 : Ø2000 m, 241 emplacements non actifs | C23 |
+| 17 avr. 1298 · 11h18 | Grand Carrefour et recyclage construits | 71 passages ajoutés ; DEC-001 48 ha ; CAR-TERR-001 314,16 ha. | C23 |
+| 17 avr. 1298 · 11h29–11h31 | Conservation et calibration | Soleil I 197,3, épreuve à vide achevée, délais restauration retrouvés. | C23 |
+| 17 avr. 1298 · 11h46 | Transfert aller-retour et restauration | Soleil I 197,1, II vide ; 100 urgence intactes. Restauration accélérée suspendue. | C23 |
 
 

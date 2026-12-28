@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "8af5d659ae6a587a",
-  "codex_version": "11",
-  "updated_at_utc": "2026-12-28T16:37:04+00:00",
-  "date_rp": "17 avril 1298 · 11h03",
+  "revision": "dca17033053f4cb0",
+  "codex_version": "12",
+  "updated_at_utc": "2026-12-28T16:51:51+00:00",
+  "date_rp": "17 avril 1298 · 11h46",
   "mode": "lecture seule",
   "rules": "CONSULTÉ ne signifie pas ACTIF. Les standards créés sans secteur désigné ne s’appliquent pas globalement.",
   "categories": [
@@ -5001,6 +5001,390 @@
       "historical": false,
       "copy_text": "J’aimerai aussi crée un portail bidirectionnelle entre le carrefour des portails et un carrefour des portails beaucoup plus grand, qui distribuerai un portail bidirectionnelle dans chaque secteur et sous secteur",
       "copy_kind": "Originale (demande HRP)"
+    },
+    {
+      "id": "AU-225",
+      "group": "Desserte, récupération et énergie",
+      "name": "Standard de desserte territoriale",
+      "status": "ACTIF",
+      "detail": "STD-PASS-001, réservation automatique, collision et accès, ouverture souveraine.",
+      "source": "C23 11h03–11h18",
+      "category_ids": [
+        "03",
+        "09",
+        "10",
+        "12",
+        "18",
+        "19"
+      ],
+      "topics": [
+        "architecture",
+        "dimension",
+        "energie",
+        "esprit",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de desserte territoriale, réservation automatique d'un emplacement au Grand Carrefour pour chaque nouveau secteur ou sous-secteur, proposition de passage bidirectionnel, cotations, capacité, accès routier, sécurité et compatibilité temporelle, validation souveraine avant ouverture, extension modulaire du carrefour et conservation des identifiants historiques.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-226",
+      "group": "Desserte, récupération et énergie",
+      "name": "Registre des passages",
+      "status": "ACTIF",
+      "detail": "REG-PASS-001 ; 88 territoriaux, XYZ individuels non intégralement communiqués.",
+      "source": "C23 11h03–11h18",
+      "category_ids": [
+        "03",
+        "09",
+        "10",
+        "12",
+        "18",
+        "19"
+      ],
+      "topics": [
+        "architecture",
+        "dimension",
+        "energie",
+        "esprit",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un registre dynamique intégral des passages territoriaux, identifiants, coordonnées des deux extrémités, dimensions, destinations, restrictions, capacité, état, temporalité, gravitation, historique et connexions aux réseaux routiers, intégration à l'Atlas dynamique et aux tables cartographiques.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-227",
+      "group": "Desserte, récupération et énergie",
+      "name": "Exécuter complexe recyclage",
+      "status": "EXÉCUTÉ",
+      "detail": "DEC-001 48ha, 50 installations, raccordé PASS-TERR-059.",
+      "source": "C23 11h03–11h18",
+      "category_ids": [
+        "03",
+        "09",
+        "10",
+        "12",
+        "18",
+        "19"
+      ],
+      "topics": [
+        "architecture",
+        "dimension",
+        "energie",
+        "esprit",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, validation et exécution du projet PROJ-DEC-001 selon les métrés proposés, construction des installations de tri, réintégration native, recyclage artisanal, compostage, stockage, confinement et analyse, raccordements routiers et techniques, application de STD-DEC-001 et intégration à REG-MAT-001.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-228",
+      "group": "Desserte, récupération et énergie",
+      "name": "Consulter restauration",
+      "status": "CONSULTÉ",
+      "detail": "720 humanoïdes nominal simultané, capacités spécialisées ; délai naturel ensuite confirmé.",
+      "source": "C23 11h03–11h18",
+      "category_ids": [
+        "03",
+        "09",
+        "10",
+        "12",
+        "18",
+        "19"
+      ],
+      "topics": [
+        "architecture",
+        "dimension",
+        "energie",
+        "esprit",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, consultation approfondie des mécanismes de restauration corporelle et spirituelle des morts liés après leur premier Rappel, délais selon espèce, morphologie, rang et état initial, possibilités d'accélération temporelle, limites énergétiques, capacité simultanée du centre d'accueil et exclusion absolue de la restauration des Liens définitivement détruits.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-229",
+      "group": "Desserte, récupération et énergie",
+      "name": "Programme restauration accélérée",
+      "status": "SUSPENDU",
+      "detail": "EXP-REST-001 lancé puis suspendu sur correction joueur à 11h46.",
+      "source": "C23 11h18–11h31",
+      "category_ids": [
+        "03",
+        "09",
+        "10",
+        "12",
+        "18",
+        "19"
+      ],
+      "topics": [
+        "architecture",
+        "dimension",
+        "energie",
+        "esprit",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création du programme expérimental EXP-REST-001, étude comparative de la restauration corporelle et spirituelle sur modèles artificiels compatibles, temporalité normale puis coefficients progressivement validés, mesure des flux énergétiques, cohésion spirituelle, vitesse de restauration et transitions, exclusion de toute expérimentation immédiate sur les véritables Liens.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-230",
+      "group": "Desserte, récupération et énergie",
+      "name": "Registre de restauration individuelle",
+      "status": "ACTIF",
+      "detail": "REG-REST-001, 4878 fiches, références naturelles.",
+      "source": "C23 11h18–11h31",
+      "category_ids": [
+        "03",
+        "09",
+        "10",
+        "12",
+        "18",
+        "19"
+      ],
+      "topics": [
+        "architecture",
+        "dimension",
+        "energie",
+        "esprit",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un registre dynamique de restauration individuelle des morts liés, état initial, morphologie, rang, dommages corporels, altérations spirituelles, capacités attestées, estimation évolutive des délais, historique des restaurations, disponibilité opérationnelle et notification aux responsables autorisés, intégration à STD-RAP-ACC-001.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-231",
+      "group": "Desserte, récupération et énergie",
+      "name": "Signalétique territoriale multilingue",
+      "status": "ACTIF",
+      "detail": "STD-SIG-001, 88 passages.",
+      "source": "C23 11h18–11h31",
+      "category_ids": [
+        "03",
+        "09",
+        "10",
+        "12",
+        "18",
+        "19"
+      ],
+      "topics": [
+        "architecture",
+        "dimension",
+        "energie",
+        "esprit",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de signalétique territoriale multilingue, identification des passages, destinations, itinéraires routiers, distances, restrictions, orientation dynamique vers les destinations autorisées, intégration aux tables cartographiques et actualisation automatique lors des modifications du réseau.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-232",
+      "group": "Desserte, récupération et énergie",
+      "name": "Consulter collecte déchets",
+      "status": "CONSULTÉ",
+      "detail": "Réintégration locale native, transport importé expérimental ; aucun déploiement général.",
+      "source": "C23 11h18–11h31",
+      "category_ids": [
+        "03",
+        "09",
+        "10",
+        "12",
+        "18",
+        "19"
+      ],
+      "topics": [
+        "architecture",
+        "dimension",
+        "energie",
+        "esprit",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, consultation des possibilités de collecte et de transport automatisés des déchets compatibles vers DEC-001, distinction des matières natives et importées, mécanismes physiques ou territoriaux, sécurité, traçabilité, exclusion absolue des organismes vivants, corps et morts liés.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-233",
+      "group": "Desserte, récupération et énergie",
+      "name": "Consulter conservation et matrice",
+      "status": "CONSULTÉ",
+      "detail": "11h29 perte zéro, conservation observée et calibration à vide terminée.",
+      "source": "C23 11h18–11h31",
+      "category_ids": [
+        "03",
+        "09",
+        "10",
+        "12",
+        "18",
+        "19"
+      ],
+      "topics": [
+        "architecture",
+        "dimension",
+        "energie",
+        "esprit",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, consultation intégrale des résultats de conservation prolongée du premier Soleil noir, état du deuxième socle expérimental, calibration de la matrice énergétique, pertes mesurées, seuils de transfert, isolation, sécurité et faisabilité du rappel automatique d'urgence, sans activation de transfert réel ni alimentation native des Soleils noirs.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-234",
+      "group": "Desserte, récupération et énergie",
+      "name": "Autoriser transfert expérimental aller",
+      "status": "EXÉCUTÉ",
+      "detail": "EXP-SOL-001, 5 prélevés, 4,9 reçus, 0,1 perdu, urgence intacte.",
+      "source": "C23 11h31–11h46",
+      "category_ids": [
+        "03",
+        "09",
+        "10",
+        "12",
+        "18",
+        "19"
+      ],
+      "topics": [
+        "architecture",
+        "dimension",
+        "energie",
+        "esprit",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, autorisation expérimentale d'un transfert maximal de cinq unités de mana depuis la réserve générale du Soleil noir I vers le socle expérimental II, préservation intégrale des cent unités réservées aux Rappels d'urgence, mesure du prélèvement, du rendement, des pertes et de la stabilité, interruption automatique en cas d'anomalie, coordination avec Halvek et les Sept Cercles, aucune alimentation native.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-235",
+      "group": "Desserte, récupération et énergie",
+      "name": "Autoriser transfert expérimental retour",
+      "status": "EXÉCUTÉ",
+      "detail": "4,9 prélevés, 4,8 reçus, 0,1 perdu ; résultat 197,1 + II vide.",
+      "source": "C23 11h31–11h46",
+      "category_ids": [
+        "03",
+        "09",
+        "10",
+        "12",
+        "18",
+        "19"
+      ],
+      "topics": [
+        "architecture",
+        "dimension",
+        "energie",
+        "esprit",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, après validation de la stabilité du transfert expérimental initial, autorisation du transfert inverse du mana effectivement conservé dans le Soleil noir II vers le Soleil noir I, mesure des pertes cumulées, conservation de la réserve d'urgence et archivage intégral des résultats.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-236",
+      "group": "Desserte, récupération et énergie",
+      "name": "Standard collecteurs intelligents",
+      "status": "ACTIF",
+      "detail": "STD-COL-DEC-001, déchets volontairement déposés, pas de déploiement global.",
+      "source": "C23 11h31–11h46",
+      "category_ids": [
+        "03",
+        "09",
+        "10",
+        "12",
+        "18",
+        "19"
+      ],
+      "topics": [
+        "architecture",
+        "dimension",
+        "energie",
+        "esprit",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de collecteurs intelligents de déchets, identification et tri des matières déposées, réintégration locale des matières natives inertes compatibles, séparation des matières importées récupérables, confinement des substances dangereuses, exclusion absolue des organismes vivants, corps et morts liés, intégration aux standards architecturaux et à REG-MAT-001.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-237",
+      "group": "Desserte, récupération et énergie",
+      "name": "Programme transport déchets",
+      "status": "ACTIF / EXPÉRIMENTAL",
+      "detail": "EXP-DEC-TRANS-001, 4 stations dans DEC-001, aucune extension.",
+      "source": "C23 11h31–11h46",
+      "category_ids": [
+        "03",
+        "09",
+        "10",
+        "12",
+        "18",
+        "19"
+      ],
+      "topics": [
+        "architecture",
+        "dimension",
+        "energie",
+        "esprit",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un programme expérimental de transport automatisé des déchets importés compatibles entre collecteurs et DEC-001, comparaison des mécanismes physiques et territoriaux, préservation intégrale de la matière, traçabilité, sécurité, absence de transfert des êtres vivants et validation souveraine avant généralisation.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-238",
+      "group": "Desserte, récupération et énergie",
+      "name": "Verrouiller restauration naturelle",
+      "status": "ACTIF",
+      "detail": "REG-REST-001, délais TXT7, accélération désactivée, EXP-REST-001 suspendu.",
+      "source": "C23 11h31–11h46",
+      "category_ids": [
+        "03",
+        "09",
+        "10",
+        "12",
+        "18",
+        "19"
+      ],
+      "topics": [
+        "architecture",
+        "dimension",
+        "energie",
+        "esprit",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, intégration permanente à REG-REST-001 des délais canoniques de restauration naturelle, blessures légères quelques secondes à deux minutes, moyennes deux à dix minutes, graves dix à trente minutes, humanoïdes extrêmement endommagés trente à quatre-vingt-dix minutes, créatures massives extrêmement endommagées une à quatre heures, disponibilité immédiate après restauration complète, exclusion de toute modification sans validation souveraine.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-239",
+      "group": "Desserte, récupération et énergie",
+      "name": "Construire Grand Carrefour et ouvrir 71 passages",
+      "status": "EXÉCUTÉ",
+      "detail": "CAR-TERR-001 314,16ha, 241 emplacements, 88 territoriaux au total. MJ confirme six instructions dont quatre formulations joueur ont été récupérées dans l’extrait ; ne pas inventer les deux textes.",
+      "source": "C23 11h03–11h18",
+      "category_ids": [
+        "03",
+        "10",
+        "11"
+      ],
+      "topics": [
+        "architecture",
+        "dimension"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, consultation du Grand Carrefour CAR-TERR-001 et des 88 passages actifs, métrés individuels et restrictions, sans exécution.",
+      "copy_kind": "Reformulée (consultation uniquement)"
     }
   ],
   "standards": [
@@ -6065,6 +6449,76 @@
       ],
       "copy_text": "Je veux que les premiers rappel des morts liés se fasse dans le centre cognitif et de restauration, avec une aire dedié aux grosse créatures, et bien sûr, tout est connecté par des routes",
       "copy_kind": "Originale (demande HRP)"
+    },
+    {
+      "id": "STD-PASS-001",
+      "name": "Desserte territoriale",
+      "type": "Standard / registre permanent",
+      "status": "ACTIF",
+      "scope": "Réservation automatique, ouverture souveraine.",
+      "category": "Domaine",
+      "source": "C23 11h03–11h18",
+      "related_commands": [
+        "AU-225"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de desserte territoriale, réservation automatique d'un emplacement au Grand Carrefour pour chaque nouveau secteur ou sous-secteur, proposition de passage bidirectionnel, cotations, capacité, accès routier, sécurité et compatibilité temporelle, validation souveraine avant ouverture, extension modulaire du carrefour et conservation des identifiants historiques.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "REG-PASS-001",
+      "name": "Registre passages",
+      "type": "Standard / registre permanent",
+      "status": "ACTIF",
+      "scope": "88 passages, XYZ exacts non tous communiqués.",
+      "category": "Domaine",
+      "source": "C23 11h03–11h18",
+      "related_commands": [
+        "AU-226"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un registre dynamique intégral des passages territoriaux, identifiants, coordonnées des deux extrémités, dimensions, destinations, restrictions, capacité, état, temporalité, gravitation, historique et connexions aux réseaux routiers, intégration à l'Atlas dynamique et aux tables cartographiques.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "REG-REST-001",
+      "name": "Restauration individuelle",
+      "type": "Standard / registre permanent",
+      "status": "ACTIF",
+      "scope": "Délais naturels, accélération désactivée.",
+      "category": "Domaine",
+      "source": "C23 11h31–11h46",
+      "related_commands": [
+        "AU-238"
+      ],
+      "copy_text": "Autorité de Nécropole, intégration permanente à REG-REST-001 des délais canoniques de restauration naturelle, blessures légères quelques secondes à deux minutes, moyennes deux à dix minutes, graves dix à trente minutes, humanoïdes extrêmement endommagés trente à quatre-vingt-dix minutes, créatures massives extrêmement endommagées une à quatre heures, disponibilité immédiate après restauration complète, exclusion de toute modification sans validation souveraine.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-SIG-001",
+      "name": "Signalétique",
+      "type": "Standard / registre permanent",
+      "status": "ACTIF",
+      "scope": "Multilingue, restrictions et itinéraires.",
+      "category": "Domaine",
+      "source": "C23 11h18–11h31",
+      "related_commands": [
+        "AU-231"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de signalétique territoriale multilingue, identification des passages, destinations, itinéraires routiers, distances, restrictions, orientation dynamique vers les destinations autorisées, intégration aux tables cartographiques et actualisation automatique lors des modifications du réseau.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-COL-DEC-001",
+      "name": "Collecteurs intelligents",
+      "type": "Standard / registre permanent",
+      "status": "ACTIF",
+      "scope": "Déploiement général non effectué ; vivants et Liens exclus.",
+      "category": "Domaine",
+      "source": "C23 11h31–11h46",
+      "related_commands": [
+        "AU-236"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de collecteurs intelligents de déchets, identification et tri des matières déposées, réintégration locale des matières natives inertes compatibles, séparation des matières importées récupérables, confinement des substances dangereuses, exclusion absolue des organismes vivants, corps et morts liés, intégration aux standards architecturaux et à REG-MAT-001.",
+      "copy_kind": "Originale"
     }
   ],
   "original_command_excerpts": [
@@ -7298,6 +7752,62 @@
     {
       "title": "C23 10h52–11h03 · commande joueur (ÉTUDE FAVORABLE)",
       "text": "Autorité de Nécropole, étude et prévisualisation d'un complexe centralisé de tri, recyclage, compostage et confinement des déchets selon STD-DEC-001, récupération des matières importées, réintégration des matières natives compatibles, circuits logistiques, séparation des substances dangereuses et intégration aux réseaux techniques existants."
+    },
+    {
+      "title": "C23 11h03–11h18 · commande joueur (ACTIF)",
+      "text": "Autorité de Nécropole, création d'un standard permanent de desserte territoriale, réservation automatique d'un emplacement au Grand Carrefour pour chaque nouveau secteur ou sous-secteur, proposition de passage bidirectionnel, cotations, capacité, accès routier, sécurité et compatibilité temporelle, validation souveraine avant ouverture, extension modulaire du carrefour et conservation des identifiants historiques."
+    },
+    {
+      "title": "C23 11h03–11h18 · commande joueur (ACTIF)",
+      "text": "Autorité de Nécropole, création d'un registre dynamique intégral des passages territoriaux, identifiants, coordonnées des deux extrémités, dimensions, destinations, restrictions, capacité, état, temporalité, gravitation, historique et connexions aux réseaux routiers, intégration à l'Atlas dynamique et aux tables cartographiques."
+    },
+    {
+      "title": "C23 11h03–11h18 · commande joueur (EXÉCUTÉ)",
+      "text": "Autorité de Nécropole, validation et exécution du projet PROJ-DEC-001 selon les métrés proposés, construction des installations de tri, réintégration native, recyclage artisanal, compostage, stockage, confinement et analyse, raccordements routiers et techniques, application de STD-DEC-001 et intégration à REG-MAT-001."
+    },
+    {
+      "title": "C23 11h03–11h18 · commande joueur (CONSULTÉ)",
+      "text": "Autorité de Nécropole, consultation approfondie des mécanismes de restauration corporelle et spirituelle des morts liés après leur premier Rappel, délais selon espèce, morphologie, rang et état initial, possibilités d'accélération temporelle, limites énergétiques, capacité simultanée du centre d'accueil et exclusion absolue de la restauration des Liens définitivement détruits."
+    },
+    {
+      "title": "C23 11h18–11h31 · commande joueur (SUSPENDU)",
+      "text": "Autorité de Nécropole, création du programme expérimental EXP-REST-001, étude comparative de la restauration corporelle et spirituelle sur modèles artificiels compatibles, temporalité normale puis coefficients progressivement validés, mesure des flux énergétiques, cohésion spirituelle, vitesse de restauration et transitions, exclusion de toute expérimentation immédiate sur les véritables Liens."
+    },
+    {
+      "title": "C23 11h18–11h31 · commande joueur (ACTIF)",
+      "text": "Autorité de Nécropole, création d'un registre dynamique de restauration individuelle des morts liés, état initial, morphologie, rang, dommages corporels, altérations spirituelles, capacités attestées, estimation évolutive des délais, historique des restaurations, disponibilité opérationnelle et notification aux responsables autorisés, intégration à STD-RAP-ACC-001."
+    },
+    {
+      "title": "C23 11h18–11h31 · commande joueur (ACTIF)",
+      "text": "Autorité de Nécropole, création d'un standard permanent de signalétique territoriale multilingue, identification des passages, destinations, itinéraires routiers, distances, restrictions, orientation dynamique vers les destinations autorisées, intégration aux tables cartographiques et actualisation automatique lors des modifications du réseau."
+    },
+    {
+      "title": "C23 11h18–11h31 · commande joueur (CONSULTÉ)",
+      "text": "Autorité de Nécropole, consultation des possibilités de collecte et de transport automatisés des déchets compatibles vers DEC-001, distinction des matières natives et importées, mécanismes physiques ou territoriaux, sécurité, traçabilité, exclusion absolue des organismes vivants, corps et morts liés."
+    },
+    {
+      "title": "C23 11h18–11h31 · commande joueur (CONSULTÉ)",
+      "text": "Autorité de Nécropole, consultation intégrale des résultats de conservation prolongée du premier Soleil noir, état du deuxième socle expérimental, calibration de la matrice énergétique, pertes mesurées, seuils de transfert, isolation, sécurité et faisabilité du rappel automatique d'urgence, sans activation de transfert réel ni alimentation native des Soleils noirs."
+    },
+    {
+      "title": "C23 11h31–11h46 · commande joueur (EXÉCUTÉ)",
+      "text": "Autorité de Nécropole, autorisation expérimentale d'un transfert maximal de cinq unités de mana depuis la réserve générale du Soleil noir I vers le socle expérimental II, préservation intégrale des cent unités réservées aux Rappels d'urgence, mesure du prélèvement, du rendement, des pertes et de la stabilité, interruption automatique en cas d'anomalie, coordination avec Halvek et les Sept Cercles, aucune alimentation native."
+    },
+    {
+      "title": "C23 11h31–11h46 · commande joueur (EXÉCUTÉ)",
+      "text": "Autorité de Nécropole, après validation de la stabilité du transfert expérimental initial, autorisation du transfert inverse du mana effectivement conservé dans le Soleil noir II vers le Soleil noir I, mesure des pertes cumulées, conservation de la réserve d'urgence et archivage intégral des résultats."
+    },
+    {
+      "title": "C23 11h31–11h46 · commande joueur (ACTIF)",
+      "text": "Autorité de Nécropole, création d'un standard permanent de collecteurs intelligents de déchets, identification et tri des matières déposées, réintégration locale des matières natives inertes compatibles, séparation des matières importées récupérables, confinement des substances dangereuses, exclusion absolue des organismes vivants, corps et morts liés, intégration aux standards architecturaux et à REG-MAT-001."
+    },
+    {
+      "title": "C23 11h31–11h46 · commande joueur (ACTIF / EXPÉRIMENTAL)",
+      "text": "Autorité de Nécropole, création d'un programme expérimental de transport automatisé des déchets importés compatibles entre collecteurs et DEC-001, comparaison des mécanismes physiques et territoriaux, préservation intégrale de la matière, traçabilité, sécurité, absence de transfert des êtres vivants et validation souveraine avant généralisation."
+    },
+    {
+      "title": "C23 11h31–11h46 · commande joueur (ACTIF)",
+      "text": "Autorité de Nécropole, intégration permanente à REG-REST-001 des délais canoniques de restauration naturelle, blessures légères quelques secondes à deux minutes, moyennes deux à dix minutes, graves dix à trente minutes, humanoïdes extrêmement endommagés trente à quatre-vingt-dix minutes, créatures massives extrêmement endommagées une à quatre heures, disponibilité immédiate après restauration complète, exclusion de toute modification sans validation souveraine."
     }
   ],
   "magic_registry": {
@@ -8359,6 +8869,76 @@
       ],
       "copy_text": "Je veux que les premiers rappel des morts liés se fasse dans le centre cognitif et de restauration, avec une aire dedié aux grosse créatures, et bien sûr, tout est connecté par des routes",
       "copy_kind": "Originale (demande HRP)"
+    },
+    {
+      "id": "STD-PASS-001",
+      "name": "Desserte territoriale",
+      "type": "Standard / registre permanent",
+      "status": "ACTIF",
+      "scope": "Réservation automatique, ouverture souveraine.",
+      "category": "Domaine",
+      "source": "C23 11h03–11h18",
+      "related_commands": [
+        "AU-225"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de desserte territoriale, réservation automatique d'un emplacement au Grand Carrefour pour chaque nouveau secteur ou sous-secteur, proposition de passage bidirectionnel, cotations, capacité, accès routier, sécurité et compatibilité temporelle, validation souveraine avant ouverture, extension modulaire du carrefour et conservation des identifiants historiques.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "REG-PASS-001",
+      "name": "Registre passages",
+      "type": "Standard / registre permanent",
+      "status": "ACTIF",
+      "scope": "88 passages, XYZ exacts non tous communiqués.",
+      "category": "Domaine",
+      "source": "C23 11h03–11h18",
+      "related_commands": [
+        "AU-226"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un registre dynamique intégral des passages territoriaux, identifiants, coordonnées des deux extrémités, dimensions, destinations, restrictions, capacité, état, temporalité, gravitation, historique et connexions aux réseaux routiers, intégration à l'Atlas dynamique et aux tables cartographiques.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "REG-REST-001",
+      "name": "Restauration individuelle",
+      "type": "Standard / registre permanent",
+      "status": "ACTIF",
+      "scope": "Délais naturels, accélération désactivée.",
+      "category": "Domaine",
+      "source": "C23 11h31–11h46",
+      "related_commands": [
+        "AU-238"
+      ],
+      "copy_text": "Autorité de Nécropole, intégration permanente à REG-REST-001 des délais canoniques de restauration naturelle, blessures légères quelques secondes à deux minutes, moyennes deux à dix minutes, graves dix à trente minutes, humanoïdes extrêmement endommagés trente à quatre-vingt-dix minutes, créatures massives extrêmement endommagées une à quatre heures, disponibilité immédiate après restauration complète, exclusion de toute modification sans validation souveraine.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-SIG-001",
+      "name": "Signalétique",
+      "type": "Standard / registre permanent",
+      "status": "ACTIF",
+      "scope": "Multilingue, restrictions et itinéraires.",
+      "category": "Domaine",
+      "source": "C23 11h18–11h31",
+      "related_commands": [
+        "AU-231"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de signalétique territoriale multilingue, identification des passages, destinations, itinéraires routiers, distances, restrictions, orientation dynamique vers les destinations autorisées, intégration aux tables cartographiques et actualisation automatique lors des modifications du réseau.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-COL-DEC-001",
+      "name": "Collecteurs intelligents",
+      "type": "Standard / registre permanent",
+      "status": "ACTIF",
+      "scope": "Déploiement général non effectué ; vivants et Liens exclus.",
+      "category": "Domaine",
+      "source": "C23 11h31–11h46",
+      "related_commands": [
+        "AU-236"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de collecteurs intelligents de déchets, identification et tri des matières déposées, réintégration locale des matières natives inertes compatibles, séparation des matières importées récupérables, confinement des substances dangereuses, exclusion absolue des organismes vivants, corps et morts liés, intégration aux standards architecturaux et à REG-MAT-001.",
+      "copy_kind": "Originale"
     }
   ]
 }

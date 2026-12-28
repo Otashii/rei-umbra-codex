@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "8af5d659ae6a587a",
-  "codex_version": "11",
-  "updated_at_utc": "2026-12-28T16:37:04+00:00",
-  "date_rp": "17 avril 1298 · 11h03",
+  "revision": "dca17033053f4cb0",
+  "codex_version": "12",
+  "updated_at_utc": "2026-12-28T16:51:51+00:00",
+  "date_rp": "17 avril 1298 · 11h46",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -373,14 +373,1155 @@
       "to_xy": null,
       "source": "C23 10h06–10h14",
       "note": "Destinations dans zones d’accueil sécurisées, XYZ précis des arches non communiqués."
+    },
+    {
+      "id": "PASS-TERR-018",
+      "from": "Carrefour de la Citadelle",
+      "to": "CAR-TERR-001",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "from_xy": [
+        -320,
+        -45
+      ],
+      "to_xy": [
+        3500,
+        0
+      ],
+      "note": "Liaison centrale, deux coordonnées XY attestées."
+    },
+    {
+      "id": "PASS-TERR-019",
+      "from": "CAR-TERR-001",
+      "to": "Parcelle Citadelle",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": null,
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "reception_center_xy": [
+        5000,
+        0
+      ],
+      "note": "Centre de réception ; coordonnées d’arche exactes non communiquées."
+    },
+    {
+      "id": "PASS-TERR-020",
+      "from": "CAR-TERR-001",
+      "to": "Parcelle Sauvage",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": null,
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "reception_center_xy": [
+        100000,
+        0
+      ],
+      "note": "Centre de réception ; coordonnées d’arche exactes non communiquées."
+    },
+    {
+      "id": "PASS-TERR-021",
+      "from": "CAR-TERR-001",
+      "to": "Terrain de jeu",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": null,
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "reception_center_xy": [
+        200000,
+        0
+      ],
+      "note": "Centre de réception ; coordonnées d’arche exactes non communiquées."
+    },
+    {
+      "id": "PASS-TERR-022",
+      "from": "CAR-TERR-001",
+      "to": "Parcelle Entraînement",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": null,
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "reception_center_xy": [
+        -100000,
+        0
+      ],
+      "note": "Centre de réception ; coordonnées d’arche exactes non communiquées."
+    },
+    {
+      "id": "PASS-TERR-023",
+      "from": "CAR-TERR-001",
+      "to": "MIL-01 Essais destructifs",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        80,
+        80
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "sector_center_xy": [
+        -137500,
+        37500
+      ],
+      "note": "Centre du secteur et non emplacement exact de l’arche. Zone d’accueil sécurisée distincte."
+    },
+    {
+      "id": "PASS-TERR-024",
+      "from": "CAR-TERR-001",
+      "to": "MIL-02 Colosses",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        80,
+        80
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "sector_center_xy": [
+        -112500,
+        37500
+      ],
+      "note": "Centre du secteur et non emplacement exact de l’arche. Zone d’accueil sécurisée distincte."
+    },
+    {
+      "id": "PASS-TERR-025",
+      "from": "CAR-TERR-001",
+      "to": "MIL-03 Combat aérien",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        80,
+        80
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "sector_center_xy": [
+        -87500,
+        37500
+      ],
+      "note": "Centre du secteur et non emplacement exact de l’arche. Zone d’accueil sécurisée distincte."
+    },
+    {
+      "id": "PASS-TERR-026",
+      "from": "CAR-TERR-001",
+      "to": "MIL-04 Créatures terrestres",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        80,
+        80
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "sector_center_xy": [
+        -62500,
+        37500
+      ],
+      "note": "Centre du secteur et non emplacement exact de l’arche. Zone d’accueil sécurisée distincte."
+    },
+    {
+      "id": "PASS-TERR-027",
+      "from": "CAR-TERR-001",
+      "to": "MIL-05 Corps de Magie",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "sector_center_xy": [
+        -137500,
+        12500
+      ],
+      "note": "Centre du secteur et non emplacement exact de l’arche. Zone d’accueil sécurisée distincte."
+    },
+    {
+      "id": "PASS-TERR-028",
+      "from": "CAR-TERR-001",
+      "to": "MIL-06 Armées historiques",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "sector_center_xy": [
+        -112500,
+        12500
+      ],
+      "note": "Centre du secteur et non emplacement exact de l’arche. Zone d’accueil sécurisée distincte."
+    },
+    {
+      "id": "PASS-TERR-029",
+      "from": "CAR-TERR-001",
+      "to": "MIL-07 Armée orque",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "sector_center_xy": [
+        -87500,
+        12500
+      ],
+      "note": "Centre du secteur et non emplacement exact de l’arche. Zone d’accueil sécurisée distincte."
+    },
+    {
+      "id": "PASS-TERR-030",
+      "from": "CAR-TERR-001",
+      "to": "MIL-08 Armée kaelrathie",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "sector_center_xy": [
+        -62500,
+        12500
+      ],
+      "note": "Centre du secteur et non emplacement exact de l’arche. Zone d’accueil sécurisée distincte."
+    },
+    {
+      "id": "PASS-TERR-031",
+      "from": "CAR-TERR-001",
+      "to": "MIL-09 Duels",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "sector_center_xy": [
+        -137500,
+        -12500
+      ],
+      "note": "Centre du secteur et non emplacement exact de l’arche. Zone d’accueil sécurisée distincte."
+    },
+    {
+      "id": "PASS-TERR-032",
+      "from": "CAR-TERR-001",
+      "to": "MIL-10 Manœuvres communes",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "sector_center_xy": [
+        -112500,
+        -12500
+      ],
+      "note": "Centre du secteur et non emplacement exact de l’arche. Zone d’accueil sécurisée distincte."
+    },
+    {
+      "id": "PASS-TERR-033",
+      "from": "CAR-TERR-001",
+      "to": "MIL-11 Petites formations",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "sector_center_xy": [
+        -87500,
+        -12500
+      ],
+      "note": "Centre du secteur et non emplacement exact de l’arche. Zone d’accueil sécurisée distincte."
+    },
+    {
+      "id": "PASS-TERR-034",
+      "from": "CAR-TERR-001",
+      "to": "MIL-12 Commandement",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "sector_center_xy": [
+        -62500,
+        -12500
+      ],
+      "note": "Centre du secteur et non emplacement exact de l’arche. Zone d’accueil sécurisée distincte."
+    },
+    {
+      "id": "PASS-TERR-035",
+      "from": "CAR-TERR-001",
+      "to": "MIL-13 Réserve occidentale",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "sector_center_xy": [
+        -137500,
+        -37500
+      ],
+      "note": "Centre du secteur et non emplacement exact de l’arche. Zone d’accueil sécurisée distincte."
+    },
+    {
+      "id": "PASS-TERR-036",
+      "from": "CAR-TERR-001",
+      "to": "MIL-14 Sièges et villes",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        80,
+        80
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "sector_center_xy": [
+        -112500,
+        -37500
+      ],
+      "note": "Centre du secteur et non emplacement exact de l’arche. Zone d’accueil sécurisée distincte."
+    },
+    {
+      "id": "PASS-TERR-037",
+      "from": "CAR-TERR-001",
+      "to": "MIL-15 Réserve méridionale",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "sector_center_xy": [
+        -87500,
+        -37500
+      ],
+      "note": "Centre du secteur et non emplacement exact de l’arche. Zone d’accueil sécurisée distincte."
+    },
+    {
+      "id": "PASS-TERR-038",
+      "from": "CAR-TERR-001",
+      "to": "MIL-16 Logistique",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "sector_center_xy": [
+        -62500,
+        -37500
+      ],
+      "note": "Centre du secteur et non emplacement exact de l’arche. Zone d’accueil sécurisée distincte."
+    },
+    {
+      "id": "PASS-TERR-039",
+      "from": "CAR-TERR-001",
+      "to": "Académie militaire",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+    },
+    {
+      "id": "PASS-TERR-040",
+      "from": "CAR-TERR-001",
+      "to": "Complexe de production",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+    },
+    {
+      "id": "PASS-TERR-041",
+      "from": "CAR-TERR-001",
+      "to": "Complexe de recherche magique",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+    },
+    {
+      "id": "PASS-TERR-042",
+      "from": "CAR-TERR-001",
+      "to": "Complexe de destruction",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        80,
+        80
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+    },
+    {
+      "id": "PASS-TERR-043",
+      "from": "CAR-TERR-001",
+      "to": "Massif REL-01",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        80,
+        80
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+    },
+    {
+      "id": "PASS-TERR-044",
+      "from": "CAR-TERR-001",
+      "to": "Massif REL-02",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        80,
+        80
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+    },
+    {
+      "id": "PASS-TERR-045",
+      "from": "CAR-TERR-001",
+      "to": "Massif conducteur REL-03",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+    },
+    {
+      "id": "PASS-TERR-046",
+      "from": "CAR-TERR-001",
+      "to": "Canyon REL-04",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+    },
+    {
+      "id": "PASS-TERR-047",
+      "from": "CAR-TERR-001",
+      "to": "Plateau REL-05",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+    },
+    {
+      "id": "PASS-TERR-048",
+      "from": "CAR-TERR-001",
+      "to": "Centre cognitif",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+    },
+    {
+      "id": "PASS-TERR-049",
+      "from": "CAR-TERR-001",
+      "to": "Centre de restauration initiale",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+    },
+    {
+      "id": "PASS-TERR-050",
+      "from": "CAR-TERR-001",
+      "to": "Aire monumentale de restauration",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        80,
+        80
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+    },
+    {
+      "id": "PASS-TERR-051",
+      "from": "CAR-TERR-001",
+      "to": "Complexe botanique",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+    },
+    {
+      "id": "PASS-TERR-052",
+      "from": "CAR-TERR-001",
+      "to": "Jardins d’Issen",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        8,
+        8
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+    },
+    {
+      "id": "PASS-TERR-053",
+      "from": "CAR-TERR-001",
+      "to": "Entrepôts alimentaires",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+    },
+    {
+      "id": "PASS-TERR-054",
+      "from": "CAR-TERR-001",
+      "to": "Laboratoire biologique",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        8,
+        8
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+    },
+    {
+      "id": "PASS-TERR-055",
+      "from": "CAR-TERR-001",
+      "to": "Laboratoire spirituel",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        8,
+        8
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+    },
+    {
+      "id": "PASS-TERR-056",
+      "from": "CAR-TERR-001",
+      "to": "Périmètre du Sanctuaire des Soleils noirs",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        8,
+        8
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+    },
+    {
+      "id": "PASS-TERR-057",
+      "from": "CAR-TERR-001",
+      "to": "Périmètre du Chalet Nerys",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        8,
+        8
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+    },
+    {
+      "id": "PASS-TERR-058",
+      "from": "CAR-TERR-001",
+      "to": "Maison aethérienne I",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        8,
+        8
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+    },
+    {
+      "id": "PASS-TERR-059",
+      "from": "CAR-TERR-001",
+      "to": "Complexe de recyclage",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+    },
+    {
+      "id": "PASS-TERR-060",
+      "from": "CAR-TERR-001",
+      "to": "Ateliers de la Citadelle",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+    },
+    {
+      "id": "PASS-TERR-061",
+      "from": "CAR-TERR-001",
+      "to": "Casernes de la Citadelle",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+    },
+    {
+      "id": "PASS-TERR-062",
+      "from": "CAR-TERR-001",
+      "to": "Aire des colosses de la Citadelle",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        80,
+        80
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+    },
+    {
+      "id": "PASS-TERR-063",
+      "from": "CAR-TERR-001",
+      "to": "Écuries de la Citadelle",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        24,
+        24
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+    },
+    {
+      "id": "PASS-TERR-064",
+      "from": "CAR-TERR-001",
+      "to": "HYD-001",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        8,
+        8
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "Passage technique ; XYZ individuel non communiqué."
+    },
+    {
+      "id": "PASS-TERR-065",
+      "from": "CAR-TERR-001",
+      "to": "HYD-002",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        8,
+        8
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "Passage technique ; XYZ individuel non communiqué."
+    },
+    {
+      "id": "PASS-TERR-066",
+      "from": "CAR-TERR-001",
+      "to": "HYD-003",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        8,
+        8
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "Passage technique ; XYZ individuel non communiqué."
+    },
+    {
+      "id": "PASS-TERR-067",
+      "from": "CAR-TERR-001",
+      "to": "HYD-004",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        8,
+        8
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "Passage technique ; XYZ individuel non communiqué."
+    },
+    {
+      "id": "PASS-TERR-068",
+      "from": "CAR-TERR-001",
+      "to": "HYD-005",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        8,
+        8
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "Passage technique ; XYZ individuel non communiqué."
+    },
+    {
+      "id": "PASS-TERR-069",
+      "from": "CAR-TERR-001",
+      "to": "HYD-006",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        8,
+        8
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "Passage technique ; XYZ individuel non communiqué."
+    },
+    {
+      "id": "PASS-TERR-070",
+      "from": "CAR-TERR-001",
+      "to": "HYD-007",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        8,
+        8
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "Passage technique ; XYZ individuel non communiqué."
+    },
+    {
+      "id": "PASS-TERR-071",
+      "from": "CAR-TERR-001",
+      "to": "HYD-008",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        8,
+        8
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "Passage technique ; XYZ individuel non communiqué."
+    },
+    {
+      "id": "PASS-TERR-072",
+      "from": "CAR-TERR-001",
+      "to": "HYD-009",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        8,
+        8
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "Passage technique ; XYZ individuel non communiqué."
+    },
+    {
+      "id": "PASS-TERR-073",
+      "from": "CAR-TERR-001",
+      "to": "Installation hydraulique MIL-01",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        8,
+        8
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "Passage technique ; XYZ individuel non communiqué."
+    },
+    {
+      "id": "PASS-TERR-074",
+      "from": "CAR-TERR-001",
+      "to": "Installation hydraulique MIL-02",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        8,
+        8
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "Passage technique ; XYZ individuel non communiqué."
+    },
+    {
+      "id": "PASS-TERR-075",
+      "from": "CAR-TERR-001",
+      "to": "Installation hydraulique MIL-03",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        8,
+        8
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "Passage technique ; XYZ individuel non communiqué."
+    },
+    {
+      "id": "PASS-TERR-076",
+      "from": "CAR-TERR-001",
+      "to": "Installation hydraulique MIL-04",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        8,
+        8
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "Passage technique ; XYZ individuel non communiqué."
+    },
+    {
+      "id": "PASS-TERR-077",
+      "from": "CAR-TERR-001",
+      "to": "Installation hydraulique MIL-05",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        8,
+        8
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "Passage technique ; XYZ individuel non communiqué."
+    },
+    {
+      "id": "PASS-TERR-078",
+      "from": "CAR-TERR-001",
+      "to": "Installation hydraulique MIL-06",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        8,
+        8
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "Passage technique ; XYZ individuel non communiqué."
+    },
+    {
+      "id": "PASS-TERR-079",
+      "from": "CAR-TERR-001",
+      "to": "Installation hydraulique MIL-07",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        8,
+        8
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "Passage technique ; XYZ individuel non communiqué."
+    },
+    {
+      "id": "PASS-TERR-080",
+      "from": "CAR-TERR-001",
+      "to": "Installation hydraulique MIL-08",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        8,
+        8
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "Passage technique ; XYZ individuel non communiqué."
+    },
+    {
+      "id": "PASS-TERR-081",
+      "from": "CAR-TERR-001",
+      "to": "Installation hydraulique MIL-09",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        8,
+        8
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "Passage technique ; XYZ individuel non communiqué."
+    },
+    {
+      "id": "PASS-TERR-082",
+      "from": "CAR-TERR-001",
+      "to": "Installation hydraulique MIL-10",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        8,
+        8
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "Passage technique ; XYZ individuel non communiqué."
+    },
+    {
+      "id": "PASS-TERR-083",
+      "from": "CAR-TERR-001",
+      "to": "Installation hydraulique MIL-11",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        8,
+        8
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "Passage technique ; XYZ individuel non communiqué."
+    },
+    {
+      "id": "PASS-TERR-084",
+      "from": "CAR-TERR-001",
+      "to": "Installation hydraulique MIL-12",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        8,
+        8
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "Passage technique ; XYZ individuel non communiqué."
+    },
+    {
+      "id": "PASS-TERR-085",
+      "from": "CAR-TERR-001",
+      "to": "Installation hydraulique MIL-13",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        8,
+        8
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "Passage technique ; XYZ individuel non communiqué."
+    },
+    {
+      "id": "PASS-TERR-086",
+      "from": "CAR-TERR-001",
+      "to": "Installation hydraulique MIL-14",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        8,
+        8
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "Passage technique ; XYZ individuel non communiqué."
+    },
+    {
+      "id": "PASS-TERR-087",
+      "from": "CAR-TERR-001",
+      "to": "Installation hydraulique MIL-15",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        8,
+        8
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "Passage technique ; XYZ individuel non communiqué."
+    },
+    {
+      "id": "PASS-TERR-088",
+      "from": "CAR-TERR-001",
+      "to": "Installation hydraulique MIL-16",
+      "bidirectional": true,
+      "status": "ACTIF",
+      "entretien_mana_h": 0,
+      "opening_m": [
+        8,
+        8
+      ],
+      "time_factor": 1,
+      "source": "C23 11h03–11h18",
+      "note": "Passage technique ; XYZ individuel non communiqué."
     }
   ],
-  "source": "Chapitre 23 · 17 avril 1298 10h25–11h03",
+  "source": "Chapitre 23 · 17 avril 1298 11h03–11h46",
   "links_actifs": 4878,
   "liens_registre_fiches": 4373,
   "morts_nommes_index": 79,
   "energy": {
-    "date_rp": "17 avril 1298 · 11h03",
+    "date_rp": "17 avril 1298 · 11h46",
     "mana_personnel": {
       "actuel": 285,
       "maximum": 285,
@@ -398,10 +1539,10 @@
       "alimentation": "énergie native, standard actif"
     },
     "soleils_noirs": {
-      "reserve_unites": 197.3,
+      "reserve_unites": 197.1,
       "affectees_unites": 100,
-      "libres_unites": 97.3,
-      "extraction_physique": false,
+      "libres_unites": 97.1,
+      "extraction_physique": true,
       "socles": {
         "actifs": 1,
         "experimentation_vide": 1,
@@ -409,14 +1550,41 @@
       },
       "alimentation_native_autorisee": false,
       "transfert_reel_autorise": false,
-      "essai_conservation_echeance_rp": "17 avril 1298 · 11h29"
+      "essai_conservation_echeance_rp": "17 avril 1298 · 11h29",
+      "second_socle_mana": 0,
+      "conservation_status": "Validée sur la durée observée 11h29, pas éternelle.",
+      "experiment": {
+        "id": "EXP-SOL-001",
+        "source": "C23 11h31–11h46",
+        "first_transfer": {
+          "time": "11h33",
+          "withdrawn": 5,
+          "received": 4.9,
+          "loss": 0.1,
+          "duration_seconds": 20,
+          "efficiency_pct": 98
+        },
+        "return": {
+          "time": "11h43",
+          "withdrawn": 4.9,
+          "received": 4.8,
+          "loss": 0.1,
+          "efficiency_pct": 97.96
+        },
+        "total_loss": 0.2,
+        "round_trip_efficiency_pct": 96,
+        "observed_isolation_minutes": 10,
+        "emergency_reserve_untouched": 100,
+        "scope": "Faible charge uniquement ; autorisation expérimentale achevée. Transfert massif et rappel réel non testés, alimentation native interdite."
+      }
     },
     "matrice_regulation": {
-      "etat": "Essai prolongé ; 26 min restantes à 11h03, échéance 11h29",
-      "validation": "Essai sans charge, zéro transfert réel autorisé"
+      "etat": "Calibration inerte terminée ; aller-retour à faible charge validé",
+      "validation": "Transfert 5→4,9 puis 4,9→4,8 ; rendement aller-retour 96%, aucune extrapolation. Rappel d’urgence alimenté non testé, transfert Rei à expérimenter.",
+      "source": "C23 11h31–11h46"
     },
     "reseau": "Sous-sol principal à Z −9 m ; ramifications secondaires non métrées.",
-    "source": "C22 R411 ; C23 audit 08h00 et atlas 08h43 ; C23 09h09 : route/lampadaires et botanique 0 mana/h ; C23 09h29 réseau hydrique et galeries 0 mana/h",
+    "source": "C22 R411 ; C23 audit 08h00 et atlas 08h43 ; C23 09h09 : route/lampadaires et botanique 0 mana/h ; C23 09h29 réseau hydrique et galeries 0 mana/h ; C23 11h29–11h46",
     "eclairage_routier": {
       "standard": "STD-LUM-001",
       "source": "Énergie native exclusivement",
@@ -431,6 +1599,14 @@
       "mana_h": 0,
       "soleil_noir": false,
       "source": "C23 09h19–09h29"
+    },
+    "emergency_recall": {
+      "state": "Détection active, alimentation énergétique réelle verrouillée",
+      "all_links": 4878,
+      "estimated_cost_mana": 58,
+      "reserved": 100,
+      "source": "C23 11h18–11h31",
+      "note": "Simulation comptable uniquement ; aucun prélèvement ni Rappel exécuté."
     }
   },
   "territory": {
@@ -615,13 +1791,16 @@
         "length_m": 100,
         "area_ha": 2,
         "included_in_complex": true,
-        "stock": 0,
+        "stock": null,
         "conservation": "active",
         "compartments": [
           "Patrimonial",
           "Reproductif",
           "Distributif"
-        ]
+        ],
+        "stock_last_known": 0,
+        "stock_status": "Premiers lots reçus et inventaire en cours, quantité bancaire non attestée.",
+        "source": "C23 11h18–11h46"
       },
       "source": "C23 08h51 puis 09h01–09h09"
     },
@@ -731,7 +1910,7 @@
           "streetlight_count": null
         }
       ],
-      "source": "C23 09h09–09h19 ; longueurs exactes, métrés individuels intersections/ouvrages/lampadaires en consolidation ; coordonnées XYZ des tracés nouveaux non communiquées. ; C23 10h38–11h03",
+      "source": "C23 09h09–09h19 ; longueurs exactes, métrés individuels intersections/ouvrages/lampadaires en consolidation ; coordonnées XYZ des tracés nouveaux non communiquées. ; C23 10h38–11h03 ; C23 11h18",
       "total_length_m": 63187,
       "new_external_length_m": 10500,
       "registry": "REG-ROUTE-001",
@@ -776,13 +1955,14 @@
         "Montagneux": "Herbacées et végétaux stabilisant talus"
       },
       "scope": "Parcelle Citadelle et route Chalet, 10 axes individuellement cotés",
-      "territorial_total_length_m": 1415187,
+      "territorial_total_length_m": 1501587,
       "military_extension_m": 1342400,
-      "cognitive_extension_m": 9600
+      "cognitive_extension_m": 9600,
+      "hub_recycling_extension_m": 86400
     },
     "botanical_program": {
       "id": "PROJ-BOT-EXP-001",
-      "state": "PRÊT, attente spécimens",
+      "state": "Premiers végétaux témoins installés ; quantités et coefficients validés non communiqués.",
       "target_factors": [
         1,
         10,
@@ -796,7 +1976,7 @@
       "validated_on_live_crops": [],
       "excluded_historical_test_plots": true,
       "environment_time_factor": 1,
-      "source": "C23 08h55–09h09",
+      "source": "C23 11h31–11h46",
       "profiles": {
         "Germination": "Jeune plant viable",
         "Multiplication des semences": "Graines matures et viables",
@@ -1072,12 +2252,14 @@
       "total_pipe_length_m": 67960,
       "mountain_network_note": "Réseau local indépendant ; aucune galerie de 46 km jusqu’au Chalet Nerys.",
       "scope": "Citadelle et réseau montagneux local, 9 ouvrages / 6 circuits",
-      "territorial_total_gallery_m": 1120460,
-      "territorial_total_conduites_m": 3966960,
+      "territorial_total_gallery_m": 1149060,
+      "territorial_total_conduites_m": 4031760,
       "territorial_total_installations": 25,
       "military_extension_note": "Réseau militaire 1094,8 km galeries, 3878,6 km conduites ; nouveau centre cognitif 7,2 km et 20,4 km. Tracés individuels non communiqués.",
       "cognitive_gallery_extension_m": 7200,
-      "cognitive_pipe_extension_m": 20400
+      "cognitive_pipe_extension_m": 20400,
+      "hub_recycling_gallery_extension_m": 28600,
+      "hub_recycling_pipe_extension_m": 64800
     },
     "sanitary_standard": {
       "id": "STD-SAN-001",
@@ -1113,8 +2295,8 @@
       "manager": "Issen",
       "support": "Voss",
       "location": "Confins · secteur sécurisé autour des Pierres Muettes",
-      "state": "Premiers lots en acheminement vers portail ; pas encore entrés en banque",
-      "first_lots": "Graines, herbes, fougères, jeunes plants ligneux prêts ; collecte arboricole poursuivie",
+      "state": "Premiers lots reçus et début d’installation dans parcelles témoins ; quantités définitives inconnues",
+      "first_lots": "BOT-COL-001-A graines : réception ; B herbacées/mottes : réception ; C fougères/mousses : réception ; D jeunes plants : réception ; E sols/microbiote : quarantaine.",
       "types": [
         "Herbacées",
         "Graines",
@@ -1128,8 +2310,9 @@
         "Terre d’origine",
         "Microorganismes associés"
       ],
-      "seed_bank_stock": 0,
-      "source": "C23 10h52–11h03"
+      "seed_bank_stock": null,
+      "source": "C23 11h31–11h46",
+      "note": "Inventaire en cours, ne pas annoncer stock nul ou inventer quantités. Pommiers adultes en attente d’accord propriétaires."
     },
     "technical_registry": {
       "id": "REG-TECH-001",
@@ -1234,14 +2417,14 @@
     },
     "waste_project": {
       "id": "PROJ-DEC-001",
-      "state": "ÉTUDE FAVORABLE · NON CONSTRUIT",
+      "state": "CONSTRUIT",
       "standard": "STD-DEC-001 actif",
       "x": -3200,
       "y": -2400,
       "dx": 800,
       "dy": 600,
       "area_ha": 48,
-      "source": "C23 10h52–11h03",
+      "source": "C23 11h03–11h18",
       "installations": {
         "Centres de tri": 4,
         "Réintégration native": 4,
@@ -1253,7 +2436,29 @@
         "Confinement": 12,
         "Analyse": 4
       },
-      "limits": "Compostage nécessite organismes compatibles ; corps, morts liés et structures spirituelles exclus ; pas de suppression de matière importée."
+      "limits": "Compostage nécessite organismes compatibles ; corps, morts liés et structures spirituelles exclus ; pas de suppression de matière importée.",
+      "structure_id": "DEC-001",
+      "installation_total": 50,
+      "passage": "PASS-TERR-059",
+      "operation": "Réintégration native compatible opérationnelle ; recyclage physique importé, compostage en attente microorganismes.",
+      "collectors": {
+        "id": "STD-COL-DEC-001",
+        "state": "ACTIF · déploiement général non effectué",
+        "source": "C23 11h31–11h46",
+        "note": "Matières volontairement déposées seulement ; aucun équipement porté ni organisme vivant ni corps/Lien."
+      },
+      "experiment": {
+        "id": "EXP-DEC-TRANS-001",
+        "state": "ACTIF",
+        "source": "C23 11h31–11h46",
+        "stations": {
+          "DEC-EXP-01": "Transport mécanique",
+          "DEC-EXP-02": "Conduits",
+          "DEC-EXP-03": "Transfert territorial",
+          "DEC-EXP-04": "Masse et intégrité"
+        },
+        "note": "Dans DEC-001, aucune extension ni généralisation validée."
+      }
     },
     "subdivisions": [
       {
@@ -1550,7 +2755,7 @@
         "location": "MIL-05",
         "validated_levels": 1,
         "levels_total": 8,
-        "state": "×10 validé matériel et spirituel simulé ; ×25 cycles stables répétés, ×50 lancé ; aucune validation sur vrais Liens.",
+        "state": "×10 validé sur modèles, ×25 répété stable, ×50 premier cycle matériel stable ; anomalie de synchronisation localisée aux instruments, expérimental.",
         "target_factors": [
           10,
           25,
@@ -1563,7 +2768,7 @@
         ],
         "extreme_validation": false,
         "current_factor": 50,
-        "source": "C23 10h52–11h03",
+        "source": "C23 11h31–11h46",
         "results": [
           {
             "factor": 10,
@@ -1703,8 +2908,8 @@
       },
       "simulators": {
         "id": "PROJ-SIM-MIL-001",
-        "state": "27 prototypes ; premiers mouvements et comportements défensifs programmés, validation opérationnelle en attente",
-        "source": "C23 10h52–11h03",
+        "state": "27 prototypes ; premières adaptations défensives conditionnelles, non déployés",
+        "source": "C23 11h31–11h46",
         "total": 27,
         "models": [
           {
@@ -1745,7 +2950,7 @@
       },
       "gravity_experiment": {
         "id": "EXP-GRAV-001",
-        "state": "Essais matériels initiaux stables ×0, ×0,25, ×0,5, ×1,5, ×2 ; ×3 préparation. Aucune validation complète.",
+        "state": "×0, .25, .5, 1.5, 2, 3 et 5 premières stabilités matérielles observées ; ×10 préparation. Pas de validation complète.",
         "location": "MIL-05",
         "rooms": 4,
         "room_details": {
@@ -1765,7 +2970,7 @@
           10
         ],
         "validated_levels": 0,
-        "source": "C23 10h52–11h03",
+        "source": "C23 11h31–11h46",
         "note": "Quatre chambres supplémentaires distinctes des 4 temporelles ; essais indépendants initialement. Aucun véritable mort lié ou vivant exposé.",
         "results": [
           {
@@ -1947,7 +3152,7 @@
       "conductive_massif": {
         "id": "MIL-01-REL-03",
         "relief_id": "REL-03",
-        "state": "CONSTRUIT · isolation en calibration",
+        "state": "CONSTRUIT · essais inertes concluants, manifestations réelles en attente",
         "x": -137000,
         "y": 29000,
         "dx": 10000,
@@ -1958,7 +3163,7 @@
         "cibles": 24,
         "restoration": "Active après sécurisation",
         "real_tests": "Verrouillés",
-        "source": "C23 10h25–10h38",
+        "source": "C23 11h31–11h46",
         "note": "Massif REL-03 existant spécialisé, pas de nouveau relief ni extension territoriale."
       },
       "doctrine_registry": {
@@ -2193,11 +3398,22 @@
         "cost": "Codex V3 inchangé",
         "source": "C23 10h52–11h03"
       },
-      "geometry_audit": "Le MJ indique que l’implantation définitive évite les hydriques existants, mais l’emprise XY de COG-MON-001 (X −3600 à −2000, Y +100 à +700) recouvre HYD-002 (centre −2100,+400, 100×80 m). Conserver les deux métrés source, demander arbitrage de niveaux/implantation ; ne pas déplacer automatiquement."
+      "geometry_audit": "Le MJ indique que l’implantation définitive évite les hydriques existants, mais l’emprise XY de COG-MON-001 (X −3600 à −2000, Y +100 à +700) recouvre HYD-002 (centre −2100,+400, 100×80 m). Conserver les deux métrés source, demander arbitrage de niveaux/implantation ; ne pas déplacer automatiquement.",
+      "reception_capacity": {
+        "collective_reception_humanoids": 800,
+        "collective_restoration_humanoids": 600,
+        "isolated_restoration_individuals": 120,
+        "nominal_restoration_simultaneous": 720,
+        "large_creatures": 12,
+        "flying": 8,
+        "colossal": 4,
+        "source": "C23 11h03–11h18",
+        "note": "Capacité architecturale de restauration, pas débit énergétique démontré. Accueil et restauration successifs non additionnables."
+      }
     },
     "biological_export": {
       "id": "EXP-BIO-EXPORT-001",
-      "state": "ACTIF · spécimens en attente",
+      "state": "ACTIF · premiers prélèvements reçus, attente spécimens fruitiers et essais",
       "source": "C23 10h52–11h03",
       "groups": [
         {
@@ -2245,11 +3461,127 @@
         "+7 j",
         "Cycle reproductif suivant"
       ],
-      "result": "Aucun fruit/bois/graines exportés dans cet essai, compatibilité conditionnelle à établir.",
+      "result": "Premiers végétaux témoins installés ; aucun fruit exporté ni résultat d’export validé.",
       "native_free": "Réversion",
       "incorporated": "Stabilisation incertaine",
       "biologically_transformed": "Compatible sous conditions, non prouvé pour fruits complets.",
       "owners": "Issen / Edric / chercheurs autorisés"
+    },
+    "territorial_hub": {
+      "id": "CAR-TERR-001",
+      "project_id": "PROJ-CAR-TERR-001",
+      "state": "CONSTRUIT / ACTIF",
+      "x": 3500,
+      "y": 0,
+      "diameter_m": 2000,
+      "area_ha": 314.16,
+      "source": "C23 11h03–11h18",
+      "slots": 241,
+      "used": 71,
+      "free": 170,
+      "count_total_domain": 88,
+      "opening_classes": {
+        "centrale": 1,
+        "monumentales_80m": 16,
+        "collectives_24m": 64,
+        "ordinaires_8m": 160
+      },
+      "installations": {
+        "Anneaux": 4,
+        "Axes routiers radiaux": 8,
+        "Postes de surveillance": 16,
+        "Tables orientation": 8,
+        "Zones logistiques": 8
+      },
+      "standards": [
+        "STD-PASS-001",
+        "REG-PASS-001",
+        "STD-SIG-001"
+      ],
+      "limits": "Trois portails interdimensionnels au carrefour historique conservés. Les arches inertes ne sont pas des passages actifs. Réservations automatiques, ouverture sur validation souveraine."
+    },
+    "passage_register": {
+      "id": "REG-PASS-001",
+      "state": "ACTIF",
+      "count": 88,
+      "source": "C23 11h03–11h18",
+      "note": "Les coordonnées et dimensions individuelles manquantes ne doivent pas être déduites des centres de secteurs ou des bâtiments."
+    },
+    "restoration_registry": {
+      "id": "REG-REST-001",
+      "state": "ACTIF · référentiel canonique permanent",
+      "count": 4878,
+      "source": "C23 11h18–11h31 ; C23 11h31–11h46 ; TXT 7, 27 décembre 1297",
+      "durations": [
+        {
+          "type": "Légères",
+          "duration": "Quelques secondes à 2 min",
+          "max_min": 2
+        },
+        {
+          "type": "Moyennes",
+          "duration": "2 à 10 min",
+          "min_min": 2,
+          "max_min": 10
+        },
+        {
+          "type": "Graves",
+          "duration": "10 à 30 min",
+          "min_min": 10,
+          "max_min": 30
+        },
+        {
+          "type": "Humanoïde extrême",
+          "duration": "30 à 90 min",
+          "min_min": 30,
+          "max_min": 90
+        },
+        {
+          "type": "Créature massive extrême",
+          "duration": "1 à 4 h",
+          "min_min": 60,
+          "max_min": 240
+        }
+      ],
+      "acceleration": "DÉSACTIVÉE · EXP-REST-001 suspendu sur décision joueur, 4 chambres rendues au centre",
+      "availability": "Immédiate après restauration complète",
+      "limits": "Aucun retour d’un Lien détruit ; pas de résurrection biologique, pas d’éveil automatique, pas de modification de rang."
+    },
+    "geometry_audit": {
+      "date_rp": "17 avril 1298 · 11h46",
+      "scope": "191 entrées cartographiques après ajout des 2 complexes (bâtiments et repères, pas 191 bâtiments distincts). Audit XY des emprises indépendantes cotées et chevauchements du même niveau ; tracés et altitudes inconnus non vérifiables.",
+      "issues": [
+        {
+          "id": "GEO-001",
+          "pair": [
+            "COG-MON-001",
+            "HYD-002"
+          ],
+          "status": "CHEVAUCHEMENT XY · À ARBITRER",
+          "area_m2": 8000,
+          "source": "C23 11h03 (coordonnées définitives) ; C23 09h23 (HYD-002)",
+          "description": "COG-MON X −3600 à −2000, Y +100 à +700 ; réserve HYD-002 X −2150 à −2050, Y +360 à +440 entièrement incluse. Le MJ disait éviter les ouvrages ; altitude non cotée, collision 3D non démontrée."
+        },
+        {
+          "id": "GEO-002",
+          "pair": [
+            "A5",
+            "A8"
+          ],
+          "status": "INTERSECTION AU MÊME NIVEAU · À VÉRIFIER",
+          "area_m2": 90,
+          "source": "C23 Atlas souverain 08h43 ; niveau Z0",
+          "description": "Archives A5 X −42 à +10 Y +52 à +74 ; galerie ouest A8 X −47 à −37 Y −70 à +70. Intersection X −42 à −37, Y +52 à +70, 5×18m. Peut être jonction volontaire."
+        }
+      ],
+      "normal": [
+        "BOT-001 contient banque BOT-001-BAN 2ha ; pas un doublon.",
+        "Centres identiques secteur MIL-01 et MIL-01-EXP-001, MIL-05 et MIL-05-ARCANA-001, MIL-12 et MIL-12-CAR-001, MIL-16 et MIL-16-PROD-001 : secteurs incluent complexes ; point de passage n’est pas bâtiment.",
+        "Enceinte et palais, cour et monument, complexes et salles internes, galeries techniques jointives, niveaux différents (N3/N11) : chevauchements de fonction ou de niveau non assimilables à fusion.",
+        "CAR-TERR-001 et DEC-001 ne recouvrent aucun bâtiment indépendant coté dans l’état actuel."
+      ],
+      "limits": "Les centres militaires ou de réception des portails ne sont pas les XYZ des arches ; hauteurs, tracés de conduites et détails internes incomplets. Ne pas déplacer ni fusionner automatiquement.",
+      "consultation": "Autorité de Nécropole, consultation et audit de cohérence géométrique de l’Atlas dynamique sans exécution : vérifier les emprises XYZ réellement construites de COG-MON-001 et HYD-002, actuellement superposées sur 8 000 m² en XY malgré la correction précédente ; vérifier Archives A5 et galerie ouest A8 au niveau Z0, intersection de 90 m². Distinguer jonction, niveau différent, inclusion volontaire et collision réelle ; fournir plans, cotes et propositions de correction sans déplacement ni construction, avec conservation des identifiants et historique."
     }
   },
   "people": [

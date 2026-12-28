@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "8af5d659ae6a587a",
-  "codex_version": "11",
-  "updated_at_utc": "2026-12-28T16:37:04+00:00",
-  "date_rp": "17 avril 1298 · 11h03",
+  "revision": "dca17033053f4cb0",
+  "codex_version": "12",
+  "updated_at_utc": "2026-12-28T16:51:51+00:00",
+  "date_rp": "17 avril 1298 · 11h46",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -219,6 +219,24 @@
       "17 avr. 1298 · 11h03",
       "COG-ACC-001",
       "COG-ACC-001 : −3200,+1000 ; 800×600 m; COG-MON-001 : −2800,+400 ; 1600×600 m; PROJ-DEC-001 : 48 ha non construit; PROJ-CAR-TERR-001 : Ø2000 m, 241 emplacements non actifs",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 11h18",
+      "Grand Carrefour et recyclage construits",
+      "71 passages ajoutés ; DEC-001 48 ha ; CAR-TERR-001 314,16 ha.",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 11h29–11h31",
+      "Conservation et calibration",
+      "Soleil I 197,3, épreuve à vide achevée, délais restauration retrouvés.",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 11h46",
+      "Transfert aller-retour et restauration",
+      "Soleil I 197,1, II vide ; 100 urgence intactes. Restauration accélérée suspendue.",
       "C23"
     ]
   ],

@@ -1,6 +1,6 @@
 # Règles du simulateur de Liens
 
-Canon : 17 avril 1298 · 11h03 · révision 8af5d659ae6a587a · actualisation 2026-12-28T16:37:04+00:00. Lecture seule.
+Canon : 17 avril 1298 · 11h46 · révision dca17033053f4cb0 · actualisation 2026-12-28T16:51:51+00:00. Lecture seule.
 
 Les résultats hypothétiques des jets ne font jamais partie du canon. Les seuils de référence historiques ne sont pas universels.
 
@@ -27,5 +27,6 @@ Les résultats hypothétiques des jets ne font jamais partie du canon. Les seuil
 | natural_regeneration_per_hour | {"awake_rest":32.57,"intense_combat":0,"ordinary":21.71,"sleep":43.43} |
 | constraints | ["Dépouilles réellement mortes, accessibles/éligibles, balisées si nécessaire ; tentative individuelle et indépendante même dans un rituel collectif.","D100 de 1 à 100 inclus ; réussite si jet ≤ seuil choisi ; arrêt immédiat après réussite ; le troisième échec ferme définitivement la possibilité de créer ce Lien.","Les échecs consomment du mana ; pas de récupération pendant l’effort magique intense.","Créer un Lien ne déplace ni ne restaure, n’éveille pas automatiquement la conscience et n’affecte pas à une formation ; Rappel et Appel sont des opérations distinctes.","Refus définitif de recrutement ≠ destruction définitive d’un Lien existant.","Rangs SS et tarifs au-delà de S non établis dans ce barème ; aucun extrapolation.","Ce simulateur ne modifie aucun registre canonique ni aucune réserve réelle."] |
 | recall_reception | {"cost_change":false,"emergency":"Destination sécurisée compatible","first_recall":"COG-ACC-001 (−3200,+1000)","formed_unit":"Organisation conservée","id":"STD-RAP-ACC-001","large_creature":"COG-MON-001 (−2800,+400)","ordinary":"Destination existante ou sélectionnée","source":"C23 10h52–11h03","status":"ACTIF"} |
+| restoration | {"acceleration":"DÉSACTIVÉE · EXP-REST-001 suspendu sur décision joueur, 4 chambres rendues au centre","availability":"Immédiate après restauration complète","count":4878,"durations":[{"duration":"Quelques secondes à 2 min","max_min":2,"type":"Légères"},{"duration":"2 à 10 min","max_min":10,"min_min":2,"type":"Moyennes"},{"duration":"10 à 30 min","max_min":30,"min_min":10,"type":"Graves"},{"duration":"30 à 90 min","max_min":90,"min_min":30,"type":"Humanoïde extrême"},{"duration":"1 à 4 h","max_min":240,"min_min":60,"type":"Créature massive extrême"}],"id":"REG-REST-001","limits":"Aucun retour d’un Lien détruit ; pas de résurrection biologique, pas d’éveil automatique, pas de modification de rang.","source":"C23 11h18–11h31 ; C23 11h31–11h46 ; TXT 7, 27 décembre 1297","state":"ACTIF · référentiel canonique permanent"} |
 
 

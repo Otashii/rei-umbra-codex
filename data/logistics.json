@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "8af5d659ae6a587a",
-  "codex_version": "11",
-  "updated_at_utc": "2026-12-28T16:37:04+00:00",
-  "date_rp": "17 avril 1298 · 11h03",
+  "revision": "dca17033053f4cb0",
+  "codex_version": "12",
+  "updated_at_utc": "2026-12-28T16:51:51+00:00",
+  "date_rp": "17 avril 1298 · 11h46",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -24,10 +24,10 @@
       {
         "id": "STD-DEC-001",
         "name": "Tri et valorisation",
-        "state": "ACTIF",
+        "state": "ACTIF / DEC-001 construit",
         "quantity": null,
-        "source": "C23 10h44–10h52",
-        "notes": "Compostage nécessite organismes compatibles ; corps, morts liés et structures spirituelles exclus ; pas de suppression de matière importée."
+        "source": "C23 11h31–11h46",
+        "notes": "Réintégration native compatible opérationnelle ; recyclage physique importé, compostage en attente microorganismes."
       },
       {
         "id": "STD-EQUIP-001",
@@ -41,20 +41,28 @@
       {
         "id": "BOT-COL-001",
         "name": "Collecte botanique",
-        "state": "Acheminement",
-        "quantity": 0,
-        "unit": "stock en banque au dernier relevé",
-        "source": "C23 10h52–11h03",
-        "notes": "Premiers lots non comptabilisés."
+        "state": "Réception et installation témoin",
+        "quantity": null,
+        "unit": "quantité en inventaire",
+        "source": "C23 11h31–11h46",
+        "notes": "Inventaire en cours, ne pas annoncer stock nul ou inventer quantités. Pommiers adultes en attente d’accord propriétaires."
       },
       {
         "id": "EXP-BIO-EXPORT-001",
         "name": "Compatibilité biologique externe",
-        "state": "Attente spécimens",
+        "state": "ACTIF · premiers prélèvements reçus, attente spécimens fruitiers et essais",
         "quantity": 6,
         "unit": "groupes réservés",
-        "source": "C23 10h52–11h03",
-        "notes": "Aucun fruit/bois/graines exportés dans cet essai, compatibilité conditionnelle à établir."
+        "source": "C23 11h31–11h46",
+        "notes": "Premiers végétaux témoins installés ; aucun fruit exporté ni résultat d’export validé."
+      },
+      {
+        "id": "STD-COL-DEC-001",
+        "name": "Collecteurs intelligents",
+        "state": "Standard actif, pas de déploiement général",
+        "quantity": null,
+        "source": "C23 11h31–11h46",
+        "notes": "Uniquement déchets déposés ; 4 stations expérimentales dans DEC-001."
       }
     ]
   },
@@ -165,7 +173,7 @@
           "streetlight_count": null
         }
       ],
-      "source": "C23 09h09–09h19 ; longueurs exactes, métrés individuels intersections/ouvrages/lampadaires en consolidation ; coordonnées XYZ des tracés nouveaux non communiquées. ; C23 10h38–11h03",
+      "source": "C23 09h09–09h19 ; longueurs exactes, métrés individuels intersections/ouvrages/lampadaires en consolidation ; coordonnées XYZ des tracés nouveaux non communiquées. ; C23 10h38–11h03 ; C23 11h18",
       "total_length_m": 63187,
       "new_external_length_m": 10500,
       "registry": "REG-ROUTE-001",
@@ -210,9 +218,10 @@
         "Montagneux": "Herbacées et végétaux stabilisant talus"
       },
       "scope": "Parcelle Citadelle et route Chalet, 10 axes individuellement cotés",
-      "territorial_total_length_m": 1415187,
+      "territorial_total_length_m": 1501587,
       "military_extension_m": 1342400,
-      "cognitive_extension_m": 9600
+      "cognitive_extension_m": 9600,
+      "hub_recycling_extension_m": 86400
     },
     "water": {
       "id": "HYD-001",
@@ -479,20 +488,22 @@
       "total_pipe_length_m": 67960,
       "mountain_network_note": "Réseau local indépendant ; aucune galerie de 46 km jusqu’au Chalet Nerys.",
       "scope": "Citadelle et réseau montagneux local, 9 ouvrages / 6 circuits",
-      "territorial_total_gallery_m": 1120460,
-      "territorial_total_conduites_m": 3966960,
+      "territorial_total_gallery_m": 1149060,
+      "territorial_total_conduites_m": 4031760,
       "territorial_total_installations": 25,
       "military_extension_note": "Réseau militaire 1094,8 km galeries, 3878,6 km conduites ; nouveau centre cognitif 7,2 km et 20,4 km. Tracés individuels non communiqués.",
       "cognitive_gallery_extension_m": 7200,
-      "cognitive_pipe_extension_m": 20400
+      "cognitive_pipe_extension_m": 20400,
+      "hub_recycling_gallery_extension_m": 28600,
+      "hub_recycling_pipe_extension_m": 64800
     },
     "botanical": {
       "id": "BOT-COL-001",
       "manager": "Issen",
       "support": "Voss",
       "location": "Confins · secteur sécurisé autour des Pierres Muettes",
-      "state": "Premiers lots en acheminement vers portail ; pas encore entrés en banque",
-      "first_lots": "Graines, herbes, fougères, jeunes plants ligneux prêts ; collecte arboricole poursuivie",
+      "state": "Premiers lots reçus et début d’installation dans parcelles témoins ; quantités définitives inconnues",
+      "first_lots": "BOT-COL-001-A graines : réception ; B herbacées/mottes : réception ; C fougères/mousses : réception ; D jeunes plants : réception ; E sols/microbiote : quarantaine.",
       "types": [
         "Herbacées",
         "Graines",
@@ -506,19 +517,20 @@
         "Terre d’origine",
         "Microorganismes associés"
       ],
-      "seed_bank_stock": 0,
-      "source": "C23 10h52–11h03"
+      "seed_bank_stock": null,
+      "source": "C23 11h31–11h46",
+      "note": "Inventaire en cours, ne pas annoncer stock nul ou inventer quantités. Pommiers adultes en attente d’accord propriétaires."
     },
     "recycling": {
       "id": "PROJ-DEC-001",
-      "state": "ÉTUDE FAVORABLE · NON CONSTRUIT",
+      "state": "CONSTRUIT",
       "standard": "STD-DEC-001 actif",
       "x": -3200,
       "y": -2400,
       "dx": 800,
       "dy": 600,
       "area_ha": 48,
-      "source": "C23 10h52–11h03",
+      "source": "C23 11h03–11h18",
       "installations": {
         "Centres de tri": 4,
         "Réintégration native": 4,
@@ -530,11 +542,33 @@
         "Confinement": 12,
         "Analyse": 4
       },
-      "limits": "Compostage nécessite organismes compatibles ; corps, morts liés et structures spirituelles exclus ; pas de suppression de matière importée."
+      "limits": "Compostage nécessite organismes compatibles ; corps, morts liés et structures spirituelles exclus ; pas de suppression de matière importée.",
+      "structure_id": "DEC-001",
+      "installation_total": 50,
+      "passage": "PASS-TERR-059",
+      "operation": "Réintégration native compatible opérationnelle ; recyclage physique importé, compostage en attente microorganismes.",
+      "collectors": {
+        "id": "STD-COL-DEC-001",
+        "state": "ACTIF · déploiement général non effectué",
+        "source": "C23 11h31–11h46",
+        "note": "Matières volontairement déposées seulement ; aucun équipement porté ni organisme vivant ni corps/Lien."
+      },
+      "experiment": {
+        "id": "EXP-DEC-TRANS-001",
+        "state": "ACTIF",
+        "source": "C23 11h31–11h46",
+        "stations": {
+          "DEC-EXP-01": "Transport mécanique",
+          "DEC-EXP-02": "Conduits",
+          "DEC-EXP-03": "Transfert territorial",
+          "DEC-EXP-04": "Masse et intégrité"
+        },
+        "note": "Dans DEC-001, aucune extension ni généralisation validée."
+      }
     }
   },
   "energy": {
-    "date_rp": "17 avril 1298 · 11h03",
+    "date_rp": "17 avril 1298 · 11h46",
     "mana_personnel": {
       "actuel": 285,
       "maximum": 285,
@@ -552,10 +586,10 @@
       "alimentation": "énergie native, standard actif"
     },
     "soleils_noirs": {
-      "reserve_unites": 197.3,
+      "reserve_unites": 197.1,
       "affectees_unites": 100,
-      "libres_unites": 97.3,
-      "extraction_physique": false,
+      "libres_unites": 97.1,
+      "extraction_physique": true,
       "socles": {
         "actifs": 1,
         "experimentation_vide": 1,
@@ -563,14 +597,41 @@
       },
       "alimentation_native_autorisee": false,
       "transfert_reel_autorise": false,
-      "essai_conservation_echeance_rp": "17 avril 1298 · 11h29"
+      "essai_conservation_echeance_rp": "17 avril 1298 · 11h29",
+      "second_socle_mana": 0,
+      "conservation_status": "Validée sur la durée observée 11h29, pas éternelle.",
+      "experiment": {
+        "id": "EXP-SOL-001",
+        "source": "C23 11h31–11h46",
+        "first_transfer": {
+          "time": "11h33",
+          "withdrawn": 5,
+          "received": 4.9,
+          "loss": 0.1,
+          "duration_seconds": 20,
+          "efficiency_pct": 98
+        },
+        "return": {
+          "time": "11h43",
+          "withdrawn": 4.9,
+          "received": 4.8,
+          "loss": 0.1,
+          "efficiency_pct": 97.96
+        },
+        "total_loss": 0.2,
+        "round_trip_efficiency_pct": 96,
+        "observed_isolation_minutes": 10,
+        "emergency_reserve_untouched": 100,
+        "scope": "Faible charge uniquement ; autorisation expérimentale achevée. Transfert massif et rappel réel non testés, alimentation native interdite."
+      }
     },
     "matrice_regulation": {
-      "etat": "Essai prolongé ; 26 min restantes à 11h03, échéance 11h29",
-      "validation": "Essai sans charge, zéro transfert réel autorisé"
+      "etat": "Calibration inerte terminée ; aller-retour à faible charge validé",
+      "validation": "Transfert 5→4,9 puis 4,9→4,8 ; rendement aller-retour 96%, aucune extrapolation. Rappel d’urgence alimenté non testé, transfert Rei à expérimenter.",
+      "source": "C23 11h31–11h46"
     },
     "reseau": "Sous-sol principal à Z −9 m ; ramifications secondaires non métrées.",
-    "source": "C22 R411 ; C23 audit 08h00 et atlas 08h43 ; C23 09h09 : route/lampadaires et botanique 0 mana/h ; C23 09h29 réseau hydrique et galeries 0 mana/h",
+    "source": "C22 R411 ; C23 audit 08h00 et atlas 08h43 ; C23 09h09 : route/lampadaires et botanique 0 mana/h ; C23 09h29 réseau hydrique et galeries 0 mana/h ; C23 11h29–11h46",
     "eclairage_routier": {
       "standard": "STD-LUM-001",
       "source": "Énergie native exclusivement",
@@ -585,6 +646,14 @@
       "mana_h": 0,
       "soleil_noir": false,
       "source": "C23 09h19–09h29"
+    },
+    "emergency_recall": {
+      "state": "Détection active, alimentation énergétique réelle verrouillée",
+      "all_links": 4878,
+      "estimated_cost_mana": 58,
+      "reserved": 100,
+      "source": "C23 11h18–11h31",
+      "note": "Simulation comptable uniquement ; aucun prélèvement ni Rappel exécuté."
     }
   },
   "material_registry": {

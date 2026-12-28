@@ -1,6 +1,6 @@
 # Grimoire et Codex de mana
 
-Canon : 17 avril 1298 · 11h03 · révision 8af5d659ae6a587a · actualisation 2026-12-28T16:37:04+00:00. Lecture seule.
+Canon : 17 avril 1298 · 11h46 · révision dca17033053f4cb0 · actualisation 2026-12-28T16:51:51+00:00. Lecture seule.
 
 | Technique | Catégorie | Statut | Coût | Description | Source |
 | --- | --- | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ Canon : 17 avril 1298 · 11h03 · révision 8af5d659ae6a587a · actualisation 20
 | Rappel (individuel, cohorte, légion) | Nécromancie | Référence canonique | Formules V3, voir calculateur | Retour physique de morts déjà liés dans la Nécropole, sans créer de Lien. | C10 · Codex Mana V3, validé le 15 nov. 2026 à 22h58 ; activé le 30 janvier 1298 |
 | Manifestation du Roi / manifestation royale | Autorité | Référence canonique | 0 mana personnel | Couronne à neuf pointes, arche funéraire, cape et plastron cérémoniels. Représentation de l’autorité, aucun bonus artificiel aux probabilités de Lien. | C13 · 3 février 1298, 14h17 ; MJ 22 nov. 2026 03h14 |
 | Autorité et hiérarchie de Nécropole | Autorité | Référence canonique | 0 mana personnel | Ordres simples, nomination, unités administratives, délégations : acte d’autorité distinct des mouvements physiques. | C6 · rééquilibrage canonique du 25 décembre 1297, 16h40 |
-| Restauration en Nécropole | Nécromancie | Référence canonique | 0 mana personnel | Restauration automatique au sein du domaine ; destruction définitive irréversible. | C10 · Codex Mana V3, validé le 15 nov. 2026 à 22h58 ; activé le 30 janvier 1298 ; C16 · 2 avril, expérience du portail |
+| Restauration en Nécropole | Nécromancie | Référence canonique | 0 mana personnel | Restauration automatique au référentiel temporel normal : légères quelques secondes–2min, moyennes 2–10min, graves 10–30min, humanoïdes extrêmes 30–90min, créatures massives extrêmes 1–4h. Immédiatement disponible après restauration complète. Accélération désactivée, EXP-REST-001 suspendu ; destruction définitive irréversible. | C10 · Codex Mana V3, validé le 15 nov. 2026 à 22h58 ; activé le 30 janvier 1298 ; C16 · 2 avril, expérience du portail ; C23 11h31–11h46 |
 
 
 ## Règles
