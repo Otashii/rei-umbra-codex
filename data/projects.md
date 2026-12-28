@@ -1,6 +1,6 @@
 # Projets et chantiers
 
-Canon : 17 avril 1298 · 16h08 · révision 0189eb712988cfb2 · actualisation 2026-12-28T22:45:49+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 17c5ff85d60aa5dc · actualisation 2026-12-28T23:09:31+00:00. Lecture seule.
 
 | Projet | État | Responsables | Résultats / obstacles | Échéance |
 | --- | --- | --- | --- | --- |
@@ -90,7 +90,7 @@ Canon : 17 avril 1298 · 16h08 · révision 0189eb712988cfb2 · actualisation 20
 | REG-CART-CORR-001 | Actif | Autorité | Historique corrections permanent. | Non attesté |
 | PROJ-TERR-001 | Terminé | Rei / Autorité / Trent / Caeldran | V3 exécutée 13h47, 8 déplacements, 10 districts organisés, 5 standards actifs, 0 pertes, 0 mana. | Non attesté |
 | REG-ENV-001 | Actif | Autorité | Relevé des quatre parcelles achevé à 16h08 : 442 fiches, grille 100 m, courbes 50 m, 181 seuils vérifiés. Acquisition fine/variations saisonnières, débit durable et portance restent ouvertes. | Non attesté |
-| REG-CART-001 | Actif | Autorité / Caeldran | Consolidation métrique, jonction A5/A8 confirmée, fondations à recenser. | Non attesté |
+| REG-CART-001 | Actif | Autorité / Caeldran | Relevé tridimensionnel réalisé à 16h08 : 1476 fiches (193 références conservées), 2792 ouvertures, 129 axes, 121 galeries, 559 conduites. Aucun déplacement ni ouvrage nouveau. Marges, charges, hautes eaux et raccords fins à vérifier. | Non attesté |
 | PROJ-PAYS-001 | En cours | Autorité / Issen | Anciennes emprises restaurées, sols et corridors préparés, jardins aménagés ; plantations massives attendent stocks. | Non attesté |
 | PROJ-MIL-001 | Terminé | Varek / Autorité | Audit 16 secteurs : MIL-13 réserve, étude MIL-15 Nhar-Kel distincte ; pas d’affectation. | Non attesté |
 | OUV-MON-001 | Terminé | Trent / Caeldran | Passage inférieur opérationnel pour charges validées, drainage doublé, fermeture automatique. | Non attesté |

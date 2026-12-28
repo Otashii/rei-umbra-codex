@@ -1,6 +1,6 @@
 # Bureau diplomatique
 
-Canon : 17 avril 1298 · 16h08 · révision 0189eb712988cfb2 · actualisation 2026-12-28T22:45:49+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 17c5ff85d60aa5dc · actualisation 2026-12-28T23:09:31+00:00. Lecture seule.
 
 Dossiers diplomatiques et engagements connus du joueur. Les clés DIP- et ENG- servent au classement documentaire ; elles ne sont pas des identifiants surnaturels ou des numéros de traité officiels.
 | ID | Dossier | État | Date | Résumé | Suites | Source |

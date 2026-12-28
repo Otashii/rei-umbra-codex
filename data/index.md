@@ -1,6 +1,6 @@
 # Index général du Codex
 
-Canon : 17 avril 1298 · 16h08 · révision 0189eb712988cfb2 · actualisation 2026-12-28T22:45:49+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 17c5ff85d60aa5dc · actualisation 2026-12-28T23:09:31+00:00. Lecture seule.
 
 Commencer par [briefing.md](briefing.md) pour le résumé ciblé, puis [canon.md](canon.md), choisir ensuite le registre concerné. Les mêmes données sont disponibles en JSON. Les révisions identiques garantissent une génération commune. GitHub raw main peut être mis en cache : vérifier la révision de l’index et du fichier ciblé ; si elles divergent, lire dans un même commit GitHub figé. Ne pas considérer les dates réelles de génération comme dates fictives.
 
@@ -37,6 +37,15 @@ Commencer par [briefing.md](briefing.md) pour le résumé ciblé, puis [canon.md
 | REG-ENV-001 : catalogue complet, emprises et profils — Citadelle | [environment-c.json](/data/environment-c.json) | [environment-c.md](/data/environment-c.md) |
 | REG-ENV-001 : catalogue complet, emprises et profils — Sauvage | [environment-s.json](/data/environment-s.json) | [environment-s.md](/data/environment-s.md) |
 | REG-ENV-001 : catalogue complet, emprises et profils — Terrain de jeu | [environment-j01.json](/data/environment-j01.json) | [environment-j01.md](/data/environment-j01.md) |
+| REG-CART-001 : architecture, fondations, niveaux, réseaux, sécurité, interfaces, carrefour et maquettes | [architecture.json](/data/architecture.json) | [architecture.md](/data/architecture.md) |
+| REG-CART-001 : notices architecturales complètes, partie 1 | [architecture-structures-01.json](/data/architecture-structures-01.json) | [architecture-structures-01.md](/data/architecture-structures-01.md) |
+| REG-CART-001 : notices architecturales complètes, partie 2 | [architecture-structures-02.json](/data/architecture-structures-02.json) | [architecture-structures-02.md](/data/architecture-structures-02.md) |
+| REG-CART-001 : notices architecturales complètes, partie 3 | [architecture-structures-03.json](/data/architecture-structures-03.json) | [architecture-structures-03.md](/data/architecture-structures-03.md) |
+| REG-CART-001 : notices architecturales complètes, partie 4 | [architecture-structures-04.json](/data/architecture-structures-04.json) | [architecture-structures-04.md](/data/architecture-structures-04.md) |
+| REG-CART-001 : notices architecturales complètes, partie 5 | [architecture-structures-05.json](/data/architecture-structures-05.json) | [architecture-structures-05.md](/data/architecture-structures-05.md) |
+| REG-CART-001 : axes routiers, tracés, bandes et chaînages | [architecture-roads.json](/data/architecture-roads.json) | [architecture-roads.md](/data/architecture-roads.md) |
+| REG-CART-001 : galeries techniques, radier, sections, accès et conduites | [architecture-galleries.json](/data/architecture-galleries.json) | [architecture-galleries.md](/data/architecture-galleries.md) |
+| REG-CART-001 : conduites, circuit, diamètre et axes | [architecture-pipes.json](/data/architecture-pipes.json) | [architecture-pipes.md](/data/architecture-pipes.md) |
 
 ## Règles du MJ
 - Rang distinct du grade ; ne jamais déduire une identité d’un total.

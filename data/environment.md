@@ -1,6 +1,6 @@
 # REG-ENV-001 · Environnement des quatre parcelles
 
-Canon : 17 avril 1298 · 16h08 · révision 0189eb712988cfb2 · actualisation 2026-12-28T22:45:49+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 17c5ff85d60aa5dc · actualisation 2026-12-28T23:09:31+00:00. Lecture seule.
 
 **Relevé MJ canonique à 16h08 : 4 005 001 points de terrain, maille de 100 m, 27 962 courbes de niveau, 442 fiches individuelles. Aucune transformation physique et aucun temps RP.**
 

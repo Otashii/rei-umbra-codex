@@ -1,6 +1,6 @@
 # Registre des Liens
 
-Canon : 17 avril 1298 · 16h08 · révision 0189eb712988cfb2 · actualisation 2026-12-28T22:45:49+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 17c5ff85d60aa5dc · actualisation 2026-12-28T23:09:31+00:00. Lecture seule.
 
 **4878 Liens actifs ; 4373 fiches d’ID historiques et actuelles (dont 16 détruites et 76 refus définitifs documentés individuellement).**
 

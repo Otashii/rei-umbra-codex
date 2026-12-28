@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "0189eb712988cfb2",
-  "codex_version": "21",
-  "updated_at_utc": "2026-12-28T22:45:49+00:00",
+  "revision": "17c5ff85d60aa5dc",
+  "codex_version": "22",
+  "updated_at_utc": "2026-12-28T23:09:31+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
@@ -620,7 +620,7 @@
       "name": "REG-CART-001",
       "state": "Actif",
       "owners": "Autorité / Caeldran",
-      "result_and_blocker": "Consolidation métrique, jonction A5/A8 confirmée, fondations à recenser.",
+      "result_and_blocker": "Relevé tridimensionnel réalisé à 16h08 : 1476 fiches (193 références conservées), 2792 ouvertures, 129 axes, 121 galeries, 559 conduites. Aucun déplacement ni ouvrage nouveau. Marges, charges, hautes eaux et raccords fins à vérifier.",
       "deadline_rp": null
     },
     {

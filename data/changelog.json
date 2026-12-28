@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "0189eb712988cfb2",
-  "codex_version": "21",
-  "updated_at_utc": "2026-12-28T22:45:49+00:00",
+  "revision": "17c5ff85d60aa5dc",
+  "codex_version": "22",
+  "updated_at_utc": "2026-12-28T23:09:31+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
@@ -138,6 +138,12 @@
       "date_rp": "17 avril 1298 · 16h08",
       "version": "21",
       "event": "REG-ENV-001 C23-1608-TOPO-01 : relevé terminé, 442 fiches, 4 005 001 points de maille 100 m, 27 962 courbes, 181 réceptions sans intersection signalée ; exactitude des infrastructures et protections permanentes préservée, temps/mana/4 878 Liens inchangés.",
+      "type": "Relevé canonique documentaire MJ"
+    },
+    {
+      "date_rp": "17 avril 1298 · 16h08",
+      "version": "22",
+      "event": "REG-CART-001 C23-1608-ARCH-01, 1 476 fiches reprises sans doublement des 193 références antérieures, ouvertures, niveaux, fondations, routes, galeries, conduites, maquettes GLB et contrôle de 181 zones. Les 11 identifiants V1–V11 désignent à la fois un objet de plan et un axe, non deux infrastructures. Aucune modification physique ni consommation, Liens inchangés.",
       "type": "Relevé canonique documentaire MJ"
     }
   ],

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "0189eb712988cfb2",
-  "codex_version": "21",
-  "updated_at_utc": "2026-12-28T22:45:49+00:00",
+  "revision": "17c5ff85d60aa5dc",
+  "codex_version": "22",
+  "updated_at_utc": "2026-12-28T23:09:31+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": "CONSULTÉ ne signifie pas ACTIF. Les standards créés sans secteur désigné ne s’appliquent pas globalement.",
@@ -6418,6 +6418,30 @@
       "historical": false,
       "copy_text": "Autorité de Nécropole, relevé topographique, géologique et hydrologique intégral des quatre parcelles, identification individuelle des reliefs, sommets, vallées, cavernes, cours d'eau, lacs et nappes phréatiques, coordonnées XYZ, altitudes, profondeurs, emprises, courbes de niveau et profils, synchronisation avec les zones de réception protégées et l'Atlas dynamique, sans modification physique.",
       "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-287",
+      "group": "Atlas dynamique et passages",
+      "name": "Relevé architectural tridimensionnel intégral",
+      "status": "EXÉCUTÉ",
+      "detail": "REG-CART-001 : 1 476 fiches, 193 références conservées, 2 792 ouvertures, 129 axes, 121 galeries, 559 conduites, 12 ponts et 181 zones contrôlées. Aucune modification physique ni progression RP.",
+      "source": "C23 · 17 avril 1298 16h08 · REG-CART-001 C23-1608-ARCH-01, relevé MJ (aucune modification physique)",
+      "category_ids": [
+        "10",
+        "11",
+        "16",
+        "18",
+        "19",
+        "21"
+      ],
+      "topics": [
+        "territoire",
+        "observation",
+        "securite"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, relevé architectural tridimensionnel intégral de toutes les infrastructures existantes, coordonnées XYZ, emprises polygonales, hauteurs, fondations, étages, sous-sols, volumes intérieurs, ouvertures, accès, raccordements, galeries, conduites, ouvrages routiers et distances de sécurité, synchronisation avec REG-ENV-001, REG-PASS-001 et l'Atlas dynamique, sans modification physique.",
+      "copy_kind": "Originale"
     }
   ],
   "standards": [
@@ -9208,6 +9232,10 @@
     {
       "title": "C23 · 17 avril 1298 16h08 · REG-ENV-001 C23-1608-TOPO-01, relevé MJ (aucune modification physique) · commande originale",
       "text": "Autorité de Nécropole, relevé topographique, géologique et hydrologique intégral des quatre parcelles, identification individuelle des reliefs, sommets, vallées, cavernes, cours d'eau, lacs et nappes phréatiques, coordonnées XYZ, altitudes, profondeurs, emprises, courbes de niveau et profils, synchronisation avec les zones de réception protégées et l'Atlas dynamique, sans modification physique."
+    },
+    {
+      "title": "C23 · 17 avril 1298 16h08 · REG-CART-001 C23-1608-ARCH-01, relevé MJ (aucune modification physique) · commande originale",
+      "text": "Autorité de Nécropole, relevé architectural tridimensionnel intégral de toutes les infrastructures existantes, coordonnées XYZ, emprises polygonales, hauteurs, fondations, étages, sous-sols, volumes intérieurs, ouvertures, accès, raccordements, galeries, conduites, ouvrages routiers et distances de sécurité, synchronisation avec REG-ENV-001, REG-PASS-001 et l'Atlas dynamique, sans modification physique."
     }
   ],
   "magic_registry": {

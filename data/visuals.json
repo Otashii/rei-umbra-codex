@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "0189eb712988cfb2",
-  "codex_version": "21",
-  "updated_at_utc": "2026-12-28T22:45:49+00:00",
+  "revision": "17c5ff85d60aa5dc",
+  "codex_version": "22",
+  "updated_at_utc": "2026-12-28T23:09:31+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
@@ -1303,6 +1303,20 @@
         "image": "/env-reliefs-1608.webp",
         "thumbnail": "/env-reliefs-1608-thumb.webp",
         "image_sha256": "f097b9cefd7dea8aa327f63dcb64986ea61f8fedee110fff8302f0705fc0038d"
+      },
+      {
+        "id": "VIS-050",
+        "title": "Citadelle royale et plans du palais · REG-CART-001",
+        "category": "Cartes & lieux",
+        "status": "Planche canonique MJ · 16h08",
+        "note": "Conversion WebP du PNG original. Les mesures et niveaux du registre priment sur les détails visuels schématiques.",
+        "source": "C23 REG-CART-001 · Citadelle_architecture_1608.png",
+        "source_filename": "Citadelle_architecture_1608.png",
+        "subjects": [],
+        "linked_named_records": [],
+        "image": "/arch-citadelle-1608.webp",
+        "thumbnail": "/arch-citadelle-1608-thumb.webp",
+        "image_sha256": "288ff608cc7148b77649277f064a675f352549d84cb5c74282fce997e43543c9"
       }
     ]
   },

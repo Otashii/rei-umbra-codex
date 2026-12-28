@@ -1,6 +1,6 @@
 # Journal souverain
 
-Canon : 17 avril 1298 · 16h08 · révision 0189eb712988cfb2 · actualisation 2026-12-28T22:45:49+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 17c5ff85d60aa5dc · actualisation 2026-12-28T23:09:31+00:00. Lecture seule.
 
 | Dossier | Type | État | Responsable | Échéance RP | Source | Note |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -89,5 +89,6 @@ Canon : 17 avril 1298 · 16h08 · révision 0189eb712988cfb2 · actualisation 20
 | 17 avr. 1298 · 16h07–16h08 | Séparation des essais militaires | Uniquement Entraînement ; les trois autres parcelles exclues. Retour par 039 puis 020 vers Sauvage proposé, non engagé. | C23 |
 | 17 avr. 1298 · 16h08 | Audit REG-PASS-001 | 92 liaisons et 184 extrémités / zones cartographiées. Noyaux Sauvage et Terrain de jeu protégés et permanents ; aucun temps ni mana dépensé, aucune création/déplacement. | C23 · REG-PASS-001 |
 | 17 avr. 1298 · 16h08 | Relevé REG-ENV-001 | 4 005 001 points de terrain, 442 fiches environnementales, 27 962 courbes de 50 m. Aucun déplacement, mana ni temps RP ; 181 réceptions intérieures contrôlées. | C23 · REG-ENV-001 |
+| 17 avr. 1298 · 16h08 | Relevé REG-CART-001 | 1 476 fiches architecturales et techniques, 2 792 ouvertures, 129 axes, 121 galeries, 559 conduites, 12 ponts ; aucun déplacement, mana ni temps RP ; 181 réceptions sans chevauchement bâti signalé. | C23 · REG-CART-001 |
 
 

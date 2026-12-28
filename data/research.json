@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "0189eb712988cfb2",
-  "codex_version": "21",
-  "updated_at_utc": "2026-12-28T22:45:49+00:00",
+  "revision": "17c5ff85d60aa5dc",
+  "codex_version": "22",
+  "updated_at_utc": "2026-12-28T23:09:31+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
@@ -528,7 +528,7 @@
       "pipe_total_m": 3878600,
       "hydraulic_installations": 16,
       "independent_of_citadel": true,
-      "operation": "Remplissage et contrôles de mise en service ; tracés individuels non communiqués.",
+      "operation": "Tracés individuels précisés par REG-CART-001 ; totaux historiques militaires conservés en projection. Charges, raccordements terminaux et croisements exhaustifs non attestés.",
       "after_10h06": {
         "road_m": 22400,
         "gallery_m": 14800,

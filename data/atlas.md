@@ -1,6 +1,6 @@
 # Atlas souverain
 
-Canon : 17 avril 1298 · 16h08 · révision 0189eb712988cfb2 · actualisation 2026-12-28T22:45:49+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 17c5ff85d60aa5dc · actualisation 2026-12-28T23:09:31+00:00. Lecture seule.
 
 ## Territoire
 | Parcelle | Centre X | Centre Y | Bornes X | Bornes Y | km² |
@@ -320,6 +320,10 @@ Canon : 17 avril 1298 · 16h08 · révision 0189eb712988cfb2 · actualisation 20
 | 17 avril 1298 · 16h08 | X3 | REMESURÉ | XY historiques confirmés ; miroir −6 m, fond −9,9 m. |
 | 17 avril 1298 · 16h08 | I4 | REMESURÉ | Miroir +1,8 m, fond −0,7 m, niveau structurel +2 m inchangé. |
 | 17 avril 1298 · 16h08 | PAR-JEU | J01 | Cycle actuel J01, noyau protégé permanent ; futur renouvellement non exécuté. |
+| 17 avril 1298 · 16h08 | REG-CART-001 | RELEVÉ | 1476 fiches, niveaux, fondations, ouvertures, réseaux précis ; aucune construction. |
+| 17 avril 1298 · 16h08 | A | RELEVÉ | 240×160m, toiture +24m, observatoire +35m, assise −12m ; galeries −2,4m et réseau −9m. |
+| 17 avril 1298 · 16h08 | A5/A8 | CONSERVÉ | 90m² de jonction fonctionnelle non additionnables. |
+| 17 avril 1298 · 16h08 | MIL | RELEVÉ | Routes 1 342 400m, galeries 1 094 800m, conduites 3 878 600m ; totaux historiques conservés. |
 
 
 [Plan original PDF historique](/atlas-original.pdf) · [Plan de masse PNG historique](/citadelle-original.png)
@@ -383,6 +387,9 @@ Terrain interpolé à partir de la grille attestée 100 m ; les vues d’ensembl
 
 ## REG-ENV-001 · relevé territorial à 16h08
 [Inventaire et sécurité des passages](environment.md) · [Données JSON](environment.json). Les quatre fichiers de parcelles contiennent toutes les 442 fiches complètes. Géométrie lourde disponible sur le Site via l’index.
+
+## REG-CART-001 · architecture de référence à 16h08
+[Relevé architecture](architecture.md) · [Index et contrôles](architecture.json). 1476 fiches détaillées dans les cinq pages de structures, réseaux et ouvertures. Les 193 références historiques restent ancrées ; aucune construction ni modification physique.
 
 ## Parcelle Entraînement — PAR-004
 | ID | Secteur | X | Y | Largeur | Longueur | Superficie | État | Installations |
@@ -523,7 +530,7 @@ Surface brute : 246 km². Relevés enrichis par REG-ENV-001 ; voir environment.m
 L’audit 16h08 cote les 184 extrémités et zones de réception ; voir [passages.md](passages.md) et [passages.json](passages.json). Les 241 places (72 occupées, 169 libres) sont conservées. Les 7 extrémités XY de V3 restent historiques.
 
 ## Commande de consultation complémentaire – non exécutée
-Autorité de Nécropole, relevé architectural tridimensionnel intégral de toutes les infrastructures existantes, coordonnées XYZ, emprises polygonales, hauteurs, fondations, étages, sous-sols, volumes intérieurs, ouvertures, accès, raccordements, galeries, conduites, ouvrages routiers et distances de sécurité, synchronisation avec REG-ENV-001, REG-PASS-001 et l'Atlas dynamique, sans modification physique.
+Autorité de Nécropole, diagnostic tridimensionnel approfondi des fondations, galeries, conduites, raccordements terminaux et nappes phréatiques, contrôle des croisements, marges de sécurité, hautes eaux, portance et risques d'infiltration, restitution des anomalies sans correction physique immédiate.
 
 ## Audit géométrique — 17 avril 1298 · 13h47
 CORR-0002 V3 exécutée ; MJ atteste 0 conflit résiduel aux 8 sites déplacés. Jonction A5/A8 légitime ; volumes des réseaux secondaires et gabarits non intégralement cotés.

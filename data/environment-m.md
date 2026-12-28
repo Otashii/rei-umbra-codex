@@ -1,6 +1,6 @@
 # REG-ENV-001 · Entraînement
 
-Canon : 17 avril 1298 · 16h08 · révision 0189eb712988cfb2 · actualisation 2026-12-28T22:45:49+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 17c5ff85d60aa5dc · actualisation 2026-12-28T23:09:31+00:00. Lecture seule.
 
 Point culminant XYZ [-145000,38000,3200.0] ; minimum [-129000,39000,-85.0].
 
