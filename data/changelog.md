@@ -1,6 +1,6 @@
 # Historique des modifications
 
-Canon : 17 avril 1298 · 13h00 · révision e0cb8b5d2acd4181 · actualisation 2026-12-28T17:36:55+00:00. Lecture seule.
+Canon : 17 avril 1298 · 14h02 · révision 014067dd6f9eea91 · actualisation 2026-12-28T18:00:54+00:00. Lecture seule.
 
 | Date RP | Version | Événement | Type |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@ Canon : 17 avril 1298 · 13h00 · révision e0cb8b5d2acd4181 · actualisation 20
 | 17 avril 1298 · 11h46 | 12 | CAR-TERR-001 et DEC-001 construits, 88 passages ; 1501,587km routes, 1149,060km galeries, 4031,760km conduites. Audit XY GEO-001/002 ; transfert Soleil noir 197,1, restauration naturelle inchangée. | Canon + audit |
 | 17 avril 1298 · 12h12 | 13 | 1384 collecteurs, 877,76m³ nominal ; URG-001 proposé, PASS089 réservé inactif, 88 actifs. EXP-SOL-REST/RAP-URG sans transfert réel ; BOT-COL-002 demandé. Fiches bâtiments, itinéraires et restauration. | Canon + documentation |
 | 17 avril 1298 · 13h00 | 14 | URG-001 construit, 89 passages, 192 ha du complexe cognitif translatés, registre corrections et anti-collision, six tests déchets, quatre prototypes à vide, attente Veyl. Refonte générale non exécutée. Graphe relationnel, bestiaire, diplomatie et briefing MJ ; ergonomie harmonisée. Plan directeur V2 simulé, REG-ENV/CART actifs, jonction A5/A8 confirmée ; 8 implantations, 10 districts, 241 places candidats, aucun déplacement réel supplémentaire. | Canon + documentation |
+| 17 avril 1298 · 14h02 | 15 | V3 exécutée 13h47, CORR-0002 et dépendances, 10 districts, 5 standards activés, 240 places périphériques et 71 affectations cotées, OUV-MON-001 opérationnel, 5 axes principaux confirmés. Totaux réseaux après travaux non communiqués. 14h02 à Auréliane. | Canon + cartographie |
 
 | Date RP | Registre militaire |
 | --- | --- |

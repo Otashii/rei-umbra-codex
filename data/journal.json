@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "e0cb8b5d2acd4181",
-  "codex_version": "14",
-  "updated_at_utc": "2026-12-28T17:36:55+00:00",
-  "date_rp": "17 avril 1298 · 13h00",
+  "revision": "014067dd6f9eea91",
+  "codex_version": "15",
+  "updated_at_utc": "2026-12-28T18:00:54+00:00",
+  "date_rp": "17 avril 1298 · 14h02",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -146,10 +146,28 @@
         "id": "JRN-015",
         "type": "Décision",
         "name": "PROJ-TERR-001 · Plan directeur V2",
-        "state": "Attente validation souveraine",
+        "state": "Exécuté",
         "owner": "Rei / Autorité / Caeldran / Trent",
-        "source": "C23 12h42–13h00 · PROJ-TERR-001 V2",
-        "note": "16 études lancées, 8 déplacements candidats, portance/drainage et réseaux à confirmer. Aucune construction."
+        "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+        "note": "Refonte V3 13h47 ; 8 déplacements, 10 districts, 5 standards, aucun conflit résiduel aux sites déplacés. Totaux réseaux inconnus."
+      },
+      {
+        "id": "JRN-016",
+        "type": "Projet",
+        "name": "Terrain de Nhar-Kel",
+        "state": "Étude détaillée",
+        "owner": "Maeris / Narziel / Varek",
+        "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+        "note": "MIL-15 retenu ; aucune construction, affectation ou relief ajouté."
+      },
+      {
+        "id": "JRN-017",
+        "type": "Mission",
+        "name": "Plantations et réserves forestières",
+        "state": "Attente des stocks végétaux",
+        "owner": "Issen",
+        "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+        "note": "Sols et emprises aménagés ; témoins préservés, pas de plantation spontanée."
       }
     ]
   },
@@ -410,6 +428,18 @@
       "17 avr. 1298 · 13h00",
       "Plan directeur V2 (simulation)",
       "16 études lancées, 8 implantations candidates, 241 emplacements candidats du Carrefour ; A5/A8 jonction confirmée. Aucun travail exécuté.",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 13h47",
+      "PROJ-TERR-001 V3 exécutée",
+      "8 structures déplacées, 10 districts organisés, 5 standards actifs, OUV-MON-001 en service, pas de perte.",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 14h02",
+      "Déjeuner à Auréliane",
+      "Rei, Serya, Nerys, Saëlan rejoignent Elenya et Malric à la salle à manger.",
       "C23"
     ]
   ]

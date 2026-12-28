@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "e0cb8b5d2acd4181",
-  "codex_version": "14",
-  "updated_at_utc": "2026-12-28T17:36:55+00:00",
-  "date_rp": "17 avril 1298 · 13h00",
+  "revision": "014067dd6f9eea91",
+  "codex_version": "15",
+  "updated_at_utc": "2026-12-28T18:00:54+00:00",
+  "date_rp": "17 avril 1298 · 14h02",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -100,98 +100,58 @@
       "maintenance_mana_h": 0,
       "roads": [
         {
+          "id": "AV-001",
+          "destination": "Avenue royale occidentale",
+          "state": "ACTIF · V3",
+          "length_m": 1900,
+          "width_m": 24,
+          "bridge_count": null,
+          "route_geometry": "Tracé V3 attesté en projection XY",
+          "streetlight_count": null
+        },
+        {
+          "id": "AV-002",
+          "destination": "Avenue royale orientale",
+          "state": "ACTIF · V3",
+          "length_m": 1900,
+          "width_m": 24,
+          "bridge_count": null,
+          "route_geometry": "Tracé V3 attesté en projection XY",
+          "streetlight_count": null
+        },
+        {
+          "id": "BOU-001",
+          "destination": "Boulevard périphérique",
+          "state": "ACTIF · V3",
+          "length_m": 5040,
+          "width_m": 16,
+          "bridge_count": null,
+          "route_geometry": "Tracé V3 attesté en projection XY",
+          "streetlight_count": null
+        },
+        {
+          "id": "MON-001",
+          "destination": "Contournement monumental",
+          "state": "ACTIF · V3",
+          "length_m": 6815.88,
+          "width_m": 100,
+          "bridge_count": null,
+          "route_geometry": "Tracé V3 attesté en projection XY",
+          "streetlight_count": null
+        },
+        {
           "id": "RTE-001",
-          "destination": "Chalet Nerys",
-          "state": "Modernisée",
+          "destination": "Route montagneuse du Chalet",
+          "state": "ACTIF · V3",
           "length_m": 46447,
+          "width_m": 5,
           "bridge_count": 4,
           "route_geometry": "Tracé historique attesté",
           "streetlight_count": null
-        },
-        {
-          "id": "RTE-002",
-          "destination": "Complexe alimentaire",
-          "state": "Connecté",
-          "length_m": 310,
-          "bridge_count": null,
-          "route_geometry": null,
-          "streetlight_count": null
-        },
-        {
-          "id": "RTE-003",
-          "destination": "Jardins d’Issen",
-          "state": "Connecté",
-          "length_m": 560,
-          "bridge_count": null,
-          "route_geometry": null,
-          "streetlight_count": null
-        },
-        {
-          "id": "RTE-004",
-          "destination": "Complexe botanique",
-          "state": "Connecté",
-          "length_m": 620,
-          "bridge_count": null,
-          "route_geometry": null,
-          "streetlight_count": null
-        },
-        {
-          "id": "RTE-005",
-          "destination": "Laboratoire biologique",
-          "state": "Connecté",
-          "length_m": 910,
-          "bridge_count": null,
-          "route_geometry": null,
-          "streetlight_count": null
-        },
-        {
-          "id": "RTE-006",
-          "destination": "Laboratoire spirituel",
-          "state": "Connecté",
-          "length_m": 1040,
-          "bridge_count": null,
-          "route_geometry": null,
-          "streetlight_count": null
-        },
-        {
-          "id": "RTE-007",
-          "destination": "Sanctuaire des Soleils noirs",
-          "state": "Connecté",
-          "length_m": 2860,
-          "bridge_count": null,
-          "route_geometry": null,
-          "streetlight_count": null
-        },
-        {
-          "id": "RTE-008",
-          "destination": "Sanctuaire spirituel souverain",
-          "state": "Connecté",
-          "length_m": 2780,
-          "bridge_count": null,
-          "route_geometry": null,
-          "streetlight_count": null
-        },
-        {
-          "id": "RTE-009",
-          "destination": "Maison aethérienne I",
-          "state": "Connecté",
-          "length_m": 1420,
-          "bridge_count": null,
-          "route_geometry": null,
-          "streetlight_count": null
-        },
-        {
-          "id": "RTE-010",
-          "destination": "Réseau intérieur de la citadelle",
-          "state": "Modernisée",
-          "length_m": 6240,
-          "bridge_count": null,
-          "route_geometry": null,
-          "streetlight_count": null
         }
       ],
-      "source": "C23 09h09–09h19 ; longueurs exactes, métrés individuels intersections/ouvrages/lampadaires en consolidation ; coordonnées XYZ des tracés nouveaux non communiquées. ; C23 10h38–11h03 ; C23 11h18",
-      "total_length_m": 63187,
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3 ; totaux historiques 12h26 (avant refonte), nouveaux totaux NON COMMUNIQUÉS.",
+      "total_length_m": null,
       "new_external_length_m": 10500,
       "registry": "REG-ROUTE-001",
       "restoration_standard": "STD-ROUTE-002",
@@ -235,12 +195,113 @@
         "Montagneux": "Herbacées et végétaux stabilisant talus"
       },
       "scope": "Parcelle Citadelle et route Chalet, 10 axes individuellement cotés",
-      "territorial_total_length_m": 1503187,
+      "territorial_total_length_m": null,
       "military_extension_m": 1342400,
       "cognitive_extension_m": 9600,
       "hub_recycling_extension_m": 86400,
       "emergency_extension_m": 1600,
-      "latest_note": "Total relevé 12h26 ; après déplacement cognitif 12h42, nouveaux métrés locaux en cours, ne pas inventer delta."
+      "latest_note": "Routes réorganisées, anciens axes devenus inutiles restaurés. 5 axes cotés = longueur partielle, pas total réseau. Tracés main V3 dans master_plan_v3.axes.",
+      "historic_before_v3": {
+        "date_rp": "17 avril 1298 · 12h26",
+        "roads": [
+          {
+            "id": "RTE-001",
+            "destination": "Chalet Nerys",
+            "state": "Modernisée",
+            "length_m": 46447,
+            "bridge_count": 4,
+            "route_geometry": "Tracé historique attesté",
+            "streetlight_count": null
+          },
+          {
+            "id": "RTE-002",
+            "destination": "Complexe alimentaire",
+            "state": "Connecté",
+            "length_m": 310,
+            "bridge_count": null,
+            "route_geometry": null,
+            "streetlight_count": null
+          },
+          {
+            "id": "RTE-003",
+            "destination": "Jardins d’Issen",
+            "state": "Connecté",
+            "length_m": 560,
+            "bridge_count": null,
+            "route_geometry": null,
+            "streetlight_count": null
+          },
+          {
+            "id": "RTE-004",
+            "destination": "Complexe botanique",
+            "state": "Connecté",
+            "length_m": 620,
+            "bridge_count": null,
+            "route_geometry": null,
+            "streetlight_count": null
+          },
+          {
+            "id": "RTE-005",
+            "destination": "Laboratoire biologique",
+            "state": "Connecté",
+            "length_m": 910,
+            "bridge_count": null,
+            "route_geometry": null,
+            "streetlight_count": null
+          },
+          {
+            "id": "RTE-006",
+            "destination": "Laboratoire spirituel",
+            "state": "Connecté",
+            "length_m": 1040,
+            "bridge_count": null,
+            "route_geometry": null,
+            "streetlight_count": null
+          },
+          {
+            "id": "RTE-007",
+            "destination": "Sanctuaire des Soleils noirs",
+            "state": "Connecté",
+            "length_m": 2860,
+            "bridge_count": null,
+            "route_geometry": null,
+            "streetlight_count": null
+          },
+          {
+            "id": "RTE-008",
+            "destination": "Sanctuaire spirituel souverain",
+            "state": "Connecté",
+            "length_m": 2780,
+            "bridge_count": null,
+            "route_geometry": null,
+            "streetlight_count": null
+          },
+          {
+            "id": "RTE-009",
+            "destination": "Maison aethérienne I",
+            "state": "Connecté",
+            "length_m": 1420,
+            "bridge_count": null,
+            "route_geometry": null,
+            "streetlight_count": null
+          },
+          {
+            "id": "RTE-010",
+            "destination": "Réseau intérieur de la citadelle",
+            "state": "Modernisée",
+            "length_m": 6240,
+            "bridge_count": null,
+            "route_geometry": null,
+            "streetlight_count": null
+          }
+        ],
+        "local_length_m": 63187,
+        "territorial_length_m": 1503187
+      },
+      "last_measured_territorial_total_m": 1503187,
+      "hierarchy_standard": "STD-ROUTE-003",
+      "current_main_axes_m": 62102.880000000005,
+      "status": "V3 réorganisé · total en consolidation"
     },
     "water": {
       "id": "HYD-001",
@@ -328,12 +389,12 @@
         {
           "id": "HYD-007",
           "name": "Assainissement domestique",
-          "x": -1800,
-          "y": -1600,
+          "x": 500,
+          "y": -2300,
           "width_m": 160,
           "length_m": 120,
           "construction": "Terminée",
-          "operation": "Essais",
+          "operation": "Réorganisé / raccordements rétablis · V3",
           "z_m": null
         },
         {
@@ -492,23 +553,24 @@
         "drainage": "Indépendant",
         "incident_containment": "Automatique",
         "royal_circuits": "Préservés, pas de contournement des protections",
-        "measured_linear_length_m": 18460,
-        "main_length_m": 12840,
-        "secondary_length_m": 5620
+        "measured_linear_length_m": null,
+        "main_length_m": null,
+        "secondary_length_m": null,
+        "note": "Coupes de référence historiques ; nouveau STD-GAL-002 et longueurs après V3 à mesurer."
       },
       "mineral_filtration": "Active",
       "biological_treatment": "Microorganismes spécifiques à introduire",
       "reservoirs": "Remplissage régulé, pas instantané",
       "energy": "Énergie native, 0 mana/h, aucun prélèvement Soleil noir",
-      "source": "C23 09h19–09h33 : 9 installations et 6 circuits construits ; longueurs globales des galeries/conduites confirmées, coordonnées individuelles non communiquées.",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3 ; derniers totaux 12h26 antérieurs à V3 ; nouveaux métrés non communiqués.",
       "storage_fill_pct": 0.1,
       "storage_measured_at_rp": "17 avril 1298 09h29–09h33",
       "technical_registry": "REG-TECH-001",
-      "total_pipe_length_m": 67960,
+      "total_pipe_length_m": null,
       "mountain_network_note": "Réseau local indépendant ; aucune galerie de 46 km jusqu’au Chalet Nerys.",
       "scope": "Citadelle et réseau montagneux local, 9 ouvrages / 6 circuits",
-      "territorial_total_gallery_m": 1150510,
-      "territorial_total_conduites_m": 4033860,
+      "territorial_total_gallery_m": null,
+      "territorial_total_conduites_m": null,
       "territorial_total_installations": 25,
       "military_extension_note": "Réseau militaire 1094,8 km galeries, 3878,6 km conduites ; nouveau centre cognitif 7,2 km et 20,4 km. Tracés individuels non communiqués.",
       "cognitive_gallery_extension_m": 7200,
@@ -517,7 +579,19 @@
       "hub_recycling_pipe_extension_m": 64800,
       "emergency_gallery_extension_m": 1450,
       "emergency_pipe_extension_m": 2100,
-      "latest_note": "Total relevé 12h26 ; raccordements cognitifs adaptés 12h42, relevé non finalisé."
+      "latest_note": "Raccordements, circuits, pluvial et souterrains réorganisés et vérifiés ; longueurs V3 à mesurer, pas de nouveau total attesté. Réseau Chalet autonome.",
+      "last_measured_territorial_gallery_m": 1150510,
+      "last_measured_territorial_conduites_m": 4033860,
+      "hierarchy_standard": "STD-GAL-002",
+      "historical_before_v3": {
+        "date_rp": "17 avril 1298 · avant V3",
+        "pipe_length_m": 67960,
+        "gallery_lengths": {
+          "measured_linear_length_m": 18460,
+          "main_length_m": 12840,
+          "secondary_length_m": 5620
+        }
+      }
     },
     "botanical": {
       "id": "BOT-COL-001",
@@ -547,12 +621,12 @@
       "id": "PROJ-DEC-001",
       "state": "CONSTRUIT",
       "standard": "STD-DEC-001 actif",
-      "x": -3200,
-      "y": -2400,
+      "x": 1200,
+      "y": -2300,
       "dx": 800,
       "dy": 600,
       "area_ha": 48,
-      "source": "C23 11h03–11h18",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
       "installations": {
         "Centres de tri": 4,
         "Réintégration native": 4,
@@ -800,7 +874,7 @@
         }
       ],
       "source": "C23 11h56–12h12",
-      "note": "Les groupes des complexes militaires spécialisés sont distincts des groupes communs. Coordonnées et modèles individuels enregistrés en RP mais non exportés ; ne pas inventer attribution ou XYZ. Remplissage réel non communiqué. Les 192 collecteurs du complexe cognitif translatés de X−200m ; compte inchangé, CORR-0001-D."
+      "note": "Les groupes des complexes militaires spécialisés sont distincts des groupes communs. Coordonnées et modèles individuels enregistrés en RP mais non exportés ; ne pas inventer attribution ou XYZ. Remplissage réel non communiqué. Les 192 collecteurs du complexe cognitif translatés de X−200m ; compte inchangé, CORR-0001-D. CORR-0002 : 192 collecteurs du centre conservés ; dépendances rattachées, XYZ individuels non fournis."
     },
     "botanical_family": {
       "id": "BOT-COL-002",
@@ -827,7 +901,7 @@
     }
   },
   "energy": {
-    "date_rp": "17 avril 1298 · 13h00",
+    "date_rp": "17 avril 1298 · 14h02",
     "mana_personnel": {
       "actuel": 285,
       "maximum": 285,
@@ -894,7 +968,7 @@
       "source": "C23 11h31–11h46"
     },
     "reseau": "Sous-sol principal à Z −9 m ; ramifications secondaires non métrées.",
-    "source": "C22 R411 ; C23 audit 08h00 et atlas 08h43 ; C23 09h09 : route/lampadaires et botanique 0 mana/h ; C23 09h29 réseau hydrique et galeries 0 mana/h ; C23 11h29–11h46 ; C23 11h56–12h12 ; C23 12h26–12h42 ; C23 12h42–13h00 · PROJ-TERR-001 V2",
+    "source": "C22 R411 ; C23 audit 08h00 et atlas 08h43 ; C23 09h09 : route/lampadaires et botanique 0 mana/h ; C23 09h29 réseau hydrique et galeries 0 mana/h ; C23 11h29–11h46 ; C23 11h56–12h12 ; C23 12h26–12h42 ; C23 12h42–13h00 · PROJ-TERR-001 V2 ; C23 13h00–14h02 · PROJ-TERR-001 V3",
     "eclairage_routier": {
       "standard": "STD-LUM-001",
       "source": "Énergie native exclusivement",

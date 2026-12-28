@@ -1,6 +1,6 @@
 # Graphe relationnel documentaire
 
-Canon : 17 avril 1298 · 13h00 · révision e0cb8b5d2acd4181 · actualisation 2026-12-28T17:36:55+00:00. Lecture seule.
+Canon : 17 avril 1298 · 14h02 · révision 014067dd6f9eea91 · actualisation 2026-12-28T18:00:54+00:00. Lecture seule.
 
 Les identifiants REL-DOC sont des clés du Codex, pas des identifiants magiques. Un lien relationnel n’implique ni affection, ni autorité, ni conscience, ni alliance juridique. Les relations historiques ne sont pas automatiquement actuelles. La chaîne militaire découle du registre military.json, pas de la parenté.
 | ID | Acteur | Relation | Acteur | État | Détail | Source |

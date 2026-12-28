@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "e0cb8b5d2acd4181",
-  "codex_version": "14",
-  "updated_at_utc": "2026-12-28T17:36:55+00:00",
-  "date_rp": "17 avril 1298 · 13h00",
+  "revision": "014067dd6f9eea91",
+  "codex_version": "15",
+  "updated_at_utc": "2026-12-28T18:00:54+00:00",
+  "date_rp": "17 avril 1298 · 14h02",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -463,7 +463,7 @@
       "name": "PROJ-COG-001",
       "state": "Terminé",
       "owners": "Saëlan / Maeris / Caeldran",
-      "result_and_blocker": "192 ha construits puis translatés X−200m ; capacités, fonctions, 192 collecteurs et passages préservés ; raccordements à remesurer.",
+      "result_and_blocker": "192ha translatés CORR-0001 puis CORR-0002 ; capacités inchangées, destinations repositionnées. ",
       "deadline_rp": null
     },
     {
@@ -484,7 +484,7 @@
       "name": "PROJ-CAR-TERR-001",
       "state": "Terminé",
       "owners": "Autorité",
-      "result_and_blocker": "314,16 ha, 72 ouverts, 89 passages au total, 169 libres.",
+      "result_and_blocker": "V3 72 occupées sur 241 places (169 libres) ; 89 passages domaine, 3 portails interd.",
       "deadline_rp": null
     },
     {
@@ -589,7 +589,7 @@
       "name": "AUD-CART-001",
       "state": "Exécuté · suivi",
       "owners": "Caeldran / Trent / Autorité",
-      "result_and_blocker": "Conflit COG corrigé, autres métrés incomplets.",
+      "result_and_blocker": "0 conflit résiduel sur 8 sites déplacés selon MJ, fonds secondaires à cotation.",
       "deadline_rp": null
     },
     {
@@ -601,9 +601,9 @@
     },
     {
       "name": "PROJ-TERR-001",
-      "state": "Proposé",
+      "state": "Terminé",
       "owners": "Rei / Autorité / Trent / Caeldran",
-      "result_and_blocker": "Plan directeur V2, 16 procédures acceptées, aucune exécution physique ; 8 implantations candidates et 10 districts proposés.",
+      "result_and_blocker": "V3 exécutée 13h47, 8 déplacements, 10 districts organisés, 5 standards actifs, 0 pertes, 0 mana.",
       "deadline_rp": null
     },
     {
@@ -622,23 +622,30 @@
     },
     {
       "name": "PROJ-PAYS-001",
-      "state": "Proposé",
+      "state": "En cours",
       "owners": "Autorité / Issen",
-      "result_and_blocker": "Paysage simulé ; stocks végétaux et études requis.",
+      "result_and_blocker": "Anciennes emprises restaurées, sols et corridors préparés, jardins aménagés ; plantations massives attendent stocks.",
       "deadline_rp": null
     },
     {
       "name": "PROJ-MIL-001",
-      "state": "En cours",
+      "state": "Terminé",
       "owners": "Varek / Autorité",
-      "result_and_blocker": "Audit initial terminé, MIL-13/15 étude comparative pour Nhar-Kel ; aucune affectation.",
+      "result_and_blocker": "Audit 16 secteurs : MIL-13 réserve, étude MIL-15 Nhar-Kel distincte ; pas d’affectation.",
       "deadline_rp": null
     },
     {
       "name": "OUV-MON-001",
-      "state": "Proposé",
+      "state": "Terminé",
       "owners": "Trent / Caeldran",
-      "result_and_blocker": "Passage inférieur V2, portance et drainage à valider.",
+      "result_and_blocker": "Passage inférieur opérationnel pour charges validées, drainage doublé, fermeture automatique.",
+      "deadline_rp": null
+    },
+    {
+      "name": "PROJ-MIL-NHK-001",
+      "state": "En cours",
+      "owners": "Maeris / Narziel / Varek",
+      "result_and_blocker": "MIL-15 625 km² retenu pour étude détaillée ; architecture et reliefs à concevoir, aucune affectation automatique.",
       "deadline_rp": null
     }
   ],

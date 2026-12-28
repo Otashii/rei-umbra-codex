@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "e0cb8b5d2acd4181",
-  "codex_version": "14",
-  "updated_at_utc": "2026-12-28T17:36:55+00:00",
-  "date_rp": "17 avril 1298 · 13h00",
+  "revision": "014067dd6f9eea91",
+  "codex_version": "15",
+  "updated_at_utc": "2026-12-28T18:00:54+00:00",
+  "date_rp": "17 avril 1298 · 14h02",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -12,78 +12,78 @@
   ],
   "sovereign": "Rei Umbra",
   "queen": "Serya Vael’Shir",
-  "location": "Nécropole · Citadelle royale",
-  "source": "Chapitre 23 · 17 avril 1298 12h12–13h00",
-  "military_updated_rp": "17 avril 1298 · 13h00",
+  "location": "Auréliane · salle à manger familiale",
+  "source": "Chapitre 23 · 17 avril 1298 13h00–14h02",
+  "military_updated_rp": "17 avril 1298 · 14h02",
   "facts": [
     {
       "label": "Liens actifs",
       "value": 4878,
       "unit": null,
-      "source": "17 avril 1298 · 13h00",
+      "source": "17 avril 1298 · 14h02",
       "note": "Solde canonique ; ne pas additionner morts nommés, cohortes de provenance et fiches historiques."
     },
     {
       "label": "Mana personnel",
       "value": 285,
       "unit": "mana",
-      "source": "17 avril 1298 · 13h00",
+      "source": "17 avril 1298 · 14h02",
       "note": "Maximum 285"
     },
     {
       "label": "Soleil noir — réserve",
       "value": 197.1,
       "unit": "unités",
-      "source": "17 avril 1298 · 13h00",
+      "source": "17 avril 1298 · 14h02",
       "note": "Affectées 100 ; libres 97.1. Affectation ≠ extraction."
     },
     {
       "label": "Soleil noir — alimentation native autorisée",
       "value": false,
       "unit": null,
-      "source": "17 avril 1298 · 13h00",
+      "source": "17 avril 1298 · 14h02",
       "note": null
     },
     {
       "label": "Territoire",
       "value": 40000,
       "unit": "km²",
-      "source": "Chapitre 23 · 17 avril 1298 12h12–13h00",
+      "source": "Chapitre 23 · 17 avril 1298 13h00–14h02",
       "note": "4 parcelles répertoriées."
     },
     {
       "label": "Portails royaux actifs",
       "value": 3,
       "unit": null,
-      "source": "17 avril 1298 · 13h00",
+      "source": "17 avril 1298 · 14h02",
       "note": "Auréliane, Confins de Noire-Ronce, Nhar-Kel"
     },
     {
       "label": "Passages territoriaux actifs",
       "value": 89,
       "unit": null,
-      "source": "C23 12h26–12h42",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
       "note": "0 entrée(s) réservée(s) répertoriée(s), non additionnées aux actifs."
     },
     {
       "label": "Routes territoriales cotées (global)",
-      "value": 1503187,
+      "value": null,
       "unit": "m",
-      "source": "C23 09h09–09h19 ; longueurs exactes, métrés individuels intersections/ouvrages/lampadaires en consolidation ; coordonnées XYZ des tracés nouveaux non communiquées. ; C23 10h38–11h03 ; C23 11h18",
-      "note": "Tracés individuels non attestés : consulter l’Atlas."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3 ; totaux historiques 12h26 (avant refonte), nouveaux totaux NON COMMUNIQUÉS.",
+      "note": "V3 : cinq axes principaux cotés, total territorial non communiqué. Dernier total 12h26 avant travaux : 1503187 m."
     },
     {
       "label": "Galeries techniques territoriales (global)",
-      "value": 1150510,
+      "value": null,
       "unit": "m",
-      "source": "C23 09h19–09h33 : 9 installations et 6 circuits construits ; longueurs globales des galeries/conduites confirmées, coordonnées individuelles non communiquées.",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3 ; derniers totaux 12h26 antérieurs à V3 ; nouveaux métrés non communiqués.",
       "note": null
     },
     {
       "label": "Conduites territoriales (global)",
-      "value": 4033860,
+      "value": null,
       "unit": "m",
-      "source": "C23 09h19–09h33 : 9 installations et 6 circuits construits ; longueurs globales des galeries/conduites confirmées, coordonnées individuelles non communiquées.",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3 ; derniers totaux 12h26 antérieurs à V3 ; nouveaux métrés non communiqués.",
       "note": null
     },
     {
@@ -111,23 +111,11 @@
       "label": "Recensement des consciences",
       "value": 100,
       "unit": "%",
-      "source": "Chapitre 23 · 17 avril 1298 12h12–13h00",
+      "source": "Chapitre 23 · 17 avril 1298 13h00–14h02",
       "note": "Classification exhaustive : Non ; nouveaux éveils confirmés : 0."
     }
   ],
   "recent_events": [
-    {
-      "date_rp": "17 avr. 1298 · 11h46",
-      "title": "Transfert aller-retour et restauration",
-      "detail": "Soleil I 197,1, II vide ; 100 urgence intactes. Restauration accélérée suspendue.",
-      "source": "C23"
-    },
-    {
-      "date_rp": "17 avr. 1298 · 11h56",
-      "title": "Restitution royale, collecte",
-      "detail": "Programme restitution et Rappel simulé, collecteurs déployés.",
-      "source": "C23"
-    },
     {
       "date_rp": "17 avr. 1298 · 12h12",
       "title": "Collecteurs et réserve d’urgence",
@@ -151,21 +139,44 @@
       "title": "Plan directeur V2 (simulation)",
       "detail": "16 études lancées, 8 implantations candidates, 241 emplacements candidats du Carrefour ; A5/A8 jonction confirmée. Aucun travail exécuté.",
       "source": "C23"
+    },
+    {
+      "date_rp": "17 avr. 1298 · 13h47",
+      "title": "PROJ-TERR-001 V3 exécutée",
+      "detail": "8 structures déplacées, 10 districts organisés, 5 standards actifs, OUV-MON-001 en service, pas de perte.",
+      "source": "C23"
+    },
+    {
+      "date_rp": "17 avr. 1298 · 14h02",
+      "title": "Déjeuner à Auréliane",
+      "detail": "Rei, Serya, Nerys, Saëlan rejoignent Elenya et Malric à la salle à manger.",
+      "source": "C23"
     }
   ],
   "projects_summary": {
-    "Terminé": 19,
+    "Terminé": 22,
     "À lancer": 5,
-    "En cours": 50,
+    "En cours": 51,
     "Actif": 10,
     "Suspendu": 1,
     "En attente": 1,
-    "Exécuté · suivi": 1,
-    "Proposé": 3
+    "Exécuté · suivi": 1
   },
-  "projects_total": 90,
-  "open_project_count": 70,
+  "projects_total": 91,
+  "open_project_count": 68,
   "recent_open_projects": [
+    {
+      "name": "REG-COL-DEC-001",
+      "state": "Actif",
+      "owner": "Trent",
+      "note": "1384 collecteurs en service ; 877,76 m³ nominal, quantité réelle non publiée."
+    },
+    {
+      "name": "BOT-COL-002",
+      "state": "En attente",
+      "owner": "Serya / Issen",
+      "note": "Aucune demande envoyée ; déplacement Rei/Serya à Veyl nécessaire."
+    },
     {
       "name": "EXP-URG-ACC-001",
       "state": "En cours",
@@ -177,12 +188,6 @@
       "state": "Actif",
       "owner": "Autorité",
       "note": "Historique corrections permanent."
-    },
-    {
-      "name": "PROJ-TERR-001",
-      "state": "Proposé",
-      "owner": "Rei / Autorité / Trent / Caeldran",
-      "note": "Plan directeur V2, 16 procédures acceptées, aucune exécution physique ; 8 implantations candidates et 10 districts proposés."
     },
     {
       "name": "REG-ENV-001",
@@ -198,21 +203,15 @@
     },
     {
       "name": "PROJ-PAYS-001",
-      "state": "Proposé",
-      "owner": "Autorité / Issen",
-      "note": "Paysage simulé ; stocks végétaux et études requis."
-    },
-    {
-      "name": "PROJ-MIL-001",
       "state": "En cours",
-      "owner": "Varek / Autorité",
-      "note": "Audit initial terminé, MIL-13/15 étude comparative pour Nhar-Kel ; aucune affectation."
+      "owner": "Autorité / Issen",
+      "note": "Anciennes emprises restaurées, sols et corridors préparés, jardins aménagés ; plantations massives attendent stocks."
     },
     {
-      "name": "OUV-MON-001",
-      "state": "Proposé",
-      "owner": "Trent / Caeldran",
-      "note": "Passage inférieur V2, portance et drainage à valider."
+      "name": "PROJ-MIL-NHK-001",
+      "state": "En cours",
+      "owner": "Maeris / Narziel / Varek",
+      "note": "MIL-15 625 km² retenu pour étude détaillée ; architecture et reliefs à concevoir, aucune affectation automatique."
     }
   ],
   "intrigues": [
@@ -357,14 +356,24 @@
       "note": "Aucune demande envoyée ; Rei et Serya doivent aller à Veyl."
     },
     {
-      "id": "JRN-015",
-      "type": "Décision",
-      "name": "PROJ-TERR-001 · Plan directeur V2",
-      "state": "Attente validation souveraine",
-      "owner": "Rei / Autorité / Caeldran / Trent",
+      "id": "JRN-016",
+      "type": "Projet",
+      "name": "Terrain de Nhar-Kel",
+      "state": "Étude détaillée",
+      "owner": "Maeris / Narziel / Varek",
       "deadline_rp": null,
-      "source": "C23 12h42–13h00 · PROJ-TERR-001 V2",
-      "note": "16 études lancées, 8 déplacements candidats, portance/drainage et réseaux à confirmer. Aucune construction."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "MIL-15 retenu ; aucune construction, affectation ou relief ajouté."
+    },
+    {
+      "id": "JRN-017",
+      "type": "Mission",
+      "name": "Plantations et réserves forestières",
+      "state": "Attente des stocks végétaux",
+      "owner": "Issen",
+      "deadline_rp": null,
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "Sols et emprises aménagés ; témoins préservés, pas de plantation spontanée."
     }
   ],
   "research_limit_count": 15,
@@ -452,10 +461,10 @@
     }
   ],
   "latest_change": {
-    "date_rp": "17 avril 1298 · 13h00",
-    "version": "14",
-    "event": "URG-001 construit, 89 passages, 192 ha du complexe cognitif translatés, registre corrections et anti-collision, six tests déchets, quatre prototypes à vide, attente Veyl. Refonte générale non exécutée. Graphe relationnel, bestiaire, diplomatie et briefing MJ ; ergonomie harmonisée. Plan directeur V2 simulé, REG-ENV/CART actifs, jonction A5/A8 confirmée ; 8 implantations, 10 districts, 241 places candidats, aucun déplacement réel supplémentaire.",
-    "type": "Canon + documentation"
+    "date_rp": "17 avril 1298 · 14h02",
+    "version": "15",
+    "event": "V3 exécutée 13h47, CORR-0002 et dépendances, 10 districts, 5 standards activés, 240 places périphériques et 71 affectations cotées, OUV-MON-001 opérationnel, 5 axes principaux confirmés. Totaux réseaux après travaux non communiqués. 14h02 à Auréliane.",
+    "type": "Canon + cartographie"
   },
   "limitations": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",

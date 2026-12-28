@@ -1,6 +1,6 @@
 # Logistique et ressources
 
-Canon : 17 avril 1298 · 13h00 · révision e0cb8b5d2acd4181 · actualisation 2026-12-28T17:36:55+00:00. Lecture seule.
+Canon : 17 avril 1298 · 14h02 · révision 014067dd6f9eea91 · actualisation 2026-12-28T18:00:54+00:00. Lecture seule.
 
 | ID | Nom | État | Quantité | Unité | Notes | Source |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17,9 +17,9 @@ Canon : 17 avril 1298 · 13h00 · révision e0cb8b5d2acd4181 · actualisation 20
 ## Réseau et stocks
 | Ressource | Valeur |
 | --- | --- |
-| Routes (m) | 1503187 |
-| Galeries (m) | 1150510 |
-| Conduites (m) | 4033860 |
+| Routes (m) | Non attesté |
+| Galeries (m) | Non attesté |
+| Conduites (m) | Non attesté |
 | Eau stockée dernier relevé (m³) | 60 |
 | Eau capacité nominale (m³) | 60000 |
 | Mana personnel | {"actuel":285,"maximum":285,"regeneration_ordinaire_par_heure":21.71} |
@@ -59,4 +59,4 @@ Canon : 17 avril 1298 · 13h00 · révision e0cb8b5d2acd4181 · actualisation 20
 | Sécurisé | 112 | 200 | 22.4 |
 | Monumental | 80 | 5000 | 400.0 |
 
-Les groupes des complexes militaires spécialisés sont distincts des groupes communs. Coordonnées et modèles individuels enregistrés en RP mais non exportés ; ne pas inventer attribution ou XYZ. Remplissage réel non communiqué. Les 192 collecteurs du complexe cognitif translatés de X−200m ; compte inchangé, CORR-0001-D.
+Les groupes des complexes militaires spécialisés sont distincts des groupes communs. Coordonnées et modèles individuels enregistrés en RP mais non exportés ; ne pas inventer attribution ou XYZ. Remplissage réel non communiqué. Les 192 collecteurs du complexe cognitif translatés de X−200m ; compte inchangé, CORR-0001-D. CORR-0002 : 192 collecteurs du centre conservés ; dépendances rattachées, XYZ individuels non fournis.

@@ -1,6 +1,6 @@
 # Projets et chantiers
 
-Canon : 17 avril 1298 · 13h00 · révision e0cb8b5d2acd4181 · actualisation 2026-12-28T17:36:55+00:00. Lecture seule.
+Canon : 17 avril 1298 · 14h02 · révision 014067dd6f9eea91 · actualisation 2026-12-28T18:00:54+00:00. Lecture seule.
 
 | Projet | État | Responsables | Résultats / obstacles | Échéance |
 | --- | --- | --- | --- | --- |
@@ -68,10 +68,10 @@ Canon : 17 avril 1298 · 13h00 · révision e0cb8b5d2acd4181 · actualisation 20
 | PROJ-PROD-MIL-001 | Terminé | Trent / Dhorim / Hadrik / Oruhn | 96 ha construits puis réorganisés, chaîne native R&D et 12 stations, exportable distincte. | Non attesté |
 | PROJ-ARCANA-001 | Terminé | Halvek / Vor’Ghar / Sept Cercles | 300 ha construits, 97 installations annoncées + 8 préexistantes ; aucun Huitième Cercle royal. | Non attesté |
 | PROJ-FOUDRE-001 | En cours | Tharok / Halvek | REL-03 spécialisé 60km², essais réels verrouillés, isolation en calibration. | Non attesté |
-| PROJ-COG-001 | Terminé | Saëlan / Maeris / Caeldran | 192 ha construits puis translatés X−200m ; capacités, fonctions, 192 collecteurs et passages préservés ; raccordements à remesurer. | Non attesté |
+| PROJ-COG-001 | Terminé | Saëlan / Maeris / Caeldran | 192ha translatés CORR-0001 puis CORR-0002 ; capacités inchangées, destinations repositionnées.  | Non attesté |
 | EXP-BIO-EXPORT-001 | En cours | Issen / Edric | Premiers végétaux témoins installés ; aucun fruit exporté ni résultat d’export validé. | Non attesté |
 | PROJ-DEC-001 | Terminé | Trent / Caeldran / Issen | Réintégration native compatible opérationnelle ; recyclage physique importé, compostage en attente microorganismes. | Non attesté |
-| PROJ-CAR-TERR-001 | Terminé | Autorité | 314,16 ha, 72 ouverts, 89 passages au total, 169 libres. | Non attesté |
+| PROJ-CAR-TERR-001 | Terminé | Autorité | V3 72 occupées sur 241 places (169 libres) ; 89 passages domaine, 3 portails interd. | Non attesté |
 | REG-MAT-001 | Actif | Trent | Inventaire importé en cours. | Non attesté |
 | REG-EQUIP-001 | Actif | Trent | Modèles validés et ensembles ; aucune attribution automatique. | Non attesté |
 | REG-DOC-MIL-001 | Actif | Varek | Doctrines attestées, simulations distinctes. | Non attesté |
@@ -86,13 +86,14 @@ Canon : 17 avril 1298 · 13h00 · révision e0cb8b5d2acd4181 · actualisation 20
 | REG-COL-DEC-001 | Actif | Trent | 1384 collecteurs en service ; 877,76 m³ nominal, quantité réelle non publiée. | Non attesté |
 | BOT-COL-002 | En attente | Serya / Issen | Aucune demande envoyée ; déplacement Rei/Serya à Veyl nécessaire. | Non attesté |
 | EXP-URG-ACC-001 | En cours | Halvek / Falko / Sept Cercles | Quatre prototypes à vide ; calibration et autorisation avant 0,1 mana. | Non attesté |
-| AUD-CART-001 | Exécuté · suivi | Caeldran / Trent / Autorité | Conflit COG corrigé, autres métrés incomplets. | Non attesté |
+| AUD-CART-001 | Exécuté · suivi | Caeldran / Trent / Autorité | 0 conflit résiduel sur 8 sites déplacés selon MJ, fonds secondaires à cotation. | Non attesté |
 | REG-CART-CORR-001 | Actif | Autorité | Historique corrections permanent. | Non attesté |
-| PROJ-TERR-001 | Proposé | Rei / Autorité / Trent / Caeldran | Plan directeur V2, 16 procédures acceptées, aucune exécution physique ; 8 implantations candidates et 10 districts proposés. | Non attesté |
+| PROJ-TERR-001 | Terminé | Rei / Autorité / Trent / Caeldran | V3 exécutée 13h47, 8 déplacements, 10 districts organisés, 5 standards actifs, 0 pertes, 0 mana. | Non attesté |
 | REG-ENV-001 | Actif | Autorité | Acquisition progressive topographie, géologie, hydrologie et contraintes. | Non attesté |
 | REG-CART-001 | Actif | Autorité / Caeldran | Consolidation métrique, jonction A5/A8 confirmée, fondations à recenser. | Non attesté |
-| PROJ-PAYS-001 | Proposé | Autorité / Issen | Paysage simulé ; stocks végétaux et études requis. | Non attesté |
-| PROJ-MIL-001 | En cours | Varek / Autorité | Audit initial terminé, MIL-13/15 étude comparative pour Nhar-Kel ; aucune affectation. | Non attesté |
-| OUV-MON-001 | Proposé | Trent / Caeldran | Passage inférieur V2, portance et drainage à valider. | Non attesté |
+| PROJ-PAYS-001 | En cours | Autorité / Issen | Anciennes emprises restaurées, sols et corridors préparés, jardins aménagés ; plantations massives attendent stocks. | Non attesté |
+| PROJ-MIL-001 | Terminé | Varek / Autorité | Audit 16 secteurs : MIL-13 réserve, étude MIL-15 Nhar-Kel distincte ; pas d’affectation. | Non attesté |
+| OUV-MON-001 | Terminé | Trent / Caeldran | Passage inférieur opérationnel pour charges validées, drainage doublé, fermeture automatique. | Non attesté |
+| PROJ-MIL-NHK-001 | En cours | Maeris / Narziel / Varek | MIL-15 625 km² retenu pour étude détaillée ; architecture et reliefs à concevoir, aucune affectation automatique. | Non attesté |
 
 

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "e0cb8b5d2acd4181",
-  "codex_version": "14",
-  "updated_at_utc": "2026-12-28T17:36:55+00:00",
-  "date_rp": "17 avril 1298 · 13h00",
+  "revision": "014067dd6f9eea91",
+  "codex_version": "15",
+  "updated_at_utc": "2026-12-28T18:00:54+00:00",
+  "date_rp": "17 avril 1298 · 14h02",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -491,6 +491,22 @@
         "Interarmées"
       ],
       "limit": "Faits observés / interprétation / hypothèse / simulation distincts ; aucun pouvoir réel acquis par simulateur."
+    },
+    "nhar_kel_project": {
+      "id": "PROJ-MIL-NHK-001",
+      "sector": "MIL-15",
+      "x": -87500,
+      "y": -37500,
+      "area_km2": 625,
+      "state": "ÉTUDE DÉTAILLÉE · aucune affectation ni ouvrage nouveau",
+      "time_factor": 1,
+      "gravity": 1,
+      "owners": [
+        "Maeris",
+        "Narziel",
+        "Varek"
+      ],
+      "note": "MIL-13 réserve stratégique. Reliefs de Nhar-Kel à étudier."
     }
   },
   "formations": [

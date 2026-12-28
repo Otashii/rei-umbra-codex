@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "e0cb8b5d2acd4181",
-  "codex_version": "14",
-  "updated_at_utc": "2026-12-28T17:36:55+00:00",
-  "date_rp": "17 avril 1298 · 13h00",
+  "revision": "014067dd6f9eea91",
+  "codex_version": "15",
+  "updated_at_utc": "2026-12-28T18:00:54+00:00",
+  "date_rp": "17 avril 1298 · 14h02",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -14,7 +14,7 @@
   "queen": "Serya Vael’Shir",
   "status": "Canon confirmé, pas de progression narrative par le Codex",
   "world_origin": "Aetharis",
-  "location": "Nécropole · Citadelle royale",
+  "location": "Auréliane · salle à manger familiale",
   "diagnostic": {
     "total": 4878,
     "sample": 20,
@@ -386,7 +386,7 @@
         24
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
       "from_xy": [
         -320,
         -45
@@ -395,7 +395,20 @@
         3500,
         0
       ],
-      "note": "Liaison centrale, deux coordonnées XY attestées."
+      "note": "Centre CAR-TERR-001 conservé ; ouverture 24×24.",
+      "hub_place": "Central",
+      "from_arch_xy": [
+        -320,
+        -45
+      ],
+      "to_arch_xy": [
+        3500,
+        0
+      ],
+      "hub_xy": [
+        3500,
+        0
+      ]
     },
     {
       "id": "PASS-TERR-019",
@@ -404,14 +417,25 @@
       "bidirectional": true,
       "status": "ACTIF",
       "entretien_mana_h": 0,
-      "opening_m": null,
+      "opening_m": [
+        24,
+        24
+      ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
       "reception_center_xy": [
         5000,
         0
       ],
-      "note": "Centre de réception ; coordonnées d’arche exactes non communiquées."
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Parcelle Citadelle.",
+      "hub_place": "R3-017",
+      "origin_x": 3402.125,
+      "origin_y": 743.586,
+      "origin_z": null,
+      "from_arch_xy": [
+        3402.125,
+        743.586
+      ]
     },
     {
       "id": "PASS-TERR-020",
@@ -420,14 +444,25 @@
       "bidirectional": true,
       "status": "ACTIF",
       "entretien_mana_h": 0,
-      "opening_m": null,
+      "opening_m": [
+        24,
+        24
+      ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
       "reception_center_xy": [
         100000,
         0
       ],
-      "note": "Centre de réception ; coordonnées d’arche exactes non communiquées."
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Parcelle Sauvage.",
+      "hub_place": "R2-008",
+      "origin_x": 3610.884,
+      "origin_y": 589.665,
+      "origin_z": null,
+      "from_arch_xy": [
+        3610.884,
+        589.665
+      ]
     },
     {
       "id": "PASS-TERR-021",
@@ -436,14 +471,25 @@
       "bidirectional": true,
       "status": "ACTIF",
       "entretien_mana_h": 0,
-      "opening_m": null,
+      "opening_m": [
+        24,
+        24
+      ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
       "reception_center_xy": [
         200000,
         0
       ],
-      "note": "Centre de réception ; coordonnées d’arche exactes non communiquées."
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Terrain de jeu.",
+      "hub_place": "R2-009",
+      "origin_x": 3389.116,
+      "origin_y": 589.665,
+      "origin_z": null,
+      "from_arch_xy": [
+        3389.116,
+        589.665
+      ]
     },
     {
       "id": "PASS-TERR-022",
@@ -452,14 +498,25 @@
       "bidirectional": true,
       "status": "ACTIF",
       "entretien_mana_h": 0,
-      "opening_m": null,
+      "opening_m": [
+        24,
+        24
+      ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
       "reception_center_xy": [
         -100000,
         0
       ],
-      "note": "Centre de réception ; coordonnées d’arche exactes non communiquées."
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Parcelle Entraînement.",
+      "hub_place": "R3-018",
+      "origin_x": 3346.825,
+      "origin_y": 734.192,
+      "origin_z": null,
+      "from_arch_xy": [
+        3346.825,
+        734.192
+      ]
     },
     {
       "id": "PASS-TERR-023",
@@ -473,12 +530,20 @@
         80
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
       "sector_center_xy": [
         -137500,
         37500
       ],
-      "note": "Centre du secteur et non emplacement exact de l’arche. Zone d’accueil sécurisée distincte."
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination MIL-01 Essais destructifs.",
+      "hub_place": "R1-011",
+      "origin_x": 3279.946,
+      "origin_y": -392.525,
+      "origin_z": null,
+      "from_arch_xy": [
+        3279.946,
+        -392.525
+      ]
     },
     {
       "id": "PASS-TERR-024",
@@ -492,12 +557,20 @@
         80
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
       "sector_center_xy": [
         -112500,
         37500
       ],
-      "note": "Centre du secteur et non emplacement exact de l’arche. Zone d’accueil sécurisée distincte."
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination MIL-02 Colosses.",
+      "hub_place": "R1-010",
+      "origin_x": 3107.475,
+      "origin_y": -220.054,
+      "origin_z": null,
+      "from_arch_xy": [
+        3107.475,
+        -220.054
+      ]
     },
     {
       "id": "PASS-TERR-025",
@@ -511,12 +584,20 @@
         80
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
       "sector_center_xy": [
         -87500,
         37500
       ],
-      "note": "Centre du secteur et non emplacement exact de l’arche. Zone d’accueil sécurisée distincte."
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination MIL-03 Combat aérien.",
+      "hub_place": "R1-012",
+      "origin_x": 3378.044,
+      "origin_y": -433.159,
+      "origin_z": null,
+      "from_arch_xy": [
+        3378.044,
+        -433.159
+      ]
     },
     {
       "id": "PASS-TERR-026",
@@ -530,12 +611,20 @@
         80
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
       "sector_center_xy": [
         -62500,
         37500
       ],
-      "note": "Centre du secteur et non emplacement exact de l’arche. Zone d’accueil sécurisée distincte."
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination MIL-04 Créatures terrestres.",
+      "hub_place": "R1-009",
+      "origin_x": 3066.841,
+      "origin_y": -121.956,
+      "origin_z": null,
+      "from_arch_xy": [
+        3066.841,
+        -121.956
+      ]
     },
     {
       "id": "PASS-TERR-027",
@@ -549,12 +638,20 @@
         24
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
       "sector_center_xy": [
         -137500,
         12500
       ],
-      "note": "Centre du secteur et non emplacement exact de l’arche. Zone d’accueil sécurisée distincte."
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination MIL-05 Corps de Magie.",
+      "hub_place": "R3-041",
+      "origin_x": 3043.413,
+      "origin_y": -595.003,
+      "origin_z": null,
+      "from_arch_xy": [
+        3043.413,
+        -595.003
+      ]
     },
     {
       "id": "PASS-TERR-028",
@@ -568,12 +665,20 @@
         24
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
       "sector_center_xy": [
         -112500,
         12500
       ],
-      "note": "Centre du secteur et non emplacement exact de l’arche. Zone d’accueil sécurisée distincte."
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination MIL-06 Armées historiques.",
+      "hub_place": "R2-020",
+      "origin_x": 3004.637,
+      "origin_y": -338.55,
+      "origin_z": null,
+      "from_arch_xy": [
+        3004.637,
+        -338.55
+      ]
     },
     {
       "id": "PASS-TERR-029",
@@ -587,12 +692,20 @@
         24
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
       "sector_center_xy": [
         -87500,
         12500
       ],
-      "note": "Centre du secteur et non emplacement exact de l’arche. Zone d’accueil sécurisée distincte."
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination MIL-07 Armée orque.",
+      "hub_place": "R2-021",
+      "origin_x": 3161.45,
+      "origin_y": -495.363,
+      "origin_z": null,
+      "from_arch_xy": [
+        3161.45,
+        -495.363
+      ]
     },
     {
       "id": "PASS-TERR-030",
@@ -606,12 +719,20 @@
         24
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
       "sector_center_xy": [
         -62500,
         12500
       ],
-      "note": "Centre du secteur et non emplacement exact de l’arche. Zone d’accueil sécurisée distincte."
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination MIL-08 Armée kaelrathie.",
+      "hub_place": "R3-042",
+      "origin_x": 3089.159,
+      "origin_y": -627.463,
+      "origin_z": null,
+      "from_arch_xy": [
+        3089.159,
+        -627.463
+      ]
     },
     {
       "id": "PASS-TERR-031",
@@ -625,12 +746,20 @@
         24
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
       "sector_center_xy": [
         -137500,
         -12500
       ],
-      "note": "Centre du secteur et non emplacement exact de l’arche. Zone d’accueil sécurisée distincte."
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination MIL-09 Duels.",
+      "hub_place": "R3-043",
+      "origin_x": 3137.203,
+      "origin_y": -656.413,
+      "origin_z": null,
+      "from_arch_xy": [
+        3137.203,
+        -656.413
+      ]
     },
     {
       "id": "PASS-TERR-032",
@@ -644,12 +773,20 @@
         24
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
       "sector_center_xy": [
         -112500,
         -12500
       ],
-      "note": "Centre du secteur et non emplacement exact de l’arche. Zone d’accueil sécurisée distincte."
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination MIL-10 Manœuvres communes.",
+      "hub_place": "R2-022",
+      "origin_x": 3232.749,
+      "origin_y": -537.194,
+      "origin_z": null,
+      "from_arch_xy": [
+        3232.749,
+        -537.194
+      ]
     },
     {
       "id": "PASS-TERR-033",
@@ -663,12 +800,20 @@
         24
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
       "sector_center_xy": [
         -87500,
         -12500
       ],
-      "note": "Centre du secteur et non emplacement exact de l’arche. Zone d’accueil sécurisée distincte."
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination MIL-11 Petites formations.",
+      "hub_place": "R2-019",
+      "origin_x": 2962.806,
+      "origin_y": -267.251,
+      "origin_z": null,
+      "from_arch_xy": [
+        2962.806,
+        -267.251
+      ]
     },
     {
       "id": "PASS-TERR-034",
@@ -682,12 +827,20 @@
         24
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
       "sector_center_xy": [
         -62500,
         -12500
       ],
-      "note": "Centre du secteur et non emplacement exact de l’arche. Zone d’accueil sécurisée distincte."
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination MIL-12 Commandement.",
+      "hub_place": "R3-044",
+      "origin_x": 3187.277,
+      "origin_y": -681.692,
+      "origin_z": null,
+      "from_arch_xy": [
+        3187.277,
+        -681.692
+      ]
     },
     {
       "id": "PASS-TERR-035",
@@ -701,12 +854,20 @@
         24
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
       "sector_center_xy": [
         -137500,
         -37500
       ],
-      "note": "Centre du secteur et non emplacement exact de l’arche. Zone d’accueil sécurisée distincte."
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination MIL-13 Réserve occidentale.",
+      "hub_place": "R3-036",
+      "origin_x": 2796.842,
+      "origin_y": -260.9,
+      "origin_z": null,
+      "from_arch_xy": [
+        2796.842,
+        -260.9
+      ]
     },
     {
       "id": "PASS-TERR-036",
@@ -720,12 +881,20 @@
         80
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
       "sector_center_xy": [
         -112500,
         -37500
       ],
-      "note": "Centre du secteur et non emplacement exact de l’arche. Zone d’accueil sécurisée distincte."
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination MIL-14 Sièges et villes.",
+      "hub_place": "R1-008",
+      "origin_x": 3066.841,
+      "origin_y": 121.956,
+      "origin_z": null,
+      "from_arch_xy": [
+        3066.841,
+        121.956
+      ]
     },
     {
       "id": "PASS-TERR-037",
@@ -739,12 +908,20 @@
         24
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
       "sector_center_xy": [
         -87500,
         -37500
       ],
-      "note": "Centre du secteur et non emplacement exact de l’arche. Zone d’accueil sécurisée distincte."
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination MIL-15 Réserve méridionale.",
+      "hub_place": "R2-018",
+      "origin_x": 2931.172,
+      "origin_y": -190.879,
+      "origin_z": null,
+      "from_arch_xy": [
+        2931.172,
+        -190.879
+      ]
     },
     {
       "id": "PASS-TERR-038",
@@ -758,12 +935,20 @@
         24
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
       "sector_center_xy": [
         -62500,
         -37500
       ],
-      "note": "Centre du secteur et non emplacement exact de l’arche. Zone d’accueil sécurisée distincte."
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination MIL-16 Logistique.",
+      "hub_place": "R2-023",
+      "origin_x": 3309.121,
+      "origin_y": -568.828,
+      "origin_z": null,
+      "from_arch_xy": [
+        3309.121,
+        -568.828
+      ]
     },
     {
       "id": "PASS-TERR-039",
@@ -777,8 +962,16 @@
         24
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Académie militaire.",
+      "hub_place": "R3-035",
+      "origin_x": 2779.31,
+      "origin_y": -207.618,
+      "origin_z": null,
+      "from_arch_xy": [
+        2779.31,
+        -207.618
+      ]
     },
     {
       "id": "PASS-TERR-040",
@@ -792,8 +985,16 @@
         24
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Complexe de production.",
+      "hub_place": "R3-034",
+      "origin_x": 2765.808,
+      "origin_y": -153.175,
+      "origin_z": null,
+      "from_arch_xy": [
+        2765.808,
+        -153.175
+      ]
     },
     {
       "id": "PASS-TERR-041",
@@ -807,8 +1008,16 @@
         24
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Complexe de recherche magique.",
+      "hub_place": "R2-017",
+      "origin_x": 2910.335,
+      "origin_y": -110.884,
+      "origin_z": null,
+      "from_arch_xy": [
+        2910.335,
+        -110.884
+      ]
     },
     {
       "id": "PASS-TERR-042",
@@ -822,8 +1031,16 @@
         80
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Complexe de destruction.",
+      "hub_place": "R1-013",
+      "origin_x": 3621.956,
+      "origin_y": -433.159,
+      "origin_z": null,
+      "from_arch_xy": [
+        3621.956,
+        -433.159
+      ]
     },
     {
       "id": "PASS-TERR-043",
@@ -837,8 +1054,16 @@
         80
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Massif REL-01.",
+      "hub_place": "R1-007",
+      "origin_x": 3107.475,
+      "origin_y": 220.054,
+      "origin_z": null,
+      "from_arch_xy": [
+        3107.475,
+        220.054
+      ]
     },
     {
       "id": "PASS-TERR-044",
@@ -852,8 +1077,16 @@
         80
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Massif REL-02.",
+      "hub_place": "R1-014",
+      "origin_x": 3720.054,
+      "origin_y": -392.525,
+      "origin_z": null,
+      "from_arch_xy": [
+        3720.054,
+        -392.525
+      ]
     },
     {
       "id": "PASS-TERR-045",
@@ -867,8 +1100,16 @@
         24
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Massif conducteur REL-03.",
+      "hub_place": "R2-024",
+      "origin_x": 3389.116,
+      "origin_y": -589.665,
+      "origin_z": null,
+      "from_arch_xy": [
+        3389.116,
+        -589.665
+      ]
     },
     {
       "id": "PASS-TERR-046",
@@ -882,8 +1123,16 @@
         24
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Canyon REL-04.",
+      "hub_place": "R3-033",
+      "origin_x": 2756.414,
+      "origin_y": -97.875,
+      "origin_z": null,
+      "from_arch_xy": [
+        2756.414,
+        -97.875
+      ]
     },
     {
       "id": "PASS-TERR-047",
@@ -897,8 +1146,16 @@
         24
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Plateau REL-05.",
+      "hub_place": "R3-049",
+      "origin_x": 3597.875,
+      "origin_y": -743.586,
+      "origin_z": null,
+      "from_arch_xy": [
+        3597.875,
+        -743.586
+      ]
     },
     {
       "id": "PASS-TERR-048",
@@ -912,8 +1169,23 @@
         24
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées. Destination translatée X−200 m (CORR-0001-E), 12h42 ; XYZ exact des arches non exporté."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Centre cognitif. Extrémité locale XY cotée ; Z non communiqué.",
+      "hub_place": "R2-016",
+      "origin_x": 2910.335,
+      "origin_y": 110.884,
+      "origin_z": null,
+      "destination_x": -2500,
+      "destination_y": 300,
+      "destination_z": null,
+      "from_arch_xy": [
+        2910.335,
+        110.884
+      ],
+      "to_arch_xy": [
+        -2500,
+        300
+      ]
     },
     {
       "id": "PASS-TERR-049",
@@ -927,8 +1199,23 @@
         24
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées. Destination translatée X−200 m (CORR-0001-E), 12h42 ; XYZ exact des arches non exporté."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Centre de restauration initiale. Extrémité locale XY cotée ; Z non communiqué.",
+      "hub_place": "R2-015",
+      "origin_x": 2931.172,
+      "origin_y": 190.879,
+      "origin_z": null,
+      "destination_x": -3700,
+      "destination_y": 600,
+      "destination_z": null,
+      "from_arch_xy": [
+        2931.172,
+        190.879
+      ],
+      "to_arch_xy": [
+        -3700,
+        600
+      ]
     },
     {
       "id": "PASS-TERR-050",
@@ -942,8 +1229,23 @@
         80
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées. Destination translatée X−200 m (CORR-0001-E), 12h42 ; XYZ exact des arches non exporté."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Aire monumentale de restauration. Extrémité locale XY cotée ; Z non communiqué. Parvis latéral à 400m de l’axe monumental.",
+      "hub_place": "R1-006",
+      "origin_x": 3279.946,
+      "origin_y": 392.525,
+      "origin_z": null,
+      "destination_x": -3700,
+      "destination_y": -600,
+      "destination_z": null,
+      "from_arch_xy": [
+        3279.946,
+        392.525
+      ],
+      "to_arch_xy": [
+        -3700,
+        -600
+      ]
     },
     {
       "id": "PASS-TERR-051",
@@ -957,8 +1259,16 @@
         24
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Complexe botanique.",
+      "hub_place": "R3-025",
+      "origin_x": 2904.997,
+      "origin_y": 456.587,
+      "origin_z": null,
+      "from_arch_xy": [
+        2904.997,
+        456.587
+      ]
     },
     {
       "id": "PASS-TERR-052",
@@ -972,8 +1282,16 @@
         8
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Jardins d’Issen.",
+      "hub_place": "R4-048",
+      "origin_x": 2928.6,
+      "origin_y": 695.343,
+      "origin_z": null,
+      "from_arch_xy": [
+        2928.6,
+        695.343
+      ]
     },
     {
       "id": "PASS-TERR-053",
@@ -987,8 +1305,23 @@
         24
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Entrepôts alimentaires. Extrémité locale XY cotée ; Z non communiqué.",
+      "hub_place": "R2-012",
+      "origin_x": 3161.45,
+      "origin_y": 495.363,
+      "origin_z": null,
+      "destination_x": -800,
+      "destination_y": 960,
+      "destination_z": null,
+      "from_arch_xy": [
+        3161.45,
+        495.363
+      ],
+      "to_arch_xy": [
+        -800,
+        960
+      ]
     },
     {
       "id": "PASS-TERR-054",
@@ -1002,8 +1335,16 @@
         8
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Laboratoire biologique.",
+      "hub_place": "R4-049",
+      "origin_x": 2804.657,
+      "origin_y": 571.4,
+      "origin_z": null,
+      "from_arch_xy": [
+        2804.657,
+        571.4
+      ]
     },
     {
       "id": "PASS-TERR-055",
@@ -1017,8 +1358,16 @@
         8
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Laboratoire spirituel.",
+      "hub_place": "R4-032",
+      "origin_x": 3587.642,
+      "origin_y": 895.723,
+      "origin_z": null,
+      "from_arch_xy": [
+        3587.642,
+        895.723
+      ]
     },
     {
       "id": "PASS-TERR-056",
@@ -1032,8 +1381,16 @@
         8
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Périmètre du Sanctuaire des Soleils noirs.",
+      "hub_place": "R4-033",
+      "origin_x": 3412.358,
+      "origin_y": 895.723,
+      "origin_z": null,
+      "from_arch_xy": [
+        3412.358,
+        895.723
+      ]
     },
     {
       "id": "PASS-TERR-057",
@@ -1047,8 +1404,16 @@
         8
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Périmètre du Chalet Nerys.",
+      "hub_place": "R3-016",
+      "origin_x": 3597.875,
+      "origin_y": 743.586,
+      "origin_z": null,
+      "from_arch_xy": [
+        3597.875,
+        743.586
+      ]
     },
     {
       "id": "PASS-TERR-058",
@@ -1062,8 +1427,16 @@
         8
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Maison aethérienne I.",
+      "hub_place": "R4-031",
+      "origin_x": 3622.816,
+      "origin_y": 891.581,
+      "origin_z": null,
+      "from_arch_xy": [
+        3622.816,
+        891.581
+      ]
     },
     {
       "id": "PASS-TERR-059",
@@ -1077,8 +1450,23 @@
         24
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Complexe de recyclage. Extrémité locale XY cotée ; Z non communiqué.",
+      "hub_place": "R3-057",
+      "origin_x": 4095.003,
+      "origin_y": -456.587,
+      "origin_z": null,
+      "destination_x": 1200,
+      "destination_y": -2000,
+      "destination_z": null,
+      "from_arch_xy": [
+        4095.003,
+        -456.587
+      ],
+      "to_arch_xy": [
+        1200,
+        -2000
+      ]
     },
     {
       "id": "PASS-TERR-060",
@@ -1092,8 +1480,16 @@
         24
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Ateliers de la Citadelle.",
+      "hub_place": "R3-019",
+      "origin_x": 3292.382,
+      "origin_y": 720.69,
+      "origin_z": null,
+      "from_arch_xy": [
+        3292.382,
+        720.69
+      ]
     },
     {
       "id": "PASS-TERR-061",
@@ -1107,8 +1503,16 @@
         24
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Casernes de la Citadelle.",
+      "hub_place": "R2-007",
+      "origin_x": 3690.879,
+      "origin_y": 568.828,
+      "origin_z": null,
+      "from_arch_xy": [
+        3690.879,
+        568.828
+      ]
     },
     {
       "id": "PASS-TERR-062",
@@ -1122,8 +1526,16 @@
         80
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Aire des colosses de la Citadelle.",
+      "hub_place": "R1-004",
+      "origin_x": 3621.956,
+      "origin_y": 433.159,
+      "origin_z": null,
+      "from_arch_xy": [
+        3621.956,
+        433.159
+      ]
     },
     {
       "id": "PASS-TERR-063",
@@ -1137,8 +1549,16 @@
         24
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "XYZ individuel des arches non communiqué. Restrictions existantes conservées."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Écuries de la Citadelle.",
+      "hub_place": "R2-010",
+      "origin_x": 3309.121,
+      "origin_y": 568.828,
+      "origin_z": null,
+      "from_arch_xy": [
+        3309.121,
+        568.828
+      ]
     },
     {
       "id": "PASS-TERR-064",
@@ -1152,8 +1572,16 @@
         8
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "Passage technique ; XYZ individuel non communiqué."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination HYD-001.",
+      "hub_place": "R4-034",
+      "origin_x": 3377.184,
+      "origin_y": 891.581,
+      "origin_z": null,
+      "from_arch_xy": [
+        3377.184,
+        891.581
+      ]
     },
     {
       "id": "PASS-TERR-065",
@@ -1167,8 +1595,16 @@
         8
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "Passage technique ; XYZ individuel non communiqué."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination HYD-002.",
+      "hub_place": "R4-030",
+      "origin_x": 3657.8,
+      "origin_y": 886.058,
+      "origin_z": null,
+      "from_arch_xy": [
+        3657.8,
+        886.058
+      ]
     },
     {
       "id": "PASS-TERR-066",
@@ -1182,8 +1618,16 @@
         8
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "Passage technique ; XYZ individuel non communiqué."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination HYD-003.",
+      "hub_place": "R4-035",
+      "origin_x": 3342.2,
+      "origin_y": 886.058,
+      "origin_z": null,
+      "from_arch_xy": [
+        3342.2,
+        886.058
+      ]
     },
     {
       "id": "PASS-TERR-067",
@@ -1197,8 +1641,16 @@
         8
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "Passage technique ; XYZ individuel non communiqué."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination HYD-004.",
+      "hub_place": "R3-015",
+      "origin_x": 3653.175,
+      "origin_y": 734.192,
+      "origin_z": null,
+      "from_arch_xy": [
+        3653.175,
+        734.192
+      ]
     },
     {
       "id": "PASS-TERR-068",
@@ -1212,8 +1664,16 @@
         8
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "Passage technique ; XYZ individuel non communiqué."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination HYD-005.",
+      "hub_place": "R4-029",
+      "origin_x": 3692.54,
+      "origin_y": 879.163,
+      "origin_z": null,
+      "from_arch_xy": [
+        3692.54,
+        879.163
+      ]
     },
     {
       "id": "PASS-TERR-069",
@@ -1227,8 +1687,16 @@
         8
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "Passage technique ; XYZ individuel non communiqué."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination HYD-006.",
+      "hub_place": "R4-036",
+      "origin_x": 3307.46,
+      "origin_y": 879.163,
+      "origin_z": null,
+      "from_arch_xy": [
+        3307.46,
+        879.163
+      ]
     },
     {
       "id": "PASS-TERR-070",
@@ -1242,8 +1710,23 @@
         8
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "Passage technique ; XYZ individuel non communiqué."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination HYD-007. Extrémité locale XY cotée ; Z non communiqué.",
+      "hub_place": "R4-112",
+      "origin_x": 4071.4,
+      "origin_y": -695.343,
+      "origin_z": null,
+      "destination_x": 500,
+      "destination_y": -2240,
+      "destination_z": null,
+      "from_arch_xy": [
+        4071.4,
+        -695.343
+      ],
+      "to_arch_xy": [
+        500,
+        -2240
+      ]
     },
     {
       "id": "PASS-TERR-071",
@@ -1257,8 +1740,16 @@
         8
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "Passage technique ; XYZ individuel non communiqué."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination HYD-008.",
+      "hub_place": "R4-028",
+      "origin_x": 3726.982,
+      "origin_y": 870.907,
+      "origin_z": null,
+      "from_arch_xy": [
+        3726.982,
+        870.907
+      ]
     },
     {
       "id": "PASS-TERR-072",
@@ -1272,8 +1763,16 @@
         8
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "Passage technique ; XYZ individuel non communiqué."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination HYD-009.",
+      "hub_place": "R4-037",
+      "origin_x": 3273.018,
+      "origin_y": 870.907,
+      "origin_z": null,
+      "from_arch_xy": [
+        3273.018,
+        870.907
+      ]
     },
     {
       "id": "PASS-TERR-073",
@@ -1287,8 +1786,16 @@
         8
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "Passage technique ; XYZ individuel non communiqué."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Installation hydraulique MIL-01.",
+      "hub_place": "R4-016",
+      "origin_x": 4195.343,
+      "origin_y": 571.4,
+      "origin_z": null,
+      "from_arch_xy": [
+        4195.343,
+        571.4
+      ]
     },
     {
       "id": "PASS-TERR-074",
@@ -1302,8 +1809,16 @@
         8
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "Passage technique ; XYZ individuel non communiqué."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Installation hydraulique MIL-02.",
+      "hub_place": "R4-017",
+      "origin_x": 4071.4,
+      "origin_y": 695.343,
+      "origin_z": null,
+      "from_arch_xy": [
+        4071.4,
+        695.343
+      ]
     },
     {
       "id": "PASS-TERR-075",
@@ -1317,8 +1832,16 @@
         8
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "Passage technique ; XYZ individuel non communiqué."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Installation hydraulique MIL-03.",
+      "hub_place": "R3-008",
+      "origin_x": 4095.003,
+      "origin_y": 456.587,
+      "origin_z": null,
+      "from_arch_xy": [
+        4095.003,
+        456.587
+      ]
     },
     {
       "id": "PASS-TERR-076",
@@ -1332,8 +1855,16 @@
         8
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "Passage technique ; XYZ individuel non communiqué."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Installation hydraulique MIL-04.",
+      "hub_place": "R4-015",
+      "origin_x": 4217.287,
+      "origin_y": 543.599,
+      "origin_z": null,
+      "from_arch_xy": [
+        4217.287,
+        543.599
+      ]
     },
     {
       "id": "PASS-TERR-077",
@@ -1347,8 +1878,16 @@
         8
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "Passage technique ; XYZ individuel non communiqué."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Installation hydraulique MIL-05.",
+      "hub_place": "R4-018",
+      "origin_x": 4043.599,
+      "origin_y": 717.287,
+      "origin_z": null,
+      "from_arch_xy": [
+        4043.599,
+        717.287
+      ]
     },
     {
       "id": "PASS-TERR-078",
@@ -1362,8 +1901,16 @@
         8
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "Passage technique ; XYZ individuel non communiqué."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Installation hydraulique MIL-06.",
+      "hub_place": "R4-014",
+      "origin_x": 4238.119,
+      "origin_y": 514.956,
+      "origin_z": null,
+      "from_arch_xy": [
+        4238.119,
+        514.956
+      ]
     },
     {
       "id": "PASS-TERR-079",
@@ -1377,8 +1924,16 @@
         8
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "Passage technique ; XYZ individuel non communiqué."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Installation hydraulique MIL-07.",
+      "hub_place": "R4-019",
+      "origin_x": 4014.956,
+      "origin_y": 738.119,
+      "origin_z": null,
+      "from_arch_xy": [
+        4014.956,
+        738.119
+      ]
     },
     {
       "id": "PASS-TERR-080",
@@ -1392,8 +1947,16 @@
         8
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "Passage technique ; XYZ individuel non communiqué."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Installation hydraulique MIL-08.",
+      "hub_place": "R3-007",
+      "origin_x": 4127.463,
+      "origin_y": 410.841,
+      "origin_z": null,
+      "from_arch_xy": [
+        4127.463,
+        410.841
+      ]
     },
     {
       "id": "PASS-TERR-081",
@@ -1407,8 +1970,16 @@
         8
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "Passage technique ; XYZ individuel non communiqué."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Installation hydraulique MIL-09.",
+      "hub_place": "R4-013",
+      "origin_x": 4257.809,
+      "origin_y": 485.516,
+      "origin_z": null,
+      "from_arch_xy": [
+        4257.809,
+        485.516
+      ]
     },
     {
       "id": "PASS-TERR-082",
@@ -1422,8 +1993,16 @@
         8
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "Passage technique ; XYZ individuel non communiqué."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Installation hydraulique MIL-10.",
+      "hub_place": "R4-020",
+      "origin_x": 3985.516,
+      "origin_y": 757.809,
+      "origin_z": null,
+      "from_arch_xy": [
+        3985.516,
+        757.809
+      ]
     },
     {
       "id": "PASS-TERR-083",
@@ -1437,8 +2016,16 @@
         8
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "Passage technique ; XYZ individuel non communiqué."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Installation hydraulique MIL-11.",
+      "hub_place": "R4-012",
+      "origin_x": 4276.325,
+      "origin_y": 455.324,
+      "origin_z": null,
+      "from_arch_xy": [
+        4276.325,
+        455.324
+      ]
     },
     {
       "id": "PASS-TERR-084",
@@ -1452,8 +2039,16 @@
         8
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "Passage technique ; XYZ individuel non communiqué."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Installation hydraulique MIL-12.",
+      "hub_place": "R4-021",
+      "origin_x": 3955.324,
+      "origin_y": 776.325,
+      "origin_z": null,
+      "from_arch_xy": [
+        3955.324,
+        776.325
+      ]
     },
     {
       "id": "PASS-TERR-085",
@@ -1467,8 +2062,16 @@
         8
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "Passage technique ; XYZ individuel non communiqué."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Installation hydraulique MIL-13.",
+      "hub_place": "R3-006",
+      "origin_x": 4156.413,
+      "origin_y": 362.797,
+      "origin_z": null,
+      "from_arch_xy": [
+        4156.413,
+        362.797
+      ]
     },
     {
       "id": "PASS-TERR-086",
@@ -1482,8 +2085,16 @@
         8
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "Passage technique ; XYZ individuel non communiqué."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Installation hydraulique MIL-14.",
+      "hub_place": "R4-011",
+      "origin_x": 4293.639,
+      "origin_y": 424.427,
+      "origin_z": null,
+      "from_arch_xy": [
+        4293.639,
+        424.427
+      ]
     },
     {
       "id": "PASS-TERR-087",
@@ -1497,8 +2108,16 @@
         8
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "Passage technique ; XYZ individuel non communiqué."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Installation hydraulique MIL-15.",
+      "hub_place": "R4-022",
+      "origin_x": 3924.427,
+      "origin_y": 793.639,
+      "origin_z": null,
+      "from_arch_xy": [
+        3924.427,
+        793.639
+      ]
     },
     {
       "id": "PASS-TERR-088",
@@ -1512,8 +2131,16 @@
         8
       ],
       "time_factor": 1,
-      "source": "C23 11h03–11h18",
-      "note": "Passage technique ; XYZ individuel non communiqué."
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Installation hydraulique MIL-16.",
+      "hub_place": "R4-010",
+      "origin_x": 4309.723,
+      "origin_y": 392.872,
+      "origin_z": null,
+      "from_arch_xy": [
+        4309.723,
+        392.872
+      ]
     },
     {
       "id": "PASS-TERR-089",
@@ -1527,19 +2154,34 @@
         8
       ],
       "time_factor": 1,
-      "source": "C23 12h26",
-      "note": "Accès restreint. Réception extérieure X+2400,Y−3270, Z non mesuré ; pas d’accès direct aux chambres.",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination URG-001 • accès contrôlé. Extrémité locale XY cotée ; Z non communiqué. Accès restreint, pas accès direct chambres.",
       "reception_x": 2400,
       "reception_y": -3270,
-      "access": "Restreint"
+      "access": "Restreint",
+      "hub_place": "R4-113",
+      "origin_x": 4195.343,
+      "origin_y": -571.4,
+      "origin_z": null,
+      "destination_x": 2400,
+      "destination_y": -3270,
+      "destination_z": null,
+      "from_arch_xy": [
+        4195.343,
+        -571.4
+      ],
+      "to_arch_xy": [
+        2400,
+        -3270
+      ]
     }
   ],
-  "source": "Chapitre 23 · 17 avril 1298 12h12–13h00",
+  "source": "Chapitre 23 · 17 avril 1298 13h00–14h02",
   "links_actifs": 4878,
   "liens_registre_fiches": 4373,
   "morts_nommes_index": 79,
   "energy": {
-    "date_rp": "17 avril 1298 · 13h00",
+    "date_rp": "17 avril 1298 · 14h02",
     "mana_personnel": {
       "actuel": 285,
       "maximum": 285,
@@ -1606,7 +2248,7 @@
       "source": "C23 11h31–11h46"
     },
     "reseau": "Sous-sol principal à Z −9 m ; ramifications secondaires non métrées.",
-    "source": "C22 R411 ; C23 audit 08h00 et atlas 08h43 ; C23 09h09 : route/lampadaires et botanique 0 mana/h ; C23 09h29 réseau hydrique et galeries 0 mana/h ; C23 11h29–11h46 ; C23 11h56–12h12 ; C23 12h26–12h42 ; C23 12h42–13h00 · PROJ-TERR-001 V2",
+    "source": "C22 R411 ; C23 audit 08h00 et atlas 08h43 ; C23 09h09 : route/lampadaires et botanique 0 mana/h ; C23 09h29 réseau hydrique et galeries 0 mana/h ; C23 11h29–11h46 ; C23 11h56–12h12 ; C23 12h26–12h42 ; C23 12h42–13h00 · PROJ-TERR-001 V2 ; C23 13h00–14h02 · PROJ-TERR-001 V3",
     "eclairage_routier": {
       "standard": "STD-LUM-001",
       "source": "Énergie native exclusivement",
@@ -1836,7 +2478,7 @@
       "floor_area_m2": 252
     },
     "first_weekly_refresh": "23 avril 1298 (heure non fixée)",
-    "source": "Chapitre 23 · 17 avril 1298 08h43, Atlas souverain v01 ; C23 12h26–12h42 ; C23 12h42–13h00 · PROJ-TERR-001 V2",
+    "source": "Chapitre 23 · 17 avril 1298 08h43, Atlas souverain v01 ; C23 12h26–12h42 ; C23 12h42–13h00 · PROJ-TERR-001 V2 ; C23 13h00–14h02 · PROJ-TERR-001 V3",
     "subdivision_standard": {
       "id": "STD-TERR-002",
       "status": "ACTIF / PERMANENT",
@@ -1850,7 +2492,7 @@
       ],
       "parcel_count": 4,
       "region_count": 0,
-      "district_count": 0,
+      "district_count": 10,
       "sector_count": 16,
       "parameters": [
         "Dimensions personnalisées",
@@ -1863,7 +2505,7 @@
         "Historique",
         "Synchronisation Atlas"
       ],
-      "limits": "Seize secteurs MIL-01 à MIL-16 créés ; 10 districts V2 proposés uniquement, aucune création physique ni attribution. Toutes structures existantes préservées."
+      "limits": "10 districts organisés (limites individuelles non communiquées), 16 secteurs MIL conservés. Ne pas inventer emprises ou constructions culturelles."
     },
     "botanical_complex": {
       "id": "BOT-001",
@@ -1935,98 +2577,58 @@
       "maintenance_mana_h": 0,
       "roads": [
         {
+          "id": "AV-001",
+          "destination": "Avenue royale occidentale",
+          "state": "ACTIF · V3",
+          "length_m": 1900,
+          "width_m": 24,
+          "bridge_count": null,
+          "route_geometry": "Tracé V3 attesté en projection XY",
+          "streetlight_count": null
+        },
+        {
+          "id": "AV-002",
+          "destination": "Avenue royale orientale",
+          "state": "ACTIF · V3",
+          "length_m": 1900,
+          "width_m": 24,
+          "bridge_count": null,
+          "route_geometry": "Tracé V3 attesté en projection XY",
+          "streetlight_count": null
+        },
+        {
+          "id": "BOU-001",
+          "destination": "Boulevard périphérique",
+          "state": "ACTIF · V3",
+          "length_m": 5040,
+          "width_m": 16,
+          "bridge_count": null,
+          "route_geometry": "Tracé V3 attesté en projection XY",
+          "streetlight_count": null
+        },
+        {
+          "id": "MON-001",
+          "destination": "Contournement monumental",
+          "state": "ACTIF · V3",
+          "length_m": 6815.88,
+          "width_m": 100,
+          "bridge_count": null,
+          "route_geometry": "Tracé V3 attesté en projection XY",
+          "streetlight_count": null
+        },
+        {
           "id": "RTE-001",
-          "destination": "Chalet Nerys",
-          "state": "Modernisée",
+          "destination": "Route montagneuse du Chalet",
+          "state": "ACTIF · V3",
           "length_m": 46447,
+          "width_m": 5,
           "bridge_count": 4,
           "route_geometry": "Tracé historique attesté",
           "streetlight_count": null
-        },
-        {
-          "id": "RTE-002",
-          "destination": "Complexe alimentaire",
-          "state": "Connecté",
-          "length_m": 310,
-          "bridge_count": null,
-          "route_geometry": null,
-          "streetlight_count": null
-        },
-        {
-          "id": "RTE-003",
-          "destination": "Jardins d’Issen",
-          "state": "Connecté",
-          "length_m": 560,
-          "bridge_count": null,
-          "route_geometry": null,
-          "streetlight_count": null
-        },
-        {
-          "id": "RTE-004",
-          "destination": "Complexe botanique",
-          "state": "Connecté",
-          "length_m": 620,
-          "bridge_count": null,
-          "route_geometry": null,
-          "streetlight_count": null
-        },
-        {
-          "id": "RTE-005",
-          "destination": "Laboratoire biologique",
-          "state": "Connecté",
-          "length_m": 910,
-          "bridge_count": null,
-          "route_geometry": null,
-          "streetlight_count": null
-        },
-        {
-          "id": "RTE-006",
-          "destination": "Laboratoire spirituel",
-          "state": "Connecté",
-          "length_m": 1040,
-          "bridge_count": null,
-          "route_geometry": null,
-          "streetlight_count": null
-        },
-        {
-          "id": "RTE-007",
-          "destination": "Sanctuaire des Soleils noirs",
-          "state": "Connecté",
-          "length_m": 2860,
-          "bridge_count": null,
-          "route_geometry": null,
-          "streetlight_count": null
-        },
-        {
-          "id": "RTE-008",
-          "destination": "Sanctuaire spirituel souverain",
-          "state": "Connecté",
-          "length_m": 2780,
-          "bridge_count": null,
-          "route_geometry": null,
-          "streetlight_count": null
-        },
-        {
-          "id": "RTE-009",
-          "destination": "Maison aethérienne I",
-          "state": "Connecté",
-          "length_m": 1420,
-          "bridge_count": null,
-          "route_geometry": null,
-          "streetlight_count": null
-        },
-        {
-          "id": "RTE-010",
-          "destination": "Réseau intérieur de la citadelle",
-          "state": "Modernisée",
-          "length_m": 6240,
-          "bridge_count": null,
-          "route_geometry": null,
-          "streetlight_count": null
         }
       ],
-      "source": "C23 09h09–09h19 ; longueurs exactes, métrés individuels intersections/ouvrages/lampadaires en consolidation ; coordonnées XYZ des tracés nouveaux non communiquées. ; C23 10h38–11h03 ; C23 11h18",
-      "total_length_m": 63187,
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3 ; totaux historiques 12h26 (avant refonte), nouveaux totaux NON COMMUNIQUÉS.",
+      "total_length_m": null,
       "new_external_length_m": 10500,
       "registry": "REG-ROUTE-001",
       "restoration_standard": "STD-ROUTE-002",
@@ -2070,12 +2672,113 @@
         "Montagneux": "Herbacées et végétaux stabilisant talus"
       },
       "scope": "Parcelle Citadelle et route Chalet, 10 axes individuellement cotés",
-      "territorial_total_length_m": 1503187,
+      "territorial_total_length_m": null,
       "military_extension_m": 1342400,
       "cognitive_extension_m": 9600,
       "hub_recycling_extension_m": 86400,
       "emergency_extension_m": 1600,
-      "latest_note": "Total relevé 12h26 ; après déplacement cognitif 12h42, nouveaux métrés locaux en cours, ne pas inventer delta."
+      "latest_note": "Routes réorganisées, anciens axes devenus inutiles restaurés. 5 axes cotés = longueur partielle, pas total réseau. Tracés main V3 dans master_plan_v3.axes.",
+      "historic_before_v3": {
+        "date_rp": "17 avril 1298 · 12h26",
+        "roads": [
+          {
+            "id": "RTE-001",
+            "destination": "Chalet Nerys",
+            "state": "Modernisée",
+            "length_m": 46447,
+            "bridge_count": 4,
+            "route_geometry": "Tracé historique attesté",
+            "streetlight_count": null
+          },
+          {
+            "id": "RTE-002",
+            "destination": "Complexe alimentaire",
+            "state": "Connecté",
+            "length_m": 310,
+            "bridge_count": null,
+            "route_geometry": null,
+            "streetlight_count": null
+          },
+          {
+            "id": "RTE-003",
+            "destination": "Jardins d’Issen",
+            "state": "Connecté",
+            "length_m": 560,
+            "bridge_count": null,
+            "route_geometry": null,
+            "streetlight_count": null
+          },
+          {
+            "id": "RTE-004",
+            "destination": "Complexe botanique",
+            "state": "Connecté",
+            "length_m": 620,
+            "bridge_count": null,
+            "route_geometry": null,
+            "streetlight_count": null
+          },
+          {
+            "id": "RTE-005",
+            "destination": "Laboratoire biologique",
+            "state": "Connecté",
+            "length_m": 910,
+            "bridge_count": null,
+            "route_geometry": null,
+            "streetlight_count": null
+          },
+          {
+            "id": "RTE-006",
+            "destination": "Laboratoire spirituel",
+            "state": "Connecté",
+            "length_m": 1040,
+            "bridge_count": null,
+            "route_geometry": null,
+            "streetlight_count": null
+          },
+          {
+            "id": "RTE-007",
+            "destination": "Sanctuaire des Soleils noirs",
+            "state": "Connecté",
+            "length_m": 2860,
+            "bridge_count": null,
+            "route_geometry": null,
+            "streetlight_count": null
+          },
+          {
+            "id": "RTE-008",
+            "destination": "Sanctuaire spirituel souverain",
+            "state": "Connecté",
+            "length_m": 2780,
+            "bridge_count": null,
+            "route_geometry": null,
+            "streetlight_count": null
+          },
+          {
+            "id": "RTE-009",
+            "destination": "Maison aethérienne I",
+            "state": "Connecté",
+            "length_m": 1420,
+            "bridge_count": null,
+            "route_geometry": null,
+            "streetlight_count": null
+          },
+          {
+            "id": "RTE-010",
+            "destination": "Réseau intérieur de la citadelle",
+            "state": "Modernisée",
+            "length_m": 6240,
+            "bridge_count": null,
+            "route_geometry": null,
+            "streetlight_count": null
+          }
+        ],
+        "local_length_m": 63187,
+        "territorial_length_m": 1503187
+      },
+      "last_measured_territorial_total_m": 1503187,
+      "hierarchy_standard": "STD-ROUTE-003",
+      "current_main_axes_m": 62102.880000000005,
+      "status": "V3 réorganisé · total en consolidation"
     },
     "botanical_program": {
       "id": "PROJ-BOT-EXP-001",
@@ -2211,12 +2914,12 @@
         {
           "id": "HYD-007",
           "name": "Assainissement domestique",
-          "x": -1800,
-          "y": -1600,
+          "x": 500,
+          "y": -2300,
           "width_m": 160,
           "length_m": 120,
           "construction": "Terminée",
-          "operation": "Essais",
+          "operation": "Réorganisé / raccordements rétablis · V3",
           "z_m": null
         },
         {
@@ -2375,23 +3078,24 @@
         "drainage": "Indépendant",
         "incident_containment": "Automatique",
         "royal_circuits": "Préservés, pas de contournement des protections",
-        "measured_linear_length_m": 18460,
-        "main_length_m": 12840,
-        "secondary_length_m": 5620
+        "measured_linear_length_m": null,
+        "main_length_m": null,
+        "secondary_length_m": null,
+        "note": "Coupes de référence historiques ; nouveau STD-GAL-002 et longueurs après V3 à mesurer."
       },
       "mineral_filtration": "Active",
       "biological_treatment": "Microorganismes spécifiques à introduire",
       "reservoirs": "Remplissage régulé, pas instantané",
       "energy": "Énergie native, 0 mana/h, aucun prélèvement Soleil noir",
-      "source": "C23 09h19–09h33 : 9 installations et 6 circuits construits ; longueurs globales des galeries/conduites confirmées, coordonnées individuelles non communiquées.",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3 ; derniers totaux 12h26 antérieurs à V3 ; nouveaux métrés non communiqués.",
       "storage_fill_pct": 0.1,
       "storage_measured_at_rp": "17 avril 1298 09h29–09h33",
       "technical_registry": "REG-TECH-001",
-      "total_pipe_length_m": 67960,
+      "total_pipe_length_m": null,
       "mountain_network_note": "Réseau local indépendant ; aucune galerie de 46 km jusqu’au Chalet Nerys.",
       "scope": "Citadelle et réseau montagneux local, 9 ouvrages / 6 circuits",
-      "territorial_total_gallery_m": 1150510,
-      "territorial_total_conduites_m": 4033860,
+      "territorial_total_gallery_m": null,
+      "territorial_total_conduites_m": null,
       "territorial_total_installations": 25,
       "military_extension_note": "Réseau militaire 1094,8 km galeries, 3878,6 km conduites ; nouveau centre cognitif 7,2 km et 20,4 km. Tracés individuels non communiqués.",
       "cognitive_gallery_extension_m": 7200,
@@ -2400,7 +3104,19 @@
       "hub_recycling_pipe_extension_m": 64800,
       "emergency_gallery_extension_m": 1450,
       "emergency_pipe_extension_m": 2100,
-      "latest_note": "Total relevé 12h26 ; raccordements cognitifs adaptés 12h42, relevé non finalisé."
+      "latest_note": "Raccordements, circuits, pluvial et souterrains réorganisés et vérifiés ; longueurs V3 à mesurer, pas de nouveau total attesté. Réseau Chalet autonome.",
+      "last_measured_territorial_gallery_m": 1150510,
+      "last_measured_territorial_conduites_m": 4033860,
+      "hierarchy_standard": "STD-GAL-002",
+      "historical_before_v3": {
+        "date_rp": "17 avril 1298 · avant V3",
+        "pipe_length_m": 67960,
+        "gallery_lengths": {
+          "measured_linear_length_m": 18460,
+          "main_length_m": 12840,
+          "secondary_length_m": 5620
+        }
+      }
     },
     "sanitary_standard": {
       "id": "STD-SAN-001",
@@ -2472,11 +3188,11 @@
         "RAC": "Raccordements individuels"
       },
       "source": "C23 09h29–09h33",
-      "gaps": "Coordonnées individuelles, métrés énergétiques, potabilité complète et débits durables à consolider."
+      "gaps": "Métrés détaillés, coordonnées individuelles conduites secondaires et volumes souterrains V3 non fournis ; potabilité et débits durables à consolider."
     },
     "urban_plan": {
       "id": "PROJ-URB-001",
-      "status": "Étude historique remplacée par PROJ-TERR-001 V2 (simulation uniquement)",
+      "status": "PROJ-TERR-001 V3 exécuté ; V2 et PROJ-URB-001 historiques",
       "configurations": [
         {
           "name": "A — concentrique",
@@ -2560,12 +3276,12 @@
       "id": "PROJ-DEC-001",
       "state": "CONSTRUIT",
       "standard": "STD-DEC-001 actif",
-      "x": -3200,
-      "y": -2400,
+      "x": 1200,
+      "y": -2300,
       "dx": 800,
       "dy": 600,
       "area_ha": 48,
-      "source": "C23 11h03–11h18",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
       "installations": {
         "Centres de tri": 4,
         "Réintégration native": 4,
@@ -2875,8 +3591,8 @@
         "l": 25000,
         "area_km2": 625,
         "state": "RÉSERVE NATURELLE",
-        "installations": "Terrain naturel disponible",
-        "source": "C23 09h47–10h06"
+        "installations": "Terrain naturel ; retenu pour étude détaillée PROJ-MIL-NHK-001, aucune affectation ni construction",
+        "source": "C23 13h00–14h02 · PROJ-TERR-001 V3"
       },
       {
         "id": "MIL-16",
@@ -3374,6 +4090,22 @@
           "Interarmées"
         ],
         "limit": "Faits observés / interprétation / hypothèse / simulation distincts ; aucun pouvoir réel acquis par simulateur."
+      },
+      "nhar_kel_project": {
+        "id": "PROJ-MIL-NHK-001",
+        "sector": "MIL-15",
+        "x": -87500,
+        "y": -37500,
+        "area_km2": 625,
+        "state": "ÉTUDE DÉTAILLÉE · aucune affectation ni ouvrage nouveau",
+        "time_factor": 1,
+        "gravity": 1,
+        "owners": [
+          "Maeris",
+          "Narziel",
+          "Varek"
+        ],
+        "note": "MIL-13 réserve stratégique. Reliefs de Nhar-Kel à étudier."
       }
     },
     "topography": {
@@ -3511,7 +4243,7 @@
       "state": "CONSTRUIT · 192 ha total, accès initial actif",
       "owner": "Saëlan",
       "delegation": "DEL-COG-001",
-      "source": "C23 12h26–12h42",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
       "area_ha": 192,
       "time_factor": 1,
       "gravity": 1,
@@ -3519,8 +4251,8 @@
         {
           "id": "COG-001",
           "name": "Centre cognitif",
-          "x": -2600,
-          "y": 1000,
+          "x": -2900,
+          "y": 300,
           "dx": 800,
           "dy": 600,
           "area_ha": 48,
@@ -3539,8 +4271,8 @@
         {
           "id": "COG-ACC-001",
           "name": "Accueil et restauration initiale",
-          "x": -3400,
-          "y": 1000,
+          "x": -3700,
+          "y": 300,
           "dx": 800,
           "dy": 600,
           "area_ha": 48,
@@ -3557,8 +4289,8 @@
         {
           "id": "COG-MON-001",
           "name": "Accueil monumental",
-          "x": -3000,
-          "y": 400,
+          "x": -3300,
+          "y": -300,
           "dx": 1600,
           "dy": 600,
           "area_ha": 96,
@@ -3590,7 +4322,7 @@
         "cost": "Codex V3 inchangé",
         "source": "C23 10h52–11h03"
       },
-      "geometry_audit": "CORR-0001 : complexe entier translaté X−200m, 192 ha, HYD-002 à 50 m minimum. Raccordements locaux adaptés, métrés en cours.",
+      "geometry_audit": "CORR-0002 : trois ensembles translatés ensemble X−300 Y−700 depuis 12h42 ; 192 ha, capacités inchangées. Aucun conflit résiduel constaté par MJ. Distance XY minimale HYD002 350m selon V2, emprises V3 identiques.",
       "reception_capacity": {
         "collective_reception_humanoids": 800,
         "collective_restoration_humanoids": 600,
@@ -3667,7 +4399,7 @@
       "y": 0,
       "diameter_m": 2000,
       "area_ha": 314.16,
-      "source": "C23 11h03–11h18",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
       "slots": 241,
       "used": 72,
       "free": 169,
@@ -3694,14 +4426,15 @@
       "reserved_pending": 0,
       "reserved_passage": null,
       "free_unreserved": 169,
-      "note": "72 ouverts au Grand Carrefour ; 169 emplacements libres, 89 passages actifs dans le domaine. PASS-TERR-089 actif, accès restreint."
+      "note": "241 places cotées : central + 240 périphériques ; 72 occupées dont 10 monumentales, 29 collectives, 32 ordinaires et centre ; 169 libres. Géométrie et affectations dans master_plan_v3.carrefour.",
+      "configuration": "V3 EXÉCUTÉE"
     },
     "passage_register": {
       "id": "REG-PASS-001",
       "state": "ACTIF",
       "count": 89,
-      "source": "C23 12h26–12h42",
-      "note": "Les coordonnées et dimensions individuelles manquantes ne doivent pas être déduites des centres de secteurs ou des bâtiments.",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "note": "72 places occupées côté CAR-TERR (centre +71 affectations), 169 libres. Coordonnées locales de 7 destinations disponibles ; autres destinations non cotées XYZ.",
       "reserved": []
     },
     "restoration_registry": {
@@ -3745,8 +4478,8 @@
       "limits": "Aucun retour d’un Lien détruit ; pas de résurrection biologique, pas d’éveil automatique, pas de modification de rang."
     },
     "geometry_audit": {
-      "date_rp": "17 avril 1298 · 13h00",
-      "scope": "192 entrées actuelles. Conflit COG/HYD corrigé ; A5/A8 jonction fonctionnelle confirmée. Audit architectural et environnemental actif (REG-CART-001 / REG-ENV-001), vérifications 3D restantes.",
+      "date_rp": "17 avril 1298 · 13h47",
+      "scope": "CORR-0002 V3 exécutée ; MJ atteste 0 conflit résiduel aux 8 sites déplacés. Jonction A5/A8 légitime ; volumes des réseaux secondaires et gabarits non intégralement cotés.",
       "issues": [
         {
           "id": "GEO-001",
@@ -3754,10 +4487,10 @@
             "COG-MON-001",
             "HYD-002"
           ],
-          "status": "CORRIGÉ · DISTANCE MINIMALE 50 m",
+          "status": "CORRIGÉ · V3 EXÉCUTÉE",
           "area_m2": 0,
-          "source": "C23 12h42–13h00 · PROJ-TERR-001 V2",
-          "description": "COG-MON X −3800 à −2200, Y +100 à +700 ; HYD-002 X −2150 à −2050. Ancien chevauchement de 8 000 m² supprimé par translation intégrale du complexe cognitif ; dégagement 50 m.",
+          "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+          "description": "CORR-0001 a dégagé HYD-002 de 50 m ; CORR-0002 a déplacé l’ensemble, COG-MON désormais X−4100 à −2500, Y−600 à 0 ; écart XY minimal 350 m. Aucun conflit résiduel constaté par MJ.",
           "previous_area_m2": 8000
         },
         {
@@ -3779,8 +4512,8 @@
         "CAR-TERR-001 et DEC-001 ne recouvrent aucun bâtiment indépendant coté dans l’état actuel.",
         "URG-001 construit, aucun conflit identifié lors AUD-CART-001."
       ],
-      "limits": "Métrés individuels manquants et croisements réseaux souterrains / dégagements Grand Carrefour à vérifier. Aucun autre déplacement arbitraire. Standard STD-CART-COLL-001 actif.",
-      "consultation": "Autorité de Nécropole, consultation de REG-CART-001 et REG-ENV-001 : restitution des métrés de raccordements post-CORR-0001, cotes des arches et zones de retournement, tracés techniques, portance et drainage du passage inférieur proposé OUV-MON-001, préservation des imbrications fonctionnelles et contrôle du plan V2, sans travaux."
+      "limits": "Audit MJ 0 conflit sur sites déplacés, pas preuve exhaustive des volumes souterrains. Jonctions voies/emprises peuvent être des accès ; gabarits et charges exceptionnelles à vérifier.",
+      "consultation": "Autorité de Nécropole, consultation du plan directeur V3 exécuté, relevé de toutes limites des districts, métrés individuels et totaux V3 des voies, galeries, conduites, circuits et gabarits, contrôle d’OUV-MON-001 et des plateformes, sans nouvelle construction."
     },
     "collector_registry": {
       "id": "REG-COL-DEC-001",
@@ -3943,7 +4676,7 @@
         }
       ],
       "source": "C23 11h56–12h12",
-      "note": "Les groupes des complexes militaires spécialisés sont distincts des groupes communs. Coordonnées et modèles individuels enregistrés en RP mais non exportés ; ne pas inventer attribution ou XYZ. Remplissage réel non communiqué. Les 192 collecteurs du complexe cognitif translatés de X−200m ; compte inchangé, CORR-0001-D."
+      "note": "Les groupes des complexes militaires spécialisés sont distincts des groupes communs. Coordonnées et modèles individuels enregistrés en RP mais non exportés ; ne pas inventer attribution ou XYZ. Remplissage réel non communiqué. Les 192 collecteurs du complexe cognitif translatés de X−200m ; compte inchangé, CORR-0001-D. CORR-0002 : 192 collecteurs du centre conservés ; dépendances rattachées, XYZ individuels non fournis."
     },
     "botanical_family_collection": {
       "id": "BOT-COL-002",
@@ -4011,7 +4744,7 @@
     "cartographic_corrections": {
       "id": "REG-CART-CORR-001",
       "state": "ACTIF",
-      "source": "C23 12h26–12h42",
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
       "records": [
         {
           "id": "CORR-0001-A",
@@ -4062,16 +4795,119 @@
           "infrastructure": "Raccordements techniques",
           "status": "Adaptation locale ; relevé en cours",
           "source": "C23 12h26–12h42"
+        },
+        {
+          "id": "CORR-0002-01",
+          "infrastructure": "COG-ACC-001",
+          "old_x": -3400,
+          "old_y": 1000,
+          "new_x": -3700,
+          "new_y": 300,
+          "translation_x_m": -300,
+          "translation_y_m": -700,
+          "status": "EXÉCUTÉE",
+          "source": "C23 13h00–14h02 · PROJ-TERR-001 V3"
+        },
+        {
+          "id": "CORR-0002-02",
+          "infrastructure": "COG-001",
+          "old_x": -2600,
+          "old_y": 1000,
+          "new_x": -2900,
+          "new_y": 300,
+          "translation_x_m": -300,
+          "translation_y_m": -700,
+          "status": "EXÉCUTÉE",
+          "source": "C23 13h00–14h02 · PROJ-TERR-001 V3"
+        },
+        {
+          "id": "CORR-0002-03",
+          "infrastructure": "COG-MON-001",
+          "old_x": -3000,
+          "old_y": 400,
+          "new_x": -3300,
+          "new_y": -300,
+          "translation_x_m": -300,
+          "translation_y_m": -700,
+          "status": "EXÉCUTÉE",
+          "source": "C23 13h00–14h02 · PROJ-TERR-001 V3"
+        },
+        {
+          "id": "CORR-0002-04",
+          "infrastructure": "L",
+          "old_x": -900,
+          "old_y": 0,
+          "new_x": -900,
+          "new_y": 960,
+          "translation_x_m": 0,
+          "translation_y_m": 960,
+          "status": "EXÉCUTÉE",
+          "source": "C23 13h00–14h02 · PROJ-TERR-001 V3"
+        },
+        {
+          "id": "CORR-0002-05",
+          "infrastructure": "F1",
+          "old_x": -470,
+          "old_y": -175,
+          "new_x": 900,
+          "new_y": -200,
+          "translation_x_m": 1370,
+          "translation_y_m": -25,
+          "status": "EXÉCUTÉE",
+          "source": "C23 13h00–14h02 · PROJ-TERR-001 V3"
+        },
+        {
+          "id": "CORR-0002-06",
+          "infrastructure": "F2",
+          "old_x": -310,
+          "old_y": -175,
+          "new_x": 1100,
+          "new_y": -200,
+          "translation_x_m": 1410,
+          "translation_y_m": -25,
+          "status": "EXÉCUTÉE",
+          "source": "C23 13h00–14h02 · PROJ-TERR-001 V3"
+        },
+        {
+          "id": "CORR-0002-07",
+          "infrastructure": "DEC-001",
+          "old_x": -3200,
+          "old_y": -2400,
+          "new_x": 1200,
+          "new_y": -2300,
+          "translation_x_m": 4400,
+          "translation_y_m": 100,
+          "status": "EXÉCUTÉE",
+          "source": "C23 13h00–14h02 · PROJ-TERR-001 V3"
+        },
+        {
+          "id": "CORR-0002-08",
+          "infrastructure": "HYD-007",
+          "old_x": -1800,
+          "old_y": -1600,
+          "new_x": 500,
+          "new_y": -2300,
+          "translation_x_m": 2300,
+          "translation_y_m": -700,
+          "status": "EXÉCUTÉE",
+          "source": "C23 13h00–14h02 · PROJ-TERR-001 V3"
+        },
+        {
+          "id": "CORR-0002-DEPEND",
+          "infrastructure": "L1..L8 ; 192 collecteurs ; dépendances et raccordements",
+          "status": "EXÉCUTÉE",
+          "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+          "note": "L1 à L8 suivent L de 960 m au nord. Parvis latéral de PASS-TERR-050 à 400 m de l’axe monumental. COG entier déplacé depuis 12 h 42 de (−300, −700). 192 collecteurs du centre conservés, sans doublons. Dépendances locales, réseaux et réservations rattachés aux nouveaux sites. Les coordonnées du carrefour ne sont pas celles des sites desservis."
         }
       ],
       "prevention_standard": "STD-CART-COLL-001",
-      "note": "Identifiants, dimensions, capacités, occupants et équipements conservés. Ne pas réutiliser anciens X."
+      "note": "CORR-0001 et CORR-0002 exécutées ; positions absolues finales V3 seules courantes. Historique préservé."
     },
     "master_plan": {
       "projet": "PROJ-TERR-001",
       "version_etude": 2,
       "date_rp": "17 avril 1298 · 13 h 00",
-      "etat": "SIMULATION UNIQUEMENT",
+      "etat": "HISTORIQUE · SIMULATION V2 remplacée par travaux V3",
       "appliquer_aux_implantations": false,
       "base_documentaire": "Codex V13 • 0d3c136f6fc70320 à 12 h 12, complété par la scène à 12 h 42. Aucune écriture distante.",
       "repere": "mètres. X est, Y nord, Z relatif à la cour. Toutes les coordonnées V1 et V2 sont candidates. Aucun changement de Liens, de pouvoir ou de réserve.",
@@ -6631,7 +7467,3079 @@
       "state": "ACTIF · consolidation progressive",
       "source": "C23 12h42–13h00 · PROJ-TERR-001 V2",
       "note": "A5/A8 jonction fonctionnelle confirmée, 90m² non additionnables ; COG/HYD correction confirmée 50 m. Fondations, volumes souterrains, accès et dépendances à recenser."
-    }
+    },
+    "master_plan_v3": {
+      "date_rp": "17 avril 1298 · 13 h 47",
+      "projet": "PROJ-TERR-001",
+      "version": 3,
+      "etat": "EXÉCUTÉ • compte rendu MJ du chapitre 23",
+      "type": "Modifications de l’Atlas et extrait des axes principaux. Ne pas remplacer le registre complet.",
+      "origine": "Codex révision 0d3c136f6fc70320 à 12 h 12 puis CORR-0001 et URG-001. Appliquer les positions absolues une seule fois. La V2 de 13 h était une simulation.",
+      "repere": "m, palais (0,0), est X positif, nord Y positif, altitude relative à la cour. Déplacements horizontaux. Les Z absents ne valent pas zéro.",
+      "corrections": [
+        {
+          "id": "COG-ACC-001",
+          "avant_1242_xy": [
+            -3400,
+            1000
+          ],
+          "apres_1347_xy": [
+            -3700,
+            300
+          ],
+          "delta_xy": [
+            -300,
+            -700
+          ],
+          "dimensions_xy": [
+            800,
+            600
+          ],
+          "xmin_xmax_ymin_ymax": [
+            -4100.0,
+            -3300.0,
+            0.0,
+            600.0
+          ]
+        },
+        {
+          "id": "COG-001",
+          "avant_1242_xy": [
+            -2600,
+            1000
+          ],
+          "apres_1347_xy": [
+            -2900,
+            300
+          ],
+          "delta_xy": [
+            -300,
+            -700
+          ],
+          "dimensions_xy": [
+            800,
+            600
+          ],
+          "xmin_xmax_ymin_ymax": [
+            -3300.0,
+            -2500.0,
+            0.0,
+            600.0
+          ]
+        },
+        {
+          "id": "COG-MON-001",
+          "avant_1242_xy": [
+            -3000,
+            400
+          ],
+          "apres_1347_xy": [
+            -3300,
+            -300
+          ],
+          "delta_xy": [
+            -300,
+            -700
+          ],
+          "dimensions_xy": [
+            1600,
+            600
+          ],
+          "xmin_xmax_ymin_ymax": [
+            -4100.0,
+            -2500.0,
+            -600.0,
+            0.0
+          ]
+        },
+        {
+          "id": "L",
+          "avant_1242_xy": [
+            -900,
+            0
+          ],
+          "apres_1347_xy": [
+            -900,
+            960
+          ],
+          "delta_xy": [
+            0,
+            960
+          ],
+          "dimensions_xy": [
+            200,
+            100
+          ],
+          "xmin_xmax_ymin_ymax": [
+            -1000.0,
+            -800.0,
+            910.0,
+            1010.0
+          ]
+        },
+        {
+          "id": "F1",
+          "avant_1242_xy": [
+            -470,
+            -175
+          ],
+          "apres_1347_xy": [
+            900,
+            -200
+          ],
+          "delta_xy": [
+            1370,
+            -25
+          ],
+          "dimensions_xy": [
+            148,
+            116
+          ],
+          "xmin_xmax_ymin_ymax": [
+            826.0,
+            974.0,
+            -258.0,
+            -142.0
+          ]
+        },
+        {
+          "id": "F2",
+          "avant_1242_xy": [
+            -310,
+            -175
+          ],
+          "apres_1347_xy": [
+            1100,
+            -200
+          ],
+          "delta_xy": [
+            1410,
+            -25
+          ],
+          "dimensions_xy": [
+            128,
+            116
+          ],
+          "xmin_xmax_ymin_ymax": [
+            1036.0,
+            1164.0,
+            -258.0,
+            -142.0
+          ]
+        },
+        {
+          "id": "DEC-001",
+          "avant_1242_xy": [
+            -3200,
+            -2400
+          ],
+          "apres_1347_xy": [
+            1200,
+            -2300
+          ],
+          "delta_xy": [
+            4400,
+            100
+          ],
+          "dimensions_xy": [
+            800,
+            600
+          ],
+          "xmin_xmax_ymin_ymax": [
+            800.0,
+            1600.0,
+            -2600.0,
+            -2000.0
+          ]
+        },
+        {
+          "id": "HYD-007",
+          "avant_1242_xy": [
+            -1800,
+            -1600
+          ],
+          "apres_1347_xy": [
+            500,
+            -2300
+          ],
+          "delta_xy": [
+            2300,
+            -700
+          ],
+          "dimensions_xy": [
+            160,
+            120
+          ],
+          "xmin_xmax_ymin_ymax": [
+            420.0,
+            580.0,
+            -2360.0,
+            -2240.0
+          ]
+        }
+      ],
+      "dependances": "L1 à L8 suivent L de 960 m au nord. Parvis latéral de PASS-TERR-050 à 400 m de l’axe monumental. COG entier déplacé depuis 12 h 42 de (−300, −700). 192 collecteurs du centre conservés, sans doublons. Dépendances locales, réseaux et réservations rattachés aux nouveaux sites. Les coordonnées du carrefour ne sont pas celles des sites desservis.",
+      "rappels": "STD-RAP-ACC-001 maintenu, COG-ACC-001 et COG-MON-001, délais inchangés à ×1.",
+      "standards_actifs": [
+        "STD-ROUTE-003",
+        "STD-GAL-002",
+        "STD-DEPL-ARCH-001",
+        "STD-IMPL-001",
+        "STD-PAYS-001"
+      ],
+      "districts": [
+        {
+          "id": "DIST-01",
+          "fonction": "Citadelle royale",
+          "parent": "PAR-CITADELLE",
+          "state": "ORGANISÉ · limites exactes non communiquées",
+          "orientation": "Centre",
+          "name": "Citadelle royale",
+          "kind": "District",
+          "shape": "Non cotée"
+        },
+        {
+          "id": "DIST-02",
+          "fonction": "Agriculture et botanique",
+          "parent": "PAR-CITADELLE",
+          "state": "ORGANISÉ · limites exactes non communiquées",
+          "orientation": "Nord-ouest",
+          "name": "Agriculture et botanique",
+          "kind": "District",
+          "shape": "Non cotée"
+        },
+        {
+          "id": "DIST-03",
+          "fonction": "Recherche et enseignement",
+          "parent": "PAR-CITADELLE",
+          "state": "ORGANISÉ · limites exactes non communiquées",
+          "orientation": "Nord-est",
+          "name": "Recherche et enseignement",
+          "kind": "District",
+          "shape": "Non cotée"
+        },
+        {
+          "id": "DIST-04",
+          "fonction": "Accueil et restauration",
+          "parent": "PAR-CITADELLE",
+          "state": "ORGANISÉ · limites exactes non communiquées",
+          "orientation": "Ouest",
+          "name": "Accueil et restauration",
+          "kind": "District",
+          "shape": "Non cotée"
+        },
+        {
+          "id": "DIST-05",
+          "fonction": "Transports territoriaux",
+          "parent": "PAR-CITADELLE",
+          "state": "ORGANISÉ · limites exactes non communiquées",
+          "orientation": "Est",
+          "name": "Transports territoriaux",
+          "kind": "District",
+          "shape": "Non cotée"
+        },
+        {
+          "id": "DIST-06",
+          "fonction": "Habitations et cultures • réserve foncière",
+          "parent": "PAR-CITADELLE",
+          "state": "ORGANISÉ · limites exactes non communiquées",
+          "orientation": "Sud",
+          "name": "Habitations et cultures • réserve foncière",
+          "kind": "District",
+          "shape": "Non cotée"
+        },
+        {
+          "id": "DIST-07",
+          "fonction": "Artisanat et ingénierie",
+          "parent": "PAR-CITADELLE",
+          "state": "ORGANISÉ · limites exactes non communiquées",
+          "orientation": "Sud-est",
+          "name": "Artisanat et ingénierie",
+          "kind": "District",
+          "shape": "Non cotée"
+        },
+        {
+          "id": "DIST-08",
+          "fonction": "Traitement environnemental",
+          "parent": "PAR-CITADELLE",
+          "state": "ORGANISÉ · limites exactes non communiquées",
+          "orientation": "Sud périphérique",
+          "name": "Traitement environnemental",
+          "kind": "District",
+          "shape": "Non cotée"
+        },
+        {
+          "id": "DIST-09",
+          "fonction": "Jardins et loisirs",
+          "parent": "PAR-CITADELLE",
+          "state": "ORGANISÉ · limites exactes non communiquées",
+          "orientation": "Sud-ouest",
+          "name": "Jardins et loisirs",
+          "kind": "District",
+          "shape": "Non cotée"
+        },
+        {
+          "id": "DIST-10",
+          "fonction": "Parcs et massif montagneux",
+          "parent": "PAR-CITADELLE",
+          "state": "ORGANISÉ · limites exactes non communiquées",
+          "orientation": "Nord",
+          "name": "Parcs et massif montagneux",
+          "kind": "District",
+          "shape": "Non cotée"
+        }
+      ],
+      "axes": {
+        "unite": "m, projection horizontale des axes principaux",
+        "ouest": [
+          [
+            -600,
+            0
+          ],
+          [
+            -2500,
+            0
+          ]
+        ],
+        "est": [
+          [
+            600,
+            0
+          ],
+          [
+            2500,
+            0
+          ]
+        ],
+        "boulevard_exterieur": [
+          [
+            -720,
+            -540
+          ],
+          [
+            720,
+            -540
+          ],
+          [
+            720,
+            540
+          ],
+          [
+            -720,
+            540
+          ],
+          [
+            -720,
+            -540
+          ]
+        ],
+        "voie_monumentale": {
+          "largeur_utile": 100,
+          "longueur_plane": 6815.882,
+          "segments": [
+            {
+              "centre": [
+                -2500,
+                -600
+              ],
+              "rayon": 800,
+              "angle_degres": [
+                180,
+                270
+              ]
+            },
+            [
+              [
+                -2500,
+                -1400
+              ],
+              [
+                1901.177,
+                -1400
+              ]
+            ],
+            {
+              "centre": [
+                1901.177,
+                -920
+              ],
+              "rayon": 480,
+              "angle_degres": [
+                -90,
+                -45
+              ]
+            },
+            [
+              [
+                2240.589,
+                -1259.411
+              ],
+              [
+                2792.893,
+                -707.107
+              ]
+            ]
+          ]
+        },
+        "desserte_fret": {
+          "largeur": 12,
+          "ligne": [
+            [
+              1300,
+              0
+            ],
+            [
+              1300,
+              -1900
+            ],
+            [
+              500,
+              -1900
+            ],
+            [
+              500,
+              -2240
+            ]
+          ],
+          "embranchement": [
+            [
+              1200,
+              -1900
+            ],
+            [
+              1200,
+              -2000
+            ]
+          ],
+          "passage_bas": {
+            "croisement_xyz": [
+              1300,
+              -1400,
+              -22
+            ],
+            "profondeur_relative": 14,
+            "limites_y": [
+              -1800,
+              -1000
+            ],
+            "id": "OUV-MON-001",
+            "etat": "En service. Drainage doublé et fermeture sur infiltration ou surcharge. Passage monumental soumis au contrôle de gabarit et de charge.",
+            "altitude_chaussée_supérieure": -8
+          }
+        },
+        "acces_COG_nord": [
+          [
+            -2300,
+            0
+          ],
+          [
+            -2300,
+            760
+          ],
+          [
+            -3700,
+            760
+          ],
+          [
+            -3700,
+            600
+          ]
+        ],
+        "acces_COG_est": [
+          [
+            -2300,
+            300
+          ],
+          [
+            -2500,
+            300
+          ]
+        ],
+        "acces_agricole": [
+          [
+            -720,
+            540
+          ],
+          [
+            -720,
+            1200
+          ]
+        ],
+        "quai_vivres": [
+          [
+            -720,
+            960
+          ],
+          [
+            -800,
+            960
+          ]
+        ],
+        "acces_sud": [
+          [
+            0,
+            -450
+          ],
+          [
+            0,
+            -1160
+          ]
+        ]
+      },
+      "carrefour": {
+        "id": "CAR-TERR-001",
+        "centre": [
+          3500,
+          0
+        ],
+        "rayon": 1000,
+        "emplacement_central": "PASS-TERR-018 conservé",
+        "nombre_total": 241,
+        "axes_radiaux_degres": [
+          0,
+          45,
+          90,
+          135,
+          180,
+          225,
+          270,
+          315
+        ],
+        "anneaux": [
+          {
+            "anneau": 1,
+            "rayon_m": 450,
+            "effectif": 16,
+            "places": [
+              {
+                "xy": [
+                  3933.159,
+                  121.956
+                ],
+                "ouverture_m": 80,
+                "place": "R1-001",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3892.525,
+                  220.054
+                ],
+                "ouverture_m": 80,
+                "place": "R1-002",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3720.054,
+                  392.525
+                ],
+                "ouverture_m": 80,
+                "place": "R1-003",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3621.956,
+                  433.159
+                ],
+                "ouverture_m": 80,
+                "place": "R1-004",
+                "passage": "PASS-TERR-062",
+                "destination": "Aire des colosses de la Citadelle"
+              },
+              {
+                "xy": [
+                  3378.044,
+                  433.159
+                ],
+                "ouverture_m": 80,
+                "place": "R1-005",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3279.946,
+                  392.525
+                ],
+                "ouverture_m": 80,
+                "place": "R1-006",
+                "passage": "PASS-TERR-050",
+                "destination": "Aire monumentale de restauration"
+              },
+              {
+                "xy": [
+                  3107.475,
+                  220.054
+                ],
+                "ouverture_m": 80,
+                "place": "R1-007",
+                "passage": "PASS-TERR-043",
+                "destination": "Massif REL-01"
+              },
+              {
+                "xy": [
+                  3066.841,
+                  121.956
+                ],
+                "ouverture_m": 80,
+                "place": "R1-008",
+                "passage": "PASS-TERR-036",
+                "destination": "MIL-14 Sièges et villes"
+              },
+              {
+                "xy": [
+                  3066.841,
+                  -121.956
+                ],
+                "ouverture_m": 80,
+                "place": "R1-009",
+                "passage": "PASS-TERR-026",
+                "destination": "MIL-04 Créatures terrestres"
+              },
+              {
+                "xy": [
+                  3107.475,
+                  -220.054
+                ],
+                "ouverture_m": 80,
+                "place": "R1-010",
+                "passage": "PASS-TERR-024",
+                "destination": "MIL-02 Colosses"
+              },
+              {
+                "xy": [
+                  3279.946,
+                  -392.525
+                ],
+                "ouverture_m": 80,
+                "place": "R1-011",
+                "passage": "PASS-TERR-023",
+                "destination": "MIL-01 Essais destructifs"
+              },
+              {
+                "xy": [
+                  3378.044,
+                  -433.159
+                ],
+                "ouverture_m": 80,
+                "place": "R1-012",
+                "passage": "PASS-TERR-025",
+                "destination": "MIL-03 Combat aérien"
+              },
+              {
+                "xy": [
+                  3621.956,
+                  -433.159
+                ],
+                "ouverture_m": 80,
+                "place": "R1-013",
+                "passage": "PASS-TERR-042",
+                "destination": "Complexe de destruction"
+              },
+              {
+                "xy": [
+                  3720.054,
+                  -392.525
+                ],
+                "ouverture_m": 80,
+                "place": "R1-014",
+                "passage": "PASS-TERR-044",
+                "destination": "Massif REL-02"
+              },
+              {
+                "xy": [
+                  3892.525,
+                  -220.054
+                ],
+                "ouverture_m": 80,
+                "place": "R1-015",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3933.159,
+                  -121.956
+                ],
+                "ouverture_m": 80,
+                "place": "R1-016",
+                "passage": null
+              }
+            ]
+          },
+          {
+            "anneau": 2,
+            "rayon_m": 600,
+            "effectif": 32,
+            "places": [
+              {
+                "xy": [
+                  4089.665,
+                  110.884
+                ],
+                "ouverture_m": 24,
+                "place": "R2-001",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4068.828,
+                  190.879
+                ],
+                "ouverture_m": 24,
+                "place": "R2-002",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4037.194,
+                  267.251
+                ],
+                "ouverture_m": 24,
+                "place": "R2-003",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3995.363,
+                  338.55
+                ],
+                "ouverture_m": 24,
+                "place": "R2-004",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3838.55,
+                  495.363
+                ],
+                "ouverture_m": 24,
+                "place": "R2-005",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3767.251,
+                  537.194
+                ],
+                "ouverture_m": 24,
+                "place": "R2-006",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3690.879,
+                  568.828
+                ],
+                "ouverture_m": 24,
+                "place": "R2-007",
+                "passage": "PASS-TERR-061",
+                "destination": "Casernes de la Citadelle"
+              },
+              {
+                "xy": [
+                  3610.884,
+                  589.665
+                ],
+                "ouverture_m": 24,
+                "place": "R2-008",
+                "passage": "PASS-TERR-020",
+                "destination": "Parcelle Sauvage"
+              },
+              {
+                "xy": [
+                  3389.116,
+                  589.665
+                ],
+                "ouverture_m": 24,
+                "place": "R2-009",
+                "passage": "PASS-TERR-021",
+                "destination": "Terrain de jeu"
+              },
+              {
+                "xy": [
+                  3309.121,
+                  568.828
+                ],
+                "ouverture_m": 24,
+                "place": "R2-010",
+                "passage": "PASS-TERR-063",
+                "destination": "Écuries de la Citadelle"
+              },
+              {
+                "xy": [
+                  3232.749,
+                  537.194
+                ],
+                "ouverture_m": 24,
+                "place": "R2-011",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3161.45,
+                  495.363
+                ],
+                "ouverture_m": 24,
+                "place": "R2-012",
+                "passage": "PASS-TERR-053",
+                "destination": "Entrepôts alimentaires"
+              },
+              {
+                "xy": [
+                  3004.637,
+                  338.55
+                ],
+                "ouverture_m": 24,
+                "place": "R2-013",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2962.806,
+                  267.251
+                ],
+                "ouverture_m": 24,
+                "place": "R2-014",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2931.172,
+                  190.879
+                ],
+                "ouverture_m": 24,
+                "place": "R2-015",
+                "passage": "PASS-TERR-049",
+                "destination": "Centre de restauration initiale"
+              },
+              {
+                "xy": [
+                  2910.335,
+                  110.884
+                ],
+                "ouverture_m": 24,
+                "place": "R2-016",
+                "passage": "PASS-TERR-048",
+                "destination": "Centre cognitif"
+              },
+              {
+                "xy": [
+                  2910.335,
+                  -110.884
+                ],
+                "ouverture_m": 24,
+                "place": "R2-017",
+                "passage": "PASS-TERR-041",
+                "destination": "Complexe de recherche magique"
+              },
+              {
+                "xy": [
+                  2931.172,
+                  -190.879
+                ],
+                "ouverture_m": 24,
+                "place": "R2-018",
+                "passage": "PASS-TERR-037",
+                "destination": "MIL-15 Réserve méridionale"
+              },
+              {
+                "xy": [
+                  2962.806,
+                  -267.251
+                ],
+                "ouverture_m": 24,
+                "place": "R2-019",
+                "passage": "PASS-TERR-033",
+                "destination": "MIL-11 Petites formations"
+              },
+              {
+                "xy": [
+                  3004.637,
+                  -338.55
+                ],
+                "ouverture_m": 24,
+                "place": "R2-020",
+                "passage": "PASS-TERR-028",
+                "destination": "MIL-06 Armées historiques"
+              },
+              {
+                "xy": [
+                  3161.45,
+                  -495.363
+                ],
+                "ouverture_m": 24,
+                "place": "R2-021",
+                "passage": "PASS-TERR-029",
+                "destination": "MIL-07 Armée orque"
+              },
+              {
+                "xy": [
+                  3232.749,
+                  -537.194
+                ],
+                "ouverture_m": 24,
+                "place": "R2-022",
+                "passage": "PASS-TERR-032",
+                "destination": "MIL-10 Manœuvres communes"
+              },
+              {
+                "xy": [
+                  3309.121,
+                  -568.828
+                ],
+                "ouverture_m": 24,
+                "place": "R2-023",
+                "passage": "PASS-TERR-038",
+                "destination": "MIL-16 Logistique"
+              },
+              {
+                "xy": [
+                  3389.116,
+                  -589.665
+                ],
+                "ouverture_m": 24,
+                "place": "R2-024",
+                "passage": "PASS-TERR-045",
+                "destination": "Massif conducteur REL-03"
+              },
+              {
+                "xy": [
+                  3610.884,
+                  -589.665
+                ],
+                "ouverture_m": 24,
+                "place": "R2-025",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3690.879,
+                  -568.828
+                ],
+                "ouverture_m": 24,
+                "place": "R2-026",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3767.251,
+                  -537.194
+                ],
+                "ouverture_m": 24,
+                "place": "R2-027",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3838.55,
+                  -495.363
+                ],
+                "ouverture_m": 24,
+                "place": "R2-028",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3995.363,
+                  -338.55
+                ],
+                "ouverture_m": 24,
+                "place": "R2-029",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4037.194,
+                  -267.251
+                ],
+                "ouverture_m": 24,
+                "place": "R2-030",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4068.828,
+                  -190.879
+                ],
+                "ouverture_m": 24,
+                "place": "R2-031",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4089.665,
+                  -110.884
+                ],
+                "ouverture_m": 24,
+                "place": "R2-032",
+                "passage": null
+              }
+            ]
+          },
+          {
+            "anneau": 3,
+            "rayon_m": 750,
+            "effectif": 64,
+            "places": [
+              {
+                "xy": [
+                  4243.586,
+                  97.875
+                ],
+                "ouverture_m": 24,
+                "place": "R3-001",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4234.192,
+                  153.175
+                ],
+                "ouverture_m": 24,
+                "place": "R3-002",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4220.69,
+                  207.618
+                ],
+                "ouverture_m": 24,
+                "place": "R3-003",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4203.158,
+                  260.9
+                ],
+                "ouverture_m": 24,
+                "place": "R3-004",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4181.692,
+                  312.723
+                ],
+                "ouverture_m": 8,
+                "place": "R3-005",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4156.413,
+                  362.797
+                ],
+                "ouverture_m": 8,
+                "place": "R3-006",
+                "passage": "PASS-TERR-085",
+                "destination": "Installation hydraulique MIL-13"
+              },
+              {
+                "xy": [
+                  4127.463,
+                  410.841
+                ],
+                "ouverture_m": 8,
+                "place": "R3-007",
+                "passage": "PASS-TERR-080",
+                "destination": "Installation hydraulique MIL-08"
+              },
+              {
+                "xy": [
+                  4095.003,
+                  456.587
+                ],
+                "ouverture_m": 8,
+                "place": "R3-008",
+                "passage": "PASS-TERR-075",
+                "destination": "Installation hydraulique MIL-03"
+              },
+              {
+                "xy": [
+                  3956.587,
+                  595.003
+                ],
+                "ouverture_m": 24,
+                "place": "R3-009",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3910.841,
+                  627.463
+                ],
+                "ouverture_m": 24,
+                "place": "R3-010",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3862.797,
+                  656.413
+                ],
+                "ouverture_m": 24,
+                "place": "R3-011",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3812.723,
+                  681.692
+                ],
+                "ouverture_m": 24,
+                "place": "R3-012",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3760.9,
+                  703.158
+                ],
+                "ouverture_m": 8,
+                "place": "R3-013",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3707.618,
+                  720.69
+                ],
+                "ouverture_m": 8,
+                "place": "R3-014",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3653.175,
+                  734.192
+                ],
+                "ouverture_m": 8,
+                "place": "R3-015",
+                "passage": "PASS-TERR-067",
+                "destination": "HYD-004"
+              },
+              {
+                "xy": [
+                  3597.875,
+                  743.586
+                ],
+                "ouverture_m": 8,
+                "place": "R3-016",
+                "passage": "PASS-TERR-057",
+                "destination": "Périmètre du Chalet Nerys"
+              },
+              {
+                "xy": [
+                  3402.125,
+                  743.586
+                ],
+                "ouverture_m": 24,
+                "place": "R3-017",
+                "passage": "PASS-TERR-019",
+                "destination": "Parcelle Citadelle"
+              },
+              {
+                "xy": [
+                  3346.825,
+                  734.192
+                ],
+                "ouverture_m": 24,
+                "place": "R3-018",
+                "passage": "PASS-TERR-022",
+                "destination": "Parcelle Entraînement"
+              },
+              {
+                "xy": [
+                  3292.382,
+                  720.69
+                ],
+                "ouverture_m": 24,
+                "place": "R3-019",
+                "passage": "PASS-TERR-060",
+                "destination": "Ateliers de la Citadelle"
+              },
+              {
+                "xy": [
+                  3239.1,
+                  703.158
+                ],
+                "ouverture_m": 24,
+                "place": "R3-020",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3187.277,
+                  681.692
+                ],
+                "ouverture_m": 8,
+                "place": "R3-021",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3137.203,
+                  656.413
+                ],
+                "ouverture_m": 8,
+                "place": "R3-022",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3089.159,
+                  627.463
+                ],
+                "ouverture_m": 8,
+                "place": "R3-023",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3043.413,
+                  595.003
+                ],
+                "ouverture_m": 8,
+                "place": "R3-024",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2904.997,
+                  456.587
+                ],
+                "ouverture_m": 24,
+                "place": "R3-025",
+                "passage": "PASS-TERR-051",
+                "destination": "Complexe botanique"
+              },
+              {
+                "xy": [
+                  2872.537,
+                  410.841
+                ],
+                "ouverture_m": 24,
+                "place": "R3-026",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2843.587,
+                  362.797
+                ],
+                "ouverture_m": 24,
+                "place": "R3-027",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2818.308,
+                  312.723
+                ],
+                "ouverture_m": 24,
+                "place": "R3-028",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2796.842,
+                  260.9
+                ],
+                "ouverture_m": 8,
+                "place": "R3-029",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2779.31,
+                  207.618
+                ],
+                "ouverture_m": 8,
+                "place": "R3-030",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2765.808,
+                  153.175
+                ],
+                "ouverture_m": 8,
+                "place": "R3-031",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2756.414,
+                  97.875
+                ],
+                "ouverture_m": 8,
+                "place": "R3-032",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2756.414,
+                  -97.875
+                ],
+                "ouverture_m": 24,
+                "place": "R3-033",
+                "passage": "PASS-TERR-046",
+                "destination": "Canyon REL-04"
+              },
+              {
+                "xy": [
+                  2765.808,
+                  -153.175
+                ],
+                "ouverture_m": 24,
+                "place": "R3-034",
+                "passage": "PASS-TERR-040",
+                "destination": "Complexe de production"
+              },
+              {
+                "xy": [
+                  2779.31,
+                  -207.618
+                ],
+                "ouverture_m": 24,
+                "place": "R3-035",
+                "passage": "PASS-TERR-039",
+                "destination": "Académie militaire"
+              },
+              {
+                "xy": [
+                  2796.842,
+                  -260.9
+                ],
+                "ouverture_m": 24,
+                "place": "R3-036",
+                "passage": "PASS-TERR-035",
+                "destination": "MIL-13 Réserve occidentale"
+              },
+              {
+                "xy": [
+                  2818.308,
+                  -312.723
+                ],
+                "ouverture_m": 8,
+                "place": "R3-037",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2843.587,
+                  -362.797
+                ],
+                "ouverture_m": 8,
+                "place": "R3-038",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2872.537,
+                  -410.841
+                ],
+                "ouverture_m": 8,
+                "place": "R3-039",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2904.997,
+                  -456.587
+                ],
+                "ouverture_m": 8,
+                "place": "R3-040",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3043.413,
+                  -595.003
+                ],
+                "ouverture_m": 24,
+                "place": "R3-041",
+                "passage": "PASS-TERR-027",
+                "destination": "MIL-05 Corps de Magie"
+              },
+              {
+                "xy": [
+                  3089.159,
+                  -627.463
+                ],
+                "ouverture_m": 24,
+                "place": "R3-042",
+                "passage": "PASS-TERR-030",
+                "destination": "MIL-08 Armée kaelrathie"
+              },
+              {
+                "xy": [
+                  3137.203,
+                  -656.413
+                ],
+                "ouverture_m": 24,
+                "place": "R3-043",
+                "passage": "PASS-TERR-031",
+                "destination": "MIL-09 Duels"
+              },
+              {
+                "xy": [
+                  3187.277,
+                  -681.692
+                ],
+                "ouverture_m": 24,
+                "place": "R3-044",
+                "passage": "PASS-TERR-034",
+                "destination": "MIL-12 Commandement"
+              },
+              {
+                "xy": [
+                  3239.1,
+                  -703.158
+                ],
+                "ouverture_m": 8,
+                "place": "R3-045",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3292.382,
+                  -720.69
+                ],
+                "ouverture_m": 8,
+                "place": "R3-046",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3346.825,
+                  -734.192
+                ],
+                "ouverture_m": 8,
+                "place": "R3-047",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3402.125,
+                  -743.586
+                ],
+                "ouverture_m": 8,
+                "place": "R3-048",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3597.875,
+                  -743.586
+                ],
+                "ouverture_m": 24,
+                "place": "R3-049",
+                "passage": "PASS-TERR-047",
+                "destination": "Plateau REL-05"
+              },
+              {
+                "xy": [
+                  3653.175,
+                  -734.192
+                ],
+                "ouverture_m": 24,
+                "place": "R3-050",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3707.618,
+                  -720.69
+                ],
+                "ouverture_m": 24,
+                "place": "R3-051",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3760.9,
+                  -703.158
+                ],
+                "ouverture_m": 24,
+                "place": "R3-052",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3812.723,
+                  -681.692
+                ],
+                "ouverture_m": 8,
+                "place": "R3-053",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3862.797,
+                  -656.413
+                ],
+                "ouverture_m": 8,
+                "place": "R3-054",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3910.841,
+                  -627.463
+                ],
+                "ouverture_m": 8,
+                "place": "R3-055",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3956.587,
+                  -595.003
+                ],
+                "ouverture_m": 8,
+                "place": "R3-056",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4095.003,
+                  -456.587
+                ],
+                "ouverture_m": 24,
+                "place": "R3-057",
+                "passage": "PASS-TERR-059",
+                "destination": "Complexe de recyclage"
+              },
+              {
+                "xy": [
+                  4127.463,
+                  -410.841
+                ],
+                "ouverture_m": 24,
+                "place": "R3-058",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4156.413,
+                  -362.797
+                ],
+                "ouverture_m": 24,
+                "place": "R3-059",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4181.692,
+                  -312.723
+                ],
+                "ouverture_m": 24,
+                "place": "R3-060",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4203.158,
+                  -260.9
+                ],
+                "ouverture_m": 8,
+                "place": "R3-061",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4220.69,
+                  -207.618
+                ],
+                "ouverture_m": 8,
+                "place": "R3-062",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4234.192,
+                  -153.175
+                ],
+                "ouverture_m": 8,
+                "place": "R3-063",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4243.586,
+                  -97.875
+                ],
+                "ouverture_m": 8,
+                "place": "R3-064",
+                "passage": null
+              }
+            ]
+          },
+          {
+            "anneau": 4,
+            "rayon_m": 900,
+            "effectif": 128,
+            "places": [
+              {
+                "xy": [
+                  4395.723,
+                  87.642
+                ],
+                "ouverture_m": 8,
+                "place": "R4-001",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4391.581,
+                  122.816
+                ],
+                "ouverture_m": 8,
+                "place": "R4-002",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4386.058,
+                  157.8
+                ],
+                "ouverture_m": 8,
+                "place": "R4-003",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4379.163,
+                  192.54
+                ],
+                "ouverture_m": 8,
+                "place": "R4-004",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4370.907,
+                  226.982
+                ],
+                "ouverture_m": 8,
+                "place": "R4-005",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4361.302,
+                  261.072
+                ],
+                "ouverture_m": 8,
+                "place": "R4-006",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4350.363,
+                  294.758
+                ],
+                "ouverture_m": 8,
+                "place": "R4-007",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4338.107,
+                  327.988
+                ],
+                "ouverture_m": 8,
+                "place": "R4-008",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4324.554,
+                  360.709
+                ],
+                "ouverture_m": 8,
+                "place": "R4-009",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4309.723,
+                  392.872
+                ],
+                "ouverture_m": 8,
+                "place": "R4-010",
+                "passage": "PASS-TERR-088",
+                "destination": "Installation hydraulique MIL-16"
+              },
+              {
+                "xy": [
+                  4293.639,
+                  424.427
+                ],
+                "ouverture_m": 8,
+                "place": "R4-011",
+                "passage": "PASS-TERR-086",
+                "destination": "Installation hydraulique MIL-14"
+              },
+              {
+                "xy": [
+                  4276.325,
+                  455.324
+                ],
+                "ouverture_m": 8,
+                "place": "R4-012",
+                "passage": "PASS-TERR-083",
+                "destination": "Installation hydraulique MIL-11"
+              },
+              {
+                "xy": [
+                  4257.809,
+                  485.516
+                ],
+                "ouverture_m": 8,
+                "place": "R4-013",
+                "passage": "PASS-TERR-081",
+                "destination": "Installation hydraulique MIL-09"
+              },
+              {
+                "xy": [
+                  4238.119,
+                  514.956
+                ],
+                "ouverture_m": 8,
+                "place": "R4-014",
+                "passage": "PASS-TERR-078",
+                "destination": "Installation hydraulique MIL-06"
+              },
+              {
+                "xy": [
+                  4217.287,
+                  543.599
+                ],
+                "ouverture_m": 8,
+                "place": "R4-015",
+                "passage": "PASS-TERR-076",
+                "destination": "Installation hydraulique MIL-04"
+              },
+              {
+                "xy": [
+                  4195.343,
+                  571.4
+                ],
+                "ouverture_m": 8,
+                "place": "R4-016",
+                "passage": "PASS-TERR-073",
+                "destination": "Installation hydraulique MIL-01"
+              },
+              {
+                "xy": [
+                  4071.4,
+                  695.343
+                ],
+                "ouverture_m": 8,
+                "place": "R4-017",
+                "passage": "PASS-TERR-074",
+                "destination": "Installation hydraulique MIL-02"
+              },
+              {
+                "xy": [
+                  4043.599,
+                  717.287
+                ],
+                "ouverture_m": 8,
+                "place": "R4-018",
+                "passage": "PASS-TERR-077",
+                "destination": "Installation hydraulique MIL-05"
+              },
+              {
+                "xy": [
+                  4014.956,
+                  738.119
+                ],
+                "ouverture_m": 8,
+                "place": "R4-019",
+                "passage": "PASS-TERR-079",
+                "destination": "Installation hydraulique MIL-07"
+              },
+              {
+                "xy": [
+                  3985.516,
+                  757.809
+                ],
+                "ouverture_m": 8,
+                "place": "R4-020",
+                "passage": "PASS-TERR-082",
+                "destination": "Installation hydraulique MIL-10"
+              },
+              {
+                "xy": [
+                  3955.324,
+                  776.325
+                ],
+                "ouverture_m": 8,
+                "place": "R4-021",
+                "passage": "PASS-TERR-084",
+                "destination": "Installation hydraulique MIL-12"
+              },
+              {
+                "xy": [
+                  3924.427,
+                  793.639
+                ],
+                "ouverture_m": 8,
+                "place": "R4-022",
+                "passage": "PASS-TERR-087",
+                "destination": "Installation hydraulique MIL-15"
+              },
+              {
+                "xy": [
+                  3892.872,
+                  809.723
+                ],
+                "ouverture_m": 8,
+                "place": "R4-023",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3860.709,
+                  824.554
+                ],
+                "ouverture_m": 8,
+                "place": "R4-024",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3827.988,
+                  838.107
+                ],
+                "ouverture_m": 8,
+                "place": "R4-025",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3794.758,
+                  850.363
+                ],
+                "ouverture_m": 8,
+                "place": "R4-026",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3761.072,
+                  861.302
+                ],
+                "ouverture_m": 8,
+                "place": "R4-027",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3726.982,
+                  870.907
+                ],
+                "ouverture_m": 8,
+                "place": "R4-028",
+                "passage": "PASS-TERR-071",
+                "destination": "HYD-008"
+              },
+              {
+                "xy": [
+                  3692.54,
+                  879.163
+                ],
+                "ouverture_m": 8,
+                "place": "R4-029",
+                "passage": "PASS-TERR-068",
+                "destination": "HYD-005"
+              },
+              {
+                "xy": [
+                  3657.8,
+                  886.058
+                ],
+                "ouverture_m": 8,
+                "place": "R4-030",
+                "passage": "PASS-TERR-065",
+                "destination": "HYD-002"
+              },
+              {
+                "xy": [
+                  3622.816,
+                  891.581
+                ],
+                "ouverture_m": 8,
+                "place": "R4-031",
+                "passage": "PASS-TERR-058",
+                "destination": "Maison aethérienne I"
+              },
+              {
+                "xy": [
+                  3587.642,
+                  895.723
+                ],
+                "ouverture_m": 8,
+                "place": "R4-032",
+                "passage": "PASS-TERR-055",
+                "destination": "Laboratoire spirituel"
+              },
+              {
+                "xy": [
+                  3412.358,
+                  895.723
+                ],
+                "ouverture_m": 8,
+                "place": "R4-033",
+                "passage": "PASS-TERR-056",
+                "destination": "Périmètre du Sanctuaire des Soleils noirs"
+              },
+              {
+                "xy": [
+                  3377.184,
+                  891.581
+                ],
+                "ouverture_m": 8,
+                "place": "R4-034",
+                "passage": "PASS-TERR-064",
+                "destination": "HYD-001"
+              },
+              {
+                "xy": [
+                  3342.2,
+                  886.058
+                ],
+                "ouverture_m": 8,
+                "place": "R4-035",
+                "passage": "PASS-TERR-066",
+                "destination": "HYD-003"
+              },
+              {
+                "xy": [
+                  3307.46,
+                  879.163
+                ],
+                "ouverture_m": 8,
+                "place": "R4-036",
+                "passage": "PASS-TERR-069",
+                "destination": "HYD-006"
+              },
+              {
+                "xy": [
+                  3273.018,
+                  870.907
+                ],
+                "ouverture_m": 8,
+                "place": "R4-037",
+                "passage": "PASS-TERR-072",
+                "destination": "HYD-009"
+              },
+              {
+                "xy": [
+                  3238.928,
+                  861.302
+                ],
+                "ouverture_m": 8,
+                "place": "R4-038",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3205.242,
+                  850.363
+                ],
+                "ouverture_m": 8,
+                "place": "R4-039",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3172.012,
+                  838.107
+                ],
+                "ouverture_m": 8,
+                "place": "R4-040",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3139.291,
+                  824.554
+                ],
+                "ouverture_m": 8,
+                "place": "R4-041",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3107.128,
+                  809.723
+                ],
+                "ouverture_m": 8,
+                "place": "R4-042",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3075.573,
+                  793.639
+                ],
+                "ouverture_m": 8,
+                "place": "R4-043",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3044.676,
+                  776.325
+                ],
+                "ouverture_m": 8,
+                "place": "R4-044",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3014.484,
+                  757.809
+                ],
+                "ouverture_m": 8,
+                "place": "R4-045",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2985.044,
+                  738.119
+                ],
+                "ouverture_m": 8,
+                "place": "R4-046",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2956.401,
+                  717.287
+                ],
+                "ouverture_m": 8,
+                "place": "R4-047",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2928.6,
+                  695.343
+                ],
+                "ouverture_m": 8,
+                "place": "R4-048",
+                "passage": "PASS-TERR-052",
+                "destination": "Jardins d’Issen"
+              },
+              {
+                "xy": [
+                  2804.657,
+                  571.4
+                ],
+                "ouverture_m": 8,
+                "place": "R4-049",
+                "passage": "PASS-TERR-054",
+                "destination": "Laboratoire biologique"
+              },
+              {
+                "xy": [
+                  2782.713,
+                  543.599
+                ],
+                "ouverture_m": 8,
+                "place": "R4-050",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2761.881,
+                  514.956
+                ],
+                "ouverture_m": 8,
+                "place": "R4-051",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2742.191,
+                  485.516
+                ],
+                "ouverture_m": 8,
+                "place": "R4-052",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2723.675,
+                  455.324
+                ],
+                "ouverture_m": 8,
+                "place": "R4-053",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2706.361,
+                  424.427
+                ],
+                "ouverture_m": 8,
+                "place": "R4-054",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2690.277,
+                  392.872
+                ],
+                "ouverture_m": 8,
+                "place": "R4-055",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2675.446,
+                  360.709
+                ],
+                "ouverture_m": 8,
+                "place": "R4-056",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2661.893,
+                  327.988
+                ],
+                "ouverture_m": 8,
+                "place": "R4-057",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2649.637,
+                  294.758
+                ],
+                "ouverture_m": 8,
+                "place": "R4-058",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2638.698,
+                  261.072
+                ],
+                "ouverture_m": 8,
+                "place": "R4-059",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2629.093,
+                  226.982
+                ],
+                "ouverture_m": 8,
+                "place": "R4-060",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2620.837,
+                  192.54
+                ],
+                "ouverture_m": 8,
+                "place": "R4-061",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2613.942,
+                  157.8
+                ],
+                "ouverture_m": 8,
+                "place": "R4-062",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2608.419,
+                  122.816
+                ],
+                "ouverture_m": 8,
+                "place": "R4-063",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2604.277,
+                  87.642
+                ],
+                "ouverture_m": 8,
+                "place": "R4-064",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2604.277,
+                  -87.642
+                ],
+                "ouverture_m": 8,
+                "place": "R4-065",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2608.419,
+                  -122.816
+                ],
+                "ouverture_m": 8,
+                "place": "R4-066",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2613.942,
+                  -157.8
+                ],
+                "ouverture_m": 8,
+                "place": "R4-067",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2620.837,
+                  -192.54
+                ],
+                "ouverture_m": 8,
+                "place": "R4-068",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2629.093,
+                  -226.982
+                ],
+                "ouverture_m": 8,
+                "place": "R4-069",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2638.698,
+                  -261.072
+                ],
+                "ouverture_m": 8,
+                "place": "R4-070",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2649.637,
+                  -294.758
+                ],
+                "ouverture_m": 8,
+                "place": "R4-071",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2661.893,
+                  -327.988
+                ],
+                "ouverture_m": 8,
+                "place": "R4-072",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2675.446,
+                  -360.709
+                ],
+                "ouverture_m": 8,
+                "place": "R4-073",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2690.277,
+                  -392.872
+                ],
+                "ouverture_m": 8,
+                "place": "R4-074",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2706.361,
+                  -424.427
+                ],
+                "ouverture_m": 8,
+                "place": "R4-075",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2723.675,
+                  -455.324
+                ],
+                "ouverture_m": 8,
+                "place": "R4-076",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2742.191,
+                  -485.516
+                ],
+                "ouverture_m": 8,
+                "place": "R4-077",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2761.881,
+                  -514.956
+                ],
+                "ouverture_m": 8,
+                "place": "R4-078",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2782.713,
+                  -543.599
+                ],
+                "ouverture_m": 8,
+                "place": "R4-079",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2804.657,
+                  -571.4
+                ],
+                "ouverture_m": 8,
+                "place": "R4-080",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2928.6,
+                  -695.343
+                ],
+                "ouverture_m": 8,
+                "place": "R4-081",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2956.401,
+                  -717.287
+                ],
+                "ouverture_m": 8,
+                "place": "R4-082",
+                "passage": null
+              },
+              {
+                "xy": [
+                  2985.044,
+                  -738.119
+                ],
+                "ouverture_m": 8,
+                "place": "R4-083",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3014.484,
+                  -757.809
+                ],
+                "ouverture_m": 8,
+                "place": "R4-084",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3044.676,
+                  -776.325
+                ],
+                "ouverture_m": 8,
+                "place": "R4-085",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3075.573,
+                  -793.639
+                ],
+                "ouverture_m": 8,
+                "place": "R4-086",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3107.128,
+                  -809.723
+                ],
+                "ouverture_m": 8,
+                "place": "R4-087",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3139.291,
+                  -824.554
+                ],
+                "ouverture_m": 8,
+                "place": "R4-088",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3172.012,
+                  -838.107
+                ],
+                "ouverture_m": 8,
+                "place": "R4-089",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3205.242,
+                  -850.363
+                ],
+                "ouverture_m": 8,
+                "place": "R4-090",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3238.928,
+                  -861.302
+                ],
+                "ouverture_m": 8,
+                "place": "R4-091",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3273.018,
+                  -870.907
+                ],
+                "ouverture_m": 8,
+                "place": "R4-092",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3307.46,
+                  -879.163
+                ],
+                "ouverture_m": 8,
+                "place": "R4-093",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3342.2,
+                  -886.058
+                ],
+                "ouverture_m": 8,
+                "place": "R4-094",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3377.184,
+                  -891.581
+                ],
+                "ouverture_m": 8,
+                "place": "R4-095",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3412.358,
+                  -895.723
+                ],
+                "ouverture_m": 8,
+                "place": "R4-096",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3587.642,
+                  -895.723
+                ],
+                "ouverture_m": 8,
+                "place": "R4-097",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3622.816,
+                  -891.581
+                ],
+                "ouverture_m": 8,
+                "place": "R4-098",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3657.8,
+                  -886.058
+                ],
+                "ouverture_m": 8,
+                "place": "R4-099",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3692.54,
+                  -879.163
+                ],
+                "ouverture_m": 8,
+                "place": "R4-100",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3726.982,
+                  -870.907
+                ],
+                "ouverture_m": 8,
+                "place": "R4-101",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3761.072,
+                  -861.302
+                ],
+                "ouverture_m": 8,
+                "place": "R4-102",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3794.758,
+                  -850.363
+                ],
+                "ouverture_m": 8,
+                "place": "R4-103",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3827.988,
+                  -838.107
+                ],
+                "ouverture_m": 8,
+                "place": "R4-104",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3860.709,
+                  -824.554
+                ],
+                "ouverture_m": 8,
+                "place": "R4-105",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3892.872,
+                  -809.723
+                ],
+                "ouverture_m": 8,
+                "place": "R4-106",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3924.427,
+                  -793.639
+                ],
+                "ouverture_m": 8,
+                "place": "R4-107",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3955.324,
+                  -776.325
+                ],
+                "ouverture_m": 8,
+                "place": "R4-108",
+                "passage": null
+              },
+              {
+                "xy": [
+                  3985.516,
+                  -757.809
+                ],
+                "ouverture_m": 8,
+                "place": "R4-109",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4014.956,
+                  -738.119
+                ],
+                "ouverture_m": 8,
+                "place": "R4-110",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4043.599,
+                  -717.287
+                ],
+                "ouverture_m": 8,
+                "place": "R4-111",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4071.4,
+                  -695.343
+                ],
+                "ouverture_m": 8,
+                "place": "R4-112",
+                "passage": "PASS-TERR-070",
+                "destination": "HYD-007"
+              },
+              {
+                "xy": [
+                  4195.343,
+                  -571.4
+                ],
+                "ouverture_m": 8,
+                "place": "R4-113",
+                "passage": "PASS-TERR-089",
+                "destination": "URG-001 • accès contrôlé"
+              },
+              {
+                "xy": [
+                  4217.287,
+                  -543.599
+                ],
+                "ouverture_m": 8,
+                "place": "R4-114",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4238.119,
+                  -514.956
+                ],
+                "ouverture_m": 8,
+                "place": "R4-115",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4257.809,
+                  -485.516
+                ],
+                "ouverture_m": 8,
+                "place": "R4-116",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4276.325,
+                  -455.324
+                ],
+                "ouverture_m": 8,
+                "place": "R4-117",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4293.639,
+                  -424.427
+                ],
+                "ouverture_m": 8,
+                "place": "R4-118",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4309.723,
+                  -392.872
+                ],
+                "ouverture_m": 8,
+                "place": "R4-119",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4324.554,
+                  -360.709
+                ],
+                "ouverture_m": 8,
+                "place": "R4-120",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4338.107,
+                  -327.988
+                ],
+                "ouverture_m": 8,
+                "place": "R4-121",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4350.363,
+                  -294.758
+                ],
+                "ouverture_m": 8,
+                "place": "R4-122",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4361.302,
+                  -261.072
+                ],
+                "ouverture_m": 8,
+                "place": "R4-123",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4370.907,
+                  -226.982
+                ],
+                "ouverture_m": 8,
+                "place": "R4-124",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4379.163,
+                  -192.54
+                ],
+                "ouverture_m": 8,
+                "place": "R4-125",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4386.058,
+                  -157.8
+                ],
+                "ouverture_m": 8,
+                "place": "R4-126",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4391.581,
+                  -122.816
+                ],
+                "ouverture_m": 8,
+                "place": "R4-127",
+                "passage": null
+              },
+              {
+                "xy": [
+                  4395.723,
+                  -87.642
+                ],
+                "ouverture_m": 8,
+                "place": "R4-128",
+                "passage": null
+              }
+            ]
+          }
+        ],
+        "controle": "Implantation V3. Les références R correspondent aux places, jamais à des passages supplémentaires. 72 occupées dont PASS-TERR-018 au centre, 169 disponibles. Contrôle morphologique individuel.",
+        "ouvrages_actifs": 72,
+        "places_libres": 169
+      },
+      "extremites_locales_xy": {
+        "PASS-TERR-048": [
+          -2500,
+          300
+        ],
+        "PASS-TERR-049": [
+          -3700,
+          600
+        ],
+        "PASS-TERR-050": [
+          -3700,
+          -600
+        ],
+        "PASS-TERR-053": [
+          -800,
+          960
+        ],
+        "PASS-TERR-059": [
+          1200,
+          -2000
+        ],
+        "PASS-TERR-070": [
+          500,
+          -2240
+        ],
+        "PASS-TERR-089": [
+          2400,
+          -3270
+        ]
+      },
+      "reseaux": "Six circuits distincts. Aiguillage par tronçon, séparation des circuits magiques. HYD-009 indépendant. Aucune charge de réserve. Les métrés V2 antérieurs ne sont pas des totaux V3.",
+      "militaire": "16 secteurs maintenus. MIL-15 retenu pour la prévisualisation du terrain de Nhar-Kel, sans construction ni affectation. MIL-13 demeure disponible.",
+      "patrimoine": "Jonction A5/A8 conservée. Cour de service occidentale dégagée, dépôts F1 et F2 déplacés, F3 conservé. Mare, chalet, route montagneuse, quatre ponts et témoins intacts. Plantations limitées aux stocks et lots exploitables. Quartiers culturels non bâtis.",
+      "totaux": {
+        "liens": 4878,
+        "passages_territoriaux": 89,
+        "portails_interdimensionnels": 3
+      },
+      "source": "C23 13h00–14h02 · PROJ-TERR-001 V3",
+      "road_standard": {
+        "id": "STD-ROUTE-003",
+        "status": "ACTIF",
+        "widths_m": {
+          "Avenue royale": 24,
+          "Boulevard interquartiers": 16,
+          "Route principale": 10,
+          "Route secondaire": 5,
+          "Voie logistique": 12,
+          "Chemin piétonnier": 3,
+          "Promenade arborée": 6,
+          "Voie monumentale": 100
+        },
+        "note": "Voie monumentale ≥100m sous conditions ; largeurs utiles seules."
+      },
+      "gallery_standard": {
+        "id": "STD-GAL-002",
+        "status": "ACTIF",
+        "width_height_m": {
+          "Collectrice principale": [
+            10,
+            5
+          ],
+          "Distribution principale": [
+            6,
+            3.6
+          ],
+          "Distribution secondaire": [
+            4,
+            3
+          ],
+          "Raccordement individuel": null
+        }
+      },
+      "measured_axes": [
+        {
+          "id": "AV-001",
+          "name": "Avenue royale occidentale",
+          "length_m": 1900,
+          "width_m": 24,
+          "state": "ACTIF"
+        },
+        {
+          "id": "AV-002",
+          "name": "Avenue royale orientale",
+          "length_m": 1900,
+          "width_m": 24,
+          "state": "ACTIF"
+        },
+        {
+          "id": "BOU-001",
+          "name": "Boulevard périphérique",
+          "length_m": 5040,
+          "width_m": 16,
+          "state": "ACTIF"
+        },
+        {
+          "id": "MON-001",
+          "name": "Contournement monumental",
+          "length_m": 6815.88,
+          "width_m": 100,
+          "state": "ACTIF"
+        },
+        {
+          "id": "RTE-001",
+          "name": "Route montagneuse du Chalet",
+          "length_m": 46447,
+          "width_m": 5,
+          "state": "ACTIF"
+        }
+      ],
+      "environment": {
+        "state": "EXÉCUTÉ PARTIELLEMENT",
+        "restored": [
+          "Anciennes emprises restaurées",
+          "Écoulements naturels rétablis",
+          "Sols destinés aux plantations préparés",
+          "Corridors écologiques et réserves forestières délimités",
+          "Emprises jardins et promenades aménagées"
+        ],
+        "pending": "Plantations massives en attente stocks végétaux ; quartiers culturels non bâtis.",
+        "preserved": [
+          "Témoins Issen",
+          "Mare naturalisée",
+          "Chalet et massif montagneux",
+          "Quatre ponts"
+        ]
+      },
+      "military_study": {
+        "id": "PROJ-MIL-NHK-001",
+        "sector": "MIL-15",
+        "x": -87500,
+        "y": -37500,
+        "area_km2": 625,
+        "state": "ÉTUDE DÉTAILLÉE · aucune affectation ni ouvrage nouveau",
+        "time_factor": 1,
+        "gravity": 1,
+        "owners": [
+          "Maeris",
+          "Narziel",
+          "Varek"
+        ],
+        "note": "MIL-13 réserve stratégique. Reliefs de Nhar-Kel à étudier."
+      },
+      "network_status": {
+        "date_rp": "17 avril 1298 · 13h47",
+        "current_totals_m": {
+          "roads": null,
+          "galleries": null,
+          "pipes": null
+        },
+        "last_measured_pre_v3_m": {
+          "roads": 1503187,
+          "galleries": 1150510,
+          "pipes": 4033860
+        },
+        "note": "Métrés de référence du 12h26 antérieurs à CORR-0001 et V3 ; ne pas les présenter comme totaux actuels."
+      },
+      "checks": {
+        "physical_losses": 0,
+        "occupant_injuries": 0,
+        "equipment_losses": 0,
+        "duplicate_imports": 0,
+        "altered_links": 0,
+        "destroyed_research": 0,
+        "residual_conflicts_at_moved_sites": 0,
+        "total_domain_3d_unknown": true
+      }
+    },
+    "districts": [
+      {
+        "id": "DIST-01",
+        "fonction": "Citadelle royale",
+        "parent": "PAR-CITADELLE",
+        "state": "ORGANISÉ · limites exactes non communiquées",
+        "orientation": "Centre",
+        "name": "Citadelle royale",
+        "kind": "District",
+        "shape": "Non cotée"
+      },
+      {
+        "id": "DIST-02",
+        "fonction": "Agriculture et botanique",
+        "parent": "PAR-CITADELLE",
+        "state": "ORGANISÉ · limites exactes non communiquées",
+        "orientation": "Nord-ouest",
+        "name": "Agriculture et botanique",
+        "kind": "District",
+        "shape": "Non cotée"
+      },
+      {
+        "id": "DIST-03",
+        "fonction": "Recherche et enseignement",
+        "parent": "PAR-CITADELLE",
+        "state": "ORGANISÉ · limites exactes non communiquées",
+        "orientation": "Nord-est",
+        "name": "Recherche et enseignement",
+        "kind": "District",
+        "shape": "Non cotée"
+      },
+      {
+        "id": "DIST-04",
+        "fonction": "Accueil et restauration",
+        "parent": "PAR-CITADELLE",
+        "state": "ORGANISÉ · limites exactes non communiquées",
+        "orientation": "Ouest",
+        "name": "Accueil et restauration",
+        "kind": "District",
+        "shape": "Non cotée"
+      },
+      {
+        "id": "DIST-05",
+        "fonction": "Transports territoriaux",
+        "parent": "PAR-CITADELLE",
+        "state": "ORGANISÉ · limites exactes non communiquées",
+        "orientation": "Est",
+        "name": "Transports territoriaux",
+        "kind": "District",
+        "shape": "Non cotée"
+      },
+      {
+        "id": "DIST-06",
+        "fonction": "Habitations et cultures • réserve foncière",
+        "parent": "PAR-CITADELLE",
+        "state": "ORGANISÉ · limites exactes non communiquées",
+        "orientation": "Sud",
+        "name": "Habitations et cultures • réserve foncière",
+        "kind": "District",
+        "shape": "Non cotée"
+      },
+      {
+        "id": "DIST-07",
+        "fonction": "Artisanat et ingénierie",
+        "parent": "PAR-CITADELLE",
+        "state": "ORGANISÉ · limites exactes non communiquées",
+        "orientation": "Sud-est",
+        "name": "Artisanat et ingénierie",
+        "kind": "District",
+        "shape": "Non cotée"
+      },
+      {
+        "id": "DIST-08",
+        "fonction": "Traitement environnemental",
+        "parent": "PAR-CITADELLE",
+        "state": "ORGANISÉ · limites exactes non communiquées",
+        "orientation": "Sud périphérique",
+        "name": "Traitement environnemental",
+        "kind": "District",
+        "shape": "Non cotée"
+      },
+      {
+        "id": "DIST-09",
+        "fonction": "Jardins et loisirs",
+        "parent": "PAR-CITADELLE",
+        "state": "ORGANISÉ · limites exactes non communiquées",
+        "orientation": "Sud-ouest",
+        "name": "Jardins et loisirs",
+        "kind": "District",
+        "shape": "Non cotée"
+      },
+      {
+        "id": "DIST-10",
+        "fonction": "Parcs et massif montagneux",
+        "parent": "PAR-CITADELLE",
+        "state": "ORGANISÉ · limites exactes non communiquées",
+        "orientation": "Nord",
+        "name": "Parcs et massif montagneux",
+        "kind": "District",
+        "shape": "Non cotée"
+      }
+    ]
   },
   "people": [
     [

@@ -1,6 +1,6 @@
 # Registre militaire consolidé
 
-Canon : 17 avril 1298 · 13h00 · révision e0cb8b5d2acd4181 · actualisation 2026-12-28T17:36:55+00:00. Lecture seule.
+Canon : 17 avril 1298 · 14h02 · révision 014067dd6f9eea91 · actualisation 2026-12-28T18:00:54+00:00. Lecture seule.
 
 ## Chaîne hiérarchique
 | Nom | Fonction | Autorité | Rang / statut |
@@ -359,6 +359,7 @@ Rangs : Non ventilé.
 | magic_registry | {"classifications":{"Barrières":"Zharok","Capacités individuelles":"Manifestations attestées des morts liés","Entraves":"Vezra","Foudre":"Tharok","Magie chamanique":"Sept Cercles","Magie dimensionnelle":"Portails, transits, ancrages","Magie runique":"Falko et spécialistes","Magie souveraine":"Rei","Nécromancie":"Capacités souveraines documentées","Renforcement":"Mogra","Rituels collectifs":"Vor’Ghar","Synchronisation":"Nargul","Terre":"Drogash"},"fields":["Utilisateur","Effets","Coûts connus","Portée","Conditions","Limites","Résultats expérimentaux"],"id":"REG-MAG-001","note":"Théorie, manifestation observée et technique maîtrisée distinctes. Pas de maîtrise automatique ni valeurs non attestées.","source":"C23 10h14–10h25","state":"ACTIF"} |
 | conductive_massif | {"area_km2":60,"cibles":24,"dx":10000,"dy":6000,"id":"MIL-01-REL-03","note":"Massif REL-03 existant spécialisé, pas de nouveau relief ni extension territoriale.","real_tests":"Verrouillés","relief_id":"REL-03","restoration":"Active après sécurisation","source":"C23 11h31–11h46","state":"CONSTRUIT · essais inertes concluants, manifestations réelles en attente","stations":12,"x":-137000,"y":29000,"z_peak":1850} |
 | doctrine_registry | {"domains":["Aethérien","Orque","Kaelrathi","Bestial","Aérien","Colossal","Dimensionnel","Sarthak","Interarmées"],"id":"REG-DOC-MIL-001","limit":"Faits observés / interprétation / hypothèse / simulation distincts ; aucun pouvoir réel acquis par simulateur.","source":"C23 10h38–10h44","state":"ACTIF"} |
+| nhar_kel_project | {"area_km2":625,"gravity":1,"id":"PROJ-MIL-NHK-001","note":"MIL-13 réserve stratégique. Reliefs de Nhar-Kel à étudier.","owners":["Maeris","Narziel","Varek"],"sector":"MIL-15","state":"ÉTUDE DÉTAILLÉE · aucune affectation ni ouvrage nouveau","time_factor":1,"x":-87500,"y":-37500} |
 
 
 Les simulations artificielles ne sont pas des Liens ; aucun rang ni résultat individuel n’est déduit.

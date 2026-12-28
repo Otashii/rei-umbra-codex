@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "e0cb8b5d2acd4181",
-  "codex_version": "14",
-  "updated_at_utc": "2026-12-28T17:36:55+00:00",
-  "date_rp": "17 avril 1298 · 13h00",
+  "revision": "014067dd6f9eea91",
+  "codex_version": "15",
+  "updated_at_utc": "2026-12-28T18:00:54+00:00",
+  "date_rp": "17 avril 1298 · 14h02",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -18,207 +18,207 @@
       "description": "État souverain, personnages, règles et index contextuel",
       "json": "/data/canon.json",
       "markdown": "/data/canon.md",
-      "revision": "e0cb8b5d2acd4181",
-      "date_rp": "17 avril 1298 · 13h00",
-      "updated_at_utc": "2026-12-28T17:36:55+00:00"
+      "revision": "014067dd6f9eea91",
+      "date_rp": "17 avril 1298 · 14h02",
+      "updated_at_utc": "2026-12-28T18:00:54+00:00"
     },
     {
       "resource": "atlas",
       "description": "Territoires, coordonnées, parcelles, structures et réseaux",
       "json": "/data/atlas.json",
       "markdown": "/data/atlas.md",
-      "revision": "e0cb8b5d2acd4181",
-      "date_rp": "17 avril 1298 · 13h00",
-      "updated_at_utc": "2026-12-28T17:36:55+00:00"
+      "revision": "014067dd6f9eea91",
+      "date_rp": "17 avril 1298 · 14h02",
+      "updated_at_utc": "2026-12-28T18:00:54+00:00"
     },
     {
       "resource": "military",
       "description": "Hiérarchie, formations, subdivisions, rangs et audit de consolidation",
       "json": "/data/military.json",
       "markdown": "/data/military.md",
-      "revision": "e0cb8b5d2acd4181",
-      "date_rp": "17 avril 1298 · 13h00",
-      "updated_at_utc": "2026-12-28T17:36:55+00:00"
+      "revision": "014067dd6f9eea91",
+      "date_rp": "17 avril 1298 · 14h02",
+      "updated_at_utc": "2026-12-28T18:00:54+00:00"
     },
     {
       "resource": "links",
       "description": "Registre individuel, noms, états, positions, pertes, refus et journal",
       "json": "/data/links.json",
       "markdown": "/data/links.md",
-      "revision": "e0cb8b5d2acd4181",
-      "date_rp": "17 avril 1298 · 13h00",
-      "updated_at_utc": "2026-12-28T17:36:55+00:00"
+      "revision": "014067dd6f9eea91",
+      "date_rp": "17 avril 1298 · 14h02",
+      "updated_at_utc": "2026-12-28T18:00:54+00:00"
     },
     {
       "resource": "authority",
       "description": "24 catégories, commandes, standards et permissions",
       "json": "/data/authority.json",
       "markdown": "/data/authority.md",
-      "revision": "e0cb8b5d2acd4181",
-      "date_rp": "17 avril 1298 · 13h00",
-      "updated_at_utc": "2026-12-28T17:36:55+00:00"
+      "revision": "014067dd6f9eea91",
+      "date_rp": "17 avril 1298 · 14h02",
+      "updated_at_utc": "2026-12-28T18:00:54+00:00"
     },
     {
       "resource": "projects",
       "description": "Chantiers, responsables, échéances, résultats et obstacles",
       "json": "/data/projects.json",
       "markdown": "/data/projects.md",
-      "revision": "e0cb8b5d2acd4181",
-      "date_rp": "17 avril 1298 · 13h00",
-      "updated_at_utc": "2026-12-28T17:36:55+00:00"
+      "revision": "014067dd6f9eea91",
+      "date_rp": "17 avril 1298 · 14h02",
+      "updated_at_utc": "2026-12-28T18:00:54+00:00"
     },
     {
       "resource": "energy",
       "description": "Mana, Soleils noirs, réserve et infrastructure énergétique",
       "json": "/data/energy.json",
       "markdown": "/data/energy.md",
-      "revision": "e0cb8b5d2acd4181",
-      "date_rp": "17 avril 1298 · 13h00",
-      "updated_at_utc": "2026-12-28T17:36:55+00:00"
+      "revision": "014067dd6f9eea91",
+      "date_rp": "17 avril 1298 · 14h02",
+      "updated_at_utc": "2026-12-28T18:00:54+00:00"
     },
     {
       "resource": "chronology",
       "description": "Jalons canoniques et journal des Liens",
       "json": "/data/chronology.json",
       "markdown": "/data/chronology.md",
-      "revision": "e0cb8b5d2acd4181",
-      "date_rp": "17 avril 1298 · 13h00",
-      "updated_at_utc": "2026-12-28T17:36:55+00:00"
+      "revision": "014067dd6f9eea91",
+      "date_rp": "17 avril 1298 · 14h02",
+      "updated_at_utc": "2026-12-28T18:00:54+00:00"
     },
     {
       "resource": "changelog",
       "description": "Modifications documentaires et canoniques",
       "json": "/data/changelog.json",
       "markdown": "/data/changelog.md",
-      "revision": "e0cb8b5d2acd4181",
-      "date_rp": "17 avril 1298 · 13h00",
-      "updated_at_utc": "2026-12-28T17:36:55+00:00"
+      "revision": "014067dd6f9eea91",
+      "date_rp": "17 avril 1298 · 14h02",
+      "updated_at_utc": "2026-12-28T18:00:54+00:00"
     },
     {
       "resource": "sources",
       "description": "Provenance historique sans identifiants du compte",
       "json": "/data/sources.json",
       "markdown": "/data/sources.md",
-      "revision": "e0cb8b5d2acd4181",
-      "date_rp": "17 avril 1298 · 13h00",
-      "updated_at_utc": "2026-12-28T17:36:55+00:00"
+      "revision": "014067dd6f9eea91",
+      "date_rp": "17 avril 1298 · 14h02",
+      "updated_at_utc": "2026-12-28T18:00:54+00:00"
     },
     {
       "resource": "links-index",
       "description": "Index des pages ciblées du registre des Liens",
       "json": "/data/links-index.json",
       "markdown": "/data/links-index.md",
-      "revision": "e0cb8b5d2acd4181",
-      "date_rp": "17 avril 1298 · 13h00",
-      "updated_at_utc": "2026-12-28T17:36:55+00:00"
+      "revision": "014067dd6f9eea91",
+      "date_rp": "17 avril 1298 · 14h02",
+      "updated_at_utc": "2026-12-28T18:00:54+00:00"
     },
     {
       "resource": "visuals",
       "description": "Index des références visuelles existantes (images hébergées sur le Codex, pas dans le miroir texte)",
       "json": "/data/visuals.json",
       "markdown": "/data/visuals.md",
-      "revision": "e0cb8b5d2acd4181",
-      "date_rp": "17 avril 1298 · 13h00",
-      "updated_at_utc": "2026-12-28T17:36:55+00:00"
+      "revision": "014067dd6f9eea91",
+      "date_rp": "17 avril 1298 · 14h02",
+      "updated_at_utc": "2026-12-28T18:00:54+00:00"
     },
     {
       "resource": "magic",
       "description": "Grimoire des techniques de Rei, règles de mana V3 et registre magique",
       "json": "/data/magic.json",
       "markdown": "/data/magic.md",
-      "revision": "e0cb8b5d2acd4181",
-      "date_rp": "17 avril 1298 · 13h00",
-      "updated_at_utc": "2026-12-28T17:36:55+00:00"
+      "revision": "014067dd6f9eea91",
+      "date_rp": "17 avril 1298 · 14h02",
+      "updated_at_utc": "2026-12-28T18:00:54+00:00"
     },
     {
       "resource": "link-simulation",
       "description": "Règles vérifiées du Lien, de l’Appel et du Rappel ; aucun tirage canonique",
       "json": "/data/link-simulation.json",
       "markdown": "/data/link-simulation.md",
-      "revision": "e0cb8b5d2acd4181",
-      "date_rp": "17 avril 1298 · 13h00",
-      "updated_at_utc": "2026-12-28T17:36:55+00:00"
+      "revision": "014067dd6f9eea91",
+      "date_rp": "17 avril 1298 · 14h02",
+      "updated_at_utc": "2026-12-28T18:00:54+00:00"
     },
     {
       "resource": "equipment",
       "description": "Arsenal, modèles, origines, compatibilité et matériel",
       "json": "/data/equipment.json",
       "markdown": "/data/equipment.md",
-      "revision": "e0cb8b5d2acd4181",
-      "date_rp": "17 avril 1298 · 13h00",
-      "updated_at_utc": "2026-12-28T17:36:55+00:00"
+      "revision": "014067dd6f9eea91",
+      "date_rp": "17 avril 1298 · 14h02",
+      "updated_at_utc": "2026-12-28T18:00:54+00:00"
     },
     {
       "resource": "research",
       "description": "Recherche et expériences, résultats et critères validés",
       "json": "/data/research.json",
       "markdown": "/data/research.md",
-      "revision": "e0cb8b5d2acd4181",
-      "date_rp": "17 avril 1298 · 13h00",
-      "updated_at_utc": "2026-12-28T17:36:55+00:00"
+      "revision": "014067dd6f9eea91",
+      "date_rp": "17 avril 1298 · 14h02",
+      "updated_at_utc": "2026-12-28T18:00:54+00:00"
     },
     {
       "resource": "logistics",
       "description": "Stocks, réseaux et dépendances logistiques",
       "json": "/data/logistics.json",
       "markdown": "/data/logistics.md",
-      "revision": "e0cb8b5d2acd4181",
-      "date_rp": "17 avril 1298 · 13h00",
-      "updated_at_utc": "2026-12-28T17:36:55+00:00"
+      "revision": "014067dd6f9eea91",
+      "date_rp": "17 avril 1298 · 14h02",
+      "updated_at_utc": "2026-12-28T18:00:54+00:00"
     },
     {
       "resource": "worlds",
       "description": "Atlas interdimensionnel, passages, peuples et diplomatie",
       "json": "/data/worlds.json",
       "markdown": "/data/worlds.md",
-      "revision": "e0cb8b5d2acd4181",
-      "date_rp": "17 avril 1298 · 13h00",
-      "updated_at_utc": "2026-12-28T17:36:55+00:00"
+      "revision": "014067dd6f9eea91",
+      "date_rp": "17 avril 1298 · 14h02",
+      "updated_at_utc": "2026-12-28T18:00:54+00:00"
     },
     {
       "resource": "journal",
       "description": "Journal souverain, obligations, échéances et décisions",
       "json": "/data/journal.json",
       "markdown": "/data/journal.md",
-      "revision": "e0cb8b5d2acd4181",
-      "date_rp": "17 avril 1298 · 13h00",
-      "updated_at_utc": "2026-12-28T17:36:55+00:00"
+      "revision": "014067dd6f9eea91",
+      "date_rp": "17 avril 1298 · 14h02",
+      "updated_at_utc": "2026-12-28T18:00:54+00:00"
     },
     {
       "resource": "relations",
       "description": "Relations documentées et chaînes hiérarchiques",
       "json": "/data/relations.json",
       "markdown": "/data/relations.md",
-      "revision": "e0cb8b5d2acd4181",
-      "date_rp": "17 avril 1298 · 13h00",
-      "updated_at_utc": "2026-12-28T17:36:55+00:00"
+      "revision": "014067dd6f9eea91",
+      "date_rp": "17 avril 1298 · 14h02",
+      "updated_at_utc": "2026-12-28T18:00:54+00:00"
     },
     {
       "resource": "bestiary",
       "description": "Espèces, origines, individus et morphologies attestées",
       "json": "/data/bestiary.json",
       "markdown": "/data/bestiary.md",
-      "revision": "e0cb8b5d2acd4181",
-      "date_rp": "17 avril 1298 · 13h00",
-      "updated_at_utc": "2026-12-28T17:36:55+00:00"
+      "revision": "014067dd6f9eea91",
+      "date_rp": "17 avril 1298 · 14h02",
+      "updated_at_utc": "2026-12-28T18:00:54+00:00"
     },
     {
       "resource": "diplomacy",
       "description": "Dossiers diplomatiques et engagements connus",
       "json": "/data/diplomacy.json",
       "markdown": "/data/diplomacy.md",
-      "revision": "e0cb8b5d2acd4181",
-      "date_rp": "17 avril 1298 · 13h00",
-      "updated_at_utc": "2026-12-28T17:36:55+00:00"
+      "revision": "014067dd6f9eea91",
+      "date_rp": "17 avril 1298 · 14h02",
+      "updated_at_utc": "2026-12-28T18:00:54+00:00"
     },
     {
       "resource": "briefing",
       "description": "Briefing MJ compact, faits récents, échéances et questions ouvertes",
       "json": "/data/briefing.json",
       "markdown": "/data/briefing.md",
-      "revision": "e0cb8b5d2acd4181",
-      "date_rp": "17 avril 1298 · 13h00",
-      "updated_at_utc": "2026-12-28T17:36:55+00:00"
+      "revision": "014067dd6f9eea91",
+      "date_rp": "17 avril 1298 · 14h02",
+      "updated_at_utc": "2026-12-28T18:00:54+00:00"
     }
   ],
   "navigation": {
