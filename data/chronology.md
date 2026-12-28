@@ -1,6 +1,6 @@
 # Chronologie
 
-Canon : 17 avril 1298 · 09h29 · révision 4add7d4fccf6088a · actualisation 2026-12-28T15:10:27+00:00. Lecture seule.
+Canon : 17 avril 1298 · 09h41 · révision bdef5df8ebc59f01 · actualisation 2026-12-28T15:25:16+00:00. Lecture seule.
 
 | Date | Événement | Résultat | Source |
 | --- | --- | --- | --- |
@@ -27,6 +27,9 @@ Canon : 17 avril 1298 · 09h29 · révision 4add7d4fccf6088a · actualisation 20
 | 17 avr. 1298 · 09h13–09h19 | Entretien et végétalisation | STD-ROUTE-002, STD-VEG-001 et STD-ARCH-REST-001 actifs ; aucune plantation. | C23 |
 | 17 avr. 1298 · 09h19–09h23 | Dimensionnement hydrique | STD-HYD-001 et projet neuf ouvrages, nominal 12 000 m³/j. | C23 |
 | 17 avr. 1298 · 09h23–09h29 | Réseau hydrique et assainissement | HYD-001 exécuté, neuf ouvrages, six circuits, galeries et sanitaires. Remplissage et contrôles. | C23 |
+| 17 avr. 1298 · 09h29–09h33 | Registre technique et plan directeur | 18,460 km galeries, 67,960 km conduites, 60 m³ stockés ; configurations urbaines proposées, aucun quartier créé. | C23 |
+| 17 avr. 1298 · 09h33–09h36 | Cité militaire et quartiers culturels | Études trilatérales ; 4e parcelle d’entraînement intention souveraine, non exécutée. | C23 |
+| 17 avr. 1298 · 09h36–09h41 | Protocoles cognitifs et compétences | PROTO-COG-001 généralisé, STD-COG-002 et REG-COMP-001 actifs, 0 éveil. | C23 |
 
 ## Journal des Liens
 | Date | Total | Événement | Source |

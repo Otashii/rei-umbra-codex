@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "4add7d4fccf6088a",
-  "codex_version": "7",
-  "updated_at_utc": "2026-12-28T15:10:27+00:00",
-  "date_rp": "17 avril 1298 · 09h29",
+  "revision": "bdef5df8ebc59f01",
+  "codex_version": "8",
+  "updated_at_utc": "2026-12-28T15:25:16+00:00",
+  "date_rp": "17 avril 1298 · 09h41",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -64,7 +64,7 @@
       "name": "Entraînement à temporalité accélérée",
       "state": "À lancer",
       "owners": "Rei / Varek / Draeven / Maeris",
-      "result_and_blocker": "Zone non créée ; gravitation consultée seulement.",
+      "result_and_blocker": "Intention souveraine nouvelle parcelle Entraînement 10 000 km² à 09h33 ; aucune quatrième parcelle matérialisée. Temporalité et gravitation militaires non étudiées.",
       "deadline_rp": null
     },
     {
@@ -99,7 +99,7 @@
       "name": "Diagnostic des consciences",
       "state": "En cours",
       "owners": "Autorité",
-      "result_and_blocker": "4 878 liens ; 20 du Dernier Seuil analysés. 4 conscients, 2 latents, 1 fragmentaire, 13 non détectables.",
+      "result_and_blocker": "4 878 recensés (100%), classification exhaustive non consolidée. 3 suivis prioritaires, PROTO-COG-001 généralisé, STD-COG-002 actif ; 0 nouvel éveil.",
       "deadline_rp": null
     },
     {
@@ -274,21 +274,21 @@
       "name": "BOT-COL-001 · Collecte dans les Confins",
       "state": "En cours",
       "owners": "Issen / Voss",
-      "result_and_blocker": "Issen aux Confins, prélèvements herbacées, graines, plants, boutures et sol, Voss sécurise secteur (Pierres Muettes). Premiers lots espérés avant fin de matinée ; banque encore vide.",
+      "result_and_blocker": "Premiers lots herbacés conditionnés pour transport 09h33, arbres et collecte poursuivis, aucune livraison/stock bancaire confirmé.",
       "deadline_rp": null
     },
     {
       "name": "HYD-001 · Réseau hydrique territorial",
       "state": "En cours",
       "owners": "Trent / Caeldran",
-      "result_and_blocker": "Neuf ouvrages construits, raccordements réalisés, six circuits, 12 000 m³/j et stockage 60 000 m³ nominaux. Remplissage/contrôles potabilité/débits durables, métrés réels des conduites/galeries à consolider.",
+      "result_and_blocker": "Neuf ouvrages construits, 6 circuits ; 60 m³ stockés sur 60 000, nominal 12 000 m³/j, débits et potabilité complète en contrôle ; longueurs globales confirmées, XYZ individuels non communiqués.",
       "deadline_rp": null
     },
     {
       "name": "STD-GAL-001 · Galeries techniques",
       "state": "En cours",
       "owners": "Trent / Caeldran",
-      "result_and_blocker": "Galeries construites ; longueur totale, profils et raccordements détaillés non communiqués. Réseaux royaux protégés.",
+      "result_and_blocker": "18 460 m de galeries (12 840 principales, 5 620 secondaires). Raccordements et conduites : 67 960 m ; profils/XYZ individuels non communiqués.",
       "deadline_rp": null
     },
     {
@@ -306,10 +306,45 @@
       "deadline_rp": null
     },
     {
-      "name": "Plan directeur de la capitale",
-      "state": "À lancer",
+      "name": "PROJ-URB-001 · Cité militaire",
+      "state": "En cours",
       "owners": "Rei / Trent / Caeldran",
-      "result_and_blocker": "Demandé par Caeldran/Trent à 09h29, proposition de quartiers à préparer, aucune nouvelle subdivision créée.",
+      "result_and_blocker": "Trois prévisualisations A/B/C, aucun district créé. Ville civile massive écartée ; quartiers des morts adaptés aux cultures et effectifs actuels.",
+      "deadline_rp": null
+    },
+    {
+      "name": "PROJ-ARCH-KAE",
+      "state": "En cours",
+      "owners": "Trent / représentants kaelrathis",
+      "result_and_blocker": "Étude lancée, prototypes morphologie, mobilier et culture ; ni standard ni quartier construit.",
+      "deadline_rp": null
+    },
+    {
+      "name": "PROJ-ARCH-NHK",
+      "state": "En cours",
+      "owners": "Caeldran / Maeris",
+      "result_and_blocker": "Étude lancée, reconstitution à partir de souvenirs/vestiges ; ni standard ni quartier construit.",
+      "deadline_rp": null
+    },
+    {
+      "name": "PROJ-ARCH-ORC",
+      "state": "En cours",
+      "owners": "Trent / Gorvakh",
+      "result_and_blocker": "Étude lancée, traditions claniques et morphologie ; ni standard ni quartier construit.",
+      "deadline_rp": null
+    },
+    {
+      "name": "REG-COMP-001 · Recensement des compétences",
+      "state": "En cours",
+      "owners": "Autorité / Trent",
+      "result_and_blocker": "Registre actif et premier extrait 11 noms ; consolidation historique progressive, aucun éveil ni affectation forcée.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Gestion territoriale des déchets",
+      "state": "À lancer",
+      "owners": "Trent / Caeldran / Issen",
+      "result_and_blocker": "Faisabilité étudiée ; aucun standard ou centre activé, micro-organismes nécessaires au compost.",
       "deadline_rp": null
     }
   ],

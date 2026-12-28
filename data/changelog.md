@@ -1,6 +1,6 @@
 # Historique des modifications
 
-Canon : 17 avril 1298 · 09h29 · révision 4add7d4fccf6088a · actualisation 2026-12-28T15:10:27+00:00. Lecture seule.
+Canon : 17 avril 1298 · 09h41 · révision bdef5df8ebc59f01 · actualisation 2026-12-28T15:25:16+00:00. Lecture seule.
 
 | Date RP | Version | Événement | Type |
 | --- | --- | --- | --- |
@@ -11,6 +11,7 @@ Canon : 17 avril 1298 · 09h29 · révision 4add7d4fccf6088a · actualisation 20
 | 17 avril 1298 · 08h49 | 05 | PAL-CART-001 et STD-CART-001 ; DEL-CART-001 ; REG-PROJ-001 ; STD-TERR-002. Copie des vraies commandes dans Autorité. Préparation miroir GitHub. Banque des 47 visuels V15.1 et plan de masse historique. | Canon + documentation |
 | 17 avril 1298 · 09h09 | 06 | 18 commandes ; BOT-001, BOT-001-BAN et réseau RTE-001–010 confirmés ; standards routes/lampes et botanique, délégation Issen, programme prêt sans spécimens. Outils Atlas. | Canon + documentation |
 | 17 avril 1298 · 09h29 | 07 | 19 commandes ; 10 standards et 1 registre ; réseau routier 63,187 km mesuré, 9 ouvrages hydriques et 6 circuits construits, galeries et sanitaires, collecte Issen en cours. Aucun métrage non communiqué inventé. | Canon + documentation |
+| 17 avril 1298 · 09h41 | 08 | 9 commandes, REG-TECH-001, 18 460m galeries, 67 960m conduites et 60m³ d’eau ; projets culturels, PROTO-COG-001, STD-COG-002 et REG-COMP-001. Centre de commandement, 3D, réseaux, fiches, audit. | Canon + documentation |
 
 | Date RP | Registre militaire |
 | --- | --- |

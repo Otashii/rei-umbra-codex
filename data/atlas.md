@@ -1,6 +1,6 @@
 # Atlas souverain
 
-Canon : 17 avril 1298 · 09h29 · révision 4add7d4fccf6088a · actualisation 2026-12-28T15:10:27+00:00. Lecture seule.
+Canon : 17 avril 1298 · 09h41 · révision bdef5df8ebc59f01 · actualisation 2026-12-28T15:25:16+00:00. Lecture seule.
 
 ## Territoire
 | Parcelle | Centre X | Centre Y | Bornes X | Bornes Y | km² |
@@ -222,6 +222,8 @@ Canon : 17 avril 1298 · 09h29 · révision 4add7d4fccf6088a · actualisation 20
 | 17 avril 1298 · 09h29 | N | AMÉNAGÉ | Chalet Nerys sanitaire installé, surface 252 m² préservée. Eau chaude après validation locale. |
 | 17 avril 1298 · 09h29 | X5 | AMÉNAGÉ | Maison aethérienne I adaptée sans changement de surface 80 m². |
 | 17 avril 1298 · 09h29 | R0 | AMÉNAGÉ | Appartements résidentiels identifiés adaptés sans transformer salles historiques, archives ni salon Maeris. |
+| 17 avril 1298 · 09h33 | REG-TECH-001 | MÉTRÉS CONFIRMÉS | 18 460 m de galeries (12 840 principales / 5 620 secondaires) ; 67 960 m de conduites. Stock hydrique 60/60 000 m³. Tracés individuels non communiqués. |
+| 17 avril 1298 · 09h33 | PROJ-URB-001 | PRÉVISUALISATION | Trois configurations enregistrées ; ville civile massive mise en retrait, aucun district créé. |
 
 
 [Plan original PDF historique](/atlas-original.pdf) · [Plan de masse PNG historique](/citadelle-original.png)
@@ -276,7 +278,7 @@ Banque (incluse dans 48 ha) : {"area_ha":2,"center_x":-1300,"center_y":1250,"com
 Les longueurs individuelles sont attestées à 09h13 ; coordonnées des nouveaux tracés et décompte des lampadaires non communiqués. Ne pas inventer.
 
 ## Réseau hydrique territorial — construit
-**12 000 m³/j et 60 000 m³ nominaux ; débits durables, volumes réels et métrés linéaires non communiqués.**
+**12 000 m³/j et 60 000 m³ nominaux ; 60 m³ stockés au dernier relevé. Débits durables et coordonnées individuelles non communiqués.**
 
 | ID | Installation | X (m) | Y (m) | largeur (m) | longueur (m) | Exploitation |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -306,7 +308,7 @@ Les longueurs individuelles sont attestées à 09h13 ; coordonnées des nouveaux
 | Artisanat | 1800 | 9000 |
 | Chalet / montagne | 200 | 1000 |
 
-Galeries : {"additional_access":"Intersections","central_passage_width_m":2.6,"compartments":"Eau propre, assainissement, énergie supérieure isolée","drainage":"Indépendant","incident_containment":"Automatique","maintenance_access_spacing_m":100,"measured_linear_length_m":null,"outside_height_m":3.6,"outside_width_m":6,"royal_circuits":"Préservés, pas de contournement des protections","secondary_dimensions":"Adaptatives","ventilation_light":"Automatiques"}
+Galeries : {"additional_access":"Intersections","central_passage_width_m":2.6,"compartments":"Eau propre, assainissement, énergie supérieure isolée","drainage":"Indépendant","incident_containment":"Automatique","main_length_m":12840,"maintenance_access_spacing_m":100,"measured_linear_length_m":18460,"outside_height_m":3.6,"outside_width_m":6,"royal_circuits":"Préservés, pas de contournement des protections","secondary_dimensions":"Adaptatives","secondary_length_m":5620,"ventilation_light":"Automatiques"}
 
 Raccordements : {"Casernes":"Réalisé","Chalet Nerys":"Réalisé","Complexe botanique":"Réalisé","Entrepôts alimentaires":"Réalisé","Forges et ateliers":"Réalisé","Jardins d’Issen":"Réalisé","Laboratoire biologique":"Réalisé","Laboratoire spirituel":"Réalisé","Maison aethérienne I":"Réalisé","Palais royal":"Réalisé","Sanctuaires":"Raccordement périphérique sécurisé","Écuries":"Réalisé"}
 

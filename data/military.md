@@ -1,6 +1,6 @@
 # Registre militaire consolidé
 
-Canon : 17 avril 1298 · 09h29 · révision 4add7d4fccf6088a · actualisation 2026-12-28T15:10:27+00:00. Lecture seule.
+Canon : 17 avril 1298 · 09h41 · révision bdef5df8ebc59f01 · actualisation 2026-12-28T15:25:16+00:00. Lecture seule.
 
 ## Chaîne hiérarchique
 | Nom | Fonction | Autorité | Rang / statut |
@@ -341,4 +341,30 @@ Rangs : Non ventilé.
 
 ## Commande HRP de consolidation (non exécutée)
 (HRP : audit de consolidation canonique, sans avancer le temps, sans créer de Lien, modifier une affectation ni inventer d’historique. Consulte le registre du Codex et les TXT. Pour les données réellement absentes, procède à une consultation de l’Autorité de Nécropole / diagnostic des Liens et établis les rangs de référence actuels, en distinguant rang de puissance et grade. Réconcilie les 4 878 Liens actifs par armée → corps → subdivision → rôle → rang → espèce → affectation individuelle, avec ID existants, chefs, seconds, pertes et transferts. Ventile les 1 723 Kaelrathis, les 76 bannières, les 66 Orcs du Sanctuaire déjà affectés (45 E et 21 D ; provenance seule) et les quatre pertes orques de rang manquant ; précise les deux pertes de Korr, Maeris, les 4 chevaux, les 20 SAR-DS et le bilan des fouisseurs (37/38). Vérifie les totaux de chaque ligne et somme générale, sans compter deux fois les montures, réserves, transferts et morts nommés. Fournis une réponse structurée en tableaux Markdown ou JSON avec date RP et corrections explicites.)
+
+
+## REG-COMP-001 — compétences attestées
+Premier extrait de 11 individus ; fiches RP créées pour tous mais inventaire réel non exhaustif. Aptitudes inconnues ≠ inexistantes. Aucune extraction forcée ou réaffectation automatique.
+| Nom | Compétences | Source |
+| --- | --- | --- |
+| Issen | Agriculture, Jardinage, Cultures en terrasses | C23 09h39–09h41 · Premier extrait attesté |
+| Oruhn Kes | Charpente, Assemblages, Construction, Retranchements | C23 09h39–09h41 · Premier extrait attesté |
+| Dhorim Barvek | Forge militaire, Métallurgie, Travaux de sape | C23 09h39–09h41 · Premier extrait attesté |
+| Maelor Trent | Ingénierie, Conception technique | C23 09h39–09h41 · Premier extrait attesté |
+| Caeldran | Architecture, Construction | C23 09h39–09h41 · Premier extrait attesté |
+| Hadrik Pell | Génie militaire, Fortifications, Machines | C23 09h39–09h41 · Premier extrait attesté |
+| Kareth Voss | Stratégie, Commandement militaire | C23 09h39–09h41 · Premier extrait attesté |
+| Methaïs Keluun | Sécurisation d’installations, Escorte, Procédures d’urgence | C23 09h39–09h41 · Premier extrait attesté |
+| Tharvek Sorn | Commandement, Protection d’installations, Administration militaire | C23 09h39–09h41 · Premier extrait attesté |
+| Dren Vask | Reconnaissance, Infiltration | C23 09h39–09h41 · Premier extrait attesté |
+| Varek | Stratégie, Commandement des armées | C23 09h39–09h41 · Premier extrait attesté |
+
+
+## PROTO-COG-001 — suivis prioritaires
+Surveillance même hors domaine ; restauration native uniquement dans Nécropole. Identité/autonomie préservées, aucun éveil forcé, notification souveraine immédiate.
+| ID | État | Activité cognitive | Restauration | Réponse volontaire |
+| --- | --- | --- | --- | --- |
+| SAR-DS-005 | Fragmentaire | Discontinue | Compatible, ciblée engagée | Absente |
+| SAR-DS-009 | Latente | Intermittente spontanée | Compatible, observation/stabilisation | Absente |
+| SAR-DS-017 | Latente | Faible, stable | Conditionnelle | Absente |
 

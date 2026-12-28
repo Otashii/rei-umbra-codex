@@ -1,6 +1,6 @@
 # Projets et chantiers
 
-Canon : 17 avril 1298 · 09h29 · révision 4add7d4fccf6088a · actualisation 2026-12-28T15:10:27+00:00. Lecture seule.
+Canon : 17 avril 1298 · 09h41 · révision bdef5df8ebc59f01 · actualisation 2026-12-28T15:25:16+00:00. Lecture seule.
 
 | Projet | État | Responsables | Résultats / obstacles | Échéance |
 | --- | --- | --- | --- | --- |
@@ -11,12 +11,12 @@ Canon : 17 avril 1298 · 09h29 · révision 4add7d4fccf6088a · actualisation 20
 | Complexe botanique BOT-001 | Terminé | Issen / Rei | 48 ha créés ; neuf secteurs, infrastructures opérationnelles et temporalité ×1. Cultures absentes ; expérimentation distincte. | Non attesté |
 | Banque centrale BOT-001-BAN | Terminé | Issen | 2 ha inclus dans BOT-001 ; conservation active, stock 0 ; registre opérationnel. | Non attesté |
 | Végétalisation / reboisement | En cours | Issen / Serya / Mirelya | STD-VEG-001 actif, 4 profils ; plantations en attente des stocks, aucun végétal créé. | Non attesté |
-| Entraînement à temporalité accélérée | À lancer | Rei / Varek / Draeven / Maeris | Zone non créée ; gravitation consultée seulement. | Non attesté |
+| Entraînement à temporalité accélérée | À lancer | Rei / Varek / Draeven / Maeris | Intention souveraine nouvelle parcelle Entraînement 10 000 km² à 09h33 ; aucune quatrième parcelle matérialisée. Temporalité et gravitation militaires non étudiées. | Non attesté |
 | Zone d’essais destructifs | À lancer | Rei | Confinement et restauration à étudier ; installation non créée. | Non attesté |
 | Délégation technique | En cours | Rei / Trent / Caeldran | DEL-CART-001 Trent et Caeldran (conception/simulation, pas construction) ; DEL-BOT-001 Issen pour BOT-001 (gestion, profils validés, suspension ; pas de sous-délégation). | Non attesté |
 | Éclairage et réseau routier | En cours | Trent / Caeldran | 63,187 km mesurés, REG-ROUTE-001 actif, STD-ROUTE-002 appliqué ; intersections, ouvrages secondaires et décompte lampadaires à consolider. | Non attesté |
 | Aménagement urbain | En cours | Trent / Caeldran | Trent/Caeldran peuvent préparer les propositions cartographiques ; REG-PROJ-001 actif ; aucun quartier nouveau créé. | Non attesté |
-| Diagnostic des consciences | En cours | Autorité | 4 878 liens ; 20 du Dernier Seuil analysés. 4 conscients, 2 latents, 1 fragmentaire, 13 non détectables. | Non attesté |
+| Diagnostic des consciences | En cours | Autorité | 4 878 recensés (100%), classification exhaustive non consolidée. 3 suivis prioritaires, PROTO-COG-001 généralisé, STD-COG-002 actif ; 0 nouvel éveil. | Non attesté |
 | Laboratoire spirituel | En cours | Halvek / Falko / Sept Cercles | ×10 ; ~92 h simulées à 08 h. Modèle Sarthak authentique indisponible. | Non attesté |
 | Protection multicouche | En cours | Spécialistes spirituels | Piste à expérimenter ; modification des vrais liens sur validation seulement. | Non attesté |
 | Sanctuaire des Soleils noirs | En cours | Falko / Halvek | 1 socle actif, 1 expérimental à vide, 8 restants. 197,3 unités. | Non attesté |
@@ -41,11 +41,16 @@ Canon : 17 avril 1298 · 09h29 · révision 4add7d4fccf6088a · actualisation 20
 | Registre dynamique des projets architecturaux et territoriaux | Terminé | Rei / Trent / Caeldran | REG-PROJ-001 actif, état de validation, métrés et versions synchronisés avec Atlas. Les projets physiques nécessitent toujours validation. | Non attesté |
 | PROJ-BOT-EXP-001 | En cours | Issen | Huit groupes prêts ; premiers lots en attente des prélèvements BOT-COL-001, aucun coefficient validé sur plantes. | Non attesté |
 | Automatisation des récoltes | À lancer | Issen / Trent | Récolte, tri et plantation nécessitent dispositifs ; aucun cycle lancé. | Non attesté |
-| BOT-COL-001 · Collecte dans les Confins | En cours | Issen / Voss | Issen aux Confins, prélèvements herbacées, graines, plants, boutures et sol, Voss sécurise secteur (Pierres Muettes). Premiers lots espérés avant fin de matinée ; banque encore vide. | Non attesté |
-| HYD-001 · Réseau hydrique territorial | En cours | Trent / Caeldran | Neuf ouvrages construits, raccordements réalisés, six circuits, 12 000 m³/j et stockage 60 000 m³ nominaux. Remplissage/contrôles potabilité/débits durables, métrés réels des conduites/galeries à consolider. | Non attesté |
-| STD-GAL-001 · Galeries techniques | En cours | Trent / Caeldran | Galeries construites ; longueur totale, profils et raccordements détaillés non communiqués. Réseaux royaux protégés. | Non attesté |
+| BOT-COL-001 · Collecte dans les Confins | En cours | Issen / Voss | Premiers lots herbacés conditionnés pour transport 09h33, arbres et collecte poursuivis, aucune livraison/stock bancaire confirmé. | Non attesté |
+| HYD-001 · Réseau hydrique territorial | En cours | Trent / Caeldran | Neuf ouvrages construits, 6 circuits ; 60 m³ stockés sur 60 000, nominal 12 000 m³/j, débits et potabilité complète en contrôle ; longueurs globales confirmées, XYZ individuels non communiqués. | Non attesté |
+| STD-GAL-001 · Galeries techniques | En cours | Trent / Caeldran | 18 460 m de galeries (12 840 principales, 5 620 secondaires). Raccordements et conduites : 67 960 m ; profils/XYZ individuels non communiqués. | Non attesté |
 | Équipements sanitaires résidentiels | Terminé | Rei / Autorité | Chalet, Maison I et appartements résidentiels adaptés ; eau chaude disponible après validation locale potabilité/évacuation. | Non attesté |
 | Bains publics, lavoirs, toilettes collectives, fontaines | À lancer | Rei / Trent / Caeldran | STD-PUB-001 à -004 enregistrés, aucun bâtiment créé. | Non attesté |
-| Plan directeur de la capitale | À lancer | Rei / Trent / Caeldran | Demandé par Caeldran/Trent à 09h29, proposition de quartiers à préparer, aucune nouvelle subdivision créée. | Non attesté |
+| PROJ-URB-001 · Cité militaire | En cours | Rei / Trent / Caeldran | Trois prévisualisations A/B/C, aucun district créé. Ville civile massive écartée ; quartiers des morts adaptés aux cultures et effectifs actuels. | Non attesté |
+| PROJ-ARCH-KAE | En cours | Trent / représentants kaelrathis | Étude lancée, prototypes morphologie, mobilier et culture ; ni standard ni quartier construit. | Non attesté |
+| PROJ-ARCH-NHK | En cours | Caeldran / Maeris | Étude lancée, reconstitution à partir de souvenirs/vestiges ; ni standard ni quartier construit. | Non attesté |
+| PROJ-ARCH-ORC | En cours | Trent / Gorvakh | Étude lancée, traditions claniques et morphologie ; ni standard ni quartier construit. | Non attesté |
+| REG-COMP-001 · Recensement des compétences | En cours | Autorité / Trent | Registre actif et premier extrait 11 noms ; consolidation historique progressive, aucun éveil ni affectation forcée. | Non attesté |
+| Gestion territoriale des déchets | À lancer | Trent / Caeldran / Issen | Faisabilité étudiée ; aucun standard ou centre activé, micro-organismes nécessaires au compost. | Non attesté |
 
 

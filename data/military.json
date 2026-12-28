@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "4add7d4fccf6088a",
-  "codex_version": "7",
-  "updated_at_utc": "2026-12-28T15:10:27+00:00",
-  "date_rp": "17 avril 1298 · 09h29",
+  "revision": "bdef5df8ebc59f01",
+  "codex_version": "8",
+  "updated_at_utc": "2026-12-28T15:25:16+00:00",
+  "date_rp": "17 avril 1298 · 09h41",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -2616,6 +2616,163 @@
       "conscience": "Non renseignée"
     }
   ],
+  "competency_registry": {
+    "id": "REG-COMP-001",
+    "source": "C23 09h39–09h41",
+    "total_fiches_in_rp": 4878,
+    "classifications": [
+      "Historique attestée",
+      "Observée",
+      "Déclarée",
+      "En apprentissage",
+      "Non attestée"
+    ],
+    "entries": [
+      {
+        "name": "Issen",
+        "skills": [
+          "Agriculture",
+          "Jardinage",
+          "Cultures en terrasses"
+        ],
+        "source": "C23 09h39–09h41 · Premier extrait attesté"
+      },
+      {
+        "name": "Oruhn Kes",
+        "skills": [
+          "Charpente",
+          "Assemblages",
+          "Construction",
+          "Retranchements"
+        ],
+        "source": "C23 09h39–09h41 · Premier extrait attesté"
+      },
+      {
+        "name": "Dhorim Barvek",
+        "skills": [
+          "Forge militaire",
+          "Métallurgie",
+          "Travaux de sape"
+        ],
+        "source": "C23 09h39–09h41 · Premier extrait attesté"
+      },
+      {
+        "name": "Maelor Trent",
+        "skills": [
+          "Ingénierie",
+          "Conception technique"
+        ],
+        "source": "C23 09h39–09h41 · Premier extrait attesté"
+      },
+      {
+        "name": "Caeldran",
+        "skills": [
+          "Architecture",
+          "Construction"
+        ],
+        "source": "C23 09h39–09h41 · Premier extrait attesté"
+      },
+      {
+        "name": "Hadrik Pell",
+        "skills": [
+          "Génie militaire",
+          "Fortifications",
+          "Machines"
+        ],
+        "source": "C23 09h39–09h41 · Premier extrait attesté"
+      },
+      {
+        "name": "Kareth Voss",
+        "skills": [
+          "Stratégie",
+          "Commandement militaire"
+        ],
+        "source": "C23 09h39–09h41 · Premier extrait attesté"
+      },
+      {
+        "name": "Methaïs Keluun",
+        "skills": [
+          "Sécurisation d’installations",
+          "Escorte",
+          "Procédures d’urgence"
+        ],
+        "source": "C23 09h39–09h41 · Premier extrait attesté"
+      },
+      {
+        "name": "Tharvek Sorn",
+        "skills": [
+          "Commandement",
+          "Protection d’installations",
+          "Administration militaire"
+        ],
+        "source": "C23 09h39–09h41 · Premier extrait attesté"
+      },
+      {
+        "name": "Dren Vask",
+        "skills": [
+          "Reconnaissance",
+          "Infiltration"
+        ],
+        "source": "C23 09h39–09h41 · Premier extrait attesté"
+      },
+      {
+        "name": "Varek",
+        "skills": [
+          "Stratégie",
+          "Commandement des armées"
+        ],
+        "source": "C23 09h39–09h41 · Premier extrait attesté"
+      }
+    ],
+    "note": "Premier extrait de 11 individus ; fiches RP créées pour tous mais inventaire réel non exhaustif. Aptitudes inconnues ≠ inexistantes. Aucune extraction forcée ou réaffectation automatique."
+  },
+  "cognitive_diagnostics": {
+    "id": "PROTO-COG-001",
+    "source": "C23 09h33–09h39",
+    "entries": [
+      {
+        "id": "SAR-DS-005",
+        "status": "Fragmentaire",
+        "role": "Infanterie légère",
+        "position": "Salle supérieure du Dernier Seuil",
+        "identity": "Préservée",
+        "memory": "Fragmentée, cohésion améliorée",
+        "activity": "Discontinue",
+        "voluntary_response": "Absente",
+        "restoration": "Compatible, ciblée engagée",
+        "source": "C23 09h33–09h37"
+      },
+      {
+        "id": "SAR-DS-009",
+        "status": "Latente",
+        "role": "Cuirassé lourd",
+        "position": "Salle supérieure du Dernier Seuil",
+        "identity": "Préservée",
+        "memory": "Présente",
+        "activity": "Intermittente spontanée",
+        "voluntary_response": "Absente",
+        "restoration": "Compatible, observation/stabilisation",
+        "source": "C23 09h33–09h37"
+      },
+      {
+        "id": "SAR-DS-017",
+        "status": "Latente",
+        "role": "Infanterie légère",
+        "position": "Galerie inférieure du Dernier Seuil",
+        "identity": "Préservée",
+        "memory": "Détectée",
+        "activity": "Faible, stable",
+        "voluntary_response": "Absente",
+        "restoration": "Conditionnelle",
+        "source": "C23 09h33–09h37"
+      }
+    ],
+    "covered": 4878,
+    "recensed_pct": 100,
+    "fully_classified": false,
+    "new_awakenings": 0,
+    "note": "Surveillance même hors domaine ; restauration native uniquement dans Nécropole. Identité/autonomie préservées, aucun éveil forcé, notification souveraine immédiate."
+  },
   "sources": {
     "voss": "AUDIT_LIENS_VOSS_ET_AFFECTATIONS_09_04_1298_21H55.txt — 9 avril 1298 21h55",
     "v11": "ETAT_NECROPOLE_01_AVRIL_1298_20H32_V11_REGISTRE_MAITRE_AUDITE.pdf — 1 avril 1298 20h32",

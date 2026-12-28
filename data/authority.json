@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "4add7d4fccf6088a",
-  "codex_version": "7",
-  "updated_at_utc": "2026-12-28T15:10:27+00:00",
-  "date_rp": "17 avril 1298 · 09h29",
+  "revision": "bdef5df8ebc59f01",
+  "codex_version": "8",
+  "updated_at_utc": "2026-12-28T15:25:16+00:00",
+  "date_rp": "17 avril 1298 · 09h41",
   "mode": "lecture seule",
   "rules": "CONSULTÉ ne signifie pas ACTIF. Les standards créés sans secteur désigné ne s’appliquent pas globalement.",
   "categories": [
@@ -3520,6 +3520,197 @@
       "historical": false,
       "copy_text": "Autorité de Nécropole, intégration aux standards architecturaux d'une proposition automatique de raccordement aux réseaux routiers, hydriques, énergétiques et d'assainissement, dimensionnement selon les besoins, protection des infrastructures existantes, prévisualisation cartographique et validation souveraine avant exécution.",
       "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-162",
+      "group": "Registres, urbanisme et conscience du 17 avril",
+      "name": "Créer registre intégral des réseaux techniques",
+      "status": "ACTIF / ENREGISTRÉ",
+      "detail": "REG-TECH-001 ; 18 460 m galeries et 67 960 m conduites mesurés. Stock 60 m³ ; potabilité/débits durables, coordonnées individuelles et métrés énergétiques à consolider.",
+      "source": "C23 09h29–09h33",
+      "category_ids": [
+        "01",
+        "15",
+        "18",
+        "21"
+      ],
+      "topics": [
+        "territoire",
+        "architecture",
+        "automatisation",
+        "energie"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un registre dynamique intégral des réseaux techniques, identification individuelle des galeries, conduites, centrales, réservoirs, accès, raccordements et circuits énergétiques, coordonnées tridimensionnelles, métrés exacts, capacités, pressions, débits, volumes disponibles, état opérationnel et synchronisation avec l'Atlas dynamique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-163",
+      "group": "Registres, urbanisme et conscience du 17 avril",
+      "name": "Étudier plan directeur urbain",
+      "status": "CONSULTÉ / ENREGISTRÉ",
+      "detail": "PROJ-URB-001 : A concentrique 50,27 km², B quadrillée 64 km², C polycentrique 100 km² ; aucun district créé. Projet civil massif mis en retrait pour cité des morts.",
+      "source": "C23 09h29–09h33",
+      "category_ids": [
+        "01",
+        "03",
+        "21"
+      ],
+      "topics": [
+        "territoire",
+        "architecture"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude de faisabilité et prévisualisation d'un plan directeur urbain autour de la citadelle royale, organisation hiérarchique des quartiers résidentiels, militaires, administratifs, commerciaux, artisanaux, culturels et récréatifs, préservation des infrastructures existantes, intégration des réseaux techniques, réserves d'extension et présentation de plusieurs configurations métriques sans construction.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-164",
+      "group": "Registres, urbanisme et conscience du 17 avril",
+      "name": "Étudier gestion et traitement des déchets",
+      "status": "CONSULTÉ",
+      "detail": "Tri, compostage conditionnel, recyclage natif/importé, confinement dangereux, protection sols/nappes, exclusion absolue dépouilles et morts liés. Aucun standard ou centre construit.",
+      "source": "C23 09h29–09h33",
+      "category_ids": [
+        "04",
+        "06",
+        "13",
+        "18"
+      ],
+      "topics": [
+        "geologie",
+        "biologie",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude de faisabilité d'un standard territorial de collecte, tri, stockage, recyclage et traitement des déchets domestiques, agricoles et artisanaux, compostage des matières végétales compatibles, séparation des substances dangereuses, exclusion absolue des dépouilles et morts liés, protection des sols et des ressources hydriques.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-165",
+      "group": "Registres, urbanisme et conscience du 17 avril",
+      "name": "Consulter registre dynamique cognitif",
+      "status": "CONSULTÉ",
+      "detail": "4 878 recensés (100%), classification approfondie en cours. SAR-DS-005 cohésion améliorée, 009 activité intermittente, 017 stable. 0 éveil, 0 perte, 0 rappel critique.",
+      "source": "C23 09h33–09h36",
+      "category_ids": [
+        "12",
+        "13",
+        "20"
+      ],
+      "topics": [
+        "esprit",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, consultation du registre dynamique cognitif, état d'avancement du diagnostic individuel des morts liés, classification des consciences actives, latentes, fragmentaires et non détectables, résultats de la restauration cognitive permanente, identification des évolutions et nouveaux éveils confirmés.",
+      "copy_kind": "Originale (formulation MJ)"
+    },
+    {
+      "id": "AU-166",
+      "group": "Registres, urbanisme et conscience du 17 avril",
+      "name": "Approfondir trois diagnostics cognitifs",
+      "status": "ACTIF / EXÉCUTÉ",
+      "detail": "PROTO-COG-001 : 005 fragmentaire restauration ciblée compatible ; 009 latente observation/stabilisation ; 017 latente restauration conditionnelle. Identités préservées, aucune réponse volontaire ni éveil.",
+      "source": "C23 09h36–09h37",
+      "category_ids": [
+        "12",
+        "13",
+        "18"
+      ],
+      "topics": [
+        "esprit",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, approfondissement du diagnostic cognitif des individus SAR-DS-005, SAR-DS-009 et SAR-DS-017, observation des évolutions spontanées, restauration des structures mémorielles existantes, préservation de l'identité, absence de stimulation coercitive et notification souveraine immédiate de tout éveil confirmé.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-167",
+      "group": "Registres, urbanisme et conscience du 17 avril",
+      "name": "Généraliser PROTO-COG-001",
+      "status": "ACTIF / EXÉCUTÉ",
+      "detail": "4 878 surveillés, futurs inclus, latent/fragmentaire suivi individualisé. Surveillance externe, restauration native dans Nécropole seulement, notifications, autonomie, 0 mana/h.",
+      "source": "C23 09h37–09h39",
+      "category_ids": [
+        "12",
+        "13",
+        "18",
+        "20"
+      ],
+      "topics": [
+        "esprit",
+        "automatisation",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, généralisation permanente du protocole PROTO-COG-001 à l'ensemble des morts liés actuels et futurs présentant une conscience latente ou fragmentaire, diagnostic individualisé, restauration cognitive compatible, préservation de l'identité, observation des évolutions spontanées et notification souveraine immédiate de tout éveil confirmé.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-168",
+      "group": "Registres, urbanisme et conscience du 17 avril",
+      "name": "Étudier environnement favorable aux consciences",
+      "status": "CONSULTÉ",
+      "detail": "Interactions, métiers, langue, culture et autonomie potentiellement favorables, aucun éveil garanti et aucune extraction forcée.",
+      "source": "C23 09h37–09h39",
+      "category_ids": [
+        "06",
+        "12",
+        "13",
+        "14"
+      ],
+      "topics": [
+        "esprit",
+        "savoir",
+        "biologie"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude de faisabilité d'un environnement favorable à la restauration cognitive naturelle des morts liés, influence des interactions sociales, des activités familières, des stimuli sensoriels et des environnements culturels, préservation de l'autonomie et exclusion de toute modification artificielle de la personnalité.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-169",
+      "group": "Registres, urbanisme et conscience du 17 avril",
+      "name": "Créer accompagnement cognitif naturel",
+      "status": "ACTIF / ENREGISTRÉ",
+      "detail": "STD-COG-002, réactions spontanées, activités et culture individualisées, autonomie, pas modification souvenirs ni coercition, notifications, aucun changement d’affectation sans autorisation.",
+      "source": "C23 09h39–09h41",
+      "category_ids": [
+        "12",
+        "13",
+        "18"
+      ],
+      "topics": [
+        "esprit",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent d'accompagnement cognitif naturel, observation des réactions spontanées aux environnements familiers, activités professionnelles, interactions sociales et stimuli culturels, adaptation individualisée, respect de l'autonomie, exclusion de toute stimulation coercitive et enregistrement des résultats dans le registre cognitif.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-170",
+      "group": "Registres, urbanisme et conscience du 17 avril",
+      "name": "Créer registre dynamique des compétences",
+      "status": "ACTIF / ENREGISTRÉ",
+      "detail": "REG-COMP-001, 4 878 fiches théoriques, 11 entrées attestées dans premier extrait, historique/observé/déclaré/apprentissage/non attesté, aucune extraction ou affectation automatique.",
+      "source": "C23 09h39–09h41",
+      "category_ids": [
+        "12",
+        "14",
+        "15",
+        "18"
+      ],
+      "topics": [
+        "esprit",
+        "savoir",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un registre dynamique des compétences civiles, artisanales, culturelles et militaires attestées des morts liés, distinction des connaissances historiques confirmées et des aptitudes inconnues, intégration des déclarations volontaires et des compétences observées, exclusion de toute extraction mémorielle forcée.",
+      "copy_kind": "Originale"
     }
   ],
   "standards": [
@@ -3731,7 +3922,7 @@
       "related_commands": [
         "AU-082"
       ],
-      "scope": "Non invasive, pas d’éveil forcé, identité et autonomie préservées, existants et futurs compatibles.",
+      "scope": "Non invasive, pas d’éveil forcé, identité et autonomie préservées, existants et futurs compatibles. PROTO-COG-001 étendu 09h37–09h39 ; STD-COG-002 complète, aucun éveil garanti.",
       "copy_text": "Autorité de Nécropole, création et activation permanente du standard de restauration cognitive progressive, naturelle et non invasive des consciences latentes et fragmentaires, préservation de l'identité et de l'autonomie individuelle, application aux morts liés existants et futurs compatibles.",
       "copy_kind": "Originale"
     },
@@ -3944,7 +4135,7 @@
         "AU-100",
         "AU-101"
       ],
-      "scope": "Morts liés, diagnostics, résultats et alertes ; aucun nouvel éveil déduit.",
+      "scope": "Morts liés, diagnostics, résultats et alertes ; aucun nouvel éveil déduit. REG-COMP-001 créé 09h39–09h41, compétences et diagnostics reliés.",
       "copy_text": "Autorité de Nécropole, création d'un registre dynamique des états cognitifs des morts liés, actualisation automatique selon les résultats des diagnostics, conservation de l'historique individuel et signalement des nouveaux éveils confirmés.",
       "copy_kind": "Originale"
     },
@@ -4260,6 +4451,63 @@
         "AU-160"
       ],
       "copy_text": "Autorité de Nécropole, création des standards architecturaux de bains publics, lavoirs, sanitaires collectifs et fontaines publiques, capacités personnalisables, hygiène, ventilation, régulation thermique, filtration, raccordements hydriques, assainissement et entretien natif, enregistrement sans matérialisation immédiate.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "REG-TECH-001",
+      "name": "Registre dynamique des réseaux techniques",
+      "type": "Protocole permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Identifiants GAL/HYD/POT/AGR/ART/DOM/IND/PLU/ENR/ACC/RAC, métrés, pression, capacités, historique, Atlas. 18 460m galeries, 67 960m conduites ; données individuelles à consolider.",
+      "category": "Architecture / mémoire",
+      "source": "C23 09h29–09h41",
+      "related_commands": [
+        "AU-162"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un registre dynamique intégral des réseaux techniques, identification individuelle des galeries, conduites, centrales, réservoirs, accès, raccordements et circuits énergétiques, coordonnées tridimensionnelles, métrés exacts, capacités, pressions, débits, volumes disponibles, état opérationnel et synchronisation avec l'Atlas dynamique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "PROTO-COG-001",
+      "name": "Diagnostic et restauration cognitive individualisée",
+      "type": "Protocole permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Permanence et généralisation 4 878 et futurs Liens ; prioritaire latent/fragmentaire, surveillance externe, restauration native dans Nécropole seulement, identité et autonomie, pas éveil forcé.",
+      "category": "Structure spirituelle",
+      "source": "C23 09h29–09h41",
+      "related_commands": [
+        "AU-166",
+        "AU-167"
+      ],
+      "copy_text": "Autorité de Nécropole, généralisation permanente du protocole PROTO-COG-001 à l'ensemble des morts liés actuels et futurs présentant une conscience latente ou fragmentaire, diagnostic individualisé, restauration cognitive compatible, préservation de l'identité, observation des évolutions spontanées et notification souveraine immédiate de tout éveil confirmé.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-COG-002",
+      "name": "Accompagnement cognitif naturel",
+      "type": "Standard",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Observation et individualisation, activités/culture, aucune coercition ni modification souvenirs, notification ; aucun changement affectation automatique.",
+      "category": "Structure spirituelle",
+      "source": "C23 09h29–09h41",
+      "related_commands": [
+        "AU-169"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent d'accompagnement cognitif naturel, observation des réactions spontanées aux environnements familiers, activités professionnelles, interactions sociales et stimuli culturels, adaptation individualisée, respect de l'autonomie, exclusion de toute stimulation coercitive et enregistrement des résultats dans le registre cognitif.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "REG-COMP-001",
+      "name": "Registre dynamique des compétences",
+      "type": "Protocole permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "4 878 fiches RP, premier extrait attesté de 11 noms, compétences non attestées ≠ inexistantes, historique/observé/déclaré/apprentissage ; sans extraction forcée ni réaffectation.",
+      "category": "Mémoire / connaissances",
+      "source": "C23 09h29–09h41",
+      "related_commands": [
+        "AU-170"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un registre dynamique des compétences civiles, artisanales, culturelles et militaires attestées des morts liés, distinction des connaissances historiques confirmées et des aptitudes inconnues, intégration des déclarations volontaires et des compétences observées, exclusion de toute extraction mémorielle forcée.",
       "copy_kind": "Originale"
     }
   ],
@@ -5250,6 +5498,42 @@
     {
       "title": "C23 09h23–09h29 · commande joueur (ACTIF / ENREGISTRÉ)",
       "text": "Autorité de Nécropole, intégration aux standards architecturaux d'une proposition automatique de raccordement aux réseaux routiers, hydriques, énergétiques et d'assainissement, dimensionnement selon les besoins, protection des infrastructures existantes, prévisualisation cartographique et validation souveraine avant exécution."
+    },
+    {
+      "title": "C23 09h29–09h33 · commande joueur (ACTIF / ENREGISTRÉ)",
+      "text": "Autorité de Nécropole, création d'un registre dynamique intégral des réseaux techniques, identification individuelle des galeries, conduites, centrales, réservoirs, accès, raccordements et circuits énergétiques, coordonnées tridimensionnelles, métrés exacts, capacités, pressions, débits, volumes disponibles, état opérationnel et synchronisation avec l'Atlas dynamique."
+    },
+    {
+      "title": "C23 09h29–09h33 · commande joueur (CONSULTÉ / ENREGISTRÉ)",
+      "text": "Autorité de Nécropole, étude de faisabilité et prévisualisation d'un plan directeur urbain autour de la citadelle royale, organisation hiérarchique des quartiers résidentiels, militaires, administratifs, commerciaux, artisanaux, culturels et récréatifs, préservation des infrastructures existantes, intégration des réseaux techniques, réserves d'extension et présentation de plusieurs configurations métriques sans construction."
+    },
+    {
+      "title": "C23 09h29–09h33 · commande joueur (CONSULTÉ)",
+      "text": "Autorité de Nécropole, étude de faisabilité d'un standard territorial de collecte, tri, stockage, recyclage et traitement des déchets domestiques, agricoles et artisanaux, compostage des matières végétales compatibles, séparation des substances dangereuses, exclusion absolue des dépouilles et morts liés, protection des sols et des ressources hydriques."
+    },
+    {
+      "title": "C23 09h33–09h36 · formulation MJ exécutée",
+      "text": "Autorité de Nécropole, consultation du registre dynamique cognitif, état d'avancement du diagnostic individuel des morts liés, classification des consciences actives, latentes, fragmentaires et non détectables, résultats de la restauration cognitive permanente, identification des évolutions et nouveaux éveils confirmés."
+    },
+    {
+      "title": "C23 09h36–09h37 · commande joueur (ACTIF / EXÉCUTÉ)",
+      "text": "Autorité de Nécropole, approfondissement du diagnostic cognitif des individus SAR-DS-005, SAR-DS-009 et SAR-DS-017, observation des évolutions spontanées, restauration des structures mémorielles existantes, préservation de l'identité, absence de stimulation coercitive et notification souveraine immédiate de tout éveil confirmé."
+    },
+    {
+      "title": "C23 09h37–09h39 · commande joueur (ACTIF / EXÉCUTÉ)",
+      "text": "Autorité de Nécropole, généralisation permanente du protocole PROTO-COG-001 à l'ensemble des morts liés actuels et futurs présentant une conscience latente ou fragmentaire, diagnostic individualisé, restauration cognitive compatible, préservation de l'identité, observation des évolutions spontanées et notification souveraine immédiate de tout éveil confirmé."
+    },
+    {
+      "title": "C23 09h37–09h39 · commande joueur (CONSULTÉ)",
+      "text": "Autorité de Nécropole, étude de faisabilité d'un environnement favorable à la restauration cognitive naturelle des morts liés, influence des interactions sociales, des activités familières, des stimuli sensoriels et des environnements culturels, préservation de l'autonomie et exclusion de toute modification artificielle de la personnalité."
+    },
+    {
+      "title": "C23 09h39–09h41 · commande joueur (ACTIF / ENREGISTRÉ)",
+      "text": "Autorité de Nécropole, création d'un standard permanent d'accompagnement cognitif naturel, observation des réactions spontanées aux environnements familiers, activités professionnelles, interactions sociales et stimuli culturels, adaptation individualisée, respect de l'autonomie, exclusion de toute stimulation coercitive et enregistrement des résultats dans le registre cognitif."
+    },
+    {
+      "title": "C23 09h39–09h41 · commande joueur (ACTIF / ENREGISTRÉ)",
+      "text": "Autorité de Nécropole, création d'un registre dynamique des compétences civiles, artisanales, culturelles et militaires attestées des morts liés, distinction des connaissances historiques confirmées et des aptitudes inconnues, intégration des déclarations volontaires et des compétences observées, exclusion de toute extraction mémorielle forcée."
     }
   ],
   "active_standards": [
@@ -5428,7 +5712,7 @@
       "related_commands": [
         "AU-082"
       ],
-      "scope": "Non invasive, pas d’éveil forcé, identité et autonomie préservées, existants et futurs compatibles.",
+      "scope": "Non invasive, pas d’éveil forcé, identité et autonomie préservées, existants et futurs compatibles. PROTO-COG-001 étendu 09h37–09h39 ; STD-COG-002 complète, aucun éveil garanti.",
       "copy_text": "Autorité de Nécropole, création et activation permanente du standard de restauration cognitive progressive, naturelle et non invasive des consciences latentes et fragmentaires, préservation de l'identité et de l'autonomie individuelle, application aux morts liés existants et futurs compatibles.",
       "copy_kind": "Originale"
     },
@@ -5641,7 +5925,7 @@
         "AU-100",
         "AU-101"
       ],
-      "scope": "Morts liés, diagnostics, résultats et alertes ; aucun nouvel éveil déduit.",
+      "scope": "Morts liés, diagnostics, résultats et alertes ; aucun nouvel éveil déduit. REG-COMP-001 créé 09h39–09h41, compétences et diagnostics reliés.",
       "copy_text": "Autorité de Nécropole, création d'un registre dynamique des états cognitifs des morts liés, actualisation automatique selon les résultats des diagnostics, conservation de l'historique individuel et signalement des nouveaux éveils confirmés.",
       "copy_kind": "Originale"
     },
@@ -5957,6 +6241,63 @@
         "AU-160"
       ],
       "copy_text": "Autorité de Nécropole, création des standards architecturaux de bains publics, lavoirs, sanitaires collectifs et fontaines publiques, capacités personnalisables, hygiène, ventilation, régulation thermique, filtration, raccordements hydriques, assainissement et entretien natif, enregistrement sans matérialisation immédiate.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "REG-TECH-001",
+      "name": "Registre dynamique des réseaux techniques",
+      "type": "Protocole permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Identifiants GAL/HYD/POT/AGR/ART/DOM/IND/PLU/ENR/ACC/RAC, métrés, pression, capacités, historique, Atlas. 18 460m galeries, 67 960m conduites ; données individuelles à consolider.",
+      "category": "Architecture / mémoire",
+      "source": "C23 09h29–09h41",
+      "related_commands": [
+        "AU-162"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un registre dynamique intégral des réseaux techniques, identification individuelle des galeries, conduites, centrales, réservoirs, accès, raccordements et circuits énergétiques, coordonnées tridimensionnelles, métrés exacts, capacités, pressions, débits, volumes disponibles, état opérationnel et synchronisation avec l'Atlas dynamique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "PROTO-COG-001",
+      "name": "Diagnostic et restauration cognitive individualisée",
+      "type": "Protocole permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Permanence et généralisation 4 878 et futurs Liens ; prioritaire latent/fragmentaire, surveillance externe, restauration native dans Nécropole seulement, identité et autonomie, pas éveil forcé.",
+      "category": "Structure spirituelle",
+      "source": "C23 09h29–09h41",
+      "related_commands": [
+        "AU-166",
+        "AU-167"
+      ],
+      "copy_text": "Autorité de Nécropole, généralisation permanente du protocole PROTO-COG-001 à l'ensemble des morts liés actuels et futurs présentant une conscience latente ou fragmentaire, diagnostic individualisé, restauration cognitive compatible, préservation de l'identité, observation des évolutions spontanées et notification souveraine immédiate de tout éveil confirmé.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-COG-002",
+      "name": "Accompagnement cognitif naturel",
+      "type": "Standard",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Observation et individualisation, activités/culture, aucune coercition ni modification souvenirs, notification ; aucun changement affectation automatique.",
+      "category": "Structure spirituelle",
+      "source": "C23 09h29–09h41",
+      "related_commands": [
+        "AU-169"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent d'accompagnement cognitif naturel, observation des réactions spontanées aux environnements familiers, activités professionnelles, interactions sociales et stimuli culturels, adaptation individualisée, respect de l'autonomie, exclusion de toute stimulation coercitive et enregistrement des résultats dans le registre cognitif.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "REG-COMP-001",
+      "name": "Registre dynamique des compétences",
+      "type": "Protocole permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "4 878 fiches RP, premier extrait attesté de 11 noms, compétences non attestées ≠ inexistantes, historique/observé/déclaré/apprentissage ; sans extraction forcée ni réaffectation.",
+      "category": "Mémoire / connaissances",
+      "source": "C23 09h29–09h41",
+      "related_commands": [
+        "AU-170"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un registre dynamique des compétences civiles, artisanales, culturelles et militaires attestées des morts liés, distinction des connaissances historiques confirmées et des aptitudes inconnues, intégration des déclarations volontaires et des compétences observées, exclusion de toute extraction mémorielle forcée.",
       "copy_kind": "Originale"
     }
   ]

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "4add7d4fccf6088a",
-  "codex_version": "7",
-  "updated_at_utc": "2026-12-28T15:10:27+00:00",
-  "date_rp": "17 avril 1298 · 09h29",
+  "revision": "bdef5df8ebc59f01",
+  "codex_version": "8",
+  "updated_at_utc": "2026-12-28T15:25:16+00:00",
+  "date_rp": "17 avril 1298 · 09h41",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -370,7 +370,7 @@
       "nominal_distribution_m3_day": 12000,
       "nominal_storage_m3": 60000,
       "planned_extension_distribution_m3_day": 36000,
-      "actual_storage_m3": null,
+      "actual_storage_m3": 60,
       "sustainable_flow_m3_day": null,
       "supply_basins": [
         "Plaine occidentale",
@@ -512,7 +512,8 @@
           "proposed_depth_m": [
             2,
             4
-          ]
+          ],
+          "length_m": 19840
         },
         {
           "id": "HYD-AGR",
@@ -525,7 +526,8 @@
           "proposed_depth_m": [
             2,
             4
-          ]
+          ],
+          "length_m": 8620
         },
         {
           "id": "HYD-ART",
@@ -538,7 +540,8 @@
           "proposed_depth_m": [
             2,
             4
-          ]
+          ],
+          "length_m": 5480
         },
         {
           "id": "HYD-DOM",
@@ -551,7 +554,8 @@
           "proposed_depth_m": [
             4,
             6
-          ]
+          ],
+          "length_m": 17920
         },
         {
           "id": "HYD-IND",
@@ -564,7 +568,8 @@
           "proposed_depth_m": [
             4,
             6
-          ]
+          ],
+          "length_m": 4360
         },
         {
           "id": "HYD-PLU",
@@ -574,11 +579,12 @@
             400,
             1000
           ],
-          "proposed_depth_m": "Selon relief"
+          "proposed_depth_m": "Selon relief",
+          "length_m": 11740
         }
       ],
       "independent_circuits": true,
-      "nominal_pipe_dimensions_note": "Diamètres et profondeurs proposés à 09h19 ; longueurs et profils réels restent non communiqués après construction.",
+      "nominal_pipe_dimensions_note": "Diamètres/profondeurs proposés, longueurs globales par circuit attestées ; profils et XYZ individuels non communiqués.",
       "connections": {
         "Palais royal": "Réalisé",
         "Casernes": "Réalisé",
@@ -605,13 +611,20 @@
         "drainage": "Indépendant",
         "incident_containment": "Automatique",
         "royal_circuits": "Préservés, pas de contournement des protections",
-        "measured_linear_length_m": null
+        "measured_linear_length_m": 18460,
+        "main_length_m": 12840,
+        "secondary_length_m": 5620
       },
       "mineral_filtration": "Active",
       "biological_treatment": "Microorganismes spécifiques à introduire",
       "reservoirs": "Remplissage régulé, pas instantané",
       "energy": "Énergie native, 0 mana/h, aucun prélèvement Soleil noir",
-      "source": "C23 09h19–09h29"
+      "source": "C23 09h19–09h33 : 9 installations et 6 circuits construits ; longueurs globales des galeries/conduites confirmées, coordonnées individuelles non communiquées.",
+      "storage_fill_pct": 0.1,
+      "storage_measured_at_rp": "17 avril 1298 09h29–09h33",
+      "technical_registry": "REG-TECH-001",
+      "total_pipe_length_m": 67960,
+      "mountain_network_note": "Réseau local indépendant ; aucune galerie de 46 km jusqu’au Chalet Nerys."
     },
     "sanitary_standard": {
       "id": "STD-SAN-001",
@@ -660,6 +673,124 @@
       ],
       "seed_bank_stock": 0,
       "source": "C23 09h09–09h29"
+    },
+    "technical_registry": {
+      "id": "REG-TECH-001",
+      "state": "ACTIF",
+      "prefixes": {
+        "GAL": "Galeries techniques",
+        "HYD": "Centrales et réservoirs",
+        "POT": "Conduites potables",
+        "AGR": "Conduites agricoles",
+        "ART": "Conduites artisanales",
+        "DOM": "Assainissement domestique",
+        "IND": "Assainissement industriel",
+        "PLU": "Réseau pluvial",
+        "ENR": "Circuits énergétiques natifs",
+        "ACC": "Accès de maintenance",
+        "RAC": "Raccordements individuels"
+      },
+      "source": "C23 09h29–09h33",
+      "gaps": "Coordonnées individuelles, métrés énergétiques, potabilité complète et débits durables à consolider."
+    },
+    "urban_plan": {
+      "id": "PROJ-URB-001",
+      "status": "Prévisualisation historique ; capitale civile massive mise en retrait",
+      "configurations": [
+        {
+          "name": "A — concentrique",
+          "radius_km": 4,
+          "area_km2": 50.27,
+          "axes": 8,
+          "note": "Anneaux successifs ; adaptation périphérique complexe"
+        },
+        {
+          "name": "B — quadrillée",
+          "width_km": 8,
+          "length_km": 8,
+          "area_km2": 64,
+          "note": "Quartiers rectangulaires, extension par blocs"
+        },
+        {
+          "name": "C — paysagère polycentrique",
+          "width_km": 10,
+          "length_km": 10,
+          "area_km2": 100,
+          "note": "Quartiers spécialisés ; proposition non validée"
+        }
+      ],
+      "C_reserves_km2": {
+        "Citadelle historique": 4,
+        "Administration royale": 4,
+        "Résidentiel": 18,
+        "Commerce et marchés": 6,
+        "Artisanat et production": 10,
+        "Militaire": 12,
+        "Culture et enseignement": 5,
+        "Agriculture et botanique": 12,
+        "Parcs et loisirs": 14,
+        "Infrastructures techniques": 5,
+        "Réserves d’extension": 10
+      },
+      "C_orientations": {
+        "Citadelle historique": "Centre",
+        "Administration royale": "Sud immédiat",
+        "Résidentiel": "Sud et sud-est",
+        "Commerce et marchés": "Ouest",
+        "Artisanat et production": "Est",
+        "Militaire": "Nord-est",
+        "Culture et enseignement": "Sud-ouest",
+        "Agriculture et botanique": "Nord-ouest",
+        "Parcs et loisirs": "Interquartiers",
+        "Infrastructures techniques": "Réparties",
+        "Réserves d’extension": "Périphérie"
+      },
+      "source": "C23 09h29–09h36",
+      "current_policy": "Cité militaire destinée aux morts liés et spécialistes actuels ; vivants limités à famille et personnes connaissant le secret. Aucun nouveau district/lieu culturel construit."
+    },
+    "cultural_projects": [
+      {
+        "id": "PROJ-ARCH-KAE",
+        "culture": "Kaelrathie",
+        "manager": "Trent",
+        "state": "Étude lancée"
+      },
+      {
+        "id": "PROJ-ARCH-NHK",
+        "culture": "Nhar-Kel",
+        "manager": "Caeldran / Maeris",
+        "state": "Étude lancée"
+      },
+      {
+        "id": "PROJ-ARCH-ORC",
+        "culture": "Orque",
+        "manager": "Trent / Gorvakh",
+        "state": "Étude lancée"
+      }
+    ],
+    "training_parcel_proposal": {
+      "state": "Intention souveraine, non exécutée",
+      "area_km2": 10000,
+      "name": "Entraînement",
+      "source": "C23 09h33–09h36"
+    },
+    "waste_project": {
+      "state": "Faisabilité confirmée, non activé",
+      "source": "C23 09h29–09h33",
+      "treatments": {
+        "Végétal": "Compostage",
+        "Restes alimentaires compatibles": "Décomposition contrôlée",
+        "Bois natif": "Récupération/transformation",
+        "Pierre native": "Réintégration contrôlée",
+        "Métaux natifs": "Recyclage/transformation",
+        "Métaux importés": "Recyclage artisanal",
+        "Verre/céramique": "Tri/réutilisation",
+        "Substances corrosives": "Confinement spécialisé",
+        "Résidus magiques": "Analyse/isolation",
+        "Dépouilles/morts liés": "Exclusion absolue"
+      },
+      "transport_automatique": "À étudier",
+      "microorganismes": "Nécessaires à introduire si absents"
     }
   },
   "structures": [
@@ -3158,6 +3289,23 @@
         }
       ],
       "portals": "3 interdimensionnels + 1 territorial inchangés ; entretien 0."
+    },
+    {
+      "date_rp": "17 avril 1298 · 09h33",
+      "source": "C23 REG-TECH-001",
+      "changes": [
+        {
+          "id": "REG-TECH-001",
+          "state": "MÉTRÉS CONFIRMÉS",
+          "detail": "18 460 m de galeries (12 840 principales / 5 620 secondaires) ; 67 960 m de conduites. Stock hydrique 60/60 000 m³. Tracés individuels non communiqués."
+        },
+        {
+          "id": "PROJ-URB-001",
+          "state": "PRÉVISUALISATION",
+          "detail": "Trois configurations enregistrées ; ville civile massive mise en retrait, aucun district créé."
+        }
+      ],
+      "portals": "Inchangés."
     }
   ],
   "historical_versions": [
@@ -3438,6 +3586,6 @@
       "note": "Les neuf ouvrages cotés ont été matérialisés aux mêmes implantations à 09h23–09h29. Emprises historiques non additionnables."
     }
   ],
-  "atlas_source": "Chapitre 23 · 17 avril 1298 09h23–09h29",
+  "atlas_source": "Chapitre 23 · 17 avril 1298 09h39–09h41",
   "proposals": []
 }
