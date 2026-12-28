@@ -1,6 +1,6 @@
 # Index général du Codex
 
-Canon : 17 avril 1298 · 08h49 · révision d60906fb0e9fef8c · actualisation 2026-12-28T14:18:08+00:00. Lecture seule.
+Canon : 17 avril 1298 · 09h09 · révision f7a8f97a863a880a · actualisation 2026-12-28T14:51:24+00:00. Lecture seule.
 
 Commencer par [canon.md](canon.md), choisir ensuite le registre concerné. Les mêmes données sont disponibles en JSON. Les révisions identiques garantissent une génération commune. Ne pas considérer les dates réelles de génération comme dates fictives.
 

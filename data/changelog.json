@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "d60906fb0e9fef8c",
-  "codex_version": "5",
-  "updated_at_utc": "2026-12-28T14:18:08+00:00",
-  "date_rp": "17 avril 1298 · 08h49",
+  "revision": "f7a8f97a863a880a",
+  "codex_version": "6",
+  "updated_at_utc": "2026-12-28T14:51:24+00:00",
+  "date_rp": "17 avril 1298 · 09h09",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -39,6 +39,12 @@
       "date_rp": "17 avril 1298 · 08h49",
       "version": "05",
       "event": "PAL-CART-001 et STD-CART-001 ; DEL-CART-001 ; REG-PROJ-001 ; STD-TERR-002. Copie des vraies commandes dans Autorité. Préparation miroir GitHub. Banque des 47 visuels V15.1 et plan de masse historique.",
+      "type": "Canon + documentation"
+    },
+    {
+      "date_rp": "17 avril 1298 · 09h09",
+      "version": "06",
+      "event": "18 commandes ; BOT-001, BOT-001-BAN et réseau RTE-001–010 confirmés ; standards routes/lampes et botanique, délégation Issen, programme prêt sans spécimens. Outils Atlas.",
       "type": "Canon + documentation"
     }
   ],

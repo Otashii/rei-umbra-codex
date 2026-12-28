@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "d60906fb0e9fef8c",
-  "codex_version": "5",
-  "updated_at_utc": "2026-12-28T14:18:08+00:00",
-  "date_rp": "17 avril 1298 · 08h49",
+  "revision": "f7a8f97a863a880a",
+  "codex_version": "6",
+  "updated_at_utc": "2026-12-28T14:51:24+00:00",
+  "date_rp": "17 avril 1298 · 09h09",
   "mode": "lecture seule",
   "rules": "CONSULTÉ ne signifie pas ACTIF. Les standards créés sans secteur désigné ne s’appliquent pas globalement.",
   "categories": [
@@ -90,7 +90,7 @@
     {
       "id": "17",
       "name": "Délégation souveraine",
-      "status": "Exploitée · délégation cartographique 08h48"
+      "status": "Exploitée · délégations cartographique et botanique"
     },
     {
       "id": "18",
@@ -110,7 +110,7 @@
     {
       "id": "21",
       "name": "Perception territoriale",
-      "status": "Consultée à 08 h 43"
+      "status": "Exploitée · atlas et voirie actualisés"
     },
     {
       "id": "22",
@@ -157,6 +157,28 @@
       "authentication": "Individuelle par signature spirituelle",
       "approval_before_execution": "Validation souveraine obligatoire",
       "source": "C23 08h46–08h48"
+    },
+    {
+      "id": "DEL-BOT-001",
+      "beneficiaries": [
+        "Issen"
+      ],
+      "duration": "Permanente",
+      "status": "ACTIF",
+      "scope": "BOT-001 et ses subdivisions",
+      "allowed": [
+        "Cultures et stocks",
+        "Profils validés",
+        "Surveillance expérimentale",
+        "Suspension des accélérations"
+      ],
+      "denied": [
+        "Modification standards souverains",
+        "Sous-délégation",
+        "Dépassement coefficients validés"
+      ],
+      "revocable": "Sur ordre souverain",
+      "source": "C23 09h01–09h09"
     }
   ],
   "copy_notice": "Les boutons copient uniquement une commande RP. Originale lorsque le texte exact est conservé ; formulation réutilisable lorsqu’il s’agit d’une synthèse. Une commande d’activation copiée et envoyée peut modifier le RP : le statut et les limites sont affichés, jamais ajoutés au texte copié.",
@@ -1164,7 +1186,7 @@
       "group": "C. Architecture, agriculture et vie civile",
       "name": "Standard croissance végétale accélérée adaptative",
       "status": "ENREGISTRÉ",
-      "detail": "compensation native, eau/nutriments, arrêt en cas de stress/maturité ; application automatique aux futures zones désignées, pas sur témoins Issen",
+      "detail": "compensation native, eau/nutriments, arrêt en cas de stress/maturité ; application automatique aux futures zones désignées, pas sur témoins Issen Actualisé ensuite par AU-135/AU-136, voir STD-08.",
       "source": "C22 R422/425",
       "id": "AU-046",
       "category_ids": [
@@ -1255,7 +1277,7 @@
       "group": "C. Architecture, agriculture et vie civile",
       "name": "Conservation de semences, spores, bulbes",
       "status": "ENREGISTRÉ",
-      "detail": "Viabilité préservée, germination suspendue ; stockage non désigné",
+      "detail": "Viabilité préservée, germination suspendue ; stockage non désigné Banque construite et conservation activée 09h09 (AU-138).",
       "source": "C22 R425",
       "id": "AU-051",
       "category_ids": [
@@ -1293,7 +1315,7 @@
       "group": "C. Architecture, agriculture et vie civile",
       "name": "Éclairage automatique des rues",
       "status": "PROJET",
-      "detail": "Trent/Caeldran conçoivent luminaires runiques conditionnels ; standard à valider",
+      "detail": "Trent/Caeldran conçoivent luminaires runiques conditionnels ; standard à valider Étape historique : STD-ROUTE-001 / STD-LUM-001 créés et axes modernisés à 09h09 (AU-141/142).",
       "source": "C23",
       "id": "AU-053",
       "category_ids": [
@@ -1331,7 +1353,7 @@
       "group": "C. Architecture, agriculture et vie civile",
       "name": "Végétalisation, pépinières, botanique interdimensionnelle",
       "status": "PROJET",
-      "detail": "Dernière discussion 17/04 08 h 17, pas d'achat/ordre",
+      "detail": "Dernière discussion 17/04 08 h 17, pas d'achat/ordre Complexe botanique construit 09h09 ; plantations encore à lancer.",
       "source": "C23",
       "id": "AU-055",
       "category_ids": [
@@ -2690,6 +2712,387 @@
       "historical": false,
       "copy_text": "Autorité de Nécropole, création d'un standard de subdivision territoriale hiérarchique, parcelles, régions, districts et secteurs fonctionnels, dimensions et limites tridimensionnelles personnalisables, héritage des standards supérieurs, exceptions locales, protection des occupants et infrastructures, synchronisation avec l'Atlas dynamique.",
       "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-125",
+      "group": "Botanique et routes du 17 avril",
+      "name": "Limites de la dilatation temporelle",
+      "status": "CONSULTÉ",
+      "detail": "×2–10 validé pour temporalité générale ; ×10–100 validation progressive ; ×100–1000 expérimental ; au-delà/max absolu non déterminé. Aucune modification.",
+      "source": "C23 08h51",
+      "category_ids": [
+        "07",
+        "09",
+        "24"
+      ],
+      "topics": [
+        "temps",
+        "energie"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, consultation des limites maximales de dilatation temporelle locale, stabilité des coefficients x10, x100, x1000 et supérieurs, conséquences biologiques, énergétiques et dimensionnelles, compatibilité avec le standard de croissance végétale accélérée.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-126",
+      "group": "Botanique et routes du 17 avril",
+      "name": "Prévisualiser complexe botanique",
+      "status": "CONSULTÉ / ENREGISTRÉ",
+      "detail": "PROJ-BOT-001 proposé 48 ha, centre X −1000 Y +1500, 800×600 m. Prévisualisation à 08h51 puis exécuté à 09h01–09h09 sous BOT-001.",
+      "source": "C23 08h51",
+      "category_ids": [
+        "01",
+        "03",
+        "06",
+        "21"
+      ],
+      "topics": [
+        "territoire",
+        "architecture",
+        "biologie"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude d'implantation d'un complexe botanique interdimensionnel extensible, comprenant germination, herbacées, arboriculture, multiplication végétative, pollinisation, quarantaine, banque génétique et contrôle biologique, proximité des ressources hydriques et agricoles, prévisualisation dans l'Atlas dynamique sans construction.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-127",
+      "group": "Botanique et routes du 17 avril",
+      "name": "Cycle automatisé de multiplication végétale",
+      "status": "CONSULTÉ",
+      "detail": "Faisabilité conditionnelle ; récolte/tri/plantation nécessitent dispositifs adaptés, croisement et consanguinité conditionnels. Aucun cycle lancé.",
+      "source": "C23 08h51",
+      "category_ids": [
+        "06",
+        "18"
+      ],
+      "topics": [
+        "biologie",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude de faisabilité d'un cycle automatisé de multiplication végétale, germination, croissance, pollinisation, maturation, récolte, sélection des semences viables, conservation d'une fraction et replantation successive, maintien de la diversité génétique et traçabilité des générations.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-128",
+      "group": "Botanique et routes du 17 avril",
+      "name": "Prévisualiser banque de semences",
+      "status": "CONSULTÉ / ENREGISTRÉ",
+      "detail": "PROJ-BOT-001-BAN, 2 ha en projet à 08h51, banque créée à 09h01–09h09 ; conservation et temporalité ×1.",
+      "source": "C23 08h51",
+      "category_ids": [
+        "03",
+        "06",
+        "15"
+      ],
+      "topics": [
+        "architecture",
+        "biologie",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude d'implantation d'une banque centrale de semences, spores et bulbes, application du standard de conservation permanente des semences, classement par dimension, espèce, provenance et conditions de germination.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-129",
+      "group": "Botanique et routes du 17 avril",
+      "name": "Accélération biologique temporelle sélective",
+      "status": "CONSULTÉ",
+      "detail": "Faisable sans changer le référentiel temporel général, ciblage par organisme ou zone ; occupants et infrastructures ×1, énergie native 0 mana/h.",
+      "source": "C23 08h55",
+      "category_ids": [
+        "06",
+        "07",
+        "09"
+      ],
+      "topics": [
+        "biologie",
+        "temps",
+        "energie"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude de faisabilité d'une accélération temporelle biologique sélective, exclusivement appliquée aux végétaux, graines en germination, spores cultivées et boutures désignées, maintien du référentiel temporel x1 pour les occupants, autres organismes, infrastructures, équipements et environnement extérieur.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-130",
+      "group": "Botanique et routes du 17 avril",
+      "name": "Coefficients végétaux sélectifs",
+      "status": "CONSULTÉ",
+      "detail": "×10 premier palier compatible ; ×25/50 accessibles ; ×100/250/500 expérimentaux ; ×1000 avancé ; au-delà indéterminé. Aucun coefficient sélectif validé sur cultures réelles.",
+      "source": "C23 08h55",
+      "category_ids": [
+        "06",
+        "07",
+        "20"
+      ],
+      "topics": [
+        "biologie",
+        "temps",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, consultation des coefficients maximaux d'accélération biologique et temporelle sélective des végétaux, adaptation individuelle selon l'espèce et le stade de développement, optimisation de la croissance, préservation de la viabilité reproductive et suspension automatique en cas de stress biologique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-131",
+      "group": "Botanique et routes du 17 avril",
+      "name": "Compensation des besoins biologiques",
+      "status": "CONSULTÉ",
+      "detail": "Eau, minéraux, lumière, température, atmosphère, sols et humidité compensables ; microbes symbiotiques nécessaires à importer.",
+      "source": "C23 08h55",
+      "category_ids": [
+        "04",
+        "06",
+        "09"
+      ],
+      "topics": [
+        "biologie",
+        "climat",
+        "energie"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude de faisabilité d'une compensation adaptative des besoins hydriques, nutritifs, lumineux, thermiques et atmosphériques des végétaux soumis à l'accélération sélective, utilisation régulée des ressources natives assimilables, maintien de la fertilité des sols et prévention de l'épuisement des ressources.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-132",
+      "group": "Botanique et routes du 17 avril",
+      "name": "Synchronisation reproductive végétale",
+      "status": "CONSULTÉ",
+      "detail": "Ralentissement/attente lors de pollinisation compatibles ; fécondation et croisements conditionnels ; pollinisateurs rythme naturel.",
+      "source": "C23 08h55",
+      "category_ids": [
+        "06",
+        "07"
+      ],
+      "topics": [
+        "biologie",
+        "temps"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude de faisabilité d'une régulation sélective des phases reproductives végétales, synchronisation des floraisons compatibles, ralentissement temporaire durant la pollinisation, reprise de l'accélération après fécondation et préservation de la diversité génétique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-133",
+      "group": "Botanique et routes du 17 avril",
+      "name": "Profils spécialisés de production",
+      "status": "CONSULTÉ",
+      "detail": "Sept modes envisageables à 08h55 ; intégrés ensuite au STD-08 à 09h01–09h09.",
+      "source": "C23 08h55",
+      "category_ids": [
+        "06",
+        "18"
+      ],
+      "topics": [
+        "biologie",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, consultation des possibilités de création de modes d'accélération végétale spécialisés, germination, multiplication des semences, production fruitière, production de bois, reboisement et maturation ornementale, arrêt automatique au stade biologique désigné.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-134",
+      "group": "Botanique et routes du 17 avril",
+      "name": "Programme expérimental botanique sélectif",
+      "status": "CONSULTÉ / ENREGISTRÉ",
+      "detail": "PROJ-BOT-EXP-001 proposé ; huit groupes ×1 à ×1000 ; trois témoins historiques exclus ; pas de résultats expérimentaux.",
+      "source": "C23 08h55",
+      "category_ids": [
+        "06",
+        "07",
+        "18",
+        "20"
+      ],
+      "topics": [
+        "biologie",
+        "temps",
+        "automatisation",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude de faisabilité d'un programme expérimental d'accélération végétale sélective, comparaison progressive des coefficients x10, x25, x50, x100, x250, x500 et x1000, mesure de la croissance, de la viabilité, de la fertilité reproductive et de la stabilité biologique, exclusion des trois parcelles témoins d'Issen et maintien du temps environnemental x1.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-135",
+      "group": "Botanique et routes du 17 avril",
+      "name": "Actualiser standard végétal sélectif",
+      "status": "ACTIF / EXÉCUTÉ",
+      "detail": "STD-08 actualisé : régulation individuelle, ressources disponibles, reproduction, arrêt stress ; environnement ×1 ; coefficients expérimentaux verrouillés hors essais.",
+      "source": "C23 09h01–09h09",
+      "category_ids": [
+        "06",
+        "07",
+        "09",
+        "18"
+      ],
+      "topics": [
+        "biologie",
+        "temps",
+        "energie",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, actualisation du standard permanent de croissance végétale accélérée, intégration de l'accélération biologique temporelle sélective, adaptation individuelle des coefficients validés, compensation hydrique, nutritive, lumineuse et atmosphérique, synchronisation reproductive, ralentissement durant la pollinisation, protection de la diversité génétique, suspension automatique en cas de stress, maintien du référentiel temporel x1 pour tout élément non ciblé.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-136",
+      "group": "Botanique et routes du 17 avril",
+      "name": "Intégrer sept profils de croissance",
+      "status": "ACTIF / ENREGISTRÉ",
+      "detail": "Germination, semences, fruits, bois, reboisement, ornemental, multiplication végétative. Arrêt au stade désigné.",
+      "source": "C23 09h01–09h09",
+      "category_ids": [
+        "06",
+        "18"
+      ],
+      "topics": [
+        "biologie",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, intégration au standard de croissance végétale accélérée des sept profils spécialisés, germination, multiplication des semences, production fruitière, production de bois, reboisement, maturation ornementale et multiplication végétative, paramètres personnalisables, arrêt automatique au stade désigné.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-137",
+      "group": "Botanique et routes du 17 avril",
+      "name": "Construire complexe botanique BOT-001",
+      "status": "EXÉCUTÉ",
+      "detail": "48 ha, 800×600 m, centre (−1000,+1500), neuf secteurs matérialisés, réseaux et serres, temporalité ×1, aucun végétal vivant créé.",
+      "source": "C23 09h01–09h09",
+      "category_ids": [
+        "01",
+        "03",
+        "06"
+      ],
+      "topics": [
+        "territoire",
+        "architecture",
+        "biologie"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, validation et exécution du projet PROJ-BOT-001, création du complexe botanique interdimensionnel de 48 hectares selon le plan enregistré, infrastructures agricoles, serres, réseaux hydriques, accès logistiques et compartiments expérimentaux, maintien permanent du référentiel temporel x1, application des standards biologiques compatibles, exclusion des parcelles témoins d'Issen, actualisation de l'Atlas dynamique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-138",
+      "group": "Botanique et routes du 17 avril",
+      "name": "Créer banque centrale BOT-001-BAN",
+      "status": "EXÉCUTÉ / ACTIF",
+      "detail": "2 ha inclus dans 48 ha ; emprise 200×100 m, centre (−1300,+1250), stock 0 ; conservation activée, registre des stocks opérationnel.",
+      "source": "C23 09h01–09h09",
+      "category_ids": [
+        "03",
+        "06",
+        "15",
+        "18"
+      ],
+      "topics": [
+        "architecture",
+        "biologie",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création de la banque centrale de semences PROJ-BOT-001-BAN, compartimentation patrimoniale, reproductive et distributive, conservation permanente des semences, spores et bulbes, exclusion de toute accélération biologique pendant le stockage, registre dynamique des stocks, provenances, lignées et générations.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-139",
+      "group": "Botanique et routes du 17 avril",
+      "name": "Lancer programme PROJ-BOT-EXP-001",
+      "status": "EN COURS / ENREGISTRÉ",
+      "detail": "Huit groupes prêts ; essais démarreront automatiquement à réception des spécimens ; aucun résultat, coefficients progressivement débloqués.",
+      "source": "C23 09h01–09h09",
+      "category_ids": [
+        "06",
+        "07",
+        "18",
+        "20"
+      ],
+      "topics": [
+        "biologie",
+        "temps",
+        "automatisation",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, lancement du programme expérimental PROJ-BOT-EXP-001 au sein du complexe botanique, huit groupes indépendants x1, x10, x25, x50, x100, x250, x500 et x1000, progression conditionnelle, mesures biologiques et reproductives, arrêt automatique en cas de stress, enregistrement des coefficients validés par espèce et stade biologique, commencement des essais dès introduction des spécimens compatibles.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-140",
+      "group": "Botanique et routes du 17 avril",
+      "name": "Délégation botanique Issen DEL-BOT-001",
+      "status": "ACTIF / ENREGISTRÉ",
+      "detail": "Permanente et révocable ; gestion cultures/stocks, profils validés, surveillance, suspension ; pas de sous-délégation ni changement standards.",
+      "source": "C23 09h01–09h09",
+      "category_ids": [
+        "17",
+        "06",
+        "18"
+      ],
+      "topics": [
+        "securite",
+        "biologie",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, délégation permanente et révocable à Issen de la gestion botanique du complexe PROJ-BOT-001, consultation des registres, organisation des cultures, sélection des profils et coefficients validés, gestion des semences, surveillance des expérimentations, suspension des accélérations, interdiction de modifier les standards souverains ou de dépasser les limites validées.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-141",
+      "group": "Botanique et routes du 17 avril",
+      "name": "Créer standard des routes et lampadaires",
+      "status": "ACTIF / EXÉCUTÉ",
+      "detail": "STD-ROUTE-001 : chaussée 5 m, accotements 2×0,75 m, emprise 6,50 m, chariots bidirectionnels. STD-LUM-001 : lampadaire 4 m tous 25 m nominalement, alterné, lumière native chaude, automatique, 0 mana/h.",
+      "source": "C23 09h01–09h09",
+      "category_ids": [
+        "03",
+        "04",
+        "09",
+        "18",
+        "22"
+      ],
+      "topics": [
+        "architecture",
+        "territoire",
+        "energie",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de nécropole, création d'un standard de route de la nécropole, adapter a la circulation sur le modèle de la route du chalet de Nerys, avec des lampadaires a distance régulière, alimentation des lampadaires par un flot de luminosité compatible a la vie nocturne, focaliser et diffuse (je veux crée un standard de route pour la circulation aussi bien de jour et de nuit, compatible avec des chariots)",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-142",
+      "group": "Botanique et routes du 17 avril",
+      "name": "Connecter les infrastructures de la parcelle Citadelle",
+      "status": "EXÉCUTÉ",
+      "detail": "10 axes RTE-001–010 connectés/modernisés ; anciens axes compatibles conservés, avenues militaires non réduites. Longueurs nouvelles et lampadaires non mesurés.",
+      "source": "C23 09h01–09h09",
+      "category_ids": [
+        "01",
+        "03",
+        "09",
+        "21"
+      ],
+      "topics": [
+        "architecture",
+        "territoire",
+        "energie"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de nécropole, connecter les infrastructures actuellement présente dans la parcelle Citadelle par le standard des routes de la nécropole",
+      "copy_kind": "Originale"
     }
   ],
   "standards": [
@@ -2812,15 +3215,17 @@
       "id": "STD-08",
       "name": "Croissance végétale accélérée adaptative",
       "type": "Standard",
-      "status": "ENREGISTRÉ",
+      "status": "ACTIF / ACTUALISÉ",
       "category": "Compatibilité biologique",
-      "source": "C22 R422/425",
+      "source": "C22, actualisation C23 09h01–09h09",
       "related_commands": [
         "AU-045",
-        "AU-046"
+        "AU-046",
+        "AU-135",
+        "AU-136"
       ],
-      "scope": "Application aux futures zones désignées ; aucune sur les trois témoins Issen (×1). Compensation native et arrêt à maturité/stress.",
-      "copy_text": "Autorité de Nécropole, création d'un standard de croissance végétale accélérée, adaptation automatique aux capacités biologiques de chaque espèce, compensation énergétique par le domaine, régulation selon les ressources hydriques et nutritives disponibles, préservation de l'intégrité biologique et suspension automatique en cas de stress, arrêt de l'accélération à maturité.",
+      "scope": "Croissance sélective végétaux ciblés, environnement ×1, compensation de ressources natives assimilables, synchronisation reproductive, suspension stress. 7 profils ; coefficients expérimentaux verrouillés jusqu’à validation. Témoins historiques exclus.",
+      "copy_text": "Autorité de Nécropole, actualisation du standard permanent de croissance végétale accélérée, intégration de l'accélération biologique temporelle sélective, adaptation individuelle des coefficients validés, compensation hydrique, nutritive, lumineuse et atmosphérique, synchronisation reproductive, ralentissement durant la pollinisation, protection de la diversité génétique, suspension automatique en cas de stress, maintien du référentiel temporel x1 pour tout élément non ciblé.",
       "copy_kind": "Originale"
     },
     {
@@ -2857,13 +3262,14 @@
       "id": "STD-11",
       "name": "Conservation des semences, spores et bulbes",
       "type": "Standard",
-      "status": "ENREGISTRÉ",
+      "status": "ACTIF / INSTANCIÉ",
       "category": "Compatibilité biologique",
-      "source": "C22 R425",
+      "source": "C22 R425 ; C23 09h01–09h09",
       "related_commands": [
-        "AU-051"
+        "AU-051",
+        "AU-138"
       ],
-      "scope": "Viabilité et dormance conservées ; emplacement de banque de semences non désigné.",
+      "scope": "Conservation permanente, viabilité/dormance ; BOT-001-BAN créé et actif, accélération exclue pendant stockage, stock 0.",
       "copy_text": "Autorité de Nécropole, création d’un standard de conservation des semences, spores et bulbes, maintien de leur viabilité et suspension de leur germination tant qu’elles se trouvent dans une zone désignée.",
       "copy_kind": "Formulation réutilisable"
     },
@@ -2945,12 +3351,12 @@
       "type": "Standard",
       "status": "ACTIF",
       "category": "Mémoire du domaine",
-      "source": "C23 17 avril 08h43",
+      "source": "C23 08h43–09h09",
       "related_commands": [
         "AU-103",
         "AU-019"
       ],
-      "scope": "Registre souverain, métrés et versions ; dernier changement 08h44.",
+      "scope": "Registre souverain, métrés et versions ; dernier changement confirmé 09h09 (BOT-001, BOT-001-BAN, RTE-001–010).",
       "copy_text": "Autorité de Nécropole, création d’un Atlas dynamique intégral du domaine, cartographie territoriale, topographie, géologie, hydrologie, architecture, installations, réseaux, cotations métriques, coupes verticales, représentations 2D et 3D, actualisation automatique et conservation des versions historiques, sans modification du territoire.",
       "copy_kind": "Formulation réutilisable"
     },
@@ -3221,6 +3627,49 @@
       ],
       "scope": "Identifiants, responsables, métrés, versions, contraintes, validation souveraine ; synchronisé avec Atlas.",
       "copy_text": "Autorité de Nécropole, création d'un registre dynamique des projets architecturaux et territoriaux, synchronisation avec l'Atlas et les tables cartographiques souveraines, identification des auteurs, métrés, matériaux, contraintes, versions, responsables et état de validation.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-ROUTE-001",
+      "name": "Route de la Nécropole",
+      "type": "Standard",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Pierre pavée, 5 m circulable, 0,75 m de chaque côté, emprise 6,50 m, drainage, ponts et chariots bidirectionnels. Grandes avenues maintenues.",
+      "category": "Architecture / territoire",
+      "source": "C23 09h01–09h09",
+      "related_commands": [
+        "AU-141",
+        "AU-142"
+      ],
+      "copy_text": "Autorité de nécropole, création d'un standard de route de la nécropole, adapter a la circulation sur le modèle de la route du chalet de Nerys, avec des lampadaires a distance régulière, alimentation des lampadaires par un flot de luminosité compatible a la vie nocturne, focaliser et diffuse (je veux crée un standard de route pour la circulation aussi bien de jour et de nuit, compatible avec des chariots)",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-LUM-001",
+      "name": "Lampadaire routier",
+      "type": "Standard",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Hauteur 4 m, espacement nominal 25 m, alterné, lumière native ambrée focalisée et diffuse, activation nocturne automatique. Entretien 0.",
+      "category": "Énergie native / architecture",
+      "source": "C23 09h01–09h09",
+      "related_commands": [
+        "AU-141"
+      ],
+      "copy_text": "Autorité de Nécropole, consultation du standard de lampadaire STD-LUM-001 et de ses paramètres actifs.",
+      "copy_kind": "Formulation réutilisable"
+    },
+    {
+      "id": "DEL-BOT-001",
+      "name": "Délégation botanique Issen",
+      "type": "Protocole permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "BOT-001 : gestion, profils validés, surveillance, suspension, sans modification de standard ni sous-délégation.",
+      "category": "Délégation souveraine",
+      "source": "C23 09h01–09h09",
+      "related_commands": [
+        "AU-140"
+      ],
+      "copy_text": "Autorité de Nécropole, délégation permanente et révocable à Issen de la gestion botanique du complexe PROJ-BOT-001, consultation des registres, organisation des cultures, sélection des profils et coefficients validés, gestion des semences, surveillance des expérimentations, suspension des accélérations, interdiction de modifier les standards souverains ou de dépasser les limites validées.",
       "copy_kind": "Originale"
     }
   ],
@@ -3626,7 +4075,7 @@
       "text": "Autorité de Nécropole, consultation des possibilités de subdivision des parcelles existantes en régions, districts et secteurs fonctionnels de dimensions personnalisées, avec paramètres et standards indépendants."
     },
     {
-      "title": "C23 · Recommandation non exécutée · 3. Laboratoire botanique",
+      "title": "C23 · Recommandation historique, exécutée ultérieurement · 3. Laboratoire botanique",
       "text": "Autorité de Nécropole, étude de faisabilité d'un laboratoire botanique à temporalité accélérée, multiplication successive des générations végétales, production de semences, bouturage, pollinisation et maintien de la diversité génétique."
     },
     {
@@ -4063,6 +4512,78 @@
     {
       "title": "C23 08h49 · commande joueur confirmée",
       "text": "Autorité de Nécropole, création d'un standard de subdivision territoriale hiérarchique, parcelles, régions, districts et secteurs fonctionnels, dimensions et limites tridimensionnelles personnalisables, héritage des standards supérieurs, exceptions locales, protection des occupants et infrastructures, synchronisation avec l'Atlas dynamique."
+    },
+    {
+      "title": "C23 08h51 · commande joueur (CONSULTÉ)",
+      "text": "Autorité de Nécropole, consultation des limites maximales de dilatation temporelle locale, stabilité des coefficients x10, x100, x1000 et supérieurs, conséquences biologiques, énergétiques et dimensionnelles, compatibilité avec le standard de croissance végétale accélérée."
+    },
+    {
+      "title": "C23 08h51 · commande joueur (CONSULTÉ / ENREGISTRÉ)",
+      "text": "Autorité de Nécropole, étude d'implantation d'un complexe botanique interdimensionnel extensible, comprenant germination, herbacées, arboriculture, multiplication végétative, pollinisation, quarantaine, banque génétique et contrôle biologique, proximité des ressources hydriques et agricoles, prévisualisation dans l'Atlas dynamique sans construction."
+    },
+    {
+      "title": "C23 08h51 · commande joueur (CONSULTÉ)",
+      "text": "Autorité de Nécropole, étude de faisabilité d'un cycle automatisé de multiplication végétale, germination, croissance, pollinisation, maturation, récolte, sélection des semences viables, conservation d'une fraction et replantation successive, maintien de la diversité génétique et traçabilité des générations."
+    },
+    {
+      "title": "C23 08h51 · commande joueur (CONSULTÉ / ENREGISTRÉ)",
+      "text": "Autorité de Nécropole, étude d'implantation d'une banque centrale de semences, spores et bulbes, application du standard de conservation permanente des semences, classement par dimension, espèce, provenance et conditions de germination."
+    },
+    {
+      "title": "C23 08h55 · commande joueur (CONSULTÉ)",
+      "text": "Autorité de Nécropole, étude de faisabilité d'une accélération temporelle biologique sélective, exclusivement appliquée aux végétaux, graines en germination, spores cultivées et boutures désignées, maintien du référentiel temporel x1 pour les occupants, autres organismes, infrastructures, équipements et environnement extérieur."
+    },
+    {
+      "title": "C23 08h55 · commande joueur (CONSULTÉ)",
+      "text": "Autorité de Nécropole, consultation des coefficients maximaux d'accélération biologique et temporelle sélective des végétaux, adaptation individuelle selon l'espèce et le stade de développement, optimisation de la croissance, préservation de la viabilité reproductive et suspension automatique en cas de stress biologique."
+    },
+    {
+      "title": "C23 08h55 · commande joueur (CONSULTÉ)",
+      "text": "Autorité de Nécropole, étude de faisabilité d'une compensation adaptative des besoins hydriques, nutritifs, lumineux, thermiques et atmosphériques des végétaux soumis à l'accélération sélective, utilisation régulée des ressources natives assimilables, maintien de la fertilité des sols et prévention de l'épuisement des ressources."
+    },
+    {
+      "title": "C23 08h55 · commande joueur (CONSULTÉ)",
+      "text": "Autorité de Nécropole, étude de faisabilité d'une régulation sélective des phases reproductives végétales, synchronisation des floraisons compatibles, ralentissement temporaire durant la pollinisation, reprise de l'accélération après fécondation et préservation de la diversité génétique."
+    },
+    {
+      "title": "C23 08h55 · commande joueur (CONSULTÉ)",
+      "text": "Autorité de Nécropole, consultation des possibilités de création de modes d'accélération végétale spécialisés, germination, multiplication des semences, production fruitière, production de bois, reboisement et maturation ornementale, arrêt automatique au stade biologique désigné."
+    },
+    {
+      "title": "C23 08h55 · commande joueur (CONSULTÉ / ENREGISTRÉ)",
+      "text": "Autorité de Nécropole, étude de faisabilité d'un programme expérimental d'accélération végétale sélective, comparaison progressive des coefficients x10, x25, x50, x100, x250, x500 et x1000, mesure de la croissance, de la viabilité, de la fertilité reproductive et de la stabilité biologique, exclusion des trois parcelles témoins d'Issen et maintien du temps environnemental x1."
+    },
+    {
+      "title": "C23 09h01–09h09 · commande joueur (ACTIF / EXÉCUTÉ)",
+      "text": "Autorité de Nécropole, actualisation du standard permanent de croissance végétale accélérée, intégration de l'accélération biologique temporelle sélective, adaptation individuelle des coefficients validés, compensation hydrique, nutritive, lumineuse et atmosphérique, synchronisation reproductive, ralentissement durant la pollinisation, protection de la diversité génétique, suspension automatique en cas de stress, maintien du référentiel temporel x1 pour tout élément non ciblé."
+    },
+    {
+      "title": "C23 09h01–09h09 · commande joueur (ACTIF / ENREGISTRÉ)",
+      "text": "Autorité de Nécropole, intégration au standard de croissance végétale accélérée des sept profils spécialisés, germination, multiplication des semences, production fruitière, production de bois, reboisement, maturation ornementale et multiplication végétative, paramètres personnalisables, arrêt automatique au stade désigné."
+    },
+    {
+      "title": "C23 09h01–09h09 · commande joueur (EXÉCUTÉ)",
+      "text": "Autorité de Nécropole, validation et exécution du projet PROJ-BOT-001, création du complexe botanique interdimensionnel de 48 hectares selon le plan enregistré, infrastructures agricoles, serres, réseaux hydriques, accès logistiques et compartiments expérimentaux, maintien permanent du référentiel temporel x1, application des standards biologiques compatibles, exclusion des parcelles témoins d'Issen, actualisation de l'Atlas dynamique."
+    },
+    {
+      "title": "C23 09h01–09h09 · commande joueur (EXÉCUTÉ / ACTIF)",
+      "text": "Autorité de Nécropole, création de la banque centrale de semences PROJ-BOT-001-BAN, compartimentation patrimoniale, reproductive et distributive, conservation permanente des semences, spores et bulbes, exclusion de toute accélération biologique pendant le stockage, registre dynamique des stocks, provenances, lignées et générations."
+    },
+    {
+      "title": "C23 09h01–09h09 · commande joueur (EN COURS / ENREGISTRÉ)",
+      "text": "Autorité de Nécropole, lancement du programme expérimental PROJ-BOT-EXP-001 au sein du complexe botanique, huit groupes indépendants x1, x10, x25, x50, x100, x250, x500 et x1000, progression conditionnelle, mesures biologiques et reproductives, arrêt automatique en cas de stress, enregistrement des coefficients validés par espèce et stade biologique, commencement des essais dès introduction des spécimens compatibles."
+    },
+    {
+      "title": "C23 09h01–09h09 · commande joueur (ACTIF / ENREGISTRÉ)",
+      "text": "Autorité de Nécropole, délégation permanente et révocable à Issen de la gestion botanique du complexe PROJ-BOT-001, consultation des registres, organisation des cultures, sélection des profils et coefficients validés, gestion des semences, surveillance des expérimentations, suspension des accélérations, interdiction de modifier les standards souverains ou de dépasser les limites validées."
+    },
+    {
+      "title": "C23 09h01–09h09 · commande joueur (ACTIF / EXÉCUTÉ)",
+      "text": "Autorité de nécropole, création d'un standard de route de la nécropole, adapter a la circulation sur le modèle de la route du chalet de Nerys, avec des lampadaires a distance régulière, alimentation des lampadaires par un flot de luminosité compatible a la vie nocturne, focaliser et diffuse (je veux crée un standard de route pour la circulation aussi bien de jour et de nuit, compatible avec des chariots)"
+    },
+    {
+      "title": "C23 09h01–09h09 · commande joueur (EXÉCUTÉ)",
+      "text": "Autorité de nécropole, connecter les infrastructures actuellement présente dans la parcelle Citadelle par le standard des routes de la nécropole"
     }
   ],
   "active_standards": [
@@ -4153,6 +4674,23 @@
       "copy_kind": "Originale"
     },
     {
+      "id": "STD-08",
+      "name": "Croissance végétale accélérée adaptative",
+      "type": "Standard",
+      "status": "ACTIF / ACTUALISÉ",
+      "category": "Compatibilité biologique",
+      "source": "C22, actualisation C23 09h01–09h09",
+      "related_commands": [
+        "AU-045",
+        "AU-046",
+        "AU-135",
+        "AU-136"
+      ],
+      "scope": "Croissance sélective végétaux ciblés, environnement ×1, compensation de ressources natives assimilables, synchronisation reproductive, suspension stress. 7 profils ; coefficients expérimentaux verrouillés jusqu’à validation. Témoins historiques exclus.",
+      "copy_text": "Autorité de Nécropole, actualisation du standard permanent de croissance végétale accélérée, intégration de l'accélération biologique temporelle sélective, adaptation individuelle des coefficients validés, compensation hydrique, nutritive, lumineuse et atmosphérique, synchronisation reproductive, ralentissement durant la pollinisation, protection de la diversité génétique, suspension automatique en cas de stress, maintien du référentiel temporel x1 pour tout élément non ciblé.",
+      "copy_kind": "Originale"
+    },
+    {
       "id": "STD-09",
       "name": "Conservation alimentaire permanente",
       "type": "Standard",
@@ -4180,6 +4718,21 @@
       ],
       "scope": "Respect des espèces et des ressources ; prévention incompatibilités, pas création de vie.",
       "copy_text": "Autorité de Nécropole, création et application du standard de compatibilité biologique interdimensionnelle, adaptation de l’air, de l’eau, des températures, de la lumière, des sols, des nutriments et des micro-organismes aux espèces importées, préservation de leurs caractéristiques biologiques originelles.",
+      "copy_kind": "Formulation réutilisable"
+    },
+    {
+      "id": "STD-11",
+      "name": "Conservation des semences, spores et bulbes",
+      "type": "Standard",
+      "status": "ACTIF / INSTANCIÉ",
+      "category": "Compatibilité biologique",
+      "source": "C22 R425 ; C23 09h01–09h09",
+      "related_commands": [
+        "AU-051",
+        "AU-138"
+      ],
+      "scope": "Conservation permanente, viabilité/dormance ; BOT-001-BAN créé et actif, accélération exclue pendant stockage, stock 0.",
+      "copy_text": "Autorité de Nécropole, création d’un standard de conservation des semences, spores et bulbes, maintien de leur viabilité et suspension de leur germination tant qu’elles se trouvent dans une zone désignée.",
       "copy_kind": "Formulation réutilisable"
     },
     {
@@ -4260,12 +4813,12 @@
       "type": "Standard",
       "status": "ACTIF",
       "category": "Mémoire du domaine",
-      "source": "C23 17 avril 08h43",
+      "source": "C23 08h43–09h09",
       "related_commands": [
         "AU-103",
         "AU-019"
       ],
-      "scope": "Registre souverain, métrés et versions ; dernier changement 08h44.",
+      "scope": "Registre souverain, métrés et versions ; dernier changement confirmé 09h09 (BOT-001, BOT-001-BAN, RTE-001–010).",
       "copy_text": "Autorité de Nécropole, création d’un Atlas dynamique intégral du domaine, cartographie territoriale, topographie, géologie, hydrologie, architecture, installations, réseaux, cotations métriques, coupes verticales, représentations 2D et 3D, actualisation automatique et conservation des versions historiques, sans modification du territoire.",
       "copy_kind": "Formulation réutilisable"
     },
@@ -4536,6 +5089,49 @@
       ],
       "scope": "Identifiants, responsables, métrés, versions, contraintes, validation souveraine ; synchronisé avec Atlas.",
       "copy_text": "Autorité de Nécropole, création d'un registre dynamique des projets architecturaux et territoriaux, synchronisation avec l'Atlas et les tables cartographiques souveraines, identification des auteurs, métrés, matériaux, contraintes, versions, responsables et état de validation.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-ROUTE-001",
+      "name": "Route de la Nécropole",
+      "type": "Standard",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Pierre pavée, 5 m circulable, 0,75 m de chaque côté, emprise 6,50 m, drainage, ponts et chariots bidirectionnels. Grandes avenues maintenues.",
+      "category": "Architecture / territoire",
+      "source": "C23 09h01–09h09",
+      "related_commands": [
+        "AU-141",
+        "AU-142"
+      ],
+      "copy_text": "Autorité de nécropole, création d'un standard de route de la nécropole, adapter a la circulation sur le modèle de la route du chalet de Nerys, avec des lampadaires a distance régulière, alimentation des lampadaires par un flot de luminosité compatible a la vie nocturne, focaliser et diffuse (je veux crée un standard de route pour la circulation aussi bien de jour et de nuit, compatible avec des chariots)",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-LUM-001",
+      "name": "Lampadaire routier",
+      "type": "Standard",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Hauteur 4 m, espacement nominal 25 m, alterné, lumière native ambrée focalisée et diffuse, activation nocturne automatique. Entretien 0.",
+      "category": "Énergie native / architecture",
+      "source": "C23 09h01–09h09",
+      "related_commands": [
+        "AU-141"
+      ],
+      "copy_text": "Autorité de Nécropole, consultation du standard de lampadaire STD-LUM-001 et de ses paramètres actifs.",
+      "copy_kind": "Formulation réutilisable"
+    },
+    {
+      "id": "DEL-BOT-001",
+      "name": "Délégation botanique Issen",
+      "type": "Protocole permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "BOT-001 : gestion, profils validés, surveillance, suspension, sans modification de standard ni sous-délégation.",
+      "category": "Délégation souveraine",
+      "source": "C23 09h01–09h09",
+      "related_commands": [
+        "AU-140"
+      ],
+      "copy_text": "Autorité de Nécropole, délégation permanente et révocable à Issen de la gestion botanique du complexe PROJ-BOT-001, consultation des registres, organisation des cultures, sélection des profils et coefficients validés, gestion des semences, surveillance des expérimentations, suspension des accélérations, interdiction de modifier les standards souverains ou de dépasser les limites validées.",
       "copy_kind": "Originale"
     }
   ]

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "d60906fb0e9fef8c",
-  "codex_version": "5",
-  "updated_at_utc": "2026-12-28T14:18:08+00:00",
-  "date_rp": "17 avril 1298 · 08h49",
+  "revision": "f7a8f97a863a880a",
+  "codex_version": "6",
+  "updated_at_utc": "2026-12-28T14:51:24+00:00",
+  "date_rp": "17 avril 1298 · 09h09",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -130,7 +130,193 @@
         "Historique",
         "Synchronisation Atlas"
       ],
-      "limits": "Pas de modification physique ou de frontière automatique. Aucun secteur ou région créé, protections existantes et renouvellement Terrain de jeu inchangés. Coût personnel 0 mana/h."
+      "limits": "Aucune région/district créés par STD-TERR-002 ; les neuf secteurs botaniques sont fonctionnels mais leur enregistrement formel dans la hiérarchie et leurs limites individuelles ne sont pas attestés."
+    },
+    "botanical_complex": {
+      "id": "BOT-001",
+      "previous_id": "PROJ-BOT-001",
+      "center_x": -1000,
+      "center_y": 1500,
+      "bounds_x": [
+        -1400,
+        -600
+      ],
+      "bounds_y": [
+        1200,
+        1800
+      ],
+      "width_m": 800,
+      "length_m": 600,
+      "area_ha": 48,
+      "state": "CONSTRUIT",
+      "time_factor": 1,
+      "manager": "Issen",
+      "extension": "Nord possible",
+      "sectors_ha": {
+        "Germination": 4,
+        "Herbacées, fleurs et céréales": 8,
+        "Arboriculture": 18,
+        "Pollinisation": 4,
+        "Multiplication végétative": 4,
+        "Quarantaine": 2,
+        "Banque génétique": 2,
+        "Contrôle biologique": 2,
+        "Logistique et ressources hydriques": 4
+      },
+      "sector_positions": "Non mesurées sauf banque",
+      "seed_bank": {
+        "id": "BOT-001-BAN",
+        "previous_id": "PROJ-BOT-001-BAN",
+        "center_x": -1300,
+        "center_y": 1250,
+        "width_m": 200,
+        "length_m": 100,
+        "area_ha": 2,
+        "included_in_complex": true,
+        "stock": 0,
+        "conservation": "active",
+        "compartments": [
+          "Patrimonial",
+          "Reproductif",
+          "Distributif"
+        ]
+      },
+      "source": "C23 08h51 puis 09h01–09h09"
+    },
+    "road_network": {
+      "standard": "STD-ROUTE-001",
+      "light_standard": "STD-LUM-001",
+      "surface": "Pierre pavée",
+      "width_m": 5,
+      "shoulder_m_each": 0.75,
+      "minimum_footprint_m": 6.5,
+      "direction": "Bidirectionnelle",
+      "light_height_m": 4,
+      "nominal_spacing_m": 25,
+      "light_placement": "alterné",
+      "light": "Blanc chaud légèrement ambré, focalisée chaussée et diffuse faible, réglage automatique",
+      "energy": "Énergie native, aucun prélèvement mana ou Soleil noir",
+      "maintenance_mana_h": 0,
+      "roads": [
+        {
+          "id": "RTE-001",
+          "destination": "Chalet Nerys",
+          "state": "Modernisée",
+          "length_m": 46447,
+          "bridge_count": 4,
+          "route_geometry": "Tracé historique attesté",
+          "streetlight_count": null
+        },
+        {
+          "id": "RTE-002",
+          "destination": "Complexe alimentaire",
+          "state": "Connecté",
+          "length_m": null,
+          "bridge_count": null,
+          "route_geometry": null,
+          "streetlight_count": null
+        },
+        {
+          "id": "RTE-003",
+          "destination": "Jardins d’Issen",
+          "state": "Connecté",
+          "length_m": null,
+          "bridge_count": null,
+          "route_geometry": null,
+          "streetlight_count": null
+        },
+        {
+          "id": "RTE-004",
+          "destination": "Complexe botanique",
+          "state": "Connecté",
+          "length_m": null,
+          "bridge_count": null,
+          "route_geometry": null,
+          "streetlight_count": null
+        },
+        {
+          "id": "RTE-005",
+          "destination": "Laboratoire biologique",
+          "state": "Connecté",
+          "length_m": null,
+          "bridge_count": null,
+          "route_geometry": null,
+          "streetlight_count": null
+        },
+        {
+          "id": "RTE-006",
+          "destination": "Laboratoire spirituel",
+          "state": "Connecté",
+          "length_m": null,
+          "bridge_count": null,
+          "route_geometry": null,
+          "streetlight_count": null
+        },
+        {
+          "id": "RTE-007",
+          "destination": "Sanctuaire des Soleils noirs",
+          "state": "Connecté",
+          "length_m": null,
+          "bridge_count": null,
+          "route_geometry": null,
+          "streetlight_count": null
+        },
+        {
+          "id": "RTE-008",
+          "destination": "Sanctuaire spirituel souverain",
+          "state": "Connecté",
+          "length_m": null,
+          "bridge_count": null,
+          "route_geometry": null,
+          "streetlight_count": null
+        },
+        {
+          "id": "RTE-009",
+          "destination": "Maison aethérienne I",
+          "state": "Connecté",
+          "length_m": null,
+          "bridge_count": null,
+          "route_geometry": null,
+          "streetlight_count": null
+        },
+        {
+          "id": "RTE-010",
+          "destination": "Réseau intérieur de la citadelle",
+          "state": "Modernisée",
+          "length_m": null,
+          "bridge_count": null,
+          "route_geometry": null,
+          "streetlight_count": null
+        }
+      ],
+      "source": "C23 09h01–09h09 ; tracés nouveaux et quantité de lampadaires non mesurés"
+    },
+    "botanical_program": {
+      "id": "PROJ-BOT-EXP-001",
+      "state": "PRÊT, attente spécimens",
+      "target_factors": [
+        1,
+        10,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "validated_on_live_crops": [],
+      "excluded_historical_test_plots": true,
+      "environment_time_factor": 1,
+      "source": "C23 08h55–09h09",
+      "profiles": {
+        "Germination": "Jeune plant viable",
+        "Multiplication des semences": "Graines matures et viables",
+        "Production fruitière": "Fruits à maturité",
+        "Production de bois": "Dimensions et maturité désignées",
+        "Reboisement": "Stade forestier souhaité",
+        "Maturation ornementale": "Taille ou floraison souhaitée",
+        "Multiplication végétative": "Bouture enracinée et viable"
+      }
     }
   },
   "structures": [
@@ -2203,6 +2389,34 @@
         "energy": "native",
         "maintenance_mana_h": 0
       }
+    },
+    {
+      "id": "BOT-001",
+      "name": "Complexe botanique interdimensionnel",
+      "x": -1000,
+      "y": 1500,
+      "dx": 800,
+      "dy": 600,
+      "diameter": null,
+      "mx": "800",
+      "my": "600",
+      "z": "Non mesuré",
+      "description": "48 ha ; temporalité ×1 ; neuf secteurs, serres, réseaux hydriques locaux, bassins, voies et protections installés. Centre et emprise confirmés C23 09h01–09h09. Responsable Issen. Les centres des secteurs hors banque restent non mesurés. Aucun végétal créé.",
+      "group": "Extérieurs • parcelle Citadelle"
+    },
+    {
+      "id": "BOT-001-BAN",
+      "name": "Banque centrale de semences",
+      "x": -1300,
+      "y": 1250,
+      "dx": 200,
+      "dy": 100,
+      "diameter": null,
+      "mx": "200",
+      "my": "100",
+      "z": "Non mesuré",
+      "description": "2 ha INCLUS dans 48 ha ; conservation permanente active, ×1, stock 0, compartiments patrimonial/reproductif/distributif. Extension souterraine possible, non créée. C23 09h01–09h09.",
+      "group": "Complexe botanique • détail des volumes"
     }
   ],
   "route": [
@@ -2369,6 +2583,28 @@
         }
       ],
       "portals": "Aucun changement des portails."
+    },
+    {
+      "date_rp": "17 avril 1298 · 09h09",
+      "source": "Chapitre 23 · exécution 09h01–09h09",
+      "changes": [
+        {
+          "id": "BOT-001",
+          "state": "CONSTRUIT",
+          "detail": "48 ha (800×600 m), X −1000 Y +1500, neuf secteurs, réseaux locaux et serres opérationnels."
+        },
+        {
+          "id": "BOT-001-BAN",
+          "state": "CONSTRUIT",
+          "detail": "2 ha inclus, X −1300 Y +1250, stock nul, conservation permanente active."
+        },
+        {
+          "id": "RTE-001 à RTE-010",
+          "state": "CONNECTÉ / MODERNISÉ",
+          "detail": "Réseau et lampadaires achevés ; métrage des nouveaux axes et positions des lampadaires non consolidés."
+        }
+      ],
+      "portals": "3 interdimensionnels + 1 territorial inchangés, entretien 0."
     }
   ],
   "historical_versions": [
@@ -2477,7 +2713,44 @@
       ],
       "source": "Chapitre 23 · Atlas souverain v01",
       "note": "Anciennes mesures des témoins, conservées comme archive, pas actuelles."
+    },
+    {
+      "date_rp": "17 avril 1298 · 08h51",
+      "version": "Prévisualisation botanique",
+      "structures": [
+        {
+          "id": "PROJ-BOT-001",
+          "name": "Complexe botanique (proposition)",
+          "x": -1000,
+          "y": 1500,
+          "dx": 800,
+          "dy": 600,
+          "diameter": null,
+          "mx": "800",
+          "my": "600",
+          "z": "Non mesuré",
+          "description": "Prévisualisation historique seulement",
+          "group": "Extérieurs • parcelle Citadelle"
+        },
+        {
+          "id": "PROJ-BOT-001-BAN",
+          "name": "Banque centrale (proposition)",
+          "x": -1300,
+          "y": 1250,
+          "dx": 200,
+          "dy": 100,
+          "diameter": null,
+          "mx": "200",
+          "my": "100",
+          "z": "Non mesuré",
+          "description": "Prévisualisation historique seulement",
+          "group": "Complexe botanique • détail des volumes"
+        }
+      ],
+      "source": "Chapitre 23 · 08h51",
+      "note": "Propositions devenues BOT-001 et BOT-001-BAN lors de l’exécution à 09h01–09h09. Ne pas additionner."
     }
   ],
-  "atlas_source": "Chapitre 23 — 17 avril 1298, 08h43–08h44 ; ancien relevé suivi des modifications exécutées."
+  "atlas_source": "Chapitre 23 · 17 avril 1298 09h01–09h09",
+  "proposals": []
 }

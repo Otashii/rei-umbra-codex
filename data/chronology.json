@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "d60906fb0e9fef8c",
-  "codex_version": "5",
-  "updated_at_utc": "2026-12-28T14:18:08+00:00",
-  "date_rp": "17 avril 1298 · 08h49",
+  "revision": "f7a8f97a863a880a",
+  "codex_version": "6",
+  "updated_at_utc": "2026-12-28T14:51:24+00:00",
+  "date_rp": "17 avril 1298 · 09h09",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -105,6 +105,24 @@
       "17 avr. 1298 · 08h49",
       "Standard de subdivisions territoriales",
       "STD-TERR-002 actif ; 0 régions, 0 districts, aucune subdivision créée.",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 08h51–08h55",
+      "Études botaniques et temporelles",
+      "Prévisualisation 48 ha ; coefficients végétaux étudiés, pas encore validés.",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 09h01–09h09",
+      "Complexe botanique et banque",
+      "BOT-001 construit, banque 2 ha active sans stock, programme prêt, délégation Issen.",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 09h09",
+      "Voirie territoriale",
+      "10 axes connectés/modernisés, éclairage natif activé, métrés nouveaux en attente.",
       "C23"
     ]
   ],

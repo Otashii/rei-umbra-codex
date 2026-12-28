@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "d60906fb0e9fef8c",
-  "codex_version": "5",
-  "updated_at_utc": "2026-12-28T14:18:08+00:00",
-  "date_rp": "17 avril 1298 · 08h49",
+  "revision": "f7a8f97a863a880a",
+  "codex_version": "6",
+  "updated_at_utc": "2026-12-28T14:51:24+00:00",
+  "date_rp": "17 avril 1298 · 09h09",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -40,17 +40,17 @@
       "deadline_rp": null
     },
     {
-      "name": "Laboratoire botanique",
-      "state": "À lancer",
-      "owners": "Rei / Issen",
-      "result_and_blocker": "Étude ; graines et semences réelles, pollinisation et diversité.",
+      "name": "Complexe botanique BOT-001",
+      "state": "Terminé",
+      "owners": "Issen / Rei",
+      "result_and_blocker": "48 ha créés ; neuf secteurs, infrastructures opérationnelles et temporalité ×1. Cultures absentes ; expérimentation distincte.",
       "deadline_rp": null
     },
     {
-      "name": "Banque de semences",
-      "state": "À lancer",
+      "name": "Banque centrale BOT-001-BAN",
+      "state": "Terminé",
       "owners": "Issen",
-      "result_and_blocker": "Standard préservation enregistré ; emplacement à définir.",
+      "result_and_blocker": "2 ha inclus dans BOT-001 ; conservation active, stock 0 ; registre opérationnel.",
       "deadline_rp": null
     },
     {
@@ -78,14 +78,14 @@
       "name": "Délégation technique",
       "state": "En cours",
       "owners": "Rei / Trent / Caeldran",
-      "result_and_blocker": "DEL-CART-001 actif pour Trent et Caeldran : conception, annotation et simulation ; construction/façonnage exclus. Aucune délégation supplémentaire à Issen attestée.",
+      "result_and_blocker": "DEL-CART-001 Trent et Caeldran (conception/simulation, pas construction) ; DEL-BOT-001 Issen pour BOT-001 (gestion, profils validés, suspension ; pas de sous-délégation).",
       "deadline_rp": null
     },
     {
-      "name": "Éclairage des rues",
+      "name": "Éclairage et réseau routier",
       "state": "En cours",
       "owners": "Trent / Caeldran",
-      "result_and_blocker": "Premier modèle runique ; standard pas encore validé.",
+      "result_and_blocker": "Standards STD-ROUTE-001 et STD-LUM-001 actifs, 10 axes connectés / modernisés. Métrés nouveaux, intersections et décompte lampadaires attendus.",
       "deadline_rp": null
     },
     {
@@ -255,6 +255,20 @@
       "owners": "Rei / Trent / Caeldran",
       "result_and_blocker": "REG-PROJ-001 actif, état de validation, métrés et versions synchronisés avec Atlas. Les projets physiques nécessitent toujours validation.",
       "deadline_rp": null
+    },
+    {
+      "name": "PROJ-BOT-EXP-001",
+      "state": "En cours",
+      "owners": "Issen",
+      "result_and_blocker": "Huit groupes prêts ×1,10,25,50,100,250,500,1000 ; aucun spécimen introduit, essais conditionnels et coefficients non validés.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Automatisation des récoltes",
+      "state": "À lancer",
+      "owners": "Issen / Trent",
+      "result_and_blocker": "Récolte, tri et plantation nécessitent dispositifs ; aucun cycle lancé.",
+      "deadline_rp": null
     }
   ],
   "registration": {
@@ -306,6 +320,28 @@
       "authentication": "Individuelle par signature spirituelle",
       "approval_before_execution": "Validation souveraine obligatoire",
       "source": "C23 08h46–08h48"
+    },
+    {
+      "id": "DEL-BOT-001",
+      "beneficiaries": [
+        "Issen"
+      ],
+      "duration": "Permanente",
+      "status": "ACTIF",
+      "scope": "BOT-001 et ses subdivisions",
+      "allowed": [
+        "Cultures et stocks",
+        "Profils validés",
+        "Surveillance expérimentale",
+        "Suspension des accélérations"
+      ],
+      "denied": [
+        "Modification standards souverains",
+        "Sous-délégation",
+        "Dépassement coefficients validés"
+      ],
+      "revocable": "Sur ordre souverain",
+      "source": "C23 09h01–09h09"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Atlas souverain
 
-Canon : 17 avril 1298 · 08h49 · révision d60906fb0e9fef8c · actualisation 2026-12-28T14:18:08+00:00. Lecture seule.
+Canon : 17 avril 1298 · 09h09 · révision f7a8f97a863a880a · actualisation 2026-12-28T14:51:24+00:00. Lecture seule.
 
 ## Territoire
 | Parcelle | Centre X | Centre Y | Bornes X | Bornes Y | km² |
@@ -159,6 +159,8 @@ Canon : 17 avril 1298 · 08h49 · révision d60906fb0e9fef8c · actualisation 20
 | K2 | Étude des tissus | Installations isolées • détail des volumes | -1500.0 | 990.0 | 68 | 24 | Non attesté | 5 | Recherche non invasive |
 | U1 | Chambre vide | Installations isolées • détail des volumes | -2400.0 | 1800.0 | Ø 24 | — | 24.0 | 14 | Accueil spirituel souverain |
 | PAL-CART-001 | Salle cartographique souveraine | Palais • niveaux supérieurs | 65 | -35 | 30 | 24 | Non attesté | 16 | Salle existante aménagée aile orientale du deuxième étage. 720 m² ; table 12 × 8 × 1,10 m, pierre noire native ; énergie native, entretien personnel 0. Coordonnées internes précises de la table non mesurées. Aucun agrandissement du palais. |
+| BOT-001 | Complexe botanique interdimensionnel | Extérieurs • parcelle Citadelle | -1000 | 1500 | 800 | 600 | Non attesté | Non mesuré | 48 ha ; temporalité ×1 ; neuf secteurs, serres, réseaux hydriques locaux, bassins, voies et protections installés. Centre et emprise confirmés C23 09h01–09h09. Responsable Issen. Les centres des secteurs hors banque restent non mesurés. Aucun végétal créé. |
+| BOT-001-BAN | Banque centrale de semences | Complexe botanique • détail des volumes | -1300 | 1250 | 200 | 100 | Non attesté | Non mesuré | 2 ha INCLUS dans 48 ha ; conservation permanente active, ×1, stock 0, compartiments patrimonial/reproductif/distributif. Extension souterraine possible, non créée. C23 09h01–09h09. |
 
 ## Route du chalet
 | X départ | Y départ | X arrivée | Y arrivée |
@@ -194,6 +196,58 @@ Canon : 17 avril 1298 · 08h49 · révision d60906fb0e9fef8c · actualisation 20
 | 17 avril 1298 · 08h44 | X6 | SUPPRIMÉ | Seuil expérimental vers chalet supprimé |
 | 17 avril 1298 · 08h44 | X | DÉSAFFECTÉ | Secteur réintégré au territoire naturel |
 | 17 avril 1298 · 08h45 | PAL-CART-001 | AMÉNAGÉ | Salle existante +16 m, centre (65,−35), 30×24 m, 720 m². Table de 12×8×1,10 m ; aucun agrandissement. |
+| 17 avril 1298 · 09h09 | BOT-001 | CONSTRUIT | 48 ha (800×600 m), X −1000 Y +1500, neuf secteurs, réseaux locaux et serres opérationnels. |
+| 17 avril 1298 · 09h09 | BOT-001-BAN | CONSTRUIT | 2 ha inclus, X −1300 Y +1250, stock nul, conservation permanente active. |
+| 17 avril 1298 · 09h09 | RTE-001 à RTE-010 | CONNECTÉ / MODERNISÉ | Réseau et lampadaires achevés ; métrage des nouveaux axes et positions des lampadaires non consolidés. |
 
 
 [Plan original PDF historique](/atlas-original.pdf) · [Plan de masse PNG historique](/citadelle-original.png)
+
+## Complexe botanique
+| Paramètre | Valeur |
+| --- | --- |
+| id | BOT-001 |
+| previous_id | PROJ-BOT-001 |
+| center_x | -1000 |
+| center_y | 1500 |
+| bounds_x | [-1400,-600] |
+| bounds_y | [1200,1800] |
+| width_m | 800 |
+| length_m | 600 |
+| area_ha | 48 |
+| state | CONSTRUIT |
+| time_factor | 1 |
+| manager | Issen |
+| extension | Nord possible |
+| sector_positions | Non mesurées sauf banque |
+| source | C23 08h51 puis 09h01–09h09 |
+
+| Secteur | Surface (ha) |
+| --- | --- |
+| Germination | 4 |
+| Herbacées, fleurs et céréales | 8 |
+| Arboriculture | 18 |
+| Pollinisation | 4 |
+| Multiplication végétative | 4 |
+| Quarantaine | 2 |
+| Banque génétique | 2 |
+| Contrôle biologique | 2 |
+| Logistique et ressources hydriques | 4 |
+
+Banque (incluse dans 48 ha) : {"area_ha":2,"center_x":-1300,"center_y":1250,"compartments":["Patrimonial","Reproductif","Distributif"],"conservation":"active","id":"BOT-001-BAN","included_in_complex":true,"length_m":100,"previous_id":"PROJ-BOT-001-BAN","stock":0,"width_m":200}
+
+## Réseau routier
+| ID | Destination | État | Longueur (m) | Ponts | Lampadaires |
+| --- | --- | --- | --- | --- | --- |
+| RTE-001 | Chalet Nerys | Modernisée | 46447 | 4 | Non attesté |
+| RTE-002 | Complexe alimentaire | Connecté | Non attesté | Non attesté | Non attesté |
+| RTE-003 | Jardins d’Issen | Connecté | Non attesté | Non attesté | Non attesté |
+| RTE-004 | Complexe botanique | Connecté | Non attesté | Non attesté | Non attesté |
+| RTE-005 | Laboratoire biologique | Connecté | Non attesté | Non attesté | Non attesté |
+| RTE-006 | Laboratoire spirituel | Connecté | Non attesté | Non attesté | Non attesté |
+| RTE-007 | Sanctuaire des Soleils noirs | Connecté | Non attesté | Non attesté | Non attesté |
+| RTE-008 | Sanctuaire spirituel souverain | Connecté | Non attesté | Non attesté | Non attesté |
+| RTE-009 | Maison aethérienne I | Connecté | Non attesté | Non attesté | Non attesté |
+| RTE-010 | Réseau intérieur de la citadelle | Modernisée | Non attesté | Non attesté | Non attesté |
+
+Les tracés des nouvelles voies et le décompte individuel des lampadaires ne sont pas attestés ; ne pas inventer.

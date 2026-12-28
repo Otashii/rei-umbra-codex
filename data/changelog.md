@@ -1,6 +1,6 @@
 # Historique des modifications
 
-Canon : 17 avril 1298 · 08h49 · révision d60906fb0e9fef8c · actualisation 2026-12-28T14:18:08+00:00. Lecture seule.
+Canon : 17 avril 1298 · 09h09 · révision f7a8f97a863a880a · actualisation 2026-12-28T14:51:24+00:00. Lecture seule.
 
 | Date RP | Version | Événement | Type |
 | --- | --- | --- | --- |
@@ -9,6 +9,7 @@ Canon : 17 avril 1298 · 08h49 · révision d60906fb0e9fef8c · actualisation 20
 | 17 avril 1298 · 08h43 | 03 | Consolidation des matrices et exports de données ; pas de progression narrative. | Documentation |
 | 17 avril 1298 · 08h44 | 04 | Réorganisation territoriale validée : suppression seuil expérimental et reliefs témoins, conservation maison, mare naturalisée ; correction joueur des Orcs du Sanctuaire ; répertoire Authority et standards. | Canon + documentation |
 | 17 avril 1298 · 08h49 | 05 | PAL-CART-001 et STD-CART-001 ; DEL-CART-001 ; REG-PROJ-001 ; STD-TERR-002. Copie des vraies commandes dans Autorité. Préparation miroir GitHub. Banque des 47 visuels V15.1 et plan de masse historique. | Canon + documentation |
+| 17 avril 1298 · 09h09 | 06 | 18 commandes ; BOT-001, BOT-001-BAN et réseau RTE-001–010 confirmés ; standards routes/lampes et botanique, délégation Issen, programme prêt sans spécimens. Outils Atlas. | Canon + documentation |
 
 | Date RP | Registre militaire |
 | --- | --- |

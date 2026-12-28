@@ -1,6 +1,6 @@
 # Chronologie
 
-Canon : 17 avril 1298 · 08h49 · révision d60906fb0e9fef8c · actualisation 2026-12-28T14:18:08+00:00. Lecture seule.
+Canon : 17 avril 1298 · 09h09 · révision f7a8f97a863a880a · actualisation 2026-12-28T14:51:24+00:00. Lecture seule.
 
 | Date | Événement | Résultat | Source |
 | --- | --- | --- | --- |
@@ -20,6 +20,9 @@ Canon : 17 avril 1298 · 08h49 · révision d60906fb0e9fef8c · actualisation 20
 | 17 avr. 1298 · 08h46 | Standard de table cartographique | STD-CART-001 enregistré ; aucune table supplémentaire. | C23 |
 | 17 avr. 1298 · 08h48 | Délégation et registre de projets | DEL-CART-001 actif pour Trent/Caeldran, REG-PROJ-001 actif. | C23 |
 | 17 avr. 1298 · 08h49 | Standard de subdivisions territoriales | STD-TERR-002 actif ; 0 régions, 0 districts, aucune subdivision créée. | C23 |
+| 17 avr. 1298 · 08h51–08h55 | Études botaniques et temporelles | Prévisualisation 48 ha ; coefficients végétaux étudiés, pas encore validés. | C23 |
+| 17 avr. 1298 · 09h01–09h09 | Complexe botanique et banque | BOT-001 construit, banque 2 ha active sans stock, programme prêt, délégation Issen. | C23 |
+| 17 avr. 1298 · 09h09 | Voirie territoriale | 10 axes connectés/modernisés, éclairage natif activé, métrés nouveaux en attente. | C23 |
 
 ## Journal des Liens
 | Date | Total | Événement | Source |
