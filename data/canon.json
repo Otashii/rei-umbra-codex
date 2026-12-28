@@ -1,21 +1,22 @@
 {
   "schema_version": 1,
-  "revision": "d5700fa2af3469aa",
-  "codex_version": "17",
-  "updated_at_utc": "2026-12-28T19:32:56+00:00",
-  "date_rp": "17 avril 1298 · 15h30",
+  "revision": "3768f7df68385207",
+  "codex_version": "18",
+  "updated_at_utc": "2026-12-28T20:16:09+00:00",
+  "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
     "Les événements du joueur ne sont actifs qu’après validation MJ.",
     "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.",
-    "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif."
+    "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif.",
+    "Essais militaires uniquement dans la parcelle Entraînement, pas dans les parcelles Citadelle, Sauvage et Terrain de jeu ; circulation et résidence des unités permises selon accès."
   ],
   "sovereign": "Rei Umbra",
   "queen": "Serya Vael’Shir",
   "status": "Canon confirmé, pas de progression narrative par le Codex",
   "world_origin": "Aetharis",
-  "location": "Nécropole · Parcelle Citadelle · Chalet Nerys",
+  "location": "Nécropole · Parcelle Entraînement · Académie militaire (devant le passage de retour)",
   "diagnostic": {
     "total": 4878,
     "sample": 20,
@@ -43,7 +44,8 @@
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
     "Les événements du joueur ne sont actifs qu’après validation MJ.",
     "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.",
-    "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif."
+    "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif.",
+    "Essais militaires uniquement dans la parcelle Entraînement, pas dans les parcelles Citadelle, Sauvage et Terrain de jeu ; circulation et résidence des unités permises selon accès."
   ],
   "territorial_passages": [
     {
@@ -2178,10 +2180,10 @@
       ]
     }
   ],
-  "source": "Chapitre 23 · 17 avril 1298 14h08–15h30",
+  "source": "Chapitre 23 · 17 avril 1298, 15h30–16h08",
   "knowledge_limits": {
-    "source": "C23 14h12–15h30",
-    "note": "Cassian, Elenya, Darius et Malric découvrent le carrefour, le ciel thermique, les reliefs et les dimensions 400 × 100 km ; puis l’Atlas et les secteurs militaires, infrastructures et passages à 15h24. La visite du Sanctuaire des Soleils et des plantations n’est pas encore accomplie ; l’académie seulement demandée. Corven ignore la destination exacte des plants. Les vivants n’entendent pas le Lien ; aucun garde dans la salle secrète d’Auréliane. Lyria à Esmeran.",
+    "source": "C23 15h30–16h08",
+    "note": "Umbra connaissent les aménagements présentés, les projets et réserves sous leurs restrictions. Huit visiteurs ont franchi le Carrefour historique, Grand Carrefour (15h49), puis PASS-TERR-039 vers Académie (15h54). Accès familial autorisé depuis salle secrète ; Darius autorisé à enseigner occasionnellement, coordination Varek en attente. Cassian souhaite reconstituer des batailles ; aucune simulation lancée. Prochaine destination Sauvage puis jardins, non franchie à 16h08. Lyria à Esmeran, géants toujours aux Confins. Les vivants n’entendent pas le Lien ; Corven ignore destination des plantes. Elenya n’est pas la mère de Nerys.",
     "present": [
       "Rei",
       "Serya",
@@ -2201,9 +2203,9 @@
     ],
     "position": "Confins de Noire-Ronce",
     "activity": "Promenade commune ; pas de déplacement ordonné, aucun Rappel.",
-    "source": "C23 14h02–14h08",
-    "date_rp": "17 avril 1298 · 14h08",
-    "note": "Dernière position attestée aux Confins (14h08) ; aucun déplacement ultérieur signalé."
+    "source": "C23 15h50–15h52",
+    "date_rp": "17 avril 1298 · 15h52",
+    "note": "Promenade commune aux Confins ; appel ultérieur prévu et non exécuté."
   },
   "cartographic_manifestation": {
     "state": "ACTIVE · consultation seule",
@@ -2222,7 +2224,7 @@
   "liens_registre_fiches": 4373,
   "morts_nommes_index": 79,
   "energy": {
-    "date_rp": "17 avril 1298 · 15h30",
+    "date_rp": "17 avril 1298 · 16h08",
     "mana_personnel": {
       "actuel": 285,
       "maximum": 285,
@@ -2436,7 +2438,9 @@
         "time_factor": 1,
         "gravity": "Normale",
         "weekly_refresh": "Exclu",
-        "source": "C23 09h47–09h54"
+        "source": "C23 09h47–09h54",
+        "military_experiments_allowed": true,
+        "policy_source": "C23 16h05–16h07"
       },
       {
         "id": "PAR-CITADELLE",
@@ -2451,7 +2455,9 @@
           -50000,
           50000
         ],
-        "area_km2": 10000
+        "area_km2": 10000,
+        "military_experiments_allowed": false,
+        "policy_source": "C23 16h05–16h07"
       },
       {
         "id": "PAR-SAUVAGE",
@@ -2466,7 +2472,9 @@
           -50000,
           50000
         ],
-        "area_km2": 10000
+        "area_km2": 10000,
+        "military_experiments_allowed": false,
+        "policy_source": "C23 16h05–16h07"
       },
       {
         "id": "PAR-JEU",
@@ -2481,7 +2489,9 @@
           -50000,
           50000
         ],
-        "area_km2": 10000
+        "area_km2": 10000,
+        "military_experiments_allowed": false,
+        "policy_source": "C23 16h05–16h07"
       }
     ],
     "citadel": {
@@ -3748,7 +3758,7 @@
         ],
         "extreme_validation": false,
         "current_factor": 50,
-        "source": "C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV",
+        "source": "C23 15h30–15h37 · programmes expérimentaux",
         "results": [
           {
             "factor": 10,
@@ -3819,7 +3829,14 @@
           "dead_aging": "Absence de vieillissement biologique ordinaire",
           "living_aging": "Temps local",
           "restoration": "Durée canonique inchangée"
-        }
+        },
+        "progression": "Automatique entre paliers artificiels validés ; anomalie suspend palier et suivants sans perte de résultats précédents.",
+        "sovereign_notifications": true,
+        "notification_events": [
+          "Validation de coefficient",
+          "Anomalie critique",
+          "Achèvement du protocole"
+        ]
       },
       "prototype_instruments": {
         "id": "PROJ-MES-MIL-001",
@@ -3853,7 +3870,9 @@
           "REL-05"
         ],
         "source": "C23 10h06–10h14",
-        "limit": "Pas d’essais destructifs extérieurs au complexe confiné avant validation correspondante ; restauration à intégrer au protocole."
+        "limit": "Pas d’essais destructifs extérieurs au complexe confiné avant validation correspondante ; restauration à intégrer au protocole.",
+        "restoration_policy": "Restauration topographique après mesures, documentation et sécurisation ; essais réels conditionnés à validation confinement.",
+        "last_confirmation": "C23 16h01–16h03"
       },
       "portal_hub": {
         "id": "MIL-12-CAR-001",
@@ -4000,7 +4019,7 @@
           10
         ],
         "validated_levels": 0,
-        "source": "C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV",
+        "source": "C23 15h30–15h37 · programmes expérimentaux",
         "note": "4 chambres gravitationnelles distinctes des 4 temporelles ; masse réelle conservée ; contraintes mécaniques réelles, dommages corporels possibles chez les morts. Aucun sujet vivant ni vrai Lien engagé.",
         "results": [
           {
@@ -4048,7 +4067,9 @@
             "result": "Premier cycle matériel réussi, répétition nécessaire",
             "source": "C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV"
           }
-        ]
+        ],
+        "progression": "Répéter ×10 ; contraintes anatomiques artificielles, perturbations spirituelles simulées, transitions progressives et interruption automatique critique.",
+        "sovereign_notifications": true
       },
       "magic_registry": {
         "id": "REG-MAG-001",
@@ -4106,7 +4127,13 @@
             "Espaces communautaires": 6
           },
           "project_id": "PROJ-ACAD-001",
-          "note": "Varek prépare les programmes ; aucune affectation automatique."
+          "note": "Varek prépare les programmes ; Darius autorisé à participation occasionnelle, coordination à organiser ; Cassian intéressé par archives et simulations historiques. Aucune affectation automatique ni cours lancé.",
+          "alias": "MIL-12-ACAD",
+          "last_visit": "17 avril 1298 · 15h54–16h08",
+          "last_visit_source": "C23 15h54–16h08",
+          "time_factor": 1,
+          "gravity_factor": 1,
+          "leader": "Varek (rang C)"
         },
         {
           "id": "MIL-16-PROD-001",
@@ -4235,8 +4262,8 @@
         "note": "MIL-13 réserve stratégique. Reliefs de Nhar-Kel à étudier."
       },
       "combined_experiment": {
-        "source": "C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV",
-        "state": "Non testé",
+        "source": "C23 15h30–15h37 · programmes expérimentaux",
+        "state": "Protocole en préparation · suivi des validations et anomalies actif",
         "temporal_only": "Expérimentations actives",
         "gravity_only": "Expérimentations actives",
         "real_individual_training": "Validation préalable nécessaire",
@@ -4245,7 +4272,54 @@
         "rooms_total": 8,
         "sector_time_factor": 1,
         "sector_gravity_factor": 1,
-        "note": "Darius suggère deux groupes distincts avec Varek et Draeven, puis une comparaison des effets combinés. Proposition non autorisée ; aucun gain de rang garanti."
+        "note": "Croiser uniquement coefficients indépendamment validés ; premiers essais exclusivement artificiels ; aucun essai combiné réel, aucune activation.",
+        "id": "EXP-COMB-001",
+        "sovereign_notifications": true
+      },
+      "military_testing_policy": {
+        "state": "CONFIRMÉ",
+        "source": "C23 16h05–16h07",
+        "authorized_parcel": "PAR-004",
+        "excluded_parcels": [
+          "PAR-CITADELLE",
+          "PAR-SAUVAGE",
+          "PAR-JEU"
+        ],
+        "note": "Circulation/résidence permises selon accès. Les laboratoires spécialisés, casernes et cour d’exercice historiques de la Citadelle subsistent ; aucun essai militaire hors Entraînement."
+      },
+      "training_protocol": {
+        "id": "PROTO-ENT-001",
+        "revision": 3,
+        "name": "Enseignement martial réciproque Varek / Draeven",
+        "state": "Préparation active · activation réelle en attente",
+        "owner": "Varek / Draeven / Halvek",
+        "source": "C23 15h35–15h37",
+        "participants": [
+          {
+            "name": "Varek",
+            "rank": "C",
+            "learning": "Puissance, vitesse, maîtrise martiale",
+            "teaching": "Stratégie, tactique, anticipation et commandement"
+          },
+          {
+            "name": "Draeven Khol",
+            "rank": "S",
+            "learning": "Perfectionnement technique, puissance, stratégie collective",
+            "teaching": "Maîtrise martiale, puissance, vitesse, contrôle"
+          }
+        ],
+        "criteria": [
+          "Impact et résistance",
+          "Mobilité",
+          "Technique",
+          "Magie",
+          "Continuité cognitive et intégrité du Lien",
+          "Acquisition et conservation des compétences",
+          "Rang avant/après",
+          "Durée extérieure et subjective"
+        ],
+        "limits": "Participation volontaire, intensité progressive adaptée au niveau réel de Varek, diversité des adversaires, repos subjectif, rotations compatibles commandement, évaluation individuelle, surveillance corporelle et spirituelle, arrêt possible ; aucune progression automatique, ni activation réelle.",
+        "results": "V3 acceptée par Autorité ; Varek et Draeven intéressés ; aucun entraînement accéléré ni gain de rang."
       }
     },
     "topography": {

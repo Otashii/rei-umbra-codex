@@ -1,6 +1,6 @@
 # Journal souverain
 
-Canon : 17 avril 1298 · 15h30 · révision d5700fa2af3469aa · actualisation 2026-12-28T19:32:56+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 3768f7df68385207 · actualisation 2026-12-28T20:16:09+00:00. Lecture seule.
 
 | Dossier | Type | État | Responsable | Échéance RP | Source | Note |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -22,7 +22,9 @@ Canon : 17 avril 1298 · 15h30 · révision d5700fa2af3469aa · actualisation 20
 | Terrain de Nhar-Kel | Projet | Étude détaillée | Maeris / Narziel / Varek | Non attesté | C23 13h00–14h02 · PROJ-TERR-001 V3 | MIL-15 retenu ; aucune construction, affectation ou relief ajouté. |
 | Plantations et réserves forestières | Mission | Stocks d’Auréliane déposés ; réception et reproduction à confirmer | Issen | Non attesté | C23 14h43–15h06 · REG-BOT / BOT-COL-003 | BOT-COL-003 au carrefour. Stocks Confins en essai ; pas de plantation massive ou floraison attestée. |
 | BOT-COL-003 · collecte d’Auréliane | Mission | Livré au carrefour ; prise en charge à confirmer | Issen / Elenya | Non attesté | C23 14h43–15h06 · REG-BOT / BOT-COL-003 | Protéger originaux et suivre espèces, quantités et recommandations ; Elenya souhaite revenir régulièrement, pas d’engagement daté. |
-| Comparaison temporalité / gravité en entraînement | Proposition | Proposé · non engagé | Darius (suggestion) / Halvek | Non attesté | C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV | Varek et Draeven envisagés, groupes distincts avant essais combinés. Le rang de Varek reste celui attesté au registre ; la conversation ne constitue pas une promotion. |
+| Comparaison temporalité / gravité en entraînement | Proposition | Protocole V3 préparé · activation en attente | Darius (suggestion) / Halvek | Non attesté | C23 15h30–15h37 · programmes expérimentaux | Participation volontaire, intensité progressive adaptée au niveau réel de Varek, diversité des adversaires, repos subjectif, rotations compatibles commandement, évaluation individuelle, surveillance corporelle et spirituelle, arrêt possible ; aucune progression automatique, ni activation réelle. |
+| Programme pédagogique Darius | Mission | Accepté · coordination à organiser | Darius / Varek | Non attesté | C23 15h57–15h59 | Participation occasionnelle, pas de cours commencé. |
+| Tournoi des officiers et Ilyra | Projet | Projet non activé | Rei | Non attesté | C23 16h03–16h05 | Arène envisagée, invitation non transmise. Catégories et règles à définir. |
 
 
 ## Chronologie
@@ -79,5 +81,11 @@ Canon : 17 avril 1298 · 15h30 · révision d5700fa2af3469aa · actualisation 20
 | 17 avr. 1298 · 15h08–15h15 | Explication et manifestation 3D | Rei révèle 40 000 km² et cycles environnementaux, Atlas dynamique manifesté sans transformation. | C23 |
 | 17 avr. 1298 · 15h24 | Trois projections synchronisées | Entraînement, Citadelle, passages : 16 secteurs, 89 passages, 3 royaux ; aucun chantier. | C23 |
 | 17 avr. 1298 · 15h30 | Audit expérimental temporalité / gravité | ×50 matière stable, contrôle spirituel ; gravité ×10 premier cycle stable. Huit chambres, secteur ×1, aucun sujet réel, aucun nouveau Lien. | C23 |
+| 17 avr. 1298 · 15h33 | Programmes expérimentaux étendus | Deux programmes étendus ; PROTO-ENT-001 et EXP-COMB-001 préparés, aucun combattant engagé. | C23 |
+| 17 avr. 1298 · 15h35–15h37 | Notifications et protocole V3 | Notifications de validations/anomalies actives, Varek C et Draeven S, enseignement volontaire réciproque préparé. | C23 |
+| 17 avr. 1298 · 15h45 | Réserve alimentaire | 6 000 m² couverts (6 entrepôts), stocks et capacité massique inconnus. | C23 |
+| 17 avr. 1298 · 15h49–15h54 | Visite du Grand Carrefour puis Académie | 8 visiteurs, PASS-TERR-039 franchi ; académie 48 ha, référentiel ×1 ; aucun cours. | C23 |
+| 17 avr. 1298 · 15h59 | Participation de Darius | Accès familial confirmé, Darius autorisé à enseigner occasionnellement ; coordination Varek à organiser. | C23 |
+| 17 avr. 1298 · 16h07–16h08 | Séparation des essais militaires | Uniquement Entraînement ; les trois autres parcelles exclues. Retour par 039 puis 020 vers Sauvage proposé, non engagé. | C23 |
 
 

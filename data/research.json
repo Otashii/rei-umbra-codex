@@ -1,15 +1,16 @@
 {
   "schema_version": 1,
-  "revision": "d5700fa2af3469aa",
-  "codex_version": "17",
-  "updated_at_utc": "2026-12-28T19:32:56+00:00",
-  "date_rp": "17 avril 1298 · 15h30",
+  "revision": "3768f7df68385207",
+  "codex_version": "18",
+  "updated_at_utc": "2026-12-28T20:16:09+00:00",
+  "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
     "Les événements du joueur ne sont actifs qu’après validation MJ.",
     "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.",
-    "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif."
+    "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif.",
+    "Essais militaires uniquement dans la parcelle Entraînement, pas dans les parcelles Citadelle, Sauvage et Terrain de jeu ; circulation et résidence des unités permises selon accès."
   ],
   "registry": {
     "id": "STD-RECH-001",
@@ -22,7 +23,7 @@
         "domain": "Temps",
         "state": "Expérimental",
         "owner": "Halvek / Trent",
-        "source": "C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV",
+        "source": "C23 15h30–15h37 · programmes expérimentaux",
         "location": "MIL-05",
         "results": [
           {
@@ -74,7 +75,7 @@
           "living_aging": "Temps local",
           "restoration": "Durée canonique inchangée"
         },
-        "limits": "×10 modèles matériels/spirituels artificiels validés ; ×25 stabilité artificielle confirmée (validation opérationnelle non annoncée). ×50 contrôle de l’anomalie de synchronisation ; aucun mort lié en essai prolongé. Coefficients supérieurs en attente. Secteurs ×1, restauration inchangée."
+        "limits": "×10 modèles matériels/spirituels artificiels validés ; ×25 stabilité artificielle confirmée (validation opérationnelle non annoncée). ×50 contrôle de l’anomalie de synchronisation ; aucun mort lié en essai prolongé. Coefficients supérieurs en attente. Secteurs ×1, restauration inchangée. Progression automatique conditionnée aux validations artificielles, notifications souveraines actives."
       },
       {
         "id": "EXP-GRAV-001",
@@ -82,7 +83,7 @@
         "domain": "Gravité",
         "state": "Expérimental",
         "owner": "Halvek / Trent",
-        "source": "C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV",
+        "source": "C23 15h30–15h37 · programmes expérimentaux",
         "location": "MIL-05",
         "results": [
           {
@@ -131,7 +132,7 @@
             "source": "C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV"
           }
         ],
-        "limits": "4 chambres gravitationnelles distinctes des 4 temporelles ; masse réelle conservée ; contraintes mécaniques réelles, dommages corporels possibles chez les morts. Aucun sujet vivant ni vrai Lien engagé. Essai combiné non réalisé."
+        "limits": "4 chambres gravitationnelles distinctes des 4 temporelles ; masse réelle conservée ; contraintes mécaniques réelles, dommages corporels possibles chez les morts. Aucun sujet vivant ni vrai Lien engagé. Essai combiné non réalisé. Répétitions ×10 et mesures simulées, notification d’anomalie et interruption automatique."
       },
       {
         "id": "EXP-DEST-004",
@@ -461,6 +462,51 @@
           }
         ],
         "limits": "Herbes et graminées réagissent bien. Jeunes arbres : solidité des racines à vérifier. Pas de maturité fruitière, coefficient opérationnel général, rendement ou exportation confirmé. Lots originels intacts ; aucun stock chiffré."
+      },
+      {
+        "id": "PROTO-ENT-001",
+        "revision": 3,
+        "name": "Enseignement martial réciproque Varek / Draeven",
+        "state": "Préparation active · activation réelle en attente",
+        "owner": "Varek / Draeven / Halvek",
+        "source": "C23 15h35–15h37",
+        "participants": [
+          {
+            "name": "Varek",
+            "rank": "C",
+            "learning": "Puissance, vitesse, maîtrise martiale",
+            "teaching": "Stratégie, tactique, anticipation et commandement"
+          },
+          {
+            "name": "Draeven Khol",
+            "rank": "S",
+            "learning": "Perfectionnement technique, puissance, stratégie collective",
+            "teaching": "Maîtrise martiale, puissance, vitesse, contrôle"
+          }
+        ],
+        "criteria": [
+          "Impact et résistance",
+          "Mobilité",
+          "Technique",
+          "Magie",
+          "Continuité cognitive et intégrité du Lien",
+          "Acquisition et conservation des compétences",
+          "Rang avant/après",
+          "Durée extérieure et subjective"
+        ],
+        "limits": "Participation volontaire, intensité progressive adaptée au niveau réel de Varek, diversité des adversaires, repos subjectif, rotations compatibles commandement, évaluation individuelle, surveillance corporelle et spirituelle, arrêt possible ; aucune progression automatique, ni activation réelle.",
+        "results": "V3 acceptée par Autorité ; Varek et Draeven intéressés ; aucun entraînement accéléré ni gain de rang.",
+        "domain": "Entraînement"
+      },
+      {
+        "id": "EXP-COMB-001",
+        "name": "Temporalité et gravité combinées",
+        "domain": "Temps / gravité",
+        "state": "Protocole en préparation",
+        "owner": "Halvek / spécialistes",
+        "source": "C23 15h30–15h37 · programmes expérimentaux",
+        "results": "Programme préparé, suivi des validations et anomalies actif.",
+        "limits": "Coefficients indépendamment validés seulement ; essais exclusivement artificiels au départ, aucun sujet réel."
       }
     ]
   },
@@ -530,7 +576,7 @@
       ],
       "extreme_validation": false,
       "current_factor": 50,
-      "source": "C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV",
+      "source": "C23 15h30–15h37 · programmes expérimentaux",
       "results": [
         {
           "factor": 10,
@@ -601,7 +647,14 @@
         "dead_aging": "Absence de vieillissement biologique ordinaire",
         "living_aging": "Temps local",
         "restoration": "Durée canonique inchangée"
-      }
+      },
+      "progression": "Automatique entre paliers artificiels validés ; anomalie suspend palier et suivants sans perte de résultats précédents.",
+      "sovereign_notifications": true,
+      "notification_events": [
+        "Validation de coefficient",
+        "Anomalie critique",
+        "Achèvement du protocole"
+      ]
     },
     "prototype_instruments": {
       "id": "PROJ-MES-MIL-001",
@@ -635,7 +688,9 @@
         "REL-05"
       ],
       "source": "C23 10h06–10h14",
-      "limit": "Pas d’essais destructifs extérieurs au complexe confiné avant validation correspondante ; restauration à intégrer au protocole."
+      "limit": "Pas d’essais destructifs extérieurs au complexe confiné avant validation correspondante ; restauration à intégrer au protocole.",
+      "restoration_policy": "Restauration topographique après mesures, documentation et sécurisation ; essais réels conditionnés à validation confinement.",
+      "last_confirmation": "C23 16h01–16h03"
     },
     "portal_hub": {
       "id": "MIL-12-CAR-001",
@@ -782,7 +837,7 @@
         10
       ],
       "validated_levels": 0,
-      "source": "C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV",
+      "source": "C23 15h30–15h37 · programmes expérimentaux",
       "note": "4 chambres gravitationnelles distinctes des 4 temporelles ; masse réelle conservée ; contraintes mécaniques réelles, dommages corporels possibles chez les morts. Aucun sujet vivant ni vrai Lien engagé.",
       "results": [
         {
@@ -830,7 +885,9 @@
           "result": "Premier cycle matériel réussi, répétition nécessaire",
           "source": "C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV"
         }
-      ]
+      ],
+      "progression": "Répéter ×10 ; contraintes anatomiques artificielles, perturbations spirituelles simulées, transitions progressives et interruption automatique critique.",
+      "sovereign_notifications": true
     },
     "magic_registry": {
       "id": "REG-MAG-001",
@@ -888,7 +945,13 @@
           "Espaces communautaires": 6
         },
         "project_id": "PROJ-ACAD-001",
-        "note": "Varek prépare les programmes ; aucune affectation automatique."
+        "note": "Varek prépare les programmes ; Darius autorisé à participation occasionnelle, coordination à organiser ; Cassian intéressé par archives et simulations historiques. Aucune affectation automatique ni cours lancé.",
+        "alias": "MIL-12-ACAD",
+        "last_visit": "17 avril 1298 · 15h54–16h08",
+        "last_visit_source": "C23 15h54–16h08",
+        "time_factor": 1,
+        "gravity_factor": 1,
+        "leader": "Varek (rang C)"
       },
       {
         "id": "MIL-16-PROD-001",
@@ -1017,8 +1080,8 @@
       "note": "MIL-13 réserve stratégique. Reliefs de Nhar-Kel à étudier."
     },
     "combined_experiment": {
-      "source": "C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV",
-      "state": "Non testé",
+      "source": "C23 15h30–15h37 · programmes expérimentaux",
+      "state": "Protocole en préparation · suivi des validations et anomalies actif",
       "temporal_only": "Expérimentations actives",
       "gravity_only": "Expérimentations actives",
       "real_individual_training": "Validation préalable nécessaire",
@@ -1027,7 +1090,54 @@
       "rooms_total": 8,
       "sector_time_factor": 1,
       "sector_gravity_factor": 1,
-      "note": "Darius suggère deux groupes distincts avec Varek et Draeven, puis une comparaison des effets combinés. Proposition non autorisée ; aucun gain de rang garanti."
+      "note": "Croiser uniquement coefficients indépendamment validés ; premiers essais exclusivement artificiels ; aucun essai combiné réel, aucune activation.",
+      "id": "EXP-COMB-001",
+      "sovereign_notifications": true
+    },
+    "military_testing_policy": {
+      "state": "CONFIRMÉ",
+      "source": "C23 16h05–16h07",
+      "authorized_parcel": "PAR-004",
+      "excluded_parcels": [
+        "PAR-CITADELLE",
+        "PAR-SAUVAGE",
+        "PAR-JEU"
+      ],
+      "note": "Circulation/résidence permises selon accès. Les laboratoires spécialisés, casernes et cour d’exercice historiques de la Citadelle subsistent ; aucun essai militaire hors Entraînement."
+    },
+    "training_protocol": {
+      "id": "PROTO-ENT-001",
+      "revision": 3,
+      "name": "Enseignement martial réciproque Varek / Draeven",
+      "state": "Préparation active · activation réelle en attente",
+      "owner": "Varek / Draeven / Halvek",
+      "source": "C23 15h35–15h37",
+      "participants": [
+        {
+          "name": "Varek",
+          "rank": "C",
+          "learning": "Puissance, vitesse, maîtrise martiale",
+          "teaching": "Stratégie, tactique, anticipation et commandement"
+        },
+        {
+          "name": "Draeven Khol",
+          "rank": "S",
+          "learning": "Perfectionnement technique, puissance, stratégie collective",
+          "teaching": "Maîtrise martiale, puissance, vitesse, contrôle"
+        }
+      ],
+      "criteria": [
+        "Impact et résistance",
+        "Mobilité",
+        "Technique",
+        "Magie",
+        "Continuité cognitive et intégrité du Lien",
+        "Acquisition et conservation des compétences",
+        "Rang avant/après",
+        "Durée extérieure et subjective"
+      ],
+      "limits": "Participation volontaire, intensité progressive adaptée au niveau réel de Varek, diversité des adversaires, repos subjectif, rotations compatibles commandement, évaluation individuelle, surveillance corporelle et spirituelle, arrêt possible ; aucune progression automatique, ni activation réelle.",
+      "results": "V3 acceptée par Autorité ; Varek et Draeven intéressés ; aucun entraînement accéléré ni gain de rang."
     }
   },
   "biology": {

@@ -1,15 +1,16 @@
 {
   "schema_version": 1,
-  "revision": "d5700fa2af3469aa",
-  "codex_version": "17",
-  "updated_at_utc": "2026-12-28T19:32:56+00:00",
-  "date_rp": "17 avril 1298 · 15h30",
+  "revision": "3768f7df68385207",
+  "codex_version": "18",
+  "updated_at_utc": "2026-12-28T20:16:09+00:00",
+  "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
     "Les événements du joueur ne sont actifs qu’après validation MJ.",
     "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.",
-    "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif."
+    "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif.",
+    "Essais militaires uniquement dans la parcelle Entraînement, pas dans les parcelles Citadelle, Sauvage et Terrain de jeu ; circulation et résidence des unités permises selon accès."
   ],
   "changes": [
     {
@@ -113,6 +114,12 @@
       "version": "17",
       "event": "BOT-COL-003 livré au carrefour (inventaire mixte 13 lignes), Umbra découvrent les aménagements, quatre commandes cartographiques et audit expérimental ajoutés. Temporalité ×25 stable sur modèles artificiels, ×50 matériel stable ; gravité matière stable aux paliers jusqu’à ×5, ×10 à répéter. Aucun sujet réel, aucun coefficient activé, aucun changement de géométrie ni solde 4 878.",
       "type": "Canon + registre"
+    },
+    {
+      "date_rp": "17 avril 1298 · 16h08",
+      "version": "18",
+      "event": "Programmes expérimentaux automatisés conditionnels, notifications actives ; EXP-COMB-001 et PROTO-ENT-001 V3 préparés. Visite familiale du Grand Carrefour et de l’Académie ; Darius autorisé à enseigner, réserve alimentaire 6000 m², essais militaires exclusivement Entraînement. 7 commandes (4 formulations documentaires, 3 exactes). Aucune transformation ni changement de Liens.",
+      "type": "Canon + protocoles"
     }
   ],
   "military_updates": [
@@ -155,6 +162,10 @@
     [
       "17 avril 1298 · 15h30",
       "4 878 Liens actifs confirmés ; aucun nouveau coefficient militaire activé ni sujet réel engagé. Aucune promotion ou nouvelle affectation."
+    ],
+    [
+      "17 avril 1298 · 16h08",
+      "Varek C / Draeven S confirmés (15h35). Protocole préparatoire V3, aucun entraînement réel ni changement de rang ou solde. Les géants toujours aux Confins."
     ]
   ]
 }

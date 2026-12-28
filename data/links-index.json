@@ -1,15 +1,16 @@
 {
   "schema_version": 1,
-  "revision": "d5700fa2af3469aa",
-  "codex_version": "17",
-  "updated_at_utc": "2026-12-28T19:32:56+00:00",
-  "date_rp": "17 avril 1298 · 15h30",
+  "revision": "3768f7df68385207",
+  "codex_version": "18",
+  "updated_at_utc": "2026-12-28T20:16:09+00:00",
+  "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
     "Les événements du joueur ne sont actifs qu’après validation MJ.",
     "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.",
-    "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif."
+    "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif.",
+    "Essais militaires uniquement dans la parcelle Entraînement, pas dans les parcelles Citadelle, Sauvage et Terrain de jeu ; circulation et résidence des unités permises selon accès."
   ],
   "pages": [
     {

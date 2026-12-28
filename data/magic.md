@@ -1,6 +1,6 @@
 # Grimoire et Codex de mana
 
-Canon : 17 avril 1298 · 15h30 · révision d5700fa2af3469aa · actualisation 2026-12-28T19:32:56+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 3768f7df68385207 · actualisation 2026-12-28T20:16:09+00:00. Lecture seule.
 
 | Technique | Catégorie | Statut | Coût | Description | Source |
 | --- | --- | --- | --- | --- | --- |

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "d5700fa2af3469aa",
-  "codex_version": "17",
-  "updated_at_utc": "2026-12-28T19:32:56+00:00",
-  "date_rp": "17 avril 1298 · 15h30",
+  "revision": "3768f7df68385207",
+  "codex_version": "18",
+  "updated_at_utc": "2026-12-28T20:16:09+00:00",
+  "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": "CONSULTÉ ne signifie pas ACTIF. Les standards créés sans secteur désigné ne s’appliquent pas globalement.",
   "categories": [
@@ -6224,6 +6224,151 @@
       "historical": false,
       "copy_text": "Autorité de nécropole, audit des expérimentations actuel, temporalité et gravité",
       "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-278",
+      "group": "Recherche – programmes et protocoles",
+      "name": "Progression automatique des essais temporels artificiels",
+      "status": "EXÉCUTÉ",
+      "detail": "Programme étendu, aucun coefficient réel activé.",
+      "source": "C23 15h30–15h33",
+      "category_ids": [
+        "07",
+        "18",
+        "20"
+      ],
+      "topics": [
+        "temps",
+        "automatisation",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, actualisation du programme EXP-TEMP-MIL, progression automatique des paliers sur modèles artificiels uniquement après validation du précédent, conservation des résultats, suspension en cas d’anomalie.",
+      "copy_kind": "Formulation réutilisable (texte original non accessible)"
+    },
+    {
+      "id": "AU-279",
+      "group": "Recherche – programmes et protocoles",
+      "name": "Poursuite progressive des essais gravitationnels",
+      "status": "EXÉCUTÉ",
+      "detail": "Programme étendu ; aucune exposition réelle.",
+      "source": "C23 15h30–15h33",
+      "category_ids": [
+        "08",
+        "18",
+        "20"
+      ],
+      "topics": [
+        "temps",
+        "automatisation",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, poursuite du programme EXP-GRAV, répétition des essais artificiels à ×10, contrôle anatomique, spirituel et des transitions, interruption en cas de dépassement critique.",
+      "copy_kind": "Formulation réutilisable (texte original non accessible)"
+    },
+    {
+      "id": "AU-280",
+      "group": "Recherche – programmes et protocoles",
+      "name": "Préparation du protocole Varek et Draeven",
+      "status": "EXÉCUTÉ",
+      "detail": "Préparation active, rangs C et S inchangés.",
+      "source": "C23 15h30–15h33",
+      "category_ids": [
+        "12",
+        "18",
+        "20"
+      ],
+      "topics": [
+        "automatisation",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, préparation du protocole PROTO-ENT-001, profils individuels volontaires de Varek et Draeven, évaluation initiale de leur puissance, mobilité, technique, magie, esprit, apprentissage et rang, sans entraînement réel.",
+      "copy_kind": "Formulation réutilisable (texte original non accessible)"
+    },
+    {
+      "id": "AU-281",
+      "group": "Recherche – programmes et protocoles",
+      "name": "Préparer expériences combinées temps et gravité",
+      "status": "EXÉCUTÉ",
+      "detail": "Protocole préparé, pas d’essai combiné réel.",
+      "source": "C23 15h30–15h33",
+      "category_ids": [
+        "07",
+        "08",
+        "18",
+        "20"
+      ],
+      "topics": [
+        "temps",
+        "automatisation",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, préparation du programme EXP-COMB-001 sur modèles exclusivement artificiels, croisement des seuls coefficients indépendamment validés, enregistrement des interactions, sans sujet réel.",
+      "copy_kind": "Formulation réutilisable (texte original non accessible)"
+    },
+    {
+      "id": "AU-282",
+      "group": "Recherche – programmes et protocoles",
+      "name": "Notifications souveraines des validations expérimentales",
+      "status": "EXÉCUTÉ",
+      "detail": "Notifications EXP-TEMP-MIL, EXP-GRAV, EXP-COMB actives.",
+      "source": "C23 15h33–15h35",
+      "category_ids": [
+        "07",
+        "08",
+        "18",
+        "19",
+        "20"
+      ],
+      "topics": [
+        "temps",
+        "automatisation",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, transmission automatique au souverain des validations de nouveaux coefficients temporels et gravitationnels, des anomalies critiques et de l'achèvement des protocoles expérimentaux.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-283",
+      "group": "Recherche – programmes et protocoles",
+      "name": "Rotations et repos du protocole PROTO-ENT-001",
+      "status": "EXÉCUTÉ",
+      "detail": "Protocole actualisé sans activation.",
+      "source": "C23 15h33–15h35",
+      "category_ids": [
+        "18",
+        "20"
+      ],
+      "topics": [
+        "automatisation",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, intégration des obligations de commandement, des rotations, des périodes de repos subjectif et de la diversité des adversaires au protocole PROTO-ENT-001, sans activation réelle.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-284",
+      "group": "Recherche – programmes et protocoles",
+      "name": "Enseignement martial réciproque Varek C / Draeven S",
+      "status": "EXÉCUTÉ",
+      "detail": "V3 préparée, volontaire ; aucun entraînement réel.",
+      "source": "C23 15h35–15h37",
+      "category_ids": [
+        "18",
+        "20"
+      ],
+      "topics": [
+        "automatisation",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, intégration au protocole PROTO-ENT-001 d'un programme d'enseignement martial réciproque entre Varek de rang C et Draeven de rang S, adaptation progressive de l'intensité des affrontements, transmission des techniques maîtrisées, exploitation des compétences tactiques respectives et évaluation régulière de la progression individuelle, sans activation réelle.",
+      "copy_kind": "Originale"
     }
   ],
   "standards": [
@@ -7540,6 +7685,22 @@
       ],
       "copy_text": "Autorité de Nécropole, conception d'un plan directeur paysager et environnemental selon PROJ-TERR-001, préservation des reliefs remarquables, vallées, cours d'eau, lacs et zones humides, intégration des constructions aux pentes naturelles, création proposée de ceintures boisées, corridors écologiques, parcs, jardins, places, promenades, alignements d'arbres, prairies, bassins paysagers et zones de transition entre districts, réduction des nuisances visuelles, sonores et lumineuses, protection des sols et des ressources hydriques, restauration naturelle des anciennes emprises libérées, utilisation exclusive des végétaux disponibles et des coefficients biologiques validés, préservation des trois témoins d'Issen.",
       "copy_kind": "Consultation d’étude"
+    },
+    {
+      "id": "PROTO-ENT-001",
+      "name": "Protocole d’enseignement martial réciproque V3",
+      "type": "Protocole préparatoire",
+      "status": "PRÉPARÉ",
+      "scope": "Participation volontaire, intensité progressive adaptée au niveau réel de Varek, diversité des adversaires, repos subjectif, rotations compatibles commandement, évaluation individuelle, surveillance corporelle et spirituelle, arrêt possible ; aucune progression automatique, ni activation réelle.",
+      "category": "Recherche et apprentissage",
+      "source": "C23 15h35–15h37",
+      "related_commands": [
+        "AU-280",
+        "AU-283",
+        "AU-284"
+      ],
+      "copy_text": "Autorité de Nécropole, intégration au protocole PROTO-ENT-001 d'un programme d'enseignement martial réciproque entre Varek de rang C et Draeven de rang S, adaptation progressive de l'intensité des affrontements, transmission des techniques maîtrisées, exploitation des compétences tactiques respectives et évaluation régulière de la progression individuelle, sans activation réelle.",
+      "copy_kind": "Originale"
     }
   ],
   "original_command_excerpts": [
@@ -8977,6 +9138,18 @@
     {
       "title": "C23 15h27–15h30 · commande originale",
       "text": "Autorité de nécropole, audit des expérimentations actuel, temporalité et gravité"
+    },
+    {
+      "title": "C23 15h33–15h35 · commande originale",
+      "text": "Autorité de Nécropole, transmission automatique au souverain des validations de nouveaux coefficients temporels et gravitationnels, des anomalies critiques et de l'achèvement des protocoles expérimentaux."
+    },
+    {
+      "title": "C23 15h33–15h35 · commande originale",
+      "text": "Autorité de Nécropole, intégration des obligations de commandement, des rotations, des périodes de repos subjectif et de la diversité des adversaires au protocole PROTO-ENT-001, sans activation réelle."
+    },
+    {
+      "title": "C23 15h35–15h37 · commande originale",
+      "text": "Autorité de Nécropole, intégration au protocole PROTO-ENT-001 d'un programme d'enseignement martial réciproque entre Varek de rang C et Draeven de rang S, adaptation progressive de l'intensité des affrontements, transmission des techniques maîtrisées, exploitation des compétences tactiques respectives et évaluation régulière de la progression individuelle, sans activation réelle."
     }
   ],
   "magic_registry": {

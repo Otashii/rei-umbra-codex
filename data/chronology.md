@@ -1,6 +1,6 @@
 # Chronologie
 
-Canon : 17 avril 1298 · 15h30 · révision d5700fa2af3469aa · actualisation 2026-12-28T19:32:56+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 3768f7df68385207 · actualisation 2026-12-28T20:16:09+00:00. Lecture seule.
 
 | Date | Événement | Résultat | Source |
 | --- | --- | --- | --- |
@@ -55,6 +55,12 @@ Canon : 17 avril 1298 · 15h30 · révision d5700fa2af3469aa · actualisation 20
 | 17 avr. 1298 · 15h08–15h15 | Explication et manifestation 3D | Rei révèle 40 000 km² et cycles environnementaux, Atlas dynamique manifesté sans transformation. | C23 |
 | 17 avr. 1298 · 15h24 | Trois projections synchronisées | Entraînement, Citadelle, passages : 16 secteurs, 89 passages, 3 royaux ; aucun chantier. | C23 |
 | 17 avr. 1298 · 15h30 | Audit expérimental temporalité / gravité | ×50 matière stable, contrôle spirituel ; gravité ×10 premier cycle stable. Huit chambres, secteur ×1, aucun sujet réel, aucun nouveau Lien. | C23 |
+| 17 avr. 1298 · 15h33 | Programmes expérimentaux étendus | Deux programmes étendus ; PROTO-ENT-001 et EXP-COMB-001 préparés, aucun combattant engagé. | C23 |
+| 17 avr. 1298 · 15h35–15h37 | Notifications et protocole V3 | Notifications de validations/anomalies actives, Varek C et Draeven S, enseignement volontaire réciproque préparé. | C23 |
+| 17 avr. 1298 · 15h45 | Réserve alimentaire | 6 000 m² couverts (6 entrepôts), stocks et capacité massique inconnus. | C23 |
+| 17 avr. 1298 · 15h49–15h54 | Visite du Grand Carrefour puis Académie | 8 visiteurs, PASS-TERR-039 franchi ; académie 48 ha, référentiel ×1 ; aucun cours. | C23 |
+| 17 avr. 1298 · 15h59 | Participation de Darius | Accès familial confirmé, Darius autorisé à enseigner occasionnellement ; coordination Varek à organiser. | C23 |
+| 17 avr. 1298 · 16h07–16h08 | Séparation des essais militaires | Uniquement Entraînement ; les trois autres parcelles exclues. Retour par 039 puis 020 vers Sauvage proposé, non engagé. | C23 |
 
 ## Journal des Liens
 | Date | Total | Événement | Source |

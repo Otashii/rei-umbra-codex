@@ -1,15 +1,16 @@
 {
   "schema_version": 1,
-  "revision": "d5700fa2af3469aa",
-  "codex_version": "17",
-  "updated_at_utc": "2026-12-28T19:32:56+00:00",
-  "date_rp": "17 avril 1298 · 15h30",
+  "revision": "3768f7df68385207",
+  "codex_version": "18",
+  "updated_at_utc": "2026-12-28T20:16:09+00:00",
+  "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
     "Les événements du joueur ne sont actifs qu’après validation MJ.",
     "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.",
-    "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif."
+    "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif.",
+    "Essais militaires uniquement dans la parcelle Entraînement, pas dans les parcelles Citadelle, Sauvage et Terrain de jeu ; circulation et résidence des unités permises selon accès."
   ],
   "registry": {
     "source": "C23 10h52–11h03",
@@ -183,10 +184,28 @@
         "id": "JRN-019",
         "type": "Proposition",
         "name": "Comparaison temporalité / gravité en entraînement",
-        "state": "Proposé · non engagé",
+        "state": "Protocole V3 préparé · activation en attente",
         "owner": "Darius (suggestion) / Halvek",
-        "source": "C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV",
-        "note": "Varek et Draeven envisagés, groupes distincts avant essais combinés. Le rang de Varek reste celui attesté au registre ; la conversation ne constitue pas une promotion."
+        "source": "C23 15h30–15h37 · programmes expérimentaux",
+        "note": "Participation volontaire, intensité progressive adaptée au niveau réel de Varek, diversité des adversaires, repos subjectif, rotations compatibles commandement, évaluation individuelle, surveillance corporelle et spirituelle, arrêt possible ; aucune progression automatique, ni activation réelle."
+      },
+      {
+        "id": "JRN-020",
+        "type": "Mission",
+        "name": "Programme pédagogique Darius",
+        "state": "Accepté · coordination à organiser",
+        "owner": "Darius / Varek",
+        "source": "C23 15h57–15h59",
+        "note": "Participation occasionnelle, pas de cours commencé."
+      },
+      {
+        "id": "JRN-021",
+        "type": "Projet",
+        "name": "Tournoi des officiers et Ilyra",
+        "state": "Projet non activé",
+        "owner": "Rei",
+        "source": "C23 16h03–16h05",
+        "note": "Arène envisagée, invitation non transmise. Catégories et règles à définir."
       }
     ]
   },
@@ -495,6 +514,42 @@
       "17 avr. 1298 · 15h30",
       "Audit expérimental temporalité / gravité",
       "×50 matière stable, contrôle spirituel ; gravité ×10 premier cycle stable. Huit chambres, secteur ×1, aucun sujet réel, aucun nouveau Lien.",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 15h33",
+      "Programmes expérimentaux étendus",
+      "Deux programmes étendus ; PROTO-ENT-001 et EXP-COMB-001 préparés, aucun combattant engagé.",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 15h35–15h37",
+      "Notifications et protocole V3",
+      "Notifications de validations/anomalies actives, Varek C et Draeven S, enseignement volontaire réciproque préparé.",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 15h45",
+      "Réserve alimentaire",
+      "6 000 m² couverts (6 entrepôts), stocks et capacité massique inconnus.",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 15h49–15h54",
+      "Visite du Grand Carrefour puis Académie",
+      "8 visiteurs, PASS-TERR-039 franchi ; académie 48 ha, référentiel ×1 ; aucun cours.",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 15h59",
+      "Participation de Darius",
+      "Accès familial confirmé, Darius autorisé à enseigner occasionnellement ; coordination Varek à organiser.",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 16h07–16h08",
+      "Séparation des essais militaires",
+      "Uniquement Entraînement ; les trois autres parcelles exclues. Retour par 039 puis 020 vers Sauvage proposé, non engagé.",
       "C23"
     ]
   ]

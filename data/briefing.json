@@ -1,62 +1,63 @@
 {
   "schema_version": 1,
-  "revision": "d5700fa2af3469aa",
-  "codex_version": "17",
-  "updated_at_utc": "2026-12-28T19:32:56+00:00",
-  "date_rp": "17 avril 1298 · 15h30",
+  "revision": "3768f7df68385207",
+  "codex_version": "18",
+  "updated_at_utc": "2026-12-28T20:16:09+00:00",
+  "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
     "Les événements du joueur ne sont actifs qu’après validation MJ.",
     "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.",
-    "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif."
+    "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif.",
+    "Essais militaires uniquement dans la parcelle Entraînement, pas dans les parcelles Citadelle, Sauvage et Terrain de jeu ; circulation et résidence des unités permises selon accès."
   ],
   "sovereign": "Rei Umbra",
   "queen": "Serya Vael’Shir",
-  "location": "Nécropole · Parcelle Citadelle · Chalet Nerys",
-  "source": "Chapitre 23 · 17 avril 1298 14h08–15h30",
-  "military_updated_rp": "17 avril 1298 · 15h30",
+  "location": "Nécropole · Parcelle Entraînement · Académie militaire (devant le passage de retour)",
+  "source": "Chapitre 23 · 17 avril 1298, 15h30–16h08",
+  "military_updated_rp": "17 avril 1298 · 16h08",
   "facts": [
     {
       "label": "Liens actifs",
       "value": 4878,
       "unit": null,
-      "source": "17 avril 1298 · 15h30",
+      "source": "17 avril 1298 · 16h08",
       "note": "Solde canonique ; ne pas additionner morts nommés, cohortes de provenance et fiches historiques."
     },
     {
       "label": "Mana personnel",
       "value": 285,
       "unit": "mana",
-      "source": "17 avril 1298 · 15h30",
+      "source": "17 avril 1298 · 16h08",
       "note": "Maximum 285"
     },
     {
       "label": "Soleil noir — réserve",
       "value": 197.1,
       "unit": "unités",
-      "source": "17 avril 1298 · 15h30",
+      "source": "17 avril 1298 · 16h08",
       "note": "Affectées 100 ; libres 97.1. Affectation ≠ extraction."
     },
     {
       "label": "Soleil noir — alimentation native autorisée",
       "value": false,
       "unit": null,
-      "source": "17 avril 1298 · 15h30",
+      "source": "17 avril 1298 · 16h08",
       "note": null
     },
     {
       "label": "Territoire",
       "value": 40000,
       "unit": "km²",
-      "source": "Chapitre 23 · 17 avril 1298 14h08–15h30",
+      "source": "Chapitre 23 · 17 avril 1298, 15h30–16h08",
       "note": "4 parcelles répertoriées."
     },
     {
       "label": "Portails royaux actifs",
       "value": 3,
       "unit": null,
-      "source": "17 avril 1298 · 15h30",
+      "source": "17 avril 1298 · 16h08",
       "note": "Auréliane, Confins de Noire-Ronce, Nhar-Kel"
     },
     {
@@ -112,45 +113,45 @@
       "label": "Recensement des consciences",
       "value": 100,
       "unit": "%",
-      "source": "Chapitre 23 · 17 avril 1298 14h08–15h30",
+      "source": "Chapitre 23 · 17 avril 1298, 15h30–16h08",
       "note": "Classification exhaustive : Non ; nouveaux éveils confirmés : 0."
     }
   ],
   "recent_events": [
     {
-      "date_rp": "17 avr. 1298 · 14h08",
-      "title": "Déjeuner et premiers essais botaniques",
-      "detail": "Spécimens Confins plantés, premiers résultats ×1/×10/×25 ; lots ×50 en essai. Géants aux Confins, Umbra ignorent la refonte.",
+      "date_rp": "17 avr. 1298 · 15h33",
+      "title": "Programmes expérimentaux étendus",
+      "detail": "Deux programmes étendus ; PROTO-ENT-001 et EXP-COMB-001 préparés, aucun combattant engagé.",
       "source": "C23"
     },
     {
-      "date_rp": "17 avr. 1298 · 14h43–14h53",
-      "title": "Collecte BOT-COL-003 à Auréliane",
-      "detail": "Corven prépare les lots étiquetés ; Darius et Cassian rejoignent le groupe. Destination exacte non divulguée.",
+      "date_rp": "17 avr. 1298 · 15h35–15h37",
+      "title": "Notifications et protocole V3",
+      "detail": "Notifications de validations/anomalies actives, Varek C et Draeven S, enseignement volontaire réciproque préparé.",
       "source": "C23"
     },
     {
-      "date_rp": "17 avr. 1298 · 15h03–15h06",
-      "title": "Retour familial à la Nécropole",
-      "detail": "Tous les lots transportés et déposés au carrefour ; Issen prévenu. Famille au Chalet Nerys 1 860 m. Umbra découvrent ciel et reliefs.",
+      "date_rp": "17 avr. 1298 · 15h45",
+      "title": "Réserve alimentaire",
+      "detail": "6 000 m² couverts (6 entrepôts), stocks et capacité massique inconnus.",
       "source": "C23"
     },
     {
-      "date_rp": "17 avr. 1298 · 15h08–15h15",
-      "title": "Explication et manifestation 3D",
-      "detail": "Rei révèle 40 000 km² et cycles environnementaux, Atlas dynamique manifesté sans transformation.",
+      "date_rp": "17 avr. 1298 · 15h49–15h54",
+      "title": "Visite du Grand Carrefour puis Académie",
+      "detail": "8 visiteurs, PASS-TERR-039 franchi ; académie 48 ha, référentiel ×1 ; aucun cours.",
       "source": "C23"
     },
     {
-      "date_rp": "17 avr. 1298 · 15h24",
-      "title": "Trois projections synchronisées",
-      "detail": "Entraînement, Citadelle, passages : 16 secteurs, 89 passages, 3 royaux ; aucun chantier.",
+      "date_rp": "17 avr. 1298 · 15h59",
+      "title": "Participation de Darius",
+      "detail": "Accès familial confirmé, Darius autorisé à enseigner occasionnellement ; coordination Varek à organiser.",
       "source": "C23"
     },
     {
-      "date_rp": "17 avr. 1298 · 15h30",
-      "title": "Audit expérimental temporalité / gravité",
-      "detail": "×50 matière stable, contrôle spirituel ; gravité ×10 premier cycle stable. Huit chambres, secteur ×1, aucun sujet réel, aucun nouveau Lien.",
+      "date_rp": "17 avr. 1298 · 16h07–16h08",
+      "title": "Séparation des essais militaires",
+      "detail": "Uniquement Entraînement ; les trois autres parcelles exclues. Retour par 039 puis 020 vers Sauvage proposé, non engagé.",
       "source": "C23"
     }
   ],
@@ -161,41 +162,16 @@
     "Actif": 10,
     "Suspendu": 1,
     "En attente": 1,
-    "Exécuté · suivi": 1
+    "Exécuté · suivi": 1,
+    "Préparation active": 1,
+    "En préparation": 1,
+    "Projet non activé": 1,
+    "À organiser": 1,
+    "En étude": 1
   },
-  "projects_total": 92,
-  "open_project_count": 69,
+  "projects_total": 97,
+  "open_project_count": 74,
   "recent_open_projects": [
-    {
-      "name": "BOT-COL-002",
-      "state": "En attente",
-      "owner": "Serya / Issen",
-      "note": "Aucune demande envoyée ; déplacement Rei/Serya à Veyl nécessaire."
-    },
-    {
-      "name": "EXP-URG-ACC-001",
-      "state": "En cours",
-      "owner": "Halvek / Falko / Sept Cercles",
-      "note": "Quatre prototypes à vide ; calibration et autorisation avant 0,1 mana."
-    },
-    {
-      "name": "REG-CART-CORR-001",
-      "state": "Actif",
-      "owner": "Autorité",
-      "note": "Historique corrections permanent."
-    },
-    {
-      "name": "REG-ENV-001",
-      "state": "Actif",
-      "owner": "Autorité",
-      "note": "Acquisition progressive topographie, géologie, hydrologie et contraintes."
-    },
-    {
-      "name": "REG-CART-001",
-      "state": "Actif",
-      "owner": "Autorité / Caeldran",
-      "note": "Consolidation métrique, jonction A5/A8 confirmée, fondations à recenser."
-    },
     {
       "name": "PROJ-PAYS-001",
       "state": "En cours",
@@ -213,6 +189,36 @@
       "state": "En cours",
       "owner": "Elenya / Issen",
       "note": "13 lignes d’inventaire par unité ; transport terminé à 15h03, dépôt 15h05, réception/plantation à confirmer, originaux protégés."
+    },
+    {
+      "name": "PROTO-ENT-001",
+      "state": "Préparation active",
+      "owner": "Varek / Draeven / Halvek",
+      "note": "V3 : enseignement réciproque, évaluations, repos, rotations ; rangs C/S conservés, volontaire, aucune activation réelle."
+    },
+    {
+      "name": "EXP-COMB-001",
+      "state": "En préparation",
+      "owner": "Halvek / spécialistes",
+      "note": "Croiser les coefficients artificiels validés, suivi actif ; aucun essai combiné réel."
+    },
+    {
+      "name": "Tournoi des officiers",
+      "state": "Projet non activé",
+      "owner": "Rei / Varek",
+      "note": "Arène spéciale envisagée, catégories/règles et invitation Ilyra à étudier ; aucun chantier ni invitation."
+    },
+    {
+      "name": "Programme pédagogique de Darius",
+      "state": "À organiser",
+      "owner": "Darius / Varek",
+      "note": "Participation occasionnelle acceptée 15h59, compatible avec obligations à Auréliane ; aucun cours."
+    },
+    {
+      "name": "Reconstitution de batailles historiques",
+      "state": "En étude",
+      "owner": "Cassian / Darius / Varek",
+      "note": "Simulations possibles, données attestées distinctes des hypothèses, aucun scénario lancé."
     }
   ],
   "intrigues": [
@@ -251,6 +257,12 @@
       "state": "En cours",
       "owner": "Issen / Voss",
       "note": "Premiers spécimens des Confins en terre ; herbes et graminées réagissent bien, jeunes arbres à surveiller. Quantités inconnues."
+    },
+    {
+      "name": "Reconstitution de batailles historiques",
+      "state": "En étude",
+      "owner": "Cassian / Darius / Varek",
+      "note": "Simulations possibles, données attestées distinctes des hypothèses, aucun scénario lancé."
     }
   ],
   "pending_deadlines": [
@@ -377,24 +389,8 @@
       "note": "BOT-COL-003 au carrefour. Stocks Confins en essai ; pas de plantation massive ou floraison attestée."
     }
   ],
-  "research_limit_count": 16,
+  "research_limit_count": 18,
   "research_limits": [
-    {
-      "id": "EXP-DEC-TRANS-001",
-      "name": "Transport automatisé déchets importés",
-      "state": "Expérimental",
-      "owner": "Trent",
-      "source": "C23 12h26–12h42",
-      "limits": "Longue distance, grosses charges, liquides et dangereux restent à valider. Aucune généralisation des 1 384 collecteurs, vivants/corps/Liens exclus."
-    },
-    {
-      "id": "EXP-SOL-REST-001",
-      "name": "Restitution du mana à Rei",
-      "state": "Attente déficit",
-      "owner": "Halvek / Falko",
-      "source": "C23 11h46–11h56",
-      "limits": "Aucun transfert effectif, maximum 285."
-    },
     {
       "id": "EXP-RAP-URG-001",
       "name": "Rappel automatique comptable",
@@ -426,6 +422,22 @@
       "owner": "Issen",
       "source": "C23 14h06",
       "limits": "Herbes et graminées réagissent bien. Jeunes arbres : solidité des racines à vérifier. Pas de maturité fruitière, coefficient opérationnel général, rendement ou exportation confirmé. Lots originels intacts ; aucun stock chiffré."
+    },
+    {
+      "id": "PROTO-ENT-001",
+      "name": "Enseignement martial réciproque Varek / Draeven",
+      "state": "Préparation active · activation réelle en attente",
+      "owner": "Varek / Draeven / Halvek",
+      "source": "C23 15h35–15h37",
+      "limits": "Participation volontaire, intensité progressive adaptée au niveau réel de Varek, diversité des adversaires, repos subjectif, rotations compatibles commandement, évaluation individuelle, surveillance corporelle et spirituelle, arrêt possible ; aucune progression automatique, ni activation réelle."
+    },
+    {
+      "id": "EXP-COMB-001",
+      "name": "Temporalité et gravité combinées",
+      "state": "Protocole en préparation",
+      "owner": "Halvek / spécialistes",
+      "source": "C23 15h30–15h37 · programmes expérimentaux",
+      "limits": "Coefficients indépendamment validés seulement ; essais exclusivement artificiels au départ, aucun sujet réel."
     }
   ],
   "audit_gap_count": 10,
@@ -462,16 +474,17 @@
     }
   ],
   "latest_change": {
-    "date_rp": "17 avril 1298 · 15h30",
-    "version": "17",
-    "event": "BOT-COL-003 livré au carrefour (inventaire mixte 13 lignes), Umbra découvrent les aménagements, quatre commandes cartographiques et audit expérimental ajoutés. Temporalité ×25 stable sur modèles artificiels, ×50 matériel stable ; gravité matière stable aux paliers jusqu’à ×5, ×10 à répéter. Aucun sujet réel, aucun coefficient activé, aucun changement de géométrie ni solde 4 878.",
-    "type": "Canon + registre"
+    "date_rp": "17 avril 1298 · 16h08",
+    "version": "18",
+    "event": "Programmes expérimentaux automatisés conditionnels, notifications actives ; EXP-COMB-001 et PROTO-ENT-001 V3 préparés. Visite familiale du Grand Carrefour et de l’Académie ; Darius autorisé à enseigner, réserve alimentaire 6000 m², essais militaires exclusivement Entraînement. 7 commandes (4 formulations documentaires, 3 exactes). Aucune transformation ni changement de Liens.",
+    "type": "Canon + protocoles"
   },
   "limitations": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
     "Les événements du joueur ne sont actifs qu’après validation MJ.",
     "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.",
     "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif.",
+    "Essais militaires uniquement dans la parcelle Entraînement, pas dans les parcelles Citadelle, Sauvage et Terrain de jeu ; circulation et résidence des unités permises selon accès.",
     "Lecture documentaire partielle : les jalons ne couvrent pas toutes les scènes, les listes ci-dessus sont des sélections.",
     "Un état expérimental, une prévisualisation, une affectation nominale et une validation effective ne sont pas interchangeables.",
     "Aucune consigne d’action, aucune progression narrative, aucun tirage et aucun secret MJ non joué ne sont inclus.",

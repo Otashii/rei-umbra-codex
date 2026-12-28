@@ -1,15 +1,16 @@
 {
   "schema_version": 1,
-  "revision": "d5700fa2af3469aa",
-  "codex_version": "17",
-  "updated_at_utc": "2026-12-28T19:32:56+00:00",
-  "date_rp": "17 avril 1298 · 15h30",
+  "revision": "3768f7df68385207",
+  "codex_version": "18",
+  "updated_at_utc": "2026-12-28T20:16:09+00:00",
+  "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
     "Les événements du joueur ne sont actifs qu’après validation MJ.",
     "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.",
-    "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif."
+    "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif.",
+    "Essais militaires uniquement dans la parcelle Entraînement, pas dans les parcelles Citadelle, Sauvage et Terrain de jeu ; circulation et résidence des unités permises selon accès."
   ],
   "projects": [
     {
@@ -65,7 +66,7 @@
       "name": "PROJ-TEMP-MIL-001 · Expérimentation temporelle",
       "state": "En cours",
       "owners": "Varek / Trent / Halvek",
-      "result_and_blocker": "Audit 15h30 : ×10 artificiel validé, ×25 stabilité artificielle confirmée, ×50 matière stable / contrôle spirituel en cours ; ×100–10 000 en attente. Aucun coefficient opérationnel.",
+      "result_and_blocker": "Audit 15h30 : ×10 artificiel validé, ×25 stabilité artificielle confirmée, ×50 matière stable / contrôle spirituel en cours ; ×100–10 000 en attente. Aucun coefficient opérationnel. Programme progressif automatisé et notifications actives depuis 15h35.",
       "deadline_rp": null
     },
     {
@@ -429,14 +430,14 @@
       "name": "EXP-GRAV-001",
       "state": "En cours",
       "owners": "Trent / Halvek",
-      "result_and_blocker": "Audit 15h30 : matière stable ×0 à ×5 (paliers testés), premier cycle ×10 réussi, répétition nécessaire ; aucun sujet réel.",
+      "result_and_blocker": "Audit 15h30 : matière stable ×0 à ×5 (paliers testés), premier cycle ×10 réussi, répétition nécessaire ; aucun sujet réel. Répétition ×10 et suivi automatique des anomalies, aucun sujet réel.",
       "deadline_rp": null
     },
     {
       "name": "PROJ-ACAD-001",
       "state": "Terminé",
       "owners": "Varek / Caeldran",
-      "result_and_blocker": "48 ha construits, MIL-12-ACAD-001 ; préparation enseignements sans affectation.",
+      "result_and_blocker": "48 ha construits, MIL-12-ACAD-001 ; préparation enseignements sans affectation. Visite familiale 15h54 ; 4 amphithéâtres, 24 salles, 12 simulations, 8 salles cartographiques, 16 espaces d’évaluation, 4 terrains de commandement, 4 quartiers, 6 espaces communs, bibliothèque et archives ; pédagogie en préparation.",
       "deadline_rp": null
     },
     {
@@ -654,6 +655,41 @@
       "state": "En cours",
       "owners": "Elenya / Issen",
       "result_and_blocker": "13 lignes d’inventaire par unité ; transport terminé à 15h03, dépôt 15h05, réception/plantation à confirmer, originaux protégés.",
+      "deadline_rp": null
+    },
+    {
+      "name": "PROTO-ENT-001",
+      "state": "Préparation active",
+      "owners": "Varek / Draeven / Halvek",
+      "result_and_blocker": "V3 : enseignement réciproque, évaluations, repos, rotations ; rangs C/S conservés, volontaire, aucune activation réelle.",
+      "deadline_rp": null
+    },
+    {
+      "name": "EXP-COMB-001",
+      "state": "En préparation",
+      "owners": "Halvek / spécialistes",
+      "result_and_blocker": "Croiser les coefficients artificiels validés, suivi actif ; aucun essai combiné réel.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Tournoi des officiers",
+      "state": "Projet non activé",
+      "owners": "Rei / Varek",
+      "result_and_blocker": "Arène spéciale envisagée, catégories/règles et invitation Ilyra à étudier ; aucun chantier ni invitation.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Programme pédagogique de Darius",
+      "state": "À organiser",
+      "owners": "Darius / Varek",
+      "result_and_blocker": "Participation occasionnelle acceptée 15h59, compatible avec obligations à Auréliane ; aucun cours.",
+      "deadline_rp": null
+    },
+    {
+      "name": "Reconstitution de batailles historiques",
+      "state": "En étude",
+      "owners": "Cassian / Darius / Varek",
+      "result_and_blocker": "Simulations possibles, données attestées distinctes des hypothèses, aucun scénario lancé.",
       "deadline_rp": null
     }
   ],

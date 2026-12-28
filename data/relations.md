@@ -1,8 +1,8 @@
 # Graphe relationnel documentaire
 
-Canon : 17 avril 1298 · 15h30 · révision d5700fa2af3469aa · actualisation 2026-12-28T19:32:56+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 3768f7df68385207 · actualisation 2026-12-28T20:16:09+00:00. Lecture seule.
 
-Les identifiants REL-DOC sont des clés du Codex, pas des identifiants magiques. Un lien relationnel n’implique ni affection, ni autorité, ni conscience, ni alliance juridique. Les relations historiques ne sont pas automatiquement actuelles. La chaîne militaire découle du registre military.json, pas de la parenté.
+Les identifiants REL-DOC sont des clés du Codex, pas des identifiants magiques. Un lien relationnel n’implique ni affection, ni autorité, ni conscience, ni alliance juridique. Les relations historiques ne sont pas automatiquement actuelles. La chaîne militaire découle du registre military.json, pas de la parenté. Correction explicite C23 15h41 : Elenya n’est pas la mère de Nerys (appellations annulées).
 | ID | Acteur | Relation | Acteur | État | Détail | Source |
 | --- | --- | --- | --- | --- | --- | --- |
 | REL-DOC-001 | Cassian Umbra | Père → fils | Rei Umbra | attesté | Cassian est le père de Rei. | TXT 16–19, présentation du 3 avril 1298 15h08 ; lignes 86877–86884 |

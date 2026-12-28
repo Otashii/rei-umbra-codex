@@ -1,6 +1,6 @@
 # Logistique et ressources
 
-Canon : 17 avril 1298 · 15h30 · révision d5700fa2af3469aa · actualisation 2026-12-28T19:32:56+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 3768f7df68385207 · actualisation 2026-12-28T20:16:09+00:00. Lecture seule.
 
 | ID | Nom | État | Quantité | Unité | Notes | Source |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13,6 +13,7 @@ Canon : 17 avril 1298 · 15h30 · révision d5700fa2af3469aa · actualisation 20
 | BOT-COL-002 | Approvisionnement familial Vael’shir | Attente déplacement à Veyl | Non attesté | Non attesté | Aucune demande envoyée ; canal de communication précédemment inventé par le MJ et explicitement corrigé. Aucune acquisition attestée. | C23 12h26–12h42 |
 | STD-REEMP-001 | Priorité au réemploi des matières importées | ACTIF | Non attesté | Non attesté | Priorité intégrité et réemploi des composants importés ; REG-MAT-001 avant recyclage, traçabilité, pas d’inventaire réel ajouté. | C23 12h26–12h42 |
 | BOT-COL-003 | Lots botaniques d’Auréliane | Livré au carrefour · prise en charge annoncée | Non attesté | unités mixtes, non additionnables | Étoiles d’hiver : 12 plants; Étoiles d’hiver : 2 sachets; Fleurs ornementales : 16 sachets; Bulbes floraux : 48 bulbes; Jeunes arbres fruitiers : 12 arbres; Greffons fruitiers : 24 greffons; Jeunes arbres de Sylvaris : 2 arbres; Boutures d’arbustes : 24 boutures; Plantes aromatiques : 18 mottes; Plantes médicinales : 12 mottes; Semences potagères : 24 sachets; Graminées locales : 8 sachets; Échantillons de terre : 6 kg. Issen informé, conservation des originaux ; dépôt au carrefour, stock bancaire/plantation non attestés. | C23 14h43–15h06 · REG-BOT / BOT-COL-003 |
+| DOC-SURF-ALIM | Réserve alimentaire couverte | Surface confirmée | 6000 | m² couverts (6 × 1000) | Sous conservation alimentaire permanente ; capacité massique et stocks réels inconnus. Garde-manger Chalet également protégé. Identifiant documentaire local, non identifiant d’Autorité. | C23 15h43–15h45 |
 
 
 ## Réseau et stocks

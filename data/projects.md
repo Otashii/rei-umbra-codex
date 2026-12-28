@@ -1,6 +1,6 @@
 # Projets et chantiers
 
-Canon : 17 avril 1298 · 15h30 · révision d5700fa2af3469aa · actualisation 2026-12-28T19:32:56+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 3768f7df68385207 · actualisation 2026-12-28T20:16:09+00:00. Lecture seule.
 
 | Projet | État | Responsables | Résultats / obstacles | Échéance |
 | --- | --- | --- | --- | --- |
@@ -11,7 +11,7 @@ Canon : 17 avril 1298 · 15h30 · révision d5700fa2af3469aa · actualisation 20
 | Complexe botanique BOT-001 | Terminé | Issen / Rei | 48 ha créés, premiers végétaux témoins installés ; stock individuel en inventaire, ×1. | Non attesté |
 | Banque centrale BOT-001-BAN | Terminé | Issen | 2 ha inclus dans BOT-001 ; registre actif, stock 0 au relevé initial 09h09, stock réel actuel inconnu. | Non attesté |
 | Végétalisation / reboisement | En cours | Issen / Serya / Mirelya | STD-VEG-001 actif, 4 profils ; plantations en attente des stocks, aucun végétal créé. | Non attesté |
-| PROJ-TEMP-MIL-001 · Expérimentation temporelle | En cours | Varek / Trent / Halvek | Audit 15h30 : ×10 artificiel validé, ×25 stabilité artificielle confirmée, ×50 matière stable / contrôle spirituel en cours ; ×100–10 000 en attente. Aucun coefficient opérationnel. | Non attesté |
+| PROJ-TEMP-MIL-001 · Expérimentation temporelle | En cours | Varek / Trent / Halvek | Audit 15h30 : ×10 artificiel validé, ×25 stabilité artificielle confirmée, ×50 matière stable / contrôle spirituel en cours ; ×100–10 000 en attente. Aucun coefficient opérationnel. Programme progressif automatisé et notifications actives depuis 15h35. | Non attesté |
 | MIL-01-EXP-001 · Complexe expérimental | En cours | Rei / Trent / Halvek | Construit Ø6000 m, essais sur modèles inertes ; tests réels verrouillés, limites du confinement non attestées. | Non attesté |
 | Délégation technique | En cours | Rei / Trent / Caeldran | DEL-CART-001 Trent et Caeldran (conception/simulation, pas construction) ; DEL-BOT-001 Issen pour BOT-001 (gestion, profils validés, suspension ; pas de sous-délégation). | Non attesté |
 | Éclairage et réseau routier | En cours | Trent / Caeldran | 63,187 km mesurés, REG-ROUTE-001 actif, STD-ROUTE-002 appliqué ; intersections, ouvrages secondaires et décompte lampadaires à consolider. | Non attesté |
@@ -63,8 +63,8 @@ Canon : 17 avril 1298 · 15h30 · révision d5700fa2af3469aa · actualisation 20
 | MIL-12-CAR-001 | Terminé | Autorité | MIL-12-CAR-001 Ø400m, 12,57 ha, 15 passages PASS-TERR-003..017 ; 17 territoriaux au total. | Non attesté |
 | MIL-01-REL-001 | Terminé | Autorité | MIL-01-REL-001, 3 massifs, canyon, plateau ; 246 km². Cotes attestées, courbes de niveau inconnues. | Non attesté |
 | REG-MAG-001 | Actif | Halvek / Sept Cercles | REG-MAG-001 ; fiches utilisateur, coûts, effets, limites, théorie/observé/maîtrisé distincts. | Non attesté |
-| EXP-GRAV-001 | En cours | Trent / Halvek | Audit 15h30 : matière stable ×0 à ×5 (paliers testés), premier cycle ×10 réussi, répétition nécessaire ; aucun sujet réel. | Non attesté |
-| PROJ-ACAD-001 | Terminé | Varek / Caeldran | 48 ha construits, MIL-12-ACAD-001 ; préparation enseignements sans affectation. | Non attesté |
+| EXP-GRAV-001 | En cours | Trent / Halvek | Audit 15h30 : matière stable ×0 à ×5 (paliers testés), premier cycle ×10 réussi, répétition nécessaire ; aucun sujet réel. Répétition ×10 et suivi automatique des anomalies, aucun sujet réel. | Non attesté |
+| PROJ-ACAD-001 | Terminé | Varek / Caeldran | 48 ha construits, MIL-12-ACAD-001 ; préparation enseignements sans affectation. Visite familiale 15h54 ; 4 amphithéâtres, 24 salles, 12 simulations, 8 salles cartographiques, 16 espaces d’évaluation, 4 terrains de commandement, 4 quartiers, 6 espaces communs, bibliothèque et archives ; pédagogie en préparation. | Non attesté |
 | PROJ-PROD-MIL-001 | Terminé | Trent / Dhorim / Hadrik / Oruhn | 96 ha construits puis réorganisés, chaîne native R&D et 12 stations, exportable distincte. | Non attesté |
 | PROJ-ARCANA-001 | Terminé | Halvek / Vor’Ghar / Sept Cercles | 300 ha construits, 97 installations annoncées + 8 préexistantes ; aucun Huitième Cercle royal. | Non attesté |
 | PROJ-FOUDRE-001 | En cours | Tharok / Halvek | REL-03 spécialisé 60km², essais réels verrouillés, isolation en calibration. | Non attesté |
@@ -96,5 +96,10 @@ Canon : 17 avril 1298 · 15h30 · révision d5700fa2af3469aa · actualisation 20
 | OUV-MON-001 | Terminé | Trent / Caeldran | Passage inférieur opérationnel pour charges validées, drainage doublé, fermeture automatique. | Non attesté |
 | PROJ-MIL-NHK-001 | En cours | Maeris / Narziel / Varek | MIL-15 625 km² retenu pour étude détaillée ; architecture et reliefs à concevoir, aucune affectation automatique. | Non attesté |
 | BOT-COL-003 | En cours | Elenya / Issen | 13 lignes d’inventaire par unité ; transport terminé à 15h03, dépôt 15h05, réception/plantation à confirmer, originaux protégés. | Non attesté |
+| PROTO-ENT-001 | Préparation active | Varek / Draeven / Halvek | V3 : enseignement réciproque, évaluations, repos, rotations ; rangs C/S conservés, volontaire, aucune activation réelle. | Non attesté |
+| EXP-COMB-001 | En préparation | Halvek / spécialistes | Croiser les coefficients artificiels validés, suivi actif ; aucun essai combiné réel. | Non attesté |
+| Tournoi des officiers | Projet non activé | Rei / Varek | Arène spéciale envisagée, catégories/règles et invitation Ilyra à étudier ; aucun chantier ni invitation. | Non attesté |
+| Programme pédagogique de Darius | À organiser | Darius / Varek | Participation occasionnelle acceptée 15h59, compatible avec obligations à Auréliane ; aucun cours. | Non attesté |
+| Reconstitution de batailles historiques | En étude | Cassian / Darius / Varek | Simulations possibles, données attestées distinctes des hypothèses, aucun scénario lancé. | Non attesté |
 
 
