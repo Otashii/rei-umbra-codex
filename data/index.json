@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "bdef5df8ebc59f01",
-  "codex_version": "8",
-  "updated_at_utc": "2026-12-28T15:25:16+00:00",
-  "date_rp": "17 avril 1298 · 09h41",
+  "revision": "44188cd58fc3918c",
+  "codex_version": "9",
+  "updated_at_utc": "2026-12-28T15:53:34+00:00",
+  "date_rp": "17 avril 1298 · 10h06",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -18,108 +18,108 @@
       "description": "État souverain, personnages, règles et index contextuel",
       "json": "/data/canon.json",
       "markdown": "/data/canon.md",
-      "revision": "bdef5df8ebc59f01",
-      "date_rp": "17 avril 1298 · 09h41",
-      "updated_at_utc": "2026-12-28T15:25:16+00:00"
+      "revision": "44188cd58fc3918c",
+      "date_rp": "17 avril 1298 · 10h06",
+      "updated_at_utc": "2026-12-28T15:53:34+00:00"
     },
     {
       "resource": "atlas",
       "description": "Territoires, coordonnées, parcelles, structures et réseaux",
       "json": "/data/atlas.json",
       "markdown": "/data/atlas.md",
-      "revision": "bdef5df8ebc59f01",
-      "date_rp": "17 avril 1298 · 09h41",
-      "updated_at_utc": "2026-12-28T15:25:16+00:00"
+      "revision": "44188cd58fc3918c",
+      "date_rp": "17 avril 1298 · 10h06",
+      "updated_at_utc": "2026-12-28T15:53:34+00:00"
     },
     {
       "resource": "military",
       "description": "Hiérarchie, formations, subdivisions, rangs et audit de consolidation",
       "json": "/data/military.json",
       "markdown": "/data/military.md",
-      "revision": "bdef5df8ebc59f01",
-      "date_rp": "17 avril 1298 · 09h41",
-      "updated_at_utc": "2026-12-28T15:25:16+00:00"
+      "revision": "44188cd58fc3918c",
+      "date_rp": "17 avril 1298 · 10h06",
+      "updated_at_utc": "2026-12-28T15:53:34+00:00"
     },
     {
       "resource": "links",
       "description": "Registre individuel, noms, états, positions, pertes, refus et journal",
       "json": "/data/links.json",
       "markdown": "/data/links.md",
-      "revision": "bdef5df8ebc59f01",
-      "date_rp": "17 avril 1298 · 09h41",
-      "updated_at_utc": "2026-12-28T15:25:16+00:00"
+      "revision": "44188cd58fc3918c",
+      "date_rp": "17 avril 1298 · 10h06",
+      "updated_at_utc": "2026-12-28T15:53:34+00:00"
     },
     {
       "resource": "authority",
       "description": "24 catégories, commandes, standards et permissions",
       "json": "/data/authority.json",
       "markdown": "/data/authority.md",
-      "revision": "bdef5df8ebc59f01",
-      "date_rp": "17 avril 1298 · 09h41",
-      "updated_at_utc": "2026-12-28T15:25:16+00:00"
+      "revision": "44188cd58fc3918c",
+      "date_rp": "17 avril 1298 · 10h06",
+      "updated_at_utc": "2026-12-28T15:53:34+00:00"
     },
     {
       "resource": "projects",
       "description": "Chantiers, responsables, échéances, résultats et obstacles",
       "json": "/data/projects.json",
       "markdown": "/data/projects.md",
-      "revision": "bdef5df8ebc59f01",
-      "date_rp": "17 avril 1298 · 09h41",
-      "updated_at_utc": "2026-12-28T15:25:16+00:00"
+      "revision": "44188cd58fc3918c",
+      "date_rp": "17 avril 1298 · 10h06",
+      "updated_at_utc": "2026-12-28T15:53:34+00:00"
     },
     {
       "resource": "energy",
       "description": "Mana, Soleils noirs, réserve et infrastructure énergétique",
       "json": "/data/energy.json",
       "markdown": "/data/energy.md",
-      "revision": "bdef5df8ebc59f01",
-      "date_rp": "17 avril 1298 · 09h41",
-      "updated_at_utc": "2026-12-28T15:25:16+00:00"
+      "revision": "44188cd58fc3918c",
+      "date_rp": "17 avril 1298 · 10h06",
+      "updated_at_utc": "2026-12-28T15:53:34+00:00"
     },
     {
       "resource": "chronology",
       "description": "Jalons canoniques et journal des Liens",
       "json": "/data/chronology.json",
       "markdown": "/data/chronology.md",
-      "revision": "bdef5df8ebc59f01",
-      "date_rp": "17 avril 1298 · 09h41",
-      "updated_at_utc": "2026-12-28T15:25:16+00:00"
+      "revision": "44188cd58fc3918c",
+      "date_rp": "17 avril 1298 · 10h06",
+      "updated_at_utc": "2026-12-28T15:53:34+00:00"
     },
     {
       "resource": "changelog",
       "description": "Modifications documentaires et canoniques",
       "json": "/data/changelog.json",
       "markdown": "/data/changelog.md",
-      "revision": "bdef5df8ebc59f01",
-      "date_rp": "17 avril 1298 · 09h41",
-      "updated_at_utc": "2026-12-28T15:25:16+00:00"
+      "revision": "44188cd58fc3918c",
+      "date_rp": "17 avril 1298 · 10h06",
+      "updated_at_utc": "2026-12-28T15:53:34+00:00"
     },
     {
       "resource": "sources",
       "description": "Provenance historique sans identifiants du compte",
       "json": "/data/sources.json",
       "markdown": "/data/sources.md",
-      "revision": "bdef5df8ebc59f01",
-      "date_rp": "17 avril 1298 · 09h41",
-      "updated_at_utc": "2026-12-28T15:25:16+00:00"
+      "revision": "44188cd58fc3918c",
+      "date_rp": "17 avril 1298 · 10h06",
+      "updated_at_utc": "2026-12-28T15:53:34+00:00"
     },
     {
       "resource": "links-index",
       "description": "Index des pages ciblées du registre des Liens",
       "json": "/data/links-index.json",
       "markdown": "/data/links-index.md",
-      "revision": "bdef5df8ebc59f01",
-      "date_rp": "17 avril 1298 · 09h41",
-      "updated_at_utc": "2026-12-28T15:25:16+00:00"
+      "revision": "44188cd58fc3918c",
+      "date_rp": "17 avril 1298 · 10h06",
+      "updated_at_utc": "2026-12-28T15:53:34+00:00"
     },
     {
       "resource": "visuals",
       "description": "Index des références visuelles existantes (images hébergées sur le Codex, pas dans le miroir texte)",
       "json": "/data/visuals.json",
       "markdown": "/data/visuals.md",
-      "revision": "bdef5df8ebc59f01",
-      "date_rp": "17 avril 1298 · 09h41",
-      "updated_at_utc": "2026-12-28T15:25:16+00:00"
+      "revision": "44188cd58fc3918c",
+      "date_rp": "17 avril 1298 · 10h06",
+      "updated_at_utc": "2026-12-28T15:53:34+00:00"
     }
   ],
   "navigation": {

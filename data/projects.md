@@ -1,18 +1,18 @@
 # Projets et chantiers
 
-Canon : 17 avril 1298 · 09h41 · révision bdef5df8ebc59f01 · actualisation 2026-12-28T15:25:16+00:00. Lecture seule.
+Canon : 17 avril 1298 · 10h06 · révision 44188cd58fc3918c · actualisation 2026-12-28T15:53:34+00:00. Lecture seule.
 
 | Projet | État | Responsables | Résultats / obstacles | Échéance |
 | --- | --- | --- | --- | --- |
 | Atlas dynamique | Terminé | Rei / Autorité | Créé 08h43 ; actualisé 08h44 et 08h45 (PAL-CART-001). Historique préservé. | Non attesté |
 | Visite de l’observatoire | À lancer | Saëlan / Caeldran | Structure à +24 m, Ø48 m ; instruments et fonctionnement à vérifier. | Non attesté |
 | Table cartographique souveraine | Terminé | Rei / Trent / Caeldran | PAL-CART-001 créée 08h45, table standard STD-CART-001 à 08h46 ; simulations seules, validation obligatoire. | Non attesté |
-| Subdivisions territoriales | En cours | Rei / Trent / Caeldran | STD-TERR-002 permanent 08h49 ; 3 parcelles, 0 régions, 0 districts. Implantations non décidées. | Non attesté |
+| Subdivisions territoriales | En cours | Rei / Trent / Caeldran | STD-TERR-002 actif ; 4 parcelles et 16 secteurs militaires créés ; aucune région/district formel attesté. | Non attesté |
 | Complexe botanique BOT-001 | Terminé | Issen / Rei | 48 ha créés ; neuf secteurs, infrastructures opérationnelles et temporalité ×1. Cultures absentes ; expérimentation distincte. | Non attesté |
 | Banque centrale BOT-001-BAN | Terminé | Issen | 2 ha inclus dans BOT-001 ; conservation active, stock 0 ; registre opérationnel. | Non attesté |
 | Végétalisation / reboisement | En cours | Issen / Serya / Mirelya | STD-VEG-001 actif, 4 profils ; plantations en attente des stocks, aucun végétal créé. | Non attesté |
-| Entraînement à temporalité accélérée | À lancer | Rei / Varek / Draeven / Maeris | Intention souveraine nouvelle parcelle Entraînement 10 000 km² à 09h33 ; aucune quatrième parcelle matérialisée. Temporalité et gravitation militaires non étudiées. | Non attesté |
-| Zone d’essais destructifs | À lancer | Rei | Confinement et restauration à étudier ; installation non créée. | Non attesté |
+| PROJ-TEMP-MIL-001 · Expérimentation temporelle | En cours | Varek / Trent / Halvek | STD-TEMP-MIL-001 actif, secteurs tous ×1 ; EXP-TEMP-MIL-001 lancé en 4 chambres MIL-05 sur modèles artificiels, 0/8 coefficients validés. | Non attesté |
+| MIL-01-EXP-001 · Complexe expérimental | En cours | Rei / Trent / Halvek | Construit Ø6000 m, essais sur modèles inertes ; tests réels verrouillés, limites du confinement non attestées. | Non attesté |
 | Délégation technique | En cours | Rei / Trent / Caeldran | DEL-CART-001 Trent et Caeldran (conception/simulation, pas construction) ; DEL-BOT-001 Issen pour BOT-001 (gestion, profils validés, suspension ; pas de sous-délégation). | Non attesté |
 | Éclairage et réseau routier | En cours | Trent / Caeldran | 63,187 km mesurés, REG-ROUTE-001 actif, STD-ROUTE-002 appliqué ; intersections, ouvrages secondaires et décompte lampadaires à consolider. | Non attesté |
 | Aménagement urbain | En cours | Trent / Caeldran | Trent/Caeldran peuvent préparer les propositions cartographiques ; REG-PROJ-001 actif ; aucun quartier nouveau créé. | Non attesté |
@@ -52,5 +52,10 @@ Canon : 17 avril 1298 · 09h41 · révision bdef5df8ebc59f01 · actualisation 20
 | PROJ-ARCH-ORC | En cours | Trent / Gorvakh | Étude lancée, traditions claniques et morphologie ; ni standard ni quartier construit. | Non attesté |
 | REG-COMP-001 · Recensement des compétences | En cours | Autorité / Trent | Registre actif et premier extrait 11 noms ; consolidation historique progressive, aucun éveil ni affectation forcée. | Non attesté |
 | Gestion territoriale des déchets | À lancer | Trent / Caeldran / Issen | Faisabilité étudiée ; aucun standard ou centre activé, micro-organismes nécessaires au compost. | Non attesté |
+| PROJ-MIL-001 · Parcelle Entraînement | Terminé | Varek / Trent / Caeldran | PAR-004 et seize secteurs matérialisés, 1320 km routes, 1080 km galeries, 3840 km conduites et 16 hydriques ; aucun transfert d’effectif. | Non attesté |
+| PROJ-MES-MIL-001 | En cours | Trent / Halvek | 10 prototypes construits à MIL-09 ; calibration, mesures expérimentales, aucun gain de rang automatique. | Non attesté |
+| PROJ-GRAV-001 | À lancer | Rei / Varek | Faisabilité conditionnelle, aucune modification gravitationnelle. | Non attesté |
+| Apprentissage et compétence cognitive | À lancer | Autorité / Varek / Trent | Études théoriques : capacités individuelles variables, aucune nouvelle compétence artificielle ni expérimentation réelle. | Non attesté |
+| Réseaux hydriques militaires | En cours | Trent / Caeldran | 16 ouvrages indépendants construits, remplissage et contrôles de mise en service ; capacités réelles et implantations individuelles non communiquées. | Non attesté |
 
 

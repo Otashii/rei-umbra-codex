@@ -1,10 +1,11 @@
 # Atlas souverain
 
-Canon : 17 avril 1298 · 09h41 · révision bdef5df8ebc59f01 · actualisation 2026-12-28T15:25:16+00:00. Lecture seule.
+Canon : 17 avril 1298 · 10h06 · révision 44188cd58fc3918c · actualisation 2026-12-28T15:53:34+00:00. Lecture seule.
 
 ## Territoire
 | Parcelle | Centre X | Centre Y | Bornes X | Bornes Y | km² |
 | --- | --- | --- | --- | --- | --- |
+| Entraînement | -100000 | 0 | [-150000, -50000] | [-50000, 50000] | 10000 |
 | Citadelle | 0 | 0 | [-50000, 50000] | [-50000, 50000] | 10000 |
 | Sauvage | 100000 | 0 | [50000, 150000] | [-50000, 50000] | 10000 |
 | Terrain de jeu | 200000 | 0 | [150000, 250000] | [-50000, 50000] | 10000 |
@@ -170,6 +171,25 @@ Canon : 17 avril 1298 · 09h41 · révision bdef5df8ebc59f01 · actualisation 20
 | HYD-007 | Assainissement domestique | Réseau hydrique territorial | -1800 | -1600 | 160 | 120 | Non attesté | Non mesuré | Construction confirmée 09h23–09h29 à l’implantation dimensionnée 09h19. Exploitation : Essais. Altitude et métrage linéaire des conduites non communiqués. |
 | HYD-008 | Assainissement industriel | Réseau hydrique territorial | 1800 | -900 | 160 | 120 | Non attesté | Non mesuré | Construction confirmée 09h23–09h29 à l’implantation dimensionnée 09h19. Exploitation : Essais. Altitude et métrage linéaire des conduites non communiqués. |
 | HYD-009 | Réservoir montagneux | Réseau hydrique territorial | 18200 | 24250 | 40 | 30 | Non attesté | Non mesuré | Construction confirmée 09h23–09h29 à l’implantation dimensionnée 09h19. Exploitation : Remplissage. Altitude et métrage linéaire des conduites non communiqués. |
+| MIL-01 | Essais destructifs | Parcelle Entraînement • secteurs | -137500 | 37500 | 25000 | 25000 | Non attesté | Non mesuré | Complexe expérimental multicouche ; 625 km² d’emprise brute incluant voies ; temporalité ×1, gravitation normale ; altitude et implantation individuelle des installations non communiquées. Aucun effectif affecté. |
+| MIL-02 | Colosses | Parcelle Entraînement • secteurs | -112500 | 37500 | 25000 | 25000 | Non attesté | Non mesuré | 4 plaines monumentales, reliefs massifs ; 625 km² d’emprise brute incluant voies ; temporalité ×1, gravitation normale ; altitude et implantation individuelle des installations non communiquées. Aucun effectif affecté. |
+| MIL-03 | Combat aérien | Parcelle Entraînement • secteurs | -87500 | 37500 | 25000 | 25000 | Non attesté | Non mesuré | 8 plateformes, parcours aériens ; 625 km² d’emprise brute incluant voies ; temporalité ×1, gravitation normale ; altitude et implantation individuelle des installations non communiquées. Aucun effectif affecté. |
+| MIL-04 | Créatures terrestres | Parcelle Entraînement • secteurs | -62500 | 37500 | 25000 | 25000 | Non attesté | Non mesuré | 12 parcours adaptés aux morphologies ; 625 km² d’emprise brute incluant voies ; temporalité ×1, gravitation normale ; altitude et implantation individuelle des installations non communiquées. Aucun effectif affecté. |
+| MIL-05 | Corps de Magie | Parcelle Entraînement • secteurs | -137500 | 12500 | 25000 | 25000 | Non attesté | Non mesuré | 24 arènes, 8 salles rituelles ; 4 chambres expérimentales isolées ; 625 km² d’emprise brute incluant voies ; temporalité ×1, gravitation normale ; altitude et implantation individuelle des installations non communiquées. Aucun effectif affecté. |
+| MIL-06 | Armées historiques | Parcelle Entraînement • secteurs | -112500 | 12500 | 25000 | 25000 | Non attesté | Non mesuré | 12 terrains, 4 fortifications ; 625 km² d’emprise brute incluant voies ; temporalité ×1, gravitation normale ; altitude et implantation individuelle des installations non communiquées. Aucun effectif affecté. |
+| MIL-07 | Armée orque | Parcelle Entraînement • secteurs | -87500 | 12500 | 25000 | 25000 | Non attesté | Non mesuré | 12 terrains, 4 fortifications ; 625 km² d’emprise brute incluant voies ; temporalité ×1, gravitation normale ; altitude et implantation individuelle des installations non communiquées. Aucun effectif affecté. |
+| MIL-08 | Armée kaelrathie | Parcelle Entraînement • secteurs | -62500 | 12500 | 25000 | 25000 | Non attesté | Non mesuré | 12 terrains, 4 fortifications ; 625 km² d’emprise brute incluant voies ; temporalité ×1, gravitation normale ; altitude et implantation individuelle des installations non communiquées. Aucun effectif affecté. |
+| MIL-09 | Duels | Parcelle Entraînement • secteurs | -137500 | -12500 | 25000 | 25000 | Non attesté | Non mesuré | 64 arènes individuelles ; prototypes MES-01 à MES-10 ; 625 km² d’emprise brute incluant voies ; temporalité ×1, gravitation normale ; altitude et implantation individuelle des installations non communiquées. Aucun effectif affecté. |
+| MIL-10 | Manœuvres communes | Parcelle Entraînement • secteurs | -112500 | -12500 | 25000 | 25000 | Non attesté | Non mesuré | 8 champs de bataille polyvalents ; 625 km² d’emprise brute incluant voies ; temporalité ×1, gravitation normale ; altitude et implantation individuelle des installations non communiquées. Aucun effectif affecté. |
+| MIL-11 | Petites formations | Parcelle Entraînement • secteurs | -87500 | -12500 | 25000 | 25000 | Non attesté | Non mesuré | 48 terrains spécialisés ; 625 km² d’emprise brute incluant voies ; temporalité ×1, gravitation normale ; altitude et implantation individuelle des installations non communiquées. Aucun effectif affecté. |
+| MIL-12 | Commandement | Parcelle Entraînement • secteurs | -62500 | -12500 | 25000 | 25000 | Non attesté | Non mesuré | Centre stratégique, observatoires et passage territorial ; 625 km² d’emprise brute incluant voies ; temporalité ×1, gravitation normale ; altitude et implantation individuelle des installations non communiquées. Aucun effectif affecté. |
+| MIL-13 | Réserve occidentale | Parcelle Entraînement • secteurs | -137500 | -37500 | 25000 | 25000 | Non attesté | Non mesuré | Terrain naturel disponible ; 625 km² d’emprise brute incluant voies ; temporalité ×1, gravitation normale ; altitude et implantation individuelle des installations non communiquées. Aucun effectif affecté. |
+| MIL-14 | Sièges et villes | Parcelle Entraînement • secteurs | -112500 | -37500 | 25000 | 25000 | Non attesté | Non mesuré | 4 villes d’exercice sans habitants, 6 forteresses ; 625 km² d’emprise brute incluant voies ; temporalité ×1, gravitation normale ; altitude et implantation individuelle des installations non communiquées. Aucun effectif affecté. |
+| MIL-15 | Réserve méridionale | Parcelle Entraînement • secteurs | -87500 | -37500 | 25000 | 25000 | Non attesté | Non mesuré | Terrain naturel disponible ; 625 km² d’emprise brute incluant voies ; temporalité ×1, gravitation normale ; altitude et implantation individuelle des installations non communiquées. Aucun effectif affecté. |
+| MIL-16 | Logistique | Parcelle Entraînement • secteurs | -62500 | -37500 | 25000 | 25000 | Non attesté | Non mesuré | 12 entrepôts, 8 ateliers, espaces repos ; 625 km² d’emprise brute incluant voies ; temporalité ×1, gravitation normale ; altitude et implantation individuelle des installations non communiquées. Aucun effectif affecté. |
+| MIL-01-EXP-001 | Complexe d’expérimentation destructive | Parcelle Entraînement • complexe expérimental | -137500 | 37500 | Ø 6000 | — | 6000 | Non mesuré | Emprise 28,27 km² incluse dans MIL-01. Zone centrale Ø2000 m. Ouvrage fictif construit ; essais réels verrouillés avant validation, résistance maximale non attestée. Aucun vrai Lien impliqué. |
+| PASS-TERR-002-DEP | Arche de passage militaire | Enceinte, accès et cours | -440 | -45 | — | — | Non attesté | Non mesuré | PASS-TERR-002 ↔ MIL-12, ouverture utile 24 × 24 m (pas une emprise au sol attestée) ; ×1, 0 mana/h. |
+| PASS-TERR-002-DST | Sortie du passage militaire | Parcelle Entraînement • secteur Commandement | -62500 | -12500 | — | — | Non attesté | Non mesuré | PASS-TERR-002, MIL-12 Commandement ↔ Carrefour, ouverture utile 24 × 24 m ; ×1, 0 mana/h. |
 
 ## Route du chalet
 | X départ | Y départ | X arrivée | Y arrivée |
@@ -224,6 +244,10 @@ Canon : 17 avril 1298 · 09h41 · révision bdef5df8ebc59f01 · actualisation 20
 | 17 avril 1298 · 09h29 | R0 | AMÉNAGÉ | Appartements résidentiels identifiés adaptés sans transformer salles historiques, archives ni salon Maeris. |
 | 17 avril 1298 · 09h33 | REG-TECH-001 | MÉTRÉS CONFIRMÉS | 18 460 m de galeries (12 840 principales / 5 620 secondaires) ; 67 960 m de conduites. Stock hydrique 60/60 000 m³. Tracés individuels non communiqués. |
 | 17 avril 1298 · 09h33 | PROJ-URB-001 | PRÉVISUALISATION | Trois configurations enregistrées ; ville civile massive mise en retrait, aucun district créé. |
+| 17 avril 1298 · 10h06 | PAR-004 | CONSTRUIT | Parcelle Entraînement 100×100 km à l’ouest, centre X−100000 Y0 ; domaine 40 000 km². |
+| 17 avril 1298 · 10h06 | MIL-01 à MIL-16 | AMÉNAGÉ | 16 secteurs de 625 km², coordonnées métriques ; réseaux globalement cotés, infrastructures individuelles sans XYZ. |
+| 17 avril 1298 · 10h06 | MIL-01-EXP-001 | CONSTRUIT | Ø6000m, centre −137500,+37500, emprise 28,27 km² incluse dans MIL-01. |
+| 17 avril 1298 · 10h06 | PASS-TERR-002 | ACTIF | Carrefour (−440,−45) ↔ MIL-12 (−62500,−12500), 24×24m utile. |
 
 
 [Plan original PDF historique](/atlas-original.pdf) · [Plan de masse PNG historique](/citadelle-original.png)
@@ -261,7 +285,7 @@ Canon : 17 avril 1298 · 09h41 · révision bdef5df8ebc59f01 · actualisation 20
 
 Banque (incluse dans 48 ha) : {"area_ha":2,"center_x":-1300,"center_y":1250,"compartments":["Patrimonial","Reproductif","Distributif"],"conservation":"active","id":"BOT-001-BAN","included_in_complex":true,"length_m":100,"previous_id":"PROJ-BOT-001-BAN","stock":0,"width_m":200}
 
-## Réseau routier
+## Réseau routier — Citadelle et Chalet
 | ID | Destination | État | Longueur (m) | Ponts | Lampadaires |
 | --- | --- | --- | --- | --- | --- |
 | RTE-001 | Chalet Nerys | Modernisée | 46447 | 4 | Non attesté |
@@ -275,7 +299,52 @@ Banque (incluse dans 48 ha) : {"area_ha":2,"center_x":-1300,"center_y":1250,"com
 | RTE-009 | Maison aethérienne I | Connecté | 1420 | Non attesté | Non attesté |
 | RTE-010 | Réseau intérieur de la citadelle | Modernisée | 6240 | Non attesté | Non attesté |
 
-Les longueurs individuelles sont attestées à 09h13 ; coordonnées des nouveaux tracés et décompte des lampadaires non communiqués. Ne pas inventer.
+Les longueurs individuelles de la Citadelle sont attestées à 09h13 ; coordonnées des nouveaux tracés et décompte des lampadaires non communiqués. Le total de domaine inclut séparément le réseau militaire. Ne pas inventer.
+
+## Relief et hydrologie naturelle
+Relief territorial et hydrologie existants, relevé XY/Z complet non communiqué
+
+| Repère | Altitude / coordonnées attestées |
+| --- | --- |
+| Référence Citadelle | 0 |
+| Chalet Nerys | {"altitude_m":1860,"x_m":18000,"y_m":24000} |
+| Sommet | 1935 m, XY non communiqué |
+
+Les cours d’eau et lacs existent ; coordonnées et profils individuels non communiqués. Le bassin I4 et le repère historique de la mare X3 sont dans le registre des structures.
+
+Relief procédural et fragments d’eau en pointillés sur la vue 3D = illustration non métrique, aucune localisation ou altitude ajoutée au canon.
+
+## Parcelle Entraînement — PAR-004
+| ID | Secteur | X | Y | Largeur | Longueur | Superficie | État | Installations |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MIL-01 | Essais destructifs | -137500 | 37500 | 25000 | 25000 | 625 | AMÉNAGÉ | Complexe expérimental multicouche |
+| MIL-02 | Colosses | -112500 | 37500 | 25000 | 25000 | 625 | AMÉNAGÉ | 4 plaines monumentales, reliefs massifs |
+| MIL-03 | Combat aérien | -87500 | 37500 | 25000 | 25000 | 625 | AMÉNAGÉ | 8 plateformes, parcours aériens |
+| MIL-04 | Créatures terrestres | -62500 | 37500 | 25000 | 25000 | 625 | AMÉNAGÉ | 12 parcours adaptés aux morphologies |
+| MIL-05 | Corps de Magie | -137500 | 12500 | 25000 | 25000 | 625 | AMÉNAGÉ | 24 arènes, 8 salles rituelles ; 4 chambres expérimentales isolées |
+| MIL-06 | Armées historiques | -112500 | 12500 | 25000 | 25000 | 625 | AMÉNAGÉ | 12 terrains, 4 fortifications |
+| MIL-07 | Armée orque | -87500 | 12500 | 25000 | 25000 | 625 | AMÉNAGÉ | 12 terrains, 4 fortifications |
+| MIL-08 | Armée kaelrathie | -62500 | 12500 | 25000 | 25000 | 625 | AMÉNAGÉ | 12 terrains, 4 fortifications |
+| MIL-09 | Duels | -137500 | -12500 | 25000 | 25000 | 625 | AMÉNAGÉ | 64 arènes individuelles ; prototypes MES-01 à MES-10 |
+| MIL-10 | Manœuvres communes | -112500 | -12500 | 25000 | 25000 | 625 | AMÉNAGÉ | 8 champs de bataille polyvalents |
+| MIL-11 | Petites formations | -87500 | -12500 | 25000 | 25000 | 625 | AMÉNAGÉ | 48 terrains spécialisés |
+| MIL-12 | Commandement | -62500 | -12500 | 25000 | 25000 | 625 | AMÉNAGÉ | Centre stratégique, observatoires et passage territorial |
+| MIL-13 | Réserve occidentale | -137500 | -37500 | 25000 | 25000 | 625 | RÉSERVE NATURELLE | Terrain naturel disponible |
+| MIL-14 | Sièges et villes | -112500 | -37500 | 25000 | 25000 | 625 | AMÉNAGÉ | 4 villes d’exercice sans habitants, 6 forteresses |
+| MIL-15 | Réserve méridionale | -87500 | -37500 | 25000 | 25000 | 625 | RÉSERVE NATURELLE | Terrain naturel disponible |
+| MIL-16 | Logistique | -62500 | -37500 | 25000 | 25000 | 625 | AMÉNAGÉ | 12 entrepôts, 8 ateliers, espaces repos |
+
+Les 16 secteurs totalisent 10 000 km², routes et emprises incluses. Tous ×1 et gravitation normale ; aucune affectation militaire nouvelle.
+
+| Réseaux | Ajout militaire (m) | Total domaine (m) |
+| --- | --- | --- |
+| Routes | 1320000 | 1383187 |
+| Galeries | 1080000 | 1098460 |
+| Conduites | 3840000 | 3907960 |
+
+25 installations hydriques dont 16 militaires indépendantes. Les capacités des ouvrages militaires et tracés individuels ne sont pas communiqués.
+
+Passage territorial : {"direction":"Bidirectionnelle","distance_km_approx":63.3,"from":"Carrefour des Portails","from_xy":[-440,-45],"id":"PASS-TERR-002","mana_cost":0,"opening_m":[24,24],"state":"ACTIF","time_factor":1,"to":"MIL-12 Commandement","to_xy":[-62500,-12500]}
 
 ## Réseau hydrique territorial — construit
 **12 000 m³/j et 60 000 m³ nominaux ; 60 m³ stockés au dernier relevé. Débits durables et coordonnées individuelles non communiqués.**

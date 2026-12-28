@@ -1,6 +1,6 @@
 # Chronologie
 
-Canon : 17 avril 1298 · 09h41 · révision bdef5df8ebc59f01 · actualisation 2026-12-28T15:25:16+00:00. Lecture seule.
+Canon : 17 avril 1298 · 10h06 · révision 44188cd58fc3918c · actualisation 2026-12-28T15:53:34+00:00. Lecture seule.
 
 | Date | Événement | Résultat | Source |
 | --- | --- | --- | --- |
@@ -30,6 +30,9 @@ Canon : 17 avril 1298 · 09h41 · révision bdef5df8ebc59f01 · actualisation 20
 | 17 avr. 1298 · 09h29–09h33 | Registre technique et plan directeur | 18,460 km galeries, 67,960 km conduites, 60 m³ stockés ; configurations urbaines proposées, aucun quartier créé. | C23 |
 | 17 avr. 1298 · 09h33–09h36 | Cité militaire et quartiers culturels | Études trilatérales ; 4e parcelle d’entraînement intention souveraine, non exécutée. | C23 |
 | 17 avr. 1298 · 09h36–09h41 | Protocoles cognitifs et compétences | PROTO-COG-001 généralisé, STD-COG-002 et REG-COMP-001 actifs, 0 éveil. | C23 |
+| 17 avr. 1298 · 09h41–09h44 | Registre compétences et apprentissage | REG-COMP-001 étendu ; deux études théoriques cognitives sans expérimentation réelle. | C23 |
+| 17 avr. 1298 · 09h47–09h54 | PAR-004 créée | 40 000 km², 4 parcelles ; étude 16 secteurs de 625 km². | C23 |
+| 17 avr. 1298 · 09h54–10h06 | Complexe militaire construit | 16 secteurs, réseaux globaux, passage territorial et prototypes ; temporel expérimental inerte, aucun vrai Lien. | C23 |
 
 ## Journal des Liens
 | Date | Total | Événement | Source |

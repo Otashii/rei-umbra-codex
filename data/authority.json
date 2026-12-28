@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "bdef5df8ebc59f01",
-  "codex_version": "8",
-  "updated_at_utc": "2026-12-28T15:25:16+00:00",
-  "date_rp": "17 avril 1298 · 09h41",
+  "revision": "44188cd58fc3918c",
+  "codex_version": "9",
+  "updated_at_utc": "2026-12-28T15:53:34+00:00",
+  "date_rp": "17 avril 1298 · 10h06",
   "mode": "lecture seule",
   "rules": "CONSULTÉ ne signifie pas ACTIF. Les standards créés sans secteur désigné ne s’appliquent pas globalement.",
   "categories": [
@@ -3711,6 +3711,368 @@
       "historical": false,
       "copy_text": "Autorité de Nécropole, création d'un registre dynamique des compétences civiles, artisanales, culturelles et militaires attestées des morts liés, distinction des connaissances historiques confirmées et des aptitudes inconnues, intégration des déclarations volontaires et des compétences observées, exclusion de toute extraction mémorielle forcée.",
       "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-171",
+      "group": "Extension militaire et entraînement du 17 avril",
+      "name": "Rapprocher compétences et projets",
+      "status": "ACTIF / ENREGISTRÉ",
+      "detail": "REG-COMP-001 étendu ; recherche compétence/espèce/rang/disponibilité et projets, propositions ; pas de réaffectation automatique ni nouveaux droits.",
+      "source": "C23 09h41–09h44",
+      "category_ids": [
+        "14",
+        "15",
+        "17",
+        "18"
+      ],
+      "topics": [
+        "savoir",
+        "automatisation",
+        "securite"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, intégration au registre REG-COMP-001 d'une fonction de recherche des compétences et de rapprochement avec les besoins des projets, consultation par les responsables autorisés selon leurs délégations, propositions de collaboration et d'affectation sans exécution automatique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-172",
+      "group": "Extension militaire et entraînement du 17 avril",
+      "name": "Étudier apprentissage des morts liés",
+      "status": "CONSULTÉ",
+      "detail": "Acquisition dépend de l’intégrité cognitive et de la pratique ; mémoire procédurale possible sous conditions, implantation artificielle ou gain automatique exclus.",
+      "source": "C23 09h41–09h44",
+      "category_ids": [
+        "12",
+        "13",
+        "14"
+      ],
+      "topics": [
+        "esprit",
+        "savoir"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude de faisabilité de l'acquisition de nouvelles compétences par les morts liés conscients, latents, fragmentaires et non détectables, apprentissage théorique, pratique répétée, transmission volontaire, mémoire procédurale, conservation des acquis et influence de la temporalité accélérée, exclusion de toute implantation artificielle de connaissances non maîtrisées.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-173",
+      "group": "Extension militaire et entraînement du 17 avril",
+      "name": "Étudier restauration cognitive accélérée",
+      "status": "CONSULTÉ",
+      "detail": "×1 standard, ×2–10 candidats, ×25/50 expérimentaux, ×100 non validé, ×1000 risques inconnus. Aucun vrai Lien impliqué.",
+      "source": "C23 09h41–09h44",
+      "category_ids": [
+        "07",
+        "12",
+        "13",
+        "20"
+      ],
+      "topics": [
+        "temps",
+        "esprit",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude de faisabilité de la restauration cognitive naturelle sous temporalité accélérée, influence sur les structures mémorielles, stabilité spirituelle, activité cognitive spontanée, risques de saturation et limites compatibles, sans expérimentation immédiate sur les morts liés.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-174",
+      "group": "Extension militaire et entraînement du 17 avril",
+      "name": "Créer parcelle occidentale Entraînement",
+      "status": "EXÉCUTÉ",
+      "detail": "PAR-004, 100×100 km, centre X −100000 Y 0, limites X −150000 à −50000 Y ±50000, 40 000 km²/4 parcelles, ×1 gravitation normale, sans renouvellement.",
+      "source": "C23 09h47–09h54",
+      "category_ids": [
+        "01",
+        "04",
+        "15",
+        "21"
+      ],
+      "topics": [
+        "territoire",
+        "geologie",
+        "architecture"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'une quatrième parcelle selon le standard territorial permanent de 100 kilomètres sur 100 kilomètres, positionnement à l'ouest de la parcelle Citadelle, centre aux coordonnées X -100000 mètres Y 0, désignation Entraînement, héritage des standards compatibles, exclusion du renouvellement hebdomadaire, préservation des trois parcelles existantes et actualisation intégrale de l'Atlas dynamique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-175",
+      "group": "Extension militaire et entraînement du 17 avril",
+      "name": "Prévisualiser plan directeur militaire",
+      "status": "CONSULTÉ / ENREGISTRÉ",
+      "detail": "PROJ-MIL-001, 16 secteurs de 25×25 km =625 km² chacun, délimitations métriques ; projet ultérieurement exécuté à 10h06.",
+      "source": "C23 09h47–09h54",
+      "category_ids": [
+        "01",
+        "03",
+        "15",
+        "21"
+      ],
+      "topics": [
+        "territoire",
+        "architecture",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude et prévisualisation du plan directeur de la parcelle Entraînement en coordination avec Varek, Trent et Caeldran, terrains indépendants pour chaque armée, manœuvres interarmées, créatures terrestres et aériennes, colosses, duels, petites formations, Corps de Magie, essais destructifs, logistique, terrains variés, fortifications et villes d'exercice, délimitations métriques et réseaux techniques.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-176",
+      "group": "Extension militaire et entraînement du 17 avril",
+      "name": "Étudier référentiels temporels militaires extrêmes",
+      "status": "CONSULTÉ",
+      "detail": "PROJ-TEMP-MIL-001 théorique, ×10 à ×10000 étudiés, aucun validé pour entraînement réel. Routes/abords/tribunes ×1, protection vivants.",
+      "source": "C23 09h47–09h54",
+      "category_ids": [
+        "07",
+        "12",
+        "16",
+        "24"
+      ],
+      "topics": [
+        "temps",
+        "esprit",
+        "securite"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude de faisabilité de temporalités militaires indépendantes et extrêmement accélérées, coefficients x10, x25, x50, x100, x250, x500, x1000, x10000 et supérieurs, détermination des limites réelles, effets sur les morts liés, apprentissage, progression, mana, restauration et communications, exclusion permanente des routes, abords, tribunes et postes extérieurs maintenus à x1, transitions sécurisées et prévention du vieillissement involontaire des vivants.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-177",
+      "group": "Extension militaire et entraînement du 17 avril",
+      "name": "Étudier observation intertemporelle",
+      "status": "CONSULTÉ",
+      "detail": "STD-OBS-TEMP conditionnel ; restitution/ralentissement et tribunes ×1 possibles, communications extrêmes à calibrer.",
+      "source": "C23 09h47–09h54",
+      "category_ids": [
+        "07",
+        "19",
+        "20"
+      ],
+      "topics": [
+        "temps",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude de faisabilité d'un standard d'observation intertemporelle, capture et restitution des événements de secteurs accélérés depuis des zones à temporalité normale, observation directe compatible, ralentissement, enregistrement, lecture différée et synchronisation des communications.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-178",
+      "group": "Extension militaire et entraînement du 17 avril",
+      "name": "Étudier instruments de mesure des compétences",
+      "status": "CONSULTÉ",
+      "detail": "PROJ-MES-MIL-001, 10 prototypes proposés MES-01..10 ; évaluation selon canon, pas de rang automatique.",
+      "source": "C23 09h47–09h54",
+      "category_ids": [
+        "14",
+        "18",
+        "20"
+      ],
+      "topics": [
+        "savoir",
+        "observation",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude de faisabilité d'instruments permanents de mesure des performances individuelles et collectives, force, vitesse, réactivité, précision, résistance, endurance, réserve et débit de mana, maîtrise magique, cohésion spirituelle et évolution des rangs selon les critères canoniques, intégration des résultats au registre REG-COMP-001.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-179",
+      "group": "Extension militaire et entraînement du 17 avril",
+      "name": "Étudier complexe destructif fictif MIL-01",
+      "status": "CONSULTÉ",
+      "detail": "Confinement multicouche et restauration après sécurisation envisageables ; résistance maximale inconnue. Essais ultérieurs uniquement simulés/inertes avant validation.",
+      "source": "C23 09h47–09h54",
+      "category_ids": [
+        "03",
+        "16",
+        "24"
+      ],
+      "topics": [
+        "architecture",
+        "securite"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude de faisabilité d'un secteur occidental d'expérimentation destructive, confinement tridimensionnel des manifestations physiques et magiques, cibles natives calibrées, mesure des impacts, énergie, pénétration, souffle, portée et dégâts structurels, archivage des résultats, reconstruction automatique selon plan de référence, protection des occupants et des territoires voisins.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-180",
+      "group": "Extension militaire et entraînement du 17 avril",
+      "name": "Étudier gravitation configurable",
+      "status": "CONSULTÉ",
+      "detail": "PROJ-GRAV-001 compatibilité sous conditions ; coefficients expérimentaux non validés, aucune modification activation, facteurs à tester séparément.",
+      "source": "C23 09h47–09h54",
+      "category_ids": [
+        "08",
+        "07",
+        "24"
+      ],
+      "topics": [
+        "temps",
+        "securite"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude de faisabilité de secteurs d'entraînement à gravitation configurable, intensité progressive, adaptation individuelle, mesure des contraintes physiques et spirituelles, compatibilité avec la temporalité accélérée et retour automatique aux conditions normales en cas de danger.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-181",
+      "group": "Extension militaire et entraînement du 17 avril",
+      "name": "Exécuter plan directeur militaire PROJ-MIL-001",
+      "status": "EXÉCUTÉ",
+      "detail": "16 secteurs matérialisés avec réserves naturelles MIL-13/15. +1320 km routes, +1080 km galeries, +3840 km conduites, +16 installations hydriques indépendantes. ×1 et gravitation normale. Aucune affectation.",
+      "source": "C23 09h54–10h06",
+      "category_ids": [
+        "01",
+        "03",
+        "04",
+        "21"
+      ],
+      "topics": [
+        "territoire",
+        "architecture",
+        "geologie"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, validation et exécution du projet PROJ-MIL-001, création des seize secteurs MIL-01 à MIL-16 selon leurs délimitations métriques, façonnage des terrains spécialisés, construction des réseaux routiers, techniques, hydriques et logistiques, infrastructures d'entraînement adaptées aux formations, maintien initial de la temporalité et de la gravitation normales, actualisation de l'Atlas dynamique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-182",
+      "group": "Extension militaire et entraînement du 17 avril",
+      "name": "Créer passage territorial militaire",
+      "status": "EXÉCUTÉ / ACTIF",
+      "detail": "PASS-TERR-002, Carrefour X −440 Y −45 ↔ MIL-12 X −62500 Y −12500. Ouverture utile 24×24 m, bidirectionnel permanent, ×1 aux deux bouts, 0 mana/h. 2 passages territoriaux.",
+      "source": "C23 09h54–10h06",
+      "category_ids": [
+        "10",
+        "11",
+        "16"
+      ],
+      "topics": [
+        "dimension",
+        "securite"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un passage territorial permanent bidirectionnel entre le Carrefour des Portails de la Citadelle et le secteur MIL-12 Commandement, temporalité normale aux deux extrémités, transport compatible des vivants, morts liés et marchandises, alimentation native et signalétique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-183",
+      "group": "Extension militaire et entraînement du 17 avril",
+      "name": "Créer sectorisation temporelle militaire",
+      "status": "ACTIF / ENREGISTRÉ",
+      "detail": "STD-TEMP-MIL-001, secteurs indépendants, corridors/tribunes/abords/postes ×1, accès vivants verrouillé aux zones accélérées, retour urgence configuré ; aucune accélération effective.",
+      "source": "C23 09h54–10h06",
+      "category_ids": [
+        "07",
+        "16",
+        "18"
+      ],
+      "topics": [
+        "temps",
+        "securite",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de sectorisation temporelle militaire, maintien à x1 des routes, abords, tribunes et postes extérieurs, verrouillage des accès aux organismes vivants, transitions sécurisées, surveillance spirituelle, retour d'urgence à x1 et configuration indépendante des secteurs, sans activation immédiate des coefficients accélérés.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-184",
+      "group": "Extension militaire et entraînement du 17 avril",
+      "name": "Construire dix prototypes MES-01–10",
+      "status": "EXÉCUTÉ / EN COURS",
+      "detail": "PROJ-MES-MIL-001, 1 exemplaire chacun à MIL-09, calibrage Trent/Halvek, REG-COMP-001, mesures expérimentales non opérationnelles ; rangs inchangés.",
+      "source": "C23 09h54–10h06",
+      "category_ids": [
+        "03",
+        "14",
+        "18",
+        "20"
+      ],
+      "topics": [
+        "architecture",
+        "savoir",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création des prototypes instrumentaux MES-01 à MES-10 du projet PROJ-MES-MIL-001, calibration sur références natives et manifestations simulées, collaboration avec Trent et Halvek, archivage des mesures, intégration à REG-COMP-001 et validation avant utilisation opérationnelle.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-185",
+      "group": "Extension militaire et entraînement du 17 avril",
+      "name": "Construire complexe expérimental MIL-01-EXP-001",
+      "status": "EXÉCUTÉ",
+      "detail": "Centre −137500,+37500 ; Ø6000m, emprise 28,27 km², zone centrale Ø2000m, trois couches, 8 stations, 24 cibles natives inertes ; résistance absolue S/SS non attestée. Essai réel verrouillé.",
+      "source": "C23 09h54–10h06",
+      "category_ids": [
+        "03",
+        "13",
+        "16",
+        "24"
+      ],
+      "topics": [
+        "architecture",
+        "securite",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, construction du complexe expérimental destructif MIL-01, confinement tridimensionnel multicouche, cibles natives calibrées, instruments de mesure, restauration automatique selon plan de référence, essais progressifs sur modèles inertes, détermination des limites de résistance et interdiction des essais réels dépassant les seuils validés.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-186",
+      "group": "Extension militaire et entraînement du 17 avril",
+      "name": "Activer standard observation intertemporelle",
+      "status": "ACTIF / ENREGISTRÉ",
+      "detail": "STD-OBS-TEMP, capture/enregistrement/restauration 3D et ralenti à ×1 ; synchronisation en calibration, communications extrêmes non validées.",
+      "source": "C23 09h54–10h06",
+      "category_ids": [
+        "07",
+        "18",
+        "20"
+      ],
+      "topics": [
+        "temps",
+        "observation",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création du standard permanent STD-OBS-TEMP, enregistrement et restitution intertemporelle des exercices, observation tridimensionnelle, ralentissement, lecture différée, tribunes à x1, calibration des communications et validation progressive des coefficients compatibles.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-187",
+      "group": "Extension militaire et entraînement du 17 avril",
+      "name": "Lancer validation temporelle sur modèles inertes",
+      "status": "EN COURS / EXÉCUTÉ",
+      "detail": "EXP-TEMP-MIL-001 ; 4 chambres isolées MIL-05, 0/8 paliers validés, modèles artificiels inertes exclusivement, aucun des 4878 vrais Liens impliqué.",
+      "source": "C23 09h54–10h06",
+      "category_ids": [
+        "07",
+        "12",
+        "16",
+        "20"
+      ],
+      "topics": [
+        "temps",
+        "esprit",
+        "securite",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, lancement d'un programme expérimental de validation temporelle militaire sur modèles artificiels inertes et structures spirituelles simulées, coefficients x10 à x10000 puis supérieurs si compatibles, mesure de stabilité, synchronisation, confinement et restauration, arrêt automatique en cas d'anomalie, aucune expérimentation sur les morts liés sans validation souveraine.",
+      "copy_kind": "Originale"
     }
   ],
   "standards": [
@@ -3724,7 +4086,7 @@
       "related_commands": [
         "AU-005"
       ],
-      "scope": "Citadelle, Sauvage et Terrain de jeu, chaque parcelle 10 000 km².",
+      "scope": "Quatre parcelles Entraînement, Citadelle, Sauvage et Terrain de jeu, 10 000 km² chacune ; PAR-004 à l’ouest et exclue du renouvellement.",
       "copy_text": "Autorité de nécropole, création du standard de parcelle, 100km x 100km\n\nAutorité de nécropole, nommage de parcelle, parcelle actuelle devient la parcelle principale, parcelle Citadelle",
       "copy_kind": "Originale"
     },
@@ -3975,12 +4337,12 @@
       "type": "Standard",
       "status": "ACTIF",
       "category": "Mémoire du domaine",
-      "source": "C23 08h43–09h29",
+      "source": "C23 08h43–10h06",
       "related_commands": [
         "AU-103",
         "AU-019"
       ],
-      "scope": "Registre souverain, métrés et versions ; dernier changement confirmé 09h29 : réseau HYD-001 et sanitaires.",
+      "scope": "Registre souverain, métrés et versions ; dernier changement confirmé 10h06 : les 16 secteurs militaires et réseaux.",
       "copy_text": "Autorité de Nécropole, création d’un Atlas dynamique intégral du domaine, cartographie territoriale, topographie, géologie, hydrologie, architecture, installations, réseaux, cotations métriques, coupes verticales, représentations 2D et 3D, actualisation automatique et conservation des versions historiques, sans modification du territoire.",
       "copy_kind": "Formulation réutilisable"
     },
@@ -4501,13 +4863,55 @@
       "name": "Registre dynamique des compétences",
       "type": "Protocole permanent",
       "status": "ACTIF / ENREGISTRÉ",
-      "scope": "4 878 fiches RP, premier extrait attesté de 11 noms, compétences non attestées ≠ inexistantes, historique/observé/déclaré/apprentissage ; sans extraction forcée ni réaffectation.",
+      "scope": "4 878 fiches RP, premier extrait attesté de 11 noms, compétences non attestées ≠ inexistantes, historique/observé/déclaré/apprentissage ; sans extraction forcée ni réaffectation. Recherche et rapprochement projets/compétences actif ; propositions d’affectation seulement, prototypes MES en calibration.",
       "category": "Mémoire / connaissances",
       "source": "C23 09h29–09h41",
       "related_commands": [
         "AU-170"
       ],
       "copy_text": "Autorité de Nécropole, création d'un registre dynamique des compétences civiles, artisanales, culturelles et militaires attestées des morts liés, distinction des connaissances historiques confirmées et des aptitudes inconnues, intégration des déclarations volontaires et des compétences observées, exclusion de toute extraction mémorielle forcée.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-TEMP-MIL-001",
+      "name": "Sectorisation temporelle militaire",
+      "type": "Standard",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "16 secteurs indépendants actuellement ×1 ; routes, abords, tribunes et postes extérieurs ×1 ; verrouillage vivants, retour urgence. Coefficients extrêmes non validés.",
+      "category": "Temporalité / protection",
+      "source": "C23 09h54–10h06",
+      "related_commands": [
+        "AU-183"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de sectorisation temporelle militaire, maintien à x1 des routes, abords, tribunes et postes extérieurs, verrouillage des accès aux organismes vivants, transitions sécurisées, surveillance spirituelle, retour d'urgence à x1 et configuration indépendante des secteurs, sans activation immédiate des coefficients accélérés.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-OBS-TEMP",
+      "name": "Observation intertemporelle",
+      "type": "Standard",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Capture/enregistrement et restitution 3D, ralenti et différé actifs à ×1 ; synchronisation intertemporelle en calibration.",
+      "category": "Observation / temporalité",
+      "source": "C23 09h54–10h06",
+      "related_commands": [
+        "AU-186"
+      ],
+      "copy_text": "Autorité de Nécropole, création du standard permanent STD-OBS-TEMP, enregistrement et restitution intertemporelle des exercices, observation tridimensionnelle, ralentissement, lecture différée, tribunes à x1, calibration des communications et validation progressive des coefficients compatibles.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "PASS-TERR-002",
+      "name": "Passage territorial militaire",
+      "type": "Protocole permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Carrefour ↔ MIL-12, bidirectionnel permanent, 24×24 m utile, ×1 et 0 mana/h.",
+      "category": "Transport territorial",
+      "source": "C23 09h54–10h06",
+      "related_commands": [
+        "AU-182"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un passage territorial permanent bidirectionnel entre le Carrefour des Portails de la Citadelle et le secteur MIL-12 Commandement, temporalité normale aux deux extrémités, transport compatible des vivants, morts liés et marchandises, alimentation native et signalétique.",
       "copy_kind": "Originale"
     }
   ],
@@ -5534,6 +5938,74 @@
     {
       "title": "C23 09h39–09h41 · commande joueur (ACTIF / ENREGISTRÉ)",
       "text": "Autorité de Nécropole, création d'un registre dynamique des compétences civiles, artisanales, culturelles et militaires attestées des morts liés, distinction des connaissances historiques confirmées et des aptitudes inconnues, intégration des déclarations volontaires et des compétences observées, exclusion de toute extraction mémorielle forcée."
+    },
+    {
+      "title": "C23 09h41–09h44 · commande joueur (ACTIF / ENREGISTRÉ)",
+      "text": "Autorité de Nécropole, intégration au registre REG-COMP-001 d'une fonction de recherche des compétences et de rapprochement avec les besoins des projets, consultation par les responsables autorisés selon leurs délégations, propositions de collaboration et d'affectation sans exécution automatique."
+    },
+    {
+      "title": "C23 09h41–09h44 · commande joueur (CONSULTÉ)",
+      "text": "Autorité de Nécropole, étude de faisabilité de l'acquisition de nouvelles compétences par les morts liés conscients, latents, fragmentaires et non détectables, apprentissage théorique, pratique répétée, transmission volontaire, mémoire procédurale, conservation des acquis et influence de la temporalité accélérée, exclusion de toute implantation artificielle de connaissances non maîtrisées."
+    },
+    {
+      "title": "C23 09h41–09h44 · commande joueur (CONSULTÉ)",
+      "text": "Autorité de Nécropole, étude de faisabilité de la restauration cognitive naturelle sous temporalité accélérée, influence sur les structures mémorielles, stabilité spirituelle, activité cognitive spontanée, risques de saturation et limites compatibles, sans expérimentation immédiate sur les morts liés."
+    },
+    {
+      "title": "C23 09h47–09h54 · commande joueur (EXÉCUTÉ)",
+      "text": "Autorité de Nécropole, création d'une quatrième parcelle selon le standard territorial permanent de 100 kilomètres sur 100 kilomètres, positionnement à l'ouest de la parcelle Citadelle, centre aux coordonnées X -100000 mètres Y 0, désignation Entraînement, héritage des standards compatibles, exclusion du renouvellement hebdomadaire, préservation des trois parcelles existantes et actualisation intégrale de l'Atlas dynamique."
+    },
+    {
+      "title": "C23 09h47–09h54 · commande joueur (CONSULTÉ / ENREGISTRÉ)",
+      "text": "Autorité de Nécropole, étude et prévisualisation du plan directeur de la parcelle Entraînement en coordination avec Varek, Trent et Caeldran, terrains indépendants pour chaque armée, manœuvres interarmées, créatures terrestres et aériennes, colosses, duels, petites formations, Corps de Magie, essais destructifs, logistique, terrains variés, fortifications et villes d'exercice, délimitations métriques et réseaux techniques."
+    },
+    {
+      "title": "C23 09h47–09h54 · commande joueur (CONSULTÉ)",
+      "text": "Autorité de Nécropole, étude de faisabilité de temporalités militaires indépendantes et extrêmement accélérées, coefficients x10, x25, x50, x100, x250, x500, x1000, x10000 et supérieurs, détermination des limites réelles, effets sur les morts liés, apprentissage, progression, mana, restauration et communications, exclusion permanente des routes, abords, tribunes et postes extérieurs maintenus à x1, transitions sécurisées et prévention du vieillissement involontaire des vivants."
+    },
+    {
+      "title": "C23 09h47–09h54 · commande joueur (CONSULTÉ)",
+      "text": "Autorité de Nécropole, étude de faisabilité d'un standard d'observation intertemporelle, capture et restitution des événements de secteurs accélérés depuis des zones à temporalité normale, observation directe compatible, ralentissement, enregistrement, lecture différée et synchronisation des communications."
+    },
+    {
+      "title": "C23 09h47–09h54 · commande joueur (CONSULTÉ)",
+      "text": "Autorité de Nécropole, étude de faisabilité d'instruments permanents de mesure des performances individuelles et collectives, force, vitesse, réactivité, précision, résistance, endurance, réserve et débit de mana, maîtrise magique, cohésion spirituelle et évolution des rangs selon les critères canoniques, intégration des résultats au registre REG-COMP-001."
+    },
+    {
+      "title": "C23 09h47–09h54 · commande joueur (CONSULTÉ)",
+      "text": "Autorité de Nécropole, étude de faisabilité d'un secteur occidental d'expérimentation destructive, confinement tridimensionnel des manifestations physiques et magiques, cibles natives calibrées, mesure des impacts, énergie, pénétration, souffle, portée et dégâts structurels, archivage des résultats, reconstruction automatique selon plan de référence, protection des occupants et des territoires voisins."
+    },
+    {
+      "title": "C23 09h47–09h54 · commande joueur (CONSULTÉ)",
+      "text": "Autorité de Nécropole, étude de faisabilité de secteurs d'entraînement à gravitation configurable, intensité progressive, adaptation individuelle, mesure des contraintes physiques et spirituelles, compatibilité avec la temporalité accélérée et retour automatique aux conditions normales en cas de danger."
+    },
+    {
+      "title": "C23 09h54–10h06 · commande joueur (EXÉCUTÉ)",
+      "text": "Autorité de Nécropole, validation et exécution du projet PROJ-MIL-001, création des seize secteurs MIL-01 à MIL-16 selon leurs délimitations métriques, façonnage des terrains spécialisés, construction des réseaux routiers, techniques, hydriques et logistiques, infrastructures d'entraînement adaptées aux formations, maintien initial de la temporalité et de la gravitation normales, actualisation de l'Atlas dynamique."
+    },
+    {
+      "title": "C23 09h54–10h06 · commande joueur (EXÉCUTÉ / ACTIF)",
+      "text": "Autorité de Nécropole, création d'un passage territorial permanent bidirectionnel entre le Carrefour des Portails de la Citadelle et le secteur MIL-12 Commandement, temporalité normale aux deux extrémités, transport compatible des vivants, morts liés et marchandises, alimentation native et signalétique."
+    },
+    {
+      "title": "C23 09h54–10h06 · commande joueur (ACTIF / ENREGISTRÉ)",
+      "text": "Autorité de Nécropole, création d'un standard permanent de sectorisation temporelle militaire, maintien à x1 des routes, abords, tribunes et postes extérieurs, verrouillage des accès aux organismes vivants, transitions sécurisées, surveillance spirituelle, retour d'urgence à x1 et configuration indépendante des secteurs, sans activation immédiate des coefficients accélérés."
+    },
+    {
+      "title": "C23 09h54–10h06 · commande joueur (EXÉCUTÉ / EN COURS)",
+      "text": "Autorité de Nécropole, création des prototypes instrumentaux MES-01 à MES-10 du projet PROJ-MES-MIL-001, calibration sur références natives et manifestations simulées, collaboration avec Trent et Halvek, archivage des mesures, intégration à REG-COMP-001 et validation avant utilisation opérationnelle."
+    },
+    {
+      "title": "C23 09h54–10h06 · commande joueur (EXÉCUTÉ)",
+      "text": "Autorité de Nécropole, construction du complexe expérimental destructif MIL-01, confinement tridimensionnel multicouche, cibles natives calibrées, instruments de mesure, restauration automatique selon plan de référence, essais progressifs sur modèles inertes, détermination des limites de résistance et interdiction des essais réels dépassant les seuils validés."
+    },
+    {
+      "title": "C23 09h54–10h06 · commande joueur (ACTIF / ENREGISTRÉ)",
+      "text": "Autorité de Nécropole, création du standard permanent STD-OBS-TEMP, enregistrement et restitution intertemporelle des exercices, observation tridimensionnelle, ralentissement, lecture différée, tribunes à x1, calibration des communications et validation progressive des coefficients compatibles."
+    },
+    {
+      "title": "C23 09h54–10h06 · commande joueur (EN COURS / EXÉCUTÉ)",
+      "text": "Autorité de Nécropole, lancement d'un programme expérimental de validation temporelle militaire sur modèles artificiels inertes et structures spirituelles simulées, coefficients x10 à x10000 puis supérieurs si compatibles, mesure de stabilité, synchronisation, confinement et restauration, arrêt automatique en cas d'anomalie, aucune expérimentation sur les morts liés sans validation souveraine."
     }
   ],
   "active_standards": [
@@ -5547,7 +6019,7 @@
       "related_commands": [
         "AU-005"
       ],
-      "scope": "Citadelle, Sauvage et Terrain de jeu, chaque parcelle 10 000 km².",
+      "scope": "Quatre parcelles Entraînement, Citadelle, Sauvage et Terrain de jeu, 10 000 km² chacune ; PAR-004 à l’ouest et exclue du renouvellement.",
       "copy_text": "Autorité de nécropole, création du standard de parcelle, 100km x 100km\n\nAutorité de nécropole, nommage de parcelle, parcelle actuelle devient la parcelle principale, parcelle Citadelle",
       "copy_kind": "Originale"
     },
@@ -5765,12 +6237,12 @@
       "type": "Standard",
       "status": "ACTIF",
       "category": "Mémoire du domaine",
-      "source": "C23 08h43–09h29",
+      "source": "C23 08h43–10h06",
       "related_commands": [
         "AU-103",
         "AU-019"
       ],
-      "scope": "Registre souverain, métrés et versions ; dernier changement confirmé 09h29 : réseau HYD-001 et sanitaires.",
+      "scope": "Registre souverain, métrés et versions ; dernier changement confirmé 10h06 : les 16 secteurs militaires et réseaux.",
       "copy_text": "Autorité de Nécropole, création d’un Atlas dynamique intégral du domaine, cartographie territoriale, topographie, géologie, hydrologie, architecture, installations, réseaux, cotations métriques, coupes verticales, représentations 2D et 3D, actualisation automatique et conservation des versions historiques, sans modification du territoire.",
       "copy_kind": "Formulation réutilisable"
     },
@@ -6291,13 +6763,55 @@
       "name": "Registre dynamique des compétences",
       "type": "Protocole permanent",
       "status": "ACTIF / ENREGISTRÉ",
-      "scope": "4 878 fiches RP, premier extrait attesté de 11 noms, compétences non attestées ≠ inexistantes, historique/observé/déclaré/apprentissage ; sans extraction forcée ni réaffectation.",
+      "scope": "4 878 fiches RP, premier extrait attesté de 11 noms, compétences non attestées ≠ inexistantes, historique/observé/déclaré/apprentissage ; sans extraction forcée ni réaffectation. Recherche et rapprochement projets/compétences actif ; propositions d’affectation seulement, prototypes MES en calibration.",
       "category": "Mémoire / connaissances",
       "source": "C23 09h29–09h41",
       "related_commands": [
         "AU-170"
       ],
       "copy_text": "Autorité de Nécropole, création d'un registre dynamique des compétences civiles, artisanales, culturelles et militaires attestées des morts liés, distinction des connaissances historiques confirmées et des aptitudes inconnues, intégration des déclarations volontaires et des compétences observées, exclusion de toute extraction mémorielle forcée.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-TEMP-MIL-001",
+      "name": "Sectorisation temporelle militaire",
+      "type": "Standard",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "16 secteurs indépendants actuellement ×1 ; routes, abords, tribunes et postes extérieurs ×1 ; verrouillage vivants, retour urgence. Coefficients extrêmes non validés.",
+      "category": "Temporalité / protection",
+      "source": "C23 09h54–10h06",
+      "related_commands": [
+        "AU-183"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de sectorisation temporelle militaire, maintien à x1 des routes, abords, tribunes et postes extérieurs, verrouillage des accès aux organismes vivants, transitions sécurisées, surveillance spirituelle, retour d'urgence à x1 et configuration indépendante des secteurs, sans activation immédiate des coefficients accélérés.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-OBS-TEMP",
+      "name": "Observation intertemporelle",
+      "type": "Standard",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Capture/enregistrement et restitution 3D, ralenti et différé actifs à ×1 ; synchronisation intertemporelle en calibration.",
+      "category": "Observation / temporalité",
+      "source": "C23 09h54–10h06",
+      "related_commands": [
+        "AU-186"
+      ],
+      "copy_text": "Autorité de Nécropole, création du standard permanent STD-OBS-TEMP, enregistrement et restitution intertemporelle des exercices, observation tridimensionnelle, ralentissement, lecture différée, tribunes à x1, calibration des communications et validation progressive des coefficients compatibles.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "PASS-TERR-002",
+      "name": "Passage territorial militaire",
+      "type": "Protocole permanent",
+      "status": "ACTIF / ENREGISTRÉ",
+      "scope": "Carrefour ↔ MIL-12, bidirectionnel permanent, 24×24 m utile, ×1 et 0 mana/h.",
+      "category": "Transport territorial",
+      "source": "C23 09h54–10h06",
+      "related_commands": [
+        "AU-182"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un passage territorial permanent bidirectionnel entre le Carrefour des Portails de la Citadelle et le secteur MIL-12 Commandement, temporalité normale aux deux extrémités, transport compatible des vivants, morts liés et marchandises, alimentation native et signalétique.",
       "copy_kind": "Originale"
     }
   ]

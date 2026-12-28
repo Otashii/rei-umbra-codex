@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "bdef5df8ebc59f01",
-  "codex_version": "8",
-  "updated_at_utc": "2026-12-28T15:25:16+00:00",
-  "date_rp": "17 avril 1298 · 09h41",
+  "revision": "44188cd58fc3918c",
+  "codex_version": "9",
+  "updated_at_utc": "2026-12-28T15:53:34+00:00",
+  "date_rp": "17 avril 1298 · 10h06",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -165,6 +165,24 @@
       "17 avr. 1298 · 09h36–09h41",
       "Protocoles cognitifs et compétences",
       "PROTO-COG-001 généralisé, STD-COG-002 et REG-COMP-001 actifs, 0 éveil.",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 09h41–09h44",
+      "Registre compétences et apprentissage",
+      "REG-COMP-001 étendu ; deux études théoriques cognitives sans expérimentation réelle.",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 09h47–09h54",
+      "PAR-004 créée",
+      "40 000 km², 4 parcelles ; étude 16 secteurs de 625 km².",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 09h54–10h06",
+      "Complexe militaire construit",
+      "16 secteurs, réseaux globaux, passage territorial et prototypes ; temporel expérimental inerte, aucun vrai Lien.",
       "C23"
     ]
   ],
