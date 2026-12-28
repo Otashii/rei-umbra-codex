@@ -1,6 +1,6 @@
 # Logistique et ressources
 
-Canon : 17 avril 1298 · 14h08 · révision 81579185065e138a · actualisation 2026-12-28T18:35:08+00:00. Lecture seule.
+Canon : 17 avril 1298 · 15h30 · révision d5700fa2af3469aa · actualisation 2026-12-28T19:32:56+00:00. Lecture seule.
 
 | ID | Nom | État | Quantité | Unité | Notes | Source |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12,6 +12,7 @@ Canon : 17 avril 1298 · 14h08 · révision 81579185065e138a · actualisation 20
 | STD-COL-DEC-001 | Collecteurs intelligents | Déploiement exécuté | 1384 | collecteurs | 877,76 m³ capacité totale nominale ; remplissage réel non communiqué ; XYZ individuels non publiés. | C23 11h56–12h12 |
 | BOT-COL-002 | Approvisionnement familial Vael’shir | Attente déplacement à Veyl | Non attesté | Non attesté | Aucune demande envoyée ; canal de communication précédemment inventé par le MJ et explicitement corrigé. Aucune acquisition attestée. | C23 12h26–12h42 |
 | STD-REEMP-001 | Priorité au réemploi des matières importées | ACTIF | Non attesté | Non attesté | Priorité intégrité et réemploi des composants importés ; REG-MAT-001 avant recyclage, traçabilité, pas d’inventaire réel ajouté. | C23 12h26–12h42 |
+| BOT-COL-003 | Lots botaniques d’Auréliane | Livré au carrefour · prise en charge annoncée | Non attesté | unités mixtes, non additionnables | Étoiles d’hiver : 12 plants; Étoiles d’hiver : 2 sachets; Fleurs ornementales : 16 sachets; Bulbes floraux : 48 bulbes; Jeunes arbres fruitiers : 12 arbres; Greffons fruitiers : 24 greffons; Jeunes arbres de Sylvaris : 2 arbres; Boutures d’arbustes : 24 boutures; Plantes aromatiques : 18 mottes; Plantes médicinales : 12 mottes; Semences potagères : 24 sachets; Graminées locales : 8 sachets; Échantillons de terre : 6 kg. Issen informé, conservation des originaux ; dépôt au carrefour, stock bancaire/plantation non attestés. | C23 14h43–15h06 · REG-BOT / BOT-COL-003 |
 
 
 ## Réseau et stocks
@@ -26,6 +27,26 @@ Canon : 17 avril 1298 · 14h08 · révision 81579185065e138a · actualisation 20
 | Soleils noirs | {"affectees_unites":100,"alimentation_native_autorisee":false,"conservation_status":"Validée sur la durée observée 11h29, pas éternelle.","essai_conservation_echeance_rp":"17 avril 1298 · 11h29","experiment":{"emergency_reserve_untouched":100,"first_transfer":{"duration_seconds":20,"efficiency_pct":98,"loss":0.1,"received":4.9,"time":"11h33","withdrawn":5},"id":"EXP-SOL-001","observed_isolation_minutes":10,"return":{"efficiency_pct":97.96,"loss":0.1,"received":4.8,"time":"11h43","withdrawn":4.9},"round_trip_efficiency_pct":96,"scope":"Faible charge uniquement ; autorisation expérimentale achevée. Transfert massif et rappel réel non testés, alimentation native interdite.","source":"C23 11h31–11h46","total_loss":0.2},"extraction_physique":true,"libres_unites":97.1,"max_capacity_mana":null,"max_flow_mana_s":null,"max_historical_stable_mana":199.5,"reserve_unites":197.1,"second_socle_mana":0,"socles":{"actifs":1,"experimentation_vide":1,"restants":8},"tested_flow_mana_s":0.25,"transfert_reel_autorise":false} |
 
 
+
+## BOT-COL-003 — inventaire d’Auréliane
+Transport effectué, déposé au carrefour ; récupération par Issen annoncée · C23 14h43–15h06 · REG-BOT / BOT-COL-003
+| Spécimen | Quantité | Unité |
+| --- | --- | --- |
+| Étoiles d’hiver | 12 | plants |
+| Étoiles d’hiver | 2 | sachets |
+| Fleurs ornementales | 16 | sachets |
+| Bulbes floraux | 48 | bulbes |
+| Jeunes arbres fruitiers | 12 | arbres |
+| Greffons fruitiers | 24 | greffons |
+| Jeunes arbres de Sylvaris | 2 | arbres |
+| Boutures d’arbustes | 24 | boutures |
+| Plantes aromatiques | 18 | mottes |
+| Plantes médicinales | 12 | mottes |
+| Semences potagères | 24 | sachets |
+| Graminées locales | 8 | sachets |
+| Échantillons de terre | 6 | kg |
+
+Tout le lot transporté ; étiquetage et recommandations de culture. Sylvaris : racines à éloigner des fondations. Issen conserve les originaux avant reproduction ; réception finale, répartition bancaire, plantation et rendement non attestés. Corven ne connaît pas la destination exacte.
 
 ## REG-COL-DEC-001 — 1384 collecteurs, 877.76 m³ nominaux
 | Zone | Premier ID | Dernier ID | Nombre |

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "81579185065e138a",
-  "codex_version": "16",
-  "updated_at_utc": "2026-12-28T18:35:08+00:00",
-  "date_rp": "17 avril 1298 · 14h08",
+  "revision": "d5700fa2af3469aa",
+  "codex_version": "17",
+  "updated_at_utc": "2026-12-28T19:32:56+00:00",
+  "date_rp": "17 avril 1298 · 15h30",
   "mode": "lecture seule",
   "rules": "CONSULTÉ ne signifie pas ACTIF. Les standards créés sans secteur désigné ne s’appliquent pas globalement.",
   "categories": [
@@ -6115,6 +6115,115 @@
       "historical": false,
       "copy_text": "Autorité de Nécropole, validation souveraine et exécution progressive du projet PROJ-TERR-001 selon sa dernière version approuvée, activation des standards associés, déplacement intégral des complexes et infrastructures autorisés, construction préalable des raccordements de remplacement, réorganisation des routes, galeries, réseaux hydriques, énergétiques, runiques et d'assainissement, adaptation des passages territoriaux, maintien des services essentiels, protection des occupants, morts liés, équipements importés, stocks, recherches et installations sensibles, vérification fonctionnelle avant suppression des anciennes infrastructures devenues inutiles, restauration environnementale des emprises libérées, suspension et retour à l'état antérieur des opérations incompatibles, contrôle final tridimensionnel, actualisation intégrale de l'Atlas dynamique et de tous les registres, conservation des versions historiques et restitution du bilan métrique complet.",
       "copy_kind": "Commande conseillée MJ puis autorisation générale joueur"
+    },
+    {
+      "id": "AU-273",
+      "group": "Atlas dynamique et recherches · consultations",
+      "name": "Manifestation synchronisée de l’Atlas dynamique 3D",
+      "status": "EXÉCUTÉ",
+      "detail": "Manifestation active devant la famille ; consultation uniquement.",
+      "source": "C23 15h15–15h17",
+      "category_ids": [
+        "15",
+        "19",
+        "21",
+        "22"
+      ],
+      "topics": [
+        "territoire",
+        "observation",
+        "manifestation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, manifestation d'une représentation cartographique tridimensionnelle de l'ensemble du territoire de la Nécropole synchronisée avec l'Atlas dynamique actuel, sans modification du territoire",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-274",
+      "group": "Atlas dynamique et recherches · consultations",
+      "name": "Agrandissement 3D parcelle Entraînement",
+      "status": "EXÉCUTÉ",
+      "detail": "16 secteurs, cotes et fonctions ; aucun chantier.",
+      "source": "C23 15h17–15h24",
+      "category_ids": [
+        "07",
+        "08",
+        "19",
+        "21"
+      ],
+      "topics": [
+        "territoire",
+        "temps",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, agrandissement de la représentation cartographique tridimensionnelle sur la parcelle Entraînement, affichage des seize secteurs militaires, de leurs installations, fonctions, dimensions et paramètres temporels et gravitationnels actuels, sans modification du territoire.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-275",
+      "group": "Atlas dynamique et recherches · consultations",
+      "name": "Agrandissement 3D parcelle Citadelle",
+      "status": "EXÉCUTÉ",
+      "detail": "Projection cotée et coupe fonctionnelle ; aucune modification.",
+      "source": "C23 15h17–15h24",
+      "category_ids": [
+        "03",
+        "19",
+        "21"
+      ],
+      "topics": [
+        "territoire",
+        "architecture",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, agrandissement de la représentation cartographique tridimensionnelle sur la parcelle Citadelle, affichage des districts, bâtiments, réseaux techniques et passages territoriaux, avec cotations et coupes verticales, sans modification du territoire.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-276",
+      "group": "Atlas dynamique et recherches · consultations",
+      "name": "Superposition 3D des passages territoriaux et dimensionnels",
+      "status": "EXÉCUTÉ",
+      "detail": "89 territoriaux, 3 interdimensionnels ; consultation seule, aucune autorisation de franchissement.",
+      "source": "C23 15h17–15h24",
+      "category_ids": [
+        "10",
+        "11",
+        "16",
+        "19",
+        "21"
+      ],
+      "topics": [
+        "dimension",
+        "securite",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, superposition du réseau intégral des passages territoriaux et dimensionnels sur la représentation cartographique actuelle, affichage des destinations et restrictions d'accès, sans modification du territoire.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-277",
+      "group": "Atlas dynamique et recherches · consultations",
+      "name": "Audit expérimental temporalité et gravité",
+      "status": "CONSULTÉ",
+      "detail": "Audit 0 mana ; 8 chambres indépendantes, aucun sujet réel ni coefficient activé.",
+      "source": "C23 15h27–15h30",
+      "category_ids": [
+        "07",
+        "08",
+        "20",
+        "21"
+      ],
+      "topics": [
+        "temps",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de nécropole, audit des expérimentations actuel, temporalité et gravité",
+      "copy_kind": "Originale"
     }
   ],
   "standards": [
@@ -8848,6 +8957,26 @@
     {
       "title": "C23 12h42–13h00 · PROJ-TERR-001 V2 · commande SIMULATION",
       "text": "Autorité de Nécropole, simulation intégrale et comparative du projet PROJ-TERR-001, représentation tridimensionnelle de l'état actuel et de l'état proposé, simulation des circulations militaires, logistiques, artisanales, piétonnières, monumentales et aériennes, fonctionnement des réseaux hydriques, énergétiques et d'assainissement, contrôle des interventions d'urgence, des distances, capacités, débits, nuisances, conflits et possibilités d'extension, comparaison des métrés avant et après, identification des anomalies, optimisation des implantations, établissement d'un calendrier d'exécution sécurisé par phases et restitution des résultats sur les tables cartographiques souveraines, sans modification physique."
+    },
+    {
+      "title": "C23 15h15–15h17 · commande originale",
+      "text": "Autorité de Nécropole, manifestation d'une représentation cartographique tridimensionnelle de l'ensemble du territoire de la Nécropole synchronisée avec l'Atlas dynamique actuel, sans modification du territoire"
+    },
+    {
+      "title": "C23 15h17–15h24 · commande originale",
+      "text": "Autorité de Nécropole, agrandissement de la représentation cartographique tridimensionnelle sur la parcelle Entraînement, affichage des seize secteurs militaires, de leurs installations, fonctions, dimensions et paramètres temporels et gravitationnels actuels, sans modification du territoire."
+    },
+    {
+      "title": "C23 15h17–15h24 · commande originale",
+      "text": "Autorité de Nécropole, agrandissement de la représentation cartographique tridimensionnelle sur la parcelle Citadelle, affichage des districts, bâtiments, réseaux techniques et passages territoriaux, avec cotations et coupes verticales, sans modification du territoire."
+    },
+    {
+      "title": "C23 15h17–15h24 · commande originale",
+      "text": "Autorité de Nécropole, superposition du réseau intégral des passages territoriaux et dimensionnels sur la représentation cartographique actuelle, affichage des destinations et restrictions d'accès, sans modification du territoire."
+    },
+    {
+      "title": "C23 15h27–15h30 · commande originale",
+      "text": "Autorité de nécropole, audit des expérimentations actuel, temporalité et gravité"
     }
   ],
   "magic_registry": {

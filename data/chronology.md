@@ -1,6 +1,6 @@
 # Chronologie
 
-Canon : 17 avril 1298 · 14h08 · révision 81579185065e138a · actualisation 2026-12-28T18:35:08+00:00. Lecture seule.
+Canon : 17 avril 1298 · 15h30 · révision d5700fa2af3469aa · actualisation 2026-12-28T19:32:56+00:00. Lecture seule.
 
 | Date | Événement | Résultat | Source |
 | --- | --- | --- | --- |
@@ -50,6 +50,11 @@ Canon : 17 avril 1298 · 14h08 · révision 81579185065e138a · actualisation 20
 | 17 avr. 1298 · 13h47 | PROJ-TERR-001 V3 exécutée | 8 structures déplacées, 10 districts organisés, 5 standards actifs, OUV-MON-001 en service, pas de perte. | C23 |
 | 17 avr. 1298 · 14h02 | Déjeuner à Auréliane | Rei, Serya, Nerys, Saëlan rejoignent Elenya et Malric à la salle à manger. | C23 |
 | 17 avr. 1298 · 14h08 | Déjeuner et premiers essais botaniques | Spécimens Confins plantés, premiers résultats ×1/×10/×25 ; lots ×50 en essai. Géants aux Confins, Umbra ignorent la refonte. | C23 |
+| 17 avr. 1298 · 14h43–14h53 | Collecte BOT-COL-003 à Auréliane | Corven prépare les lots étiquetés ; Darius et Cassian rejoignent le groupe. Destination exacte non divulguée. | C23 |
+| 17 avr. 1298 · 15h03–15h06 | Retour familial à la Nécropole | Tous les lots transportés et déposés au carrefour ; Issen prévenu. Famille au Chalet Nerys 1 860 m. Umbra découvrent ciel et reliefs. | C23 |
+| 17 avr. 1298 · 15h08–15h15 | Explication et manifestation 3D | Rei révèle 40 000 km² et cycles environnementaux, Atlas dynamique manifesté sans transformation. | C23 |
+| 17 avr. 1298 · 15h24 | Trois projections synchronisées | Entraînement, Citadelle, passages : 16 secteurs, 89 passages, 3 royaux ; aucun chantier. | C23 |
+| 17 avr. 1298 · 15h30 | Audit expérimental temporalité / gravité | ×50 matière stable, contrôle spirituel ; gravité ×10 premier cycle stable. Huit chambres, secteur ×1, aucun sujet réel, aucun nouveau Lien. | C23 |
 
 ## Journal des Liens
 | Date | Total | Événement | Source |

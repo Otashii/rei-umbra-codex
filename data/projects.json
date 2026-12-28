@@ -1,21 +1,22 @@
 {
   "schema_version": 1,
-  "revision": "81579185065e138a",
-  "codex_version": "16",
-  "updated_at_utc": "2026-12-28T18:35:08+00:00",
-  "date_rp": "17 avril 1298 · 14h08",
+  "revision": "d5700fa2af3469aa",
+  "codex_version": "17",
+  "updated_at_utc": "2026-12-28T19:32:56+00:00",
+  "date_rp": "17 avril 1298 · 15h30",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
     "Les événements du joueur ne sont actifs qu’après validation MJ.",
-    "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis."
+    "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.",
+    "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif."
   ],
   "projects": [
     {
       "name": "Atlas dynamique",
       "state": "Terminé",
       "owners": "Rei / Autorité",
-      "result_and_blocker": "Créé 08h43 ; actualisé 08h44 et 08h45 (PAL-CART-001). Historique préservé.",
+      "result_and_blocker": "Créé 08h43 ; actualisé 08h44 et 08h45 (PAL-CART-001). Historique préservé. Manifestation 15h15 et trois vues 15h17–15h24 synchronisées, aucune modification physique.",
       "deadline_rp": null
     },
     {
@@ -64,7 +65,7 @@
       "name": "PROJ-TEMP-MIL-001 · Expérimentation temporelle",
       "state": "En cours",
       "owners": "Varek / Trent / Halvek",
-      "result_and_blocker": "STD-TEMP-MIL-001 actif, secteurs tous ×1 ; EXP-TEMP-MIL-001 lancé en 4 chambres MIL-05 sur modèles artificiels, 0/8 coefficients validés.",
+      "result_and_blocker": "Audit 15h30 : ×10 artificiel validé, ×25 stabilité artificielle confirmée, ×50 matière stable / contrôle spirituel en cours ; ×100–10 000 en attente. Aucun coefficient opérationnel.",
       "deadline_rp": null
     },
     {
@@ -428,7 +429,7 @@
       "name": "EXP-GRAV-001",
       "state": "En cours",
       "owners": "Trent / Halvek",
-      "result_and_blocker": "Premier cycle matériel ×10 stable, répétition nécessaire.",
+      "result_and_blocker": "Audit 15h30 : matière stable ×0 à ×5 (paliers testés), premier cycle ×10 réussi, répétition nécessaire ; aucun sujet réel.",
       "deadline_rp": null
     },
     {
@@ -646,6 +647,13 @@
       "state": "En cours",
       "owners": "Maeris / Narziel / Varek",
       "result_and_blocker": "MIL-15 625 km² retenu pour étude détaillée ; architecture et reliefs à concevoir, aucune affectation automatique.",
+      "deadline_rp": null
+    },
+    {
+      "name": "BOT-COL-003",
+      "state": "En cours",
+      "owners": "Elenya / Issen",
+      "result_and_blocker": "13 lignes d’inventaire par unité ; transport terminé à 15h03, dépôt 15h05, réception/plantation à confirmer, originaux protégés.",
       "deadline_rp": null
     }
   ],

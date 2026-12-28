@@ -1,20 +1,21 @@
 {
   "schema_version": 1,
-  "revision": "81579185065e138a",
-  "codex_version": "16",
-  "updated_at_utc": "2026-12-28T18:35:08+00:00",
-  "date_rp": "17 avril 1298 · 14h08",
+  "revision": "d5700fa2af3469aa",
+  "codex_version": "17",
+  "updated_at_utc": "2026-12-28T19:32:56+00:00",
+  "date_rp": "17 avril 1298 · 15h30",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
     "Les événements du joueur ne sont actifs qu’après validation MJ.",
-    "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis."
+    "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.",
+    "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif."
   ],
   "sovereign": "Rei Umbra",
   "queen": "Serya Vael’Shir",
   "status": "Canon confirmé, pas de progression narrative par le Codex",
   "world_origin": "Aetharis",
-  "location": "Auréliane · salle à manger familiale",
+  "location": "Nécropole · Parcelle Citadelle · Chalet Nerys",
   "diagnostic": {
     "total": 4878,
     "sample": 20,
@@ -41,7 +42,8 @@
   "limits": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
     "Les événements du joueur ne sont actifs qu’après validation MJ.",
-    "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis."
+    "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.",
+    "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif."
   ],
   "territorial_passages": [
     {
@@ -2176,10 +2178,20 @@
       ]
     }
   ],
-  "source": "Chapitre 23 · 17 avril 1298 14h02–14h08",
+  "source": "Chapitre 23 · 17 avril 1298 14h08–15h30",
   "knowledge_limits": {
-    "source": "C23 14h02–14h08",
-    "note": "Les Umbra ignorent les aménagements territoriaux/architecturaux récents ; aucune divulgation supplémentaire lors du repas. Lyria à Esmeran. Une visite du sanctuaire des Soleils et des plantations est envisagée, pas exécutée."
+    "source": "C23 14h12–15h30",
+    "note": "Cassian, Elenya, Darius et Malric découvrent le carrefour, le ciel thermique, les reliefs et les dimensions 400 × 100 km ; puis l’Atlas et les secteurs militaires, infrastructures et passages à 15h24. La visite du Sanctuaire des Soleils et des plantations n’est pas encore accomplie ; l’académie seulement demandée. Corven ignore la destination exacte des plants. Les vivants n’entendent pas le Lien ; aucun garde dans la salle secrète d’Auréliane. Lyria à Esmeran.",
+    "present": [
+      "Rei",
+      "Serya",
+      "Nerys",
+      "Saëlan",
+      "Cassian",
+      "Elenya",
+      "Darius",
+      "Malric"
+    ]
   },
   "mobile_giants": {
     "names": [
@@ -2190,13 +2202,27 @@
     "position": "Confins de Noire-Ronce",
     "activity": "Promenade commune ; pas de déplacement ordonné, aucun Rappel.",
     "source": "C23 14h02–14h08",
-    "date_rp": "17 avril 1298 · 14h08"
+    "date_rp": "17 avril 1298 · 14h08",
+    "note": "Dernière position attestée aux Confins (14h08) ; aucun déplacement ultérieur signalé."
+  },
+  "cartographic_manifestation": {
+    "state": "ACTIVE · consultation seule",
+    "source": "C23 15h15–15h24",
+    "projections": [
+      "Parcelle Entraînement",
+      "Parcelle Citadelle",
+      "Réseau des passages territoriaux et dimensionnels"
+    ],
+    "synchronized_atlas": true,
+    "physical_changes": false,
+    "personal_mana_cost": 0,
+    "note": "Les accès restent authentifiés ; représentation schématique et agrégée, les implantations détaillées V3 demeurent la référence."
   },
   "links_actifs": 4878,
   "liens_registre_fiches": 4373,
   "morts_nommes_index": 79,
   "energy": {
-    "date_rp": "17 avril 1298 · 14h08",
+    "date_rp": "17 avril 1298 · 15h30",
     "mana_personnel": {
       "actuel": 285,
       "maximum": 285,
@@ -2571,7 +2597,7 @@
           "Distributif"
         ],
         "stock_last_known": 0,
-        "stock_status": "Premiers lots reçus et inventaire en cours, quantité bancaire non attestée.",
+        "stock_status": "Quantité bancaire non attestée ; BOT-COL-003 livré au carrefour 15h05, réception/inventaire par Issen à confirmer. Lots originaux à conserver.",
         "source": "C23 11h18–11h46"
       },
       "source": "C23 08h51 puis 09h01–09h09"
@@ -3709,7 +3735,7 @@
         "location": "MIL-05",
         "validated_levels": 1,
         "levels_total": 8,
-        "state": "×50 matériel stable, validation spirituelle en cours",
+        "state": "×50 matériel stable ; synchronisation spirituelle artificielle en contrôle",
         "target_factors": [
           10,
           25,
@@ -3722,7 +3748,7 @@
         ],
         "extreme_validation": false,
         "current_factor": 50,
-        "source": "C23 12h26–12h42",
+        "source": "C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV",
         "results": [
           {
             "factor": 10,
@@ -3738,12 +3764,62 @@
           },
           {
             "factor": 50,
-            "material": "Nouveau cycle matériel stable",
-            "spirit": "Validation en cours",
-            "source": "C23 12h26–12h42"
+            "material": "Stable sur modèles",
+            "spirit": "Vérification de l’anomalie de synchronisation en cours",
+            "source": "C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV"
           }
         ],
-        "note": "×25 stable mais validation formelle non annoncée ; pas de coefficient opérationnel militaire."
+        "note": "×10 modèles matériels/spirituels artificiels validés ; ×25 stabilité artificielle confirmée (validation opérationnelle non annoncée). ×50 contrôle de l’anomalie de synchronisation ; aucun mort lié en essai prolongé. Coefficients supérieurs en attente. Secteurs ×1, restauration inchangée.",
+        "audit_factor_status": [
+          {
+            "factor": 1,
+            "state": "Référence validée"
+          },
+          {
+            "factor": 10,
+            "state": "Matériel et spirituel artificiels validés"
+          },
+          {
+            "factor": 25,
+            "state": "Stabilité artificielle confirmée"
+          },
+          {
+            "factor": 50,
+            "state": "Matière stable, contrôle spirituel en cours"
+          },
+          {
+            "factor": 100,
+            "state": "En attente"
+          },
+          {
+            "factor": 250,
+            "state": "En attente"
+          },
+          {
+            "factor": 500,
+            "state": "En attente"
+          },
+          {
+            "factor": 1000,
+            "state": "En attente"
+          },
+          {
+            "factor": 10000,
+            "state": "En attente"
+          }
+        ],
+        "audit_criteria": {
+          "architecture": "Satisfaisante aux coefficients testés",
+          "transitions": "×10 sur modèles artificiels validé",
+          "identity": "Validation artificielle partielle",
+          "real_links": "Essais prolongés non réalisés",
+          "learning": "Non mesurée en accélération prolongée",
+          "magic_mastery": "Non mesurée",
+          "rank_evolution": "Non mesurée",
+          "dead_aging": "Absence de vieillissement biologique ordinaire",
+          "living_aging": "Temps local",
+          "restoration": "Durée canonique inchangée"
+        }
       },
       "prototype_instruments": {
         "id": "PROJ-MES-MIL-001",
@@ -3904,7 +3980,7 @@
       },
       "gravity_experiment": {
         "id": "EXP-GRAV-001",
-        "state": "Premier cycle matériel ×10 stable ; répétition nécessaire, pas validation complète",
+        "state": "×10 premier cycle matériel stable, répétition nécessaire ; paliers ≤×5 stables sur matière",
         "location": "MIL-05",
         "rooms": 4,
         "room_details": {
@@ -3924,48 +4000,53 @@
           10
         ],
         "validated_levels": 0,
-        "source": "C23 12h26–12h42",
-        "note": "Quatre chambres supplémentaires distinctes des 4 temporelles ; essais indépendants initialement. Aucun véritable mort lié ou vivant exposé.",
+        "source": "C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV",
+        "note": "4 chambres gravitationnelles distinctes des 4 temporelles ; masse réelle conservée ; contraintes mécaniques réelles, dommages corporels possibles chez les morts. Aucun sujet vivant ni vrai Lien engagé.",
         "results": [
           {
             "factor": 0,
-            "result": "Stabilité matérielle initiale",
-            "source": "C23 10h38–10h44"
+            "result": "Stable sur matière",
+            "source": "C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV"
           },
           {
             "factor": 0.25,
-            "result": "Stabilité matérielle initiale",
-            "source": "C23 10h38–10h44"
+            "result": "Stable sur matière",
+            "source": "C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV"
           },
           {
             "factor": 0.5,
-            "result": "Stabilité matérielle initiale",
-            "source": "C23 10h38–10h44"
+            "result": "Stable sur matière",
+            "source": "C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV"
+          },
+          {
+            "factor": 1,
+            "result": "Référence",
+            "source": "C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV"
           },
           {
             "factor": 1.5,
-            "result": "Stabilité matérielle initiale",
-            "source": "C23 10h44–10h52"
+            "result": "Stable sur matière",
+            "source": "C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV"
           },
           {
             "factor": 2,
-            "result": "Stabilité matérielle initiale",
-            "source": "C23 10h52–11h03"
+            "result": "Stable sur matière",
+            "source": "C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV"
           },
           {
             "factor": 3,
-            "result": "Préparation",
-            "source": "C23 10h52–11h03"
+            "result": "Stable sur matière",
+            "source": "C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV"
           },
           {
             "factor": 5,
-            "result": "En attente",
-            "source": "C23 10h52–11h03"
+            "result": "Stable sur matière",
+            "source": "C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV"
           },
           {
             "factor": 10,
-            "result": "Premier cycle matériel stable, répétition nécessaire",
-            "source": "C23 12h26–12h42"
+            "result": "Premier cycle matériel réussi, répétition nécessaire",
+            "source": "C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV"
           }
         ]
       },
@@ -4152,6 +4233,19 @@
           "Varek"
         ],
         "note": "MIL-13 réserve stratégique. Reliefs de Nhar-Kel à étudier."
+      },
+      "combined_experiment": {
+        "source": "C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV",
+        "state": "Non testé",
+        "temporal_only": "Expérimentations actives",
+        "gravity_only": "Expérimentations actives",
+        "real_individual_training": "Validation préalable nécessaire",
+        "real_collective_training": "Non engagé",
+        "colossal_training": "Non engagé",
+        "rooms_total": 8,
+        "sector_time_factor": 1,
+        "sector_gravity_factor": 1,
+        "note": "Darius suggère deux groupes distincts avec Varek et Draeven, puis une comparaison des effets combinés. Proposition non autorisée ; aucun gain de rang garanti."
       }
     },
     "topography": {
@@ -7506,7 +7600,13 @@
           "note": "Sondage ponctuel, hautes eaux et portance non validées."
         }
       ],
-      "note": "Relevés locaux disponibles ; acquisition exhaustive des quatre parcelles en cours."
+      "note": "Relevés locaux disponibles ; acquisition exhaustive des quatre parcelles en cours.",
+      "last_explanation": {
+        "source": "C23 15h03–15h15",
+        "facts_observed": "Ciel bleu, nuages, soleil simulé thermique, reliefs et cours d’eau visibles. Rei rapporte matière native brute transformée et création des cycles naturels. 40 000 km² aménagés ; Rei déclare environ 24h incluant sommeil et zéro mana personnel.",
+        "hypothesis": "Cassian émet l’hypothèse que la Nécropole adapte naturellement son référentiel au monde d’origine de son souverain, Rei acquiesce ; mécanisme exact et universalité non démontrés. Rei déclare avoir récupéré le rapport Aetharis/Thar-Veyr, valeur non donnée dans cet extrait.",
+        "note": "Ne pas substituer cette explication aux données mesurées des réseaux ou de l’Atlas V3."
+      }
     },
     "architectural_consolidation": {
       "id": "REG-CART-001",
@@ -10482,6 +10582,11 @@
         "destroyed_research": 0,
         "residual_conflicts_at_moved_sites": 0,
         "total_domain_3d_unknown": true
+      },
+      "latest_consultation": {
+        "source": "C23 15h17–15h24",
+        "state": "Consultation seulement ; géométrie inchangée",
+        "note": "Complexe cognitif agrégé 1600 × 1200 m, centre −3300/0 ; concorde avec trois emprises V3. Les longueurs totales après V3 demeurent à consolider. 89 passages / 3 royaux, 72 places occupées et 169 libres."
       }
     },
     "districts": [
@@ -10585,7 +10690,87 @@
         "kind": "District",
         "shape": "Non cotée"
       }
-    ]
+    ],
+    "botanical_aureliane_collection": {
+      "id": "BOT-COL-003",
+      "name": "Collecte d’Auréliane",
+      "state": "Transport effectué, déposé au carrefour ; récupération par Issen annoncée",
+      "owner": "Elenya / Issen",
+      "source": "C23 14h43–15h06 · REG-BOT / BOT-COL-003",
+      "prepared_at_rp": "17 avril 1298 · 14h43–14h53",
+      "crossing_at_rp": "17 avril 1298 · 15h03",
+      "deposited_at_rp": "17 avril 1298 · 15h05",
+      "origin": "Jardins d’Auréliane / maître Corven",
+      "location": "Carrefour historique de la Citadelle",
+      "inventory": [
+        {
+          "name": "Étoiles d’hiver",
+          "quantity": 12,
+          "unit": "plants"
+        },
+        {
+          "name": "Étoiles d’hiver",
+          "quantity": 2,
+          "unit": "sachets"
+        },
+        {
+          "name": "Fleurs ornementales",
+          "quantity": 16,
+          "unit": "sachets"
+        },
+        {
+          "name": "Bulbes floraux",
+          "quantity": 48,
+          "unit": "bulbes"
+        },
+        {
+          "name": "Jeunes arbres fruitiers",
+          "quantity": 12,
+          "unit": "arbres"
+        },
+        {
+          "name": "Greffons fruitiers",
+          "quantity": 24,
+          "unit": "greffons"
+        },
+        {
+          "name": "Jeunes arbres de Sylvaris",
+          "quantity": 2,
+          "unit": "arbres"
+        },
+        {
+          "name": "Boutures d’arbustes",
+          "quantity": 24,
+          "unit": "boutures"
+        },
+        {
+          "name": "Plantes aromatiques",
+          "quantity": 18,
+          "unit": "mottes"
+        },
+        {
+          "name": "Plantes médicinales",
+          "quantity": 12,
+          "unit": "mottes"
+        },
+        {
+          "name": "Semences potagères",
+          "quantity": 24,
+          "unit": "sachets"
+        },
+        {
+          "name": "Graminées locales",
+          "quantity": 8,
+          "unit": "sachets"
+        },
+        {
+          "name": "Échantillons de terre",
+          "quantity": 6,
+          "unit": "kg"
+        }
+      ],
+      "note": "Tout le lot transporté ; étiquetage et recommandations de culture. Sylvaris : racines à éloigner des fondations. Issen conserve les originaux avant reproduction ; réception finale, répartition bancaire, plantation et rendement non attestés. Corven ne connaît pas la destination exacte."
+    }
   },
   "people": [
     [

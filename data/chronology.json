@@ -1,14 +1,15 @@
 {
   "schema_version": 1,
-  "revision": "81579185065e138a",
-  "codex_version": "16",
-  "updated_at_utc": "2026-12-28T18:35:08+00:00",
-  "date_rp": "17 avril 1298 · 14h08",
+  "revision": "d5700fa2af3469aa",
+  "codex_version": "17",
+  "updated_at_utc": "2026-12-28T19:32:56+00:00",
+  "date_rp": "17 avril 1298 · 15h30",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
     "Les événements du joueur ne sont actifs qu’après validation MJ.",
-    "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis."
+    "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.",
+    "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif."
   ],
   "timeline": [
     [
@@ -285,6 +286,36 @@
       "17 avr. 1298 · 14h08",
       "Déjeuner et premiers essais botaniques",
       "Spécimens Confins plantés, premiers résultats ×1/×10/×25 ; lots ×50 en essai. Géants aux Confins, Umbra ignorent la refonte.",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 14h43–14h53",
+      "Collecte BOT-COL-003 à Auréliane",
+      "Corven prépare les lots étiquetés ; Darius et Cassian rejoignent le groupe. Destination exacte non divulguée.",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 15h03–15h06",
+      "Retour familial à la Nécropole",
+      "Tous les lots transportés et déposés au carrefour ; Issen prévenu. Famille au Chalet Nerys 1 860 m. Umbra découvrent ciel et reliefs.",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 15h08–15h15",
+      "Explication et manifestation 3D",
+      "Rei révèle 40 000 km² et cycles environnementaux, Atlas dynamique manifesté sans transformation.",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 15h24",
+      "Trois projections synchronisées",
+      "Entraînement, Citadelle, passages : 16 secteurs, 89 passages, 3 royaux ; aucun chantier.",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 15h30",
+      "Audit expérimental temporalité / gravité",
+      "×50 matière stable, contrôle spirituel ; gravité ×10 premier cycle stable. Huit chambres, secteur ×1, aucun sujet réel, aucun nouveau Lien.",
       "C23"
     ]
   ],

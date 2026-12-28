@@ -1,14 +1,15 @@
 {
   "schema_version": 1,
-  "revision": "81579185065e138a",
-  "codex_version": "16",
-  "updated_at_utc": "2026-12-28T18:35:08+00:00",
-  "date_rp": "17 avril 1298 · 14h08",
+  "revision": "d5700fa2af3469aa",
+  "codex_version": "17",
+  "updated_at_utc": "2026-12-28T19:32:56+00:00",
+  "date_rp": "17 avril 1298 · 15h30",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
     "Les événements du joueur ne sont actifs qu’après validation MJ.",
-    "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis."
+    "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.",
+    "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif."
   ],
   "gallery": {
     "archive_version": "V15.1",

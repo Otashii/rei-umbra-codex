@@ -1,6 +1,6 @@
 # Règles du simulateur de Liens
 
-Canon : 17 avril 1298 · 14h08 · révision 81579185065e138a · actualisation 2026-12-28T18:35:08+00:00. Lecture seule.
+Canon : 17 avril 1298 · 15h30 · révision d5700fa2af3469aa · actualisation 2026-12-28T19:32:56+00:00. Lecture seule.
 
 Les résultats hypothétiques des jets ne font jamais partie du canon. Les seuils de référence historiques ne sont pas universels.
 

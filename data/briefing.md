@@ -1,38 +1,38 @@
 # Briefing MJ
 
-Canon : 17 avril 1298 · 14h08 · révision 81579185065e138a · actualisation 2026-12-28T18:35:08+00:00. Lecture seule.
+Canon : 17 avril 1298 · 15h30 · révision d5700fa2af3469aa · actualisation 2026-12-28T19:32:56+00:00. Lecture seule.
 
 (HRP : briefing documentaire, lecture seule. Ne pas exécuter automatiquement. Ne pas faire progresser le RP.)
-**17 avril 1298 · 14h08 · édition 16**
-Souverain : Rei Umbra · Reine : Serya Vael’Shir · Lieu : Auréliane · salle à manger familiale.
-Source principale : Chapitre 23 · 17 avril 1298 14h02–14h08 ; relevé militaire : 17 avril 1298 · 14h08.
+**17 avril 1298 · 15h30 · édition 17**
+Souverain : Rei Umbra · Reine : Serya Vael’Shir · Lieu : Nécropole · Parcelle Citadelle · Chalet Nerys.
+Source principale : Chapitre 23 · 17 avril 1298 14h08–15h30 ; relevé militaire : 17 avril 1298 · 15h30.
 
 ## Situation actuelle
-- **Liens actifs : 4878.** Solde canonique ; ne pas additionner morts nommés, cohortes de provenance et fiches historiques. Source : 17 avril 1298 · 14h08
-- **Mana personnel : 285 mana.** Maximum 285 Source : 17 avril 1298 · 14h08
-- **Soleil noir — réserve : 197.1 unités.** Affectées 100 ; libres 97.1. Affectation ≠ extraction. Source : 17 avril 1298 · 14h08
-- **Soleil noir — alimentation native autorisée : Non.** Source : 17 avril 1298 · 14h08
-- **Territoire : 40000 km².** 4 parcelles répertoriées. Source : Chapitre 23 · 17 avril 1298 14h02–14h08
-- **Portails royaux actifs : 3.** Auréliane, Confins de Noire-Ronce, Nhar-Kel Source : 17 avril 1298 · 14h08
+- **Liens actifs : 4878.** Solde canonique ; ne pas additionner morts nommés, cohortes de provenance et fiches historiques. Source : 17 avril 1298 · 15h30
+- **Mana personnel : 285 mana.** Maximum 285 Source : 17 avril 1298 · 15h30
+- **Soleil noir — réserve : 197.1 unités.** Affectées 100 ; libres 97.1. Affectation ≠ extraction. Source : 17 avril 1298 · 15h30
+- **Soleil noir — alimentation native autorisée : Non.** Source : 17 avril 1298 · 15h30
+- **Territoire : 40000 km².** 4 parcelles répertoriées. Source : Chapitre 23 · 17 avril 1298 14h08–15h30
+- **Portails royaux actifs : 3.** Auréliane, Confins de Noire-Ronce, Nhar-Kel Source : 17 avril 1298 · 15h30
 - **Passages territoriaux actifs : 89.** 0 entrée(s) réservée(s) répertoriée(s), non additionnées aux actifs. Source : C23 13h00–14h02 · PROJ-TERR-001 V3
 - **Routes territoriales cotées (global) : Non communiqué.** V3 : cinq axes principaux cotés, total territorial non communiqué. Dernier total 12h26 avant travaux : 1503187 m. Source : C23 13h00–14h02 · PROJ-TERR-001 V3 ; totaux historiques 12h26 (avant refonte), nouveaux totaux NON COMMUNIQUÉS.
 - **Galeries techniques territoriales (global) : Non communiqué.** Source : C23 13h00–14h02 · PROJ-TERR-001 V3 ; derniers totaux 12h26 antérieurs à V3 ; nouveaux métrés non communiqués.
 - **Conduites territoriales (global) : Non communiqué.** Source : C23 13h00–14h02 · PROJ-TERR-001 V3 ; derniers totaux 12h26 antérieurs à V3 ; nouveaux métrés non communiqués.
 - **Eau réellement stockée (dernier relevé) : 60 m³.** Capacité nominale réseau relevé : 60000 m³, pas un stock réel. Source : 17 avril 1298 09h29–09h33
-- **Banque de semences — stock : Non communiqué.** Premiers lots reçus et inventaire en cours, quantité bancaire non attestée. Source : C23 11h18–11h46
+- **Banque de semences — stock : Non communiqué.** Quantité bancaire non attestée ; BOT-COL-003 livré au carrefour 15h05, réception/inventaire par Issen à confirmer. Lots originaux à conserver. Source : C23 11h18–11h46
 - **Collecteurs intelligents : 1384.** 877.76 m³ de capacité nominale ; volume réellement rempli non déduit. Source : C23 11h56–12h12
-- **Recensement des consciences : 100 %.** Classification exhaustive : Non ; nouveaux éveils confirmés : 0. Source : Chapitre 23 · 17 avril 1298 14h02–14h08
+- **Recensement des consciences : 100 %.** Classification exhaustive : Non ; nouveaux éveils confirmés : 0. Source : Chapitre 23 · 17 avril 1298 14h08–15h30
 
 ## Derniers événements attestés
-- 17 avr. 1298 · 12h26 — **Réserve urgente et premiers tests**. URG-001 construit et vide, PASS089 actif ; STD-REEMP / STD-BOT-PAT actifs. · C23
-- 17 avr. 1298 · 12h42 — **Correction cartographique intégrale**. Complexe cognitif translaté X−200m ; 50m HYD-002 ; standard anti-collision actif ; six tests transfert intacts. · C23
-- 17 avr. 1298 · 13h00 — **Plan directeur V2 (simulation)**. 16 études lancées, 8 implantations candidates, 241 emplacements candidats du Carrefour ; A5/A8 jonction confirmée. Aucun travail exécuté. · C23
-- 17 avr. 1298 · 13h47 — **PROJ-TERR-001 V3 exécutée**. 8 structures déplacées, 10 districts organisés, 5 standards actifs, OUV-MON-001 en service, pas de perte. · C23
-- 17 avr. 1298 · 14h02 — **Déjeuner à Auréliane**. Rei, Serya, Nerys, Saëlan rejoignent Elenya et Malric à la salle à manger. · C23
 - 17 avr. 1298 · 14h08 — **Déjeuner et premiers essais botaniques**. Spécimens Confins plantés, premiers résultats ×1/×10/×25 ; lots ×50 en essai. Géants aux Confins, Umbra ignorent la refonte. · C23
+- 17 avr. 1298 · 14h43–14h53 — **Collecte BOT-COL-003 à Auréliane**. Corven prépare les lots étiquetés ; Darius et Cassian rejoignent le groupe. Destination exacte non divulguée. · C23
+- 17 avr. 1298 · 15h03–15h06 — **Retour familial à la Nécropole**. Tous les lots transportés et déposés au carrefour ; Issen prévenu. Famille au Chalet Nerys 1 860 m. Umbra découvrent ciel et reliefs. · C23
+- 17 avr. 1298 · 15h08–15h15 — **Explication et manifestation 3D**. Rei révèle 40 000 km² et cycles environnementaux, Atlas dynamique manifesté sans transformation. · C23
+- 17 avr. 1298 · 15h24 — **Trois projections synchronisées**. Entraînement, Citadelle, passages : 16 secteurs, 89 passages, 3 royaux ; aucun chantier. · C23
+- 17 avr. 1298 · 15h30 — **Audit expérimental temporalité / gravité**. ×50 matière stable, contrôle spirituel ; gravité ×10 premier cycle stable. Huit chambres, secteur ×1, aucun sujet réel, aucun nouveau Lien. · C23
 
 ## Dossiers ouverts : état, responsabilités et obstacles
-91 projets recensés ; 68 non clôturés au sens documentaire. Statuts : Terminé 22, À lancer 5, En cours 51, Actif 10, Suspendu 1, En attente 1, Exécuté · suivi 1.
+92 projets recensés ; 69 non clôturés au sens documentaire. Statuts : Terminé 22, À lancer 5, En cours 52, Actif 10, Suspendu 1, En attente 1, Exécuté · suivi 1.
 
 ### Échéances encore ouvertes
 - **Premier essai territorial déchets** — Six essais réussis · Trent · échéance RP : 17 avril 1298 · vers 12h20. Échantillons intacts ; longues distances, volumes, liquides, dangereux à valider. · C23 12h26–12h42
@@ -48,7 +48,7 @@ Source principale : Chapitre 23 · 17 avril 1298 14h02–14h08 ; relevé militai
 - **Réserve d’urgence indépendante** — Sanctuaire construit · Halvek / Falko. URG-001 vide, quatre prototypes assemblés à vide ; attente calibration et autorisation. · C23 12h26–12h42
 - **Approvisionnement familial BOT-COL-002** — En attente du déplacement · Serya / Issen. Aucune demande envoyée ; Rei et Serya doivent aller à Veyl. · C23 12h26–12h42
 - **Terrain de Nhar-Kel** — Étude détaillée · Maeris / Narziel / Varek. MIL-15 retenu ; aucune construction, affectation ou relief ajouté. · C23 13h00–14h02 · PROJ-TERR-001 V3
-- **Plantations et réserves forestières** — Attente des stocks végétaux · Issen. Sols et emprises aménagés ; témoins préservés, pas de plantation spontanée. · C23 13h00–14h02 · PROJ-TERR-001 V3
+- **Plantations et réserves forestières** — Stocks d’Auréliane déposés ; réception et reproduction à confirmer · Issen. BOT-COL-003 au carrefour. Stocks Confins en essai ; pas de plantation massive ou floraison attestée. · C23 14h43–15h06 · REG-BOT / BOT-COL-003
 
 ### Intrigues et missions ouvertes (sélection)
 - **Diagnostic des consciences** — En cours · Autorité. 4 878 recensés (100%), classification exhaustive non consolidée. 3 suivis prioritaires, PROTO-COG-001 généralisé, STD-COG-002 actif ; 0 nouvel éveil.
@@ -59,7 +59,6 @@ Source principale : Chapitre 23 · 17 avril 1298 14h02–14h08 ; relevé militai
 - **BOT-COL-001 · Collecte dans les Confins** — En cours · Issen / Voss. Premiers spécimens des Confins en terre ; herbes et graminées réagissent bien, jeunes arbres à surveiller. Quantités inconnues.
 
 ### Derniers projets non clôturés (sélection)
-- **REG-COL-DEC-001** — Actif · Trent. 1384 collecteurs en service ; 877,76 m³ nominal, quantité réelle non publiée.
 - **BOT-COL-002** — En attente · Serya / Issen. Aucune demande envoyée ; déplacement Rei/Serya à Veyl nécessaire.
 - **EXP-URG-ACC-001** — En cours · Halvek / Falko / Sept Cercles. Quatre prototypes à vide ; calibration et autorisation avant 0,1 mana.
 - **REG-CART-CORR-001** — Actif · Autorité. Historique corrections permanent.
@@ -67,6 +66,7 @@ Source principale : Chapitre 23 · 17 avril 1298 14h02–14h08 ; relevé militai
 - **REG-CART-001** — Actif · Autorité / Caeldran. Consolidation métrique, jonction A5/A8 confirmée, fondations à recenser.
 - **PROJ-PAYS-001** — En cours · Autorité / Issen. Anciennes emprises restaurées, sols et corridors préparés, jardins aménagés ; plantations massives attendent stocks.
 - **PROJ-MIL-NHK-001** — En cours · Maeris / Narziel / Varek. MIL-15 625 km² retenu pour étude détaillée ; architecture et reliefs à concevoir, aucune affectation automatique.
+- **BOT-COL-003** — En cours · Elenya / Issen. 13 lignes d’inventaire par unité ; transport terminé à 15h03, dépôt 15h05, réception/plantation à confirmer, originaux protégés.
 
 ## Limites de recherche et arbitrages
 16 limitations de recherche et 10 lacunes militaires renseignées ; sélection ci-dessous.
@@ -84,10 +84,11 @@ Source principale : Chapitre 23 · 17 avril 1298 14h02–14h08 ; relevé militai
 - **Total 4 878** : Mouvements, positions et identités des cohortes non intégralement renseignés ; solde souverain confirmé mais somme des fiches historiques non équivalente. · latest_state
 
 ## Révision récente et conventions
-- 17 avril 1298 · 14h08 · v16 · Canon + documentation : Consolidation documentaire des formations, interface militaire et matrice des affectations/rangs ; premiers essais botaniques attestés, position des trois géants, continuité familiale. Aucun changement de solde. 11 dossiers, 332 lignes documentaires, 26 cadres kaelrathis à ventiler par corps (24 non nommés), 9 wyvernes 6C/3D ; aucune affectation inventée.
+- 17 avril 1298 · 15h30 · v17 · Canon + registre : BOT-COL-003 livré au carrefour (inventaire mixte 13 lignes), Umbra découvrent les aménagements, quatre commandes cartographiques et audit expérimental ajoutés. Temporalité ×25 stable sur modèles artificiels, ×50 matériel stable ; gravité matière stable aux paliers jusqu’à ×5, ×10 à répéter. Aucun sujet réel, aucun coefficient activé, aucun changement de géométrie ni solde 4 878.
 - Rang distinct du grade ; ne jamais déduire une identité d’un total.
 - Les événements du joueur ne sont actifs qu’après validation MJ.
 - Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.
+- Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif.
 - Lecture documentaire partielle : les jalons ne couvrent pas toutes les scènes, les listes ci-dessus sont des sélections.
 - Un état expérimental, une prévisualisation, une affectation nominale et une validation effective ne sont pas interchangeables.
 - Aucune consigne d’action, aucune progression narrative, aucun tirage et aucun secret MJ non joué ne sont inclus.

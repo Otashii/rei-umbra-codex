@@ -1,6 +1,6 @@
 # Atlas souverain
 
-Canon : 17 avril 1298 · 14h08 · révision 81579185065e138a · actualisation 2026-12-28T18:35:08+00:00. Lecture seule.
+Canon : 17 avril 1298 · 15h30 · révision d5700fa2af3469aa · actualisation 2026-12-28T19:32:56+00:00. Lecture seule.
 
 ## Territoire
 | Parcelle | Centre X | Centre Y | Bornes X | Bornes Y | km² |
@@ -351,7 +351,7 @@ Canon : 17 avril 1298 · 14h08 · révision 81579185065e138a · actualisation 20
 | Contrôle biologique | 2 |
 | Logistique et ressources hydriques | 4 |
 
-Banque (incluse dans 48 ha) : {"area_ha":2,"center_x":-1300,"center_y":1250,"compartments":["Patrimonial","Reproductif","Distributif"],"conservation":"active","id":"BOT-001-BAN","included_in_complex":true,"length_m":100,"previous_id":"PROJ-BOT-001-BAN","source":"C23 11h18–11h46","stock":null,"stock_last_known":0,"stock_status":"Premiers lots reçus et inventaire en cours, quantité bancaire non attestée.","width_m":200}
+Banque (incluse dans 48 ha) : {"area_ha":2,"center_x":-1300,"center_y":1250,"compartments":["Patrimonial","Reproductif","Distributif"],"conservation":"active","id":"BOT-001-BAN","included_in_complex":true,"length_m":100,"previous_id":"PROJ-BOT-001-BAN","source":"C23 11h18–11h46","stock":null,"stock_last_known":0,"stock_status":"Quantité bancaire non attestée ; BOT-COL-003 livré au carrefour 15h05, réception/inventaire par Issen à confirmer. Lots originaux à conserver.","width_m":200}
 
 ## Réseau routier — Citadelle et Chalet
 | ID | Destination | État | Longueur (m) | Ponts | Lampadaires |

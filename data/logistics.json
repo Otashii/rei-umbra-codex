@@ -1,14 +1,15 @@
 {
   "schema_version": 1,
-  "revision": "81579185065e138a",
-  "codex_version": "16",
-  "updated_at_utc": "2026-12-28T18:35:08+00:00",
-  "date_rp": "17 avril 1298 · 14h08",
+  "revision": "d5700fa2af3469aa",
+  "codex_version": "17",
+  "updated_at_utc": "2026-12-28T19:32:56+00:00",
+  "date_rp": "17 avril 1298 · 15h30",
   "mode": "lecture seule",
   "rules": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
     "Les événements du joueur ne sont actifs qu’après validation MJ.",
-    "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis."
+    "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.",
+    "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif."
   ],
   "registry": {
     "records": [
@@ -80,6 +81,82 @@
         "quantity": null,
         "source": "C23 12h26–12h42",
         "notes": "Priorité intégrité et réemploi des composants importés ; REG-MAT-001 avant recyclage, traçabilité, pas d’inventaire réel ajouté."
+      },
+      {
+        "id": "BOT-COL-003",
+        "name": "Lots botaniques d’Auréliane",
+        "state": "Livré au carrefour · prise en charge annoncée",
+        "quantity": null,
+        "unit": "unités mixtes, non additionnables",
+        "source": "C23 14h43–15h06 · REG-BOT / BOT-COL-003",
+        "notes": "Étoiles d’hiver : 12 plants; Étoiles d’hiver : 2 sachets; Fleurs ornementales : 16 sachets; Bulbes floraux : 48 bulbes; Jeunes arbres fruitiers : 12 arbres; Greffons fruitiers : 24 greffons; Jeunes arbres de Sylvaris : 2 arbres; Boutures d’arbustes : 24 boutures; Plantes aromatiques : 18 mottes; Plantes médicinales : 12 mottes; Semences potagères : 24 sachets; Graminées locales : 8 sachets; Échantillons de terre : 6 kg. Issen informé, conservation des originaux ; dépôt au carrefour, stock bancaire/plantation non attestés.",
+        "inventory": [
+          {
+            "name": "Étoiles d’hiver",
+            "quantity": 12,
+            "unit": "plants"
+          },
+          {
+            "name": "Étoiles d’hiver",
+            "quantity": 2,
+            "unit": "sachets"
+          },
+          {
+            "name": "Fleurs ornementales",
+            "quantity": 16,
+            "unit": "sachets"
+          },
+          {
+            "name": "Bulbes floraux",
+            "quantity": 48,
+            "unit": "bulbes"
+          },
+          {
+            "name": "Jeunes arbres fruitiers",
+            "quantity": 12,
+            "unit": "arbres"
+          },
+          {
+            "name": "Greffons fruitiers",
+            "quantity": 24,
+            "unit": "greffons"
+          },
+          {
+            "name": "Jeunes arbres de Sylvaris",
+            "quantity": 2,
+            "unit": "arbres"
+          },
+          {
+            "name": "Boutures d’arbustes",
+            "quantity": 24,
+            "unit": "boutures"
+          },
+          {
+            "name": "Plantes aromatiques",
+            "quantity": 18,
+            "unit": "mottes"
+          },
+          {
+            "name": "Plantes médicinales",
+            "quantity": 12,
+            "unit": "mottes"
+          },
+          {
+            "name": "Semences potagères",
+            "quantity": 24,
+            "unit": "sachets"
+          },
+          {
+            "name": "Graminées locales",
+            "quantity": 8,
+            "unit": "sachets"
+          },
+          {
+            "name": "Échantillons de terre",
+            "quantity": 6,
+            "unit": "kg"
+          }
+        ]
       }
     ]
   },
@@ -898,10 +975,90 @@
         "Substrats biologiques"
       ],
       "note": "Aucune demande envoyée ; canal de communication précédemment inventé par le MJ et explicitement corrigé. Aucune acquisition attestée."
+    },
+    "botanical_aureliane": {
+      "id": "BOT-COL-003",
+      "name": "Collecte d’Auréliane",
+      "state": "Transport effectué, déposé au carrefour ; récupération par Issen annoncée",
+      "owner": "Elenya / Issen",
+      "source": "C23 14h43–15h06 · REG-BOT / BOT-COL-003",
+      "prepared_at_rp": "17 avril 1298 · 14h43–14h53",
+      "crossing_at_rp": "17 avril 1298 · 15h03",
+      "deposited_at_rp": "17 avril 1298 · 15h05",
+      "origin": "Jardins d’Auréliane / maître Corven",
+      "location": "Carrefour historique de la Citadelle",
+      "inventory": [
+        {
+          "name": "Étoiles d’hiver",
+          "quantity": 12,
+          "unit": "plants"
+        },
+        {
+          "name": "Étoiles d’hiver",
+          "quantity": 2,
+          "unit": "sachets"
+        },
+        {
+          "name": "Fleurs ornementales",
+          "quantity": 16,
+          "unit": "sachets"
+        },
+        {
+          "name": "Bulbes floraux",
+          "quantity": 48,
+          "unit": "bulbes"
+        },
+        {
+          "name": "Jeunes arbres fruitiers",
+          "quantity": 12,
+          "unit": "arbres"
+        },
+        {
+          "name": "Greffons fruitiers",
+          "quantity": 24,
+          "unit": "greffons"
+        },
+        {
+          "name": "Jeunes arbres de Sylvaris",
+          "quantity": 2,
+          "unit": "arbres"
+        },
+        {
+          "name": "Boutures d’arbustes",
+          "quantity": 24,
+          "unit": "boutures"
+        },
+        {
+          "name": "Plantes aromatiques",
+          "quantity": 18,
+          "unit": "mottes"
+        },
+        {
+          "name": "Plantes médicinales",
+          "quantity": 12,
+          "unit": "mottes"
+        },
+        {
+          "name": "Semences potagères",
+          "quantity": 24,
+          "unit": "sachets"
+        },
+        {
+          "name": "Graminées locales",
+          "quantity": 8,
+          "unit": "sachets"
+        },
+        {
+          "name": "Échantillons de terre",
+          "quantity": 6,
+          "unit": "kg"
+        }
+      ],
+      "note": "Tout le lot transporté ; étiquetage et recommandations de culture. Sylvaris : racines à éloigner des fondations. Issen conserve les originaux avant reproduction ; réception finale, répartition bancaire, plantation et rendement non attestés. Corven ne connaît pas la destination exacte."
     }
   },
   "energy": {
-    "date_rp": "17 avril 1298 · 14h08",
+    "date_rp": "17 avril 1298 · 15h30",
     "mana_personnel": {
       "actuel": 285,
       "maximum": 285,
