@@ -1,6 +1,6 @@
 # Banque des références visuelles
 
-Canon : 17 avril 1298 · 16h08 · révision 0fe571a131fe5932 · actualisation 2026-12-29T00:19:22+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 7a36a02279b8d5e7 · actualisation 2026-12-29T01:25:03+00:00. Lecture seule.
 
 47 références de l’archive officielle, plus le plan de masse historique. Tharvek Sorn exclu : portrait non validé. Les illustrations ne remplacent pas le canon textuel. Aucun nouveau visuel généré.
 
@@ -46,7 +46,7 @@ Canon : 17 avril 1298 · 16h08 · révision 0fe571a131fe5932 · actualisation 20
 | VIS-038 | Kayzel | Créatures | Référence archivée | Kayzel.png | Visuel de l’archive V15.1 ; ne détermine pas les statistiques ou l’état actuel. |
 | VIS-039 | Mogra | Personnages | Validé par le joueur | Mogra.png | Visuel de l’archive V15.1 ; ne détermine pas les statistiques ou l’état actuel. |
 | VIS-040 | Kareth Voss | Personnages | Validé par le joueur | Kareth_Voss.png | Visuel de l’archive V15.1 ; ne détermine pas les statistiques ou l’état actuel. |
-| VIS-041 | Maeris — souveraine des morts | Personnages | Référence archivée | Maeris_Souveraine_des_Morts.png | Visuel de l’archive V15.1 ; ne détermine pas les statistiques ou l’état actuel. |
+| VIS-041 | Maeris — ancienne souveraine des morts (portrait historique) | Personnages | Référence archivée | Maeris_Souveraine_des_Morts.png | Visuel de l’archive V15.1 ; ne détermine pas les statistiques ou l’état actuel. |
 | VIS-042 | Dren Vask | Personnages | Référence archivée | Dren_Vask.png | Visuel de l’archive V15.1 ; ne détermine pas les statistiques ou l’état actuel. |
 | VIS-043 | Noire | Créatures | Référence archivée | Noire.png | Visuel de l’archive V15.1 ; ne détermine pas les statistiques ou l’état actuel. |
 | VIS-044 | Caeldran | Personnages | Validé par le joueur | Caeldran.png | Visuel de l’archive V15.1 ; ne détermine pas les statistiques ou l’état actuel. |

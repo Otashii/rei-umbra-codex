@@ -1,6 +1,6 @@
 # État canonique général
 
-Canon : 17 avril 1298 · 16h08 · révision 0fe571a131fe5932 · actualisation 2026-12-29T00:19:22+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 7a36a02279b8d5e7 · actualisation 2026-12-29T01:25:03+00:00. Lecture seule.
 
 **4878 Liens actifs · Mana 285/285 · Souverain : Rei Umbra.**
 
@@ -16,7 +16,7 @@ Portails : Auréliane, Confins de Noire-Ronce, Nhar-Kel. 24 catégories consult�
 | Mirelya Vael’Shir | Famille | Vivante | Mère de Serya ; prépare premières semences avec les jardiniers. |
 | Varek | Général | Mort lié | Premier lien, commandement ; entraînement avec Draeven. Rang historique C, pas de rafraîchissement automatique du rang. |
 | Draeven Khol | Rang S | Mort lié | Ancien mercenaire ; commandement et coordination avec Varek. |
-| Maeris | Ancienne souveraine | Statut particulier | Ancienne souveraine de Nhar-Kel, dirige son armée ; salon réattribué et reconnaissance prévue. |
+| Maeris | Générale Nhar-Kel · ancienne souveraine de la Nécropole | Morte liée consciente | Ancienne autorité nécromantique assimilée par Rei ; identité, connaissances et capacités magiques personnelles conservées. Administration territoriale Nhar-Kel existante distincte. Rang de puissance non attesté. C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001 |
 | Caeldran | Architecte | Mort lié conscient | Chambre technique et réseau souterrain ; urbanisme et Nhar-Kel. |
 | Trent | Ingénieur | Mort lié | Ateliers du Génie ; aménagement et équipements. |
 | Halvek | Corps de magie | Mort lié | Recherches sur les dispositifs magiques et simulations. |

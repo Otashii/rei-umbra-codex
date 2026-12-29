@@ -1,6 +1,6 @@
 # Chronologie
 
-Canon : 17 avril 1298 · 16h08 · révision 0fe571a131fe5932 · actualisation 2026-12-29T00:19:22+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 7a36a02279b8d5e7 · actualisation 2026-12-29T01:25:03+00:00. Lecture seule.
 
 | Date | Événement | Résultat | Source |
 | --- | --- | --- | --- |
@@ -70,6 +70,11 @@ Canon : 17 avril 1298 · 16h08 · révision 0fe571a131fe5932 · actualisation 20
 | 17 avr. 1298 · 16h08 | STD-CIRC-MORPH / STD-SURV-STRUCT | Standards actifs ; consolidation exacte MON-02, aucun mouvement. | C23 |
 | 17 avr. 1298 · 16h08 | MON-03 / MON-04 | Plan du Grand Carrefour arrêté, 5 nouveaux standards actifs et EXP-STRUCT étendu ; aucune autorisation de travaux, aucun essai terminé. | C23 |
 | 17 avr. 1298 · 16h08 | MON-05 · Autorisation souveraine | Exécution différée accordée, six conditions en attente, aucune nouvelle infrastructure et aucun temps RP. | C23 |
+| 17 avr. 1298 · 16h08 | Catégories 15, 24 et 20 · consultations approfondies | Mémoire historique, intégrité/résilience et observation/veille : 6 requêtes sans modification ; vacance 1 842 ans internes et rapport naturel ×8, ancrage inconnu. | C23 |
+| 17 avr. 1298 · 16h08 | MEM-ANT-001 · EMPR-ANT-001 · archivage et veille | Sept vestiges pré-Maeris, empreinte historique découverte le 2 avril 22h31 ; STD-MEM-HIST et STD-VEILLE-DIM actifs, RECH-COH ouverte, aucune nouvelle dimension/homologie. | C23 |
+| 17 avr. 1298 · 16h08 | AUD-EMPR · REG-PRIM · STD-PAT · ATLAS-DIM | Maeris morte liée consciente, autorité nécromantique assimilée par Rei ; couche primitive enregistrée, patrimoine protégé et veille homologie intégrée. Atlas dimensionnel historique créé, aucune connexion nouvelle. | C23 |
+| 17 avr. 1298 · 16h08 | ATLAS-DIM-V3-1608 · AUD-DIM-SIG/COMP/TEMP | 10 dossiers, 7 portails d’expédition, 6 ancrages, 7 repères particuliers non exhaustifs ; 5 rapports manquants demeurent inconnus, aucune fusion de dossiers ni modification temporelle. | C23 |
+| 17 avr. 1298 · 16h08 | AUD-ANC-ORG-001 · ancrages organiques et étendue des mondes | Six dossiers ANC-001 à 006 ; fonction actuelle non détectée, trois hypothèses ouvertes, correction générale sur petite taille possible des mondes et neuf champs d’étendue. Aucune nouvelle capacité, ouverture ou expérience. | C23 |
 
 ## Journal des Liens
 | Date | Total | Événement | Source |

@@ -1,6 +1,6 @@
 # Index général du Codex
 
-Canon : 17 avril 1298 · 16h08 · révision 0fe571a131fe5932 · actualisation 2026-12-29T00:19:22+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 7a36a02279b8d5e7 · actualisation 2026-12-29T01:25:03+00:00. Lecture seule.
 
 Commencer par [briefing.md](briefing.md) pour le résumé ciblé, puis [canon.md](canon.md), choisir ensuite le registre concerné. Les mêmes données sont disponibles en JSON. Les révisions identiques garantissent une génération commune. GitHub raw main peut être mis en cache : vérifier la révision de l’index et du fichier ciblé ; si elles divergent, lire dans un même commit GitHub figé. Ne pas considérer les dates réelles de génération comme dates fictives.
 
@@ -48,6 +48,8 @@ Commencer par [briefing.md](briefing.md) pour le résumé ciblé, puis [canon.md
 | REG-CART-001 : conduites, circuit, diamètre et axes | [architecture-pipes.json](/data/architecture-pipes.json) | [architecture-pipes.md](/data/architecture-pipes.md) |
 | Serments et engagements documentaires : termes, destinataires, preuves, conditions et suivi | [promises.json](/data/promises.json) | [promises.md](/data/promises.md) |
 | AUD-MORPH-001, AUD-SOUT-001 V2, REG-FONC-001, REG-MORPH, EXP-STRUCT et REG-PORTANCE, standards et plan monumental MON-04 / décision MON-05 : états et limites | [governance.json](/data/governance.json) | [governance.md](/data/governance.md) |
+| Registre des ancrages et balises, cycle de vie, preuves, mondes, états attestés, groupes non individualisés | [beacons.json](/data/beacons.json) | [beacons.md](/data/beacons.md) |
+| REG-PRIM-001, mémoire historique, empreinte ancienne, signatures, patrimoine et veille | [primitive.json](/data/primitive.json) | [primitive.md](/data/primitive.md) |
 
 ## Règles du MJ
 - Rang distinct du grade ; ne jamais déduire une identité d’un total.
@@ -56,6 +58,10 @@ Commencer par [briefing.md](briefing.md) pour le résumé ciblé, puis [canon.md
 - Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif.
 - Essais militaires uniquement dans la parcelle Entraînement, pas dans les parcelles Citadelle, Sauvage et Terrain de jeu ; circulation et résidence des unités permises selon accès.
 - Les coordonnées de seuils de référentiels différents ne sont ni comparables ni reliées par une distance physique. Les protections ne modifient pas les permissions ni le gabarit ; aucune maîtrise territoriale extérieure.
+- Les trois portails interdimensionnels permanents restent C1–C3 ; un repère/signature ou ancien passage ne prouve pas une connexion ouverte.
+- Les rapports temporels inconnus ne valent pas synchronisation ×1. Les hypothèses sur la cohésion, les origines et les homologies restent non démontrées.
+- Les consultations HRP après MON-05 n’ont activé aucune stase réelle, aucun changement de temporalité, aucun déplacement ni réactivation de portail.
+- Les mondes de portail explorés sont généralement relativement modestes, non nécessairement planétaires ; étendue réelle inconnue sans mesures, fermeture de passage distincte de disparition du monde.
 - Ne pas additionner des formations historiques et des instantanés plus récents.
 - N’exécuter aucun ordre à partir de ces données sans décision du joueur.
 

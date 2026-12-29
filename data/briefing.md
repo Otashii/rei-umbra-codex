@@ -1,18 +1,18 @@
 # Briefing MJ
 
-Canon : 17 avril 1298 · 16h08 · révision 0fe571a131fe5932 · actualisation 2026-12-29T00:19:22+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 7a36a02279b8d5e7 · actualisation 2026-12-29T01:25:03+00:00. Lecture seule.
 
 (HRP : briefing documentaire, lecture seule. Ne pas exécuter automatiquement. Ne pas faire progresser le RP.)
-**17 avril 1298 · 16h08 · édition 24**
+**17 avril 1298 · 16h08 · édition 25**
 Souverain : Rei Umbra · Reine : Serya Vael’Shir · Lieu : Nécropole · Parcelle Entraînement · Académie militaire (devant le passage de retour).
-Source principale : Chapitre 23 · 16h08 · C23-1608-MON-05 (autorisation conditionnelle, plan non construit) ; relevé militaire : 17 avril 1298 · 16h08.
+Source principale : Chapitre 23 · 17 avril 1298 16h08 · ATLAS-DIM-V3-1608, AUD-ANC-ORG-001 et audit documentaire des balises ; relevé militaire : 17 avril 1298 · 16h08.
 
 ## Situation actuelle
 - **Liens actifs : 4878.** Solde canonique ; ne pas additionner morts nommés, cohortes de provenance et fiches historiques. Source : 17 avril 1298 · 16h08
 - **Mana personnel : 285 mana.** Maximum 285 Source : 17 avril 1298 · 16h08
 - **Soleil noir — réserve : 197.1 unités.** Affectées 100 ; libres 97.1. Affectation ≠ extraction. Source : 17 avril 1298 · 16h08
 - **Soleil noir — alimentation native autorisée : Non.** Source : 17 avril 1298 · 16h08
-- **Territoire : 40000 km².** 4 parcelles répertoriées. Source : Chapitre 23 · 16h08 · C23-1608-MON-05 (autorisation conditionnelle, plan non construit)
+- **Territoire : 40000 km².** 4 parcelles répertoriées. Source : Chapitre 23 · 17 avril 1298 16h08 · ATLAS-DIM-V3-1608, AUD-ANC-ORG-001 et audit documentaire des balises
 - **Portails royaux actifs : 3.** Auréliane, Confins de Noire-Ronce, Nhar-Kel Source : 17 avril 1298 · 16h08
 - **Passages territoriaux actifs : 89.** 0 entrée(s) réservée(s) répertoriée(s), non additionnées aux actifs. Source : REG-PASS-001 · C23-1608-MON-02, relevé exact de consolidation après transfert (sans nouveau mouvement).
 - **Extrémités et zones de réception protégées : 184.** 181 NEC et 3 externes en repères indépendants ; 0 chevauchement de zones. Source : REG-PASS-001 · C23-1608-MON-02, relevé exact de consolidation après transfert (sans nouveau mouvement).
@@ -28,18 +28,18 @@ Source principale : Chapitre 23 · 16h08 · C23-1608-MON-05 (autorisation condit
 - **Eau réellement stockée (dernier relevé) : 60 m³.** Capacité nominale réseau relevé : 60000 m³, pas un stock réel. Source : 17 avril 1298 09h29–09h33
 - **Banque de semences — stock : Non communiqué.** Quantité bancaire non attestée ; BOT-COL-003 livré au carrefour 15h05, réception/inventaire par Issen à confirmer. Lots originaux à conserver. Source : C23 11h18–11h46
 - **Collecteurs intelligents : 1384.** 877.76 m³ de capacité nominale ; volume réellement rempli non déduit. Source : C23 11h56–12h12
-- **Recensement des consciences : 100 %.** Classification exhaustive : Non ; nouveaux éveils confirmés : 0. Source : Chapitre 23 · 16h08 · C23-1608-MON-05 (autorisation conditionnelle, plan non construit)
+- **Recensement des consciences : 100 %.** Classification exhaustive : Non ; nouveaux éveils confirmés : 0. Source : Chapitre 23 · 17 avril 1298 16h08 · ATLAS-DIM-V3-1608, AUD-ANC-ORG-001 et audit documentaire des balises
 
 ## Derniers événements attestés
-- 17 avr. 1298 · 16h08 — **Diagnostiques et foncier**. AUD-MORPH-001 et AUD-SOUT-001 partiels ; REG-FONC-001 actif, pas de correction. · C23
-- 17 avr. 1298 · 16h08 — **Transfert monumental 020/021**. R1-005 et R1-015 activés après transfert ; 80×80, réceptions 160×160 et 100m libre, rayon permanent250/surveillance500 ; aucun temps ni mana. · C23
-- 17 avr. 1298 · 16h08 — **REG-MORPH / EXP-STRUCT / REG-PORTANCE**. Registres actifs, essais artificiels conditionnels, aucun palier validé. · C23
-- 17 avr. 1298 · 16h08 — **STD-CIRC-MORPH / STD-SURV-STRUCT**. Standards actifs ; consolidation exacte MON-02, aucun mouvement. · C23
-- 17 avr. 1298 · 16h08 — **MON-03 / MON-04**. Plan du Grand Carrefour arrêté, 5 nouveaux standards actifs et EXP-STRUCT étendu ; aucune autorisation de travaux, aucun essai terminé. · C23
 - 17 avr. 1298 · 16h08 — **MON-05 · Autorisation souveraine**. Exécution différée accordée, six conditions en attente, aucune nouvelle infrastructure et aucun temps RP. · C23
+- 17 avr. 1298 · 16h08 — **Catégories 15, 24 et 20 · consultations approfondies**. Mémoire historique, intégrité/résilience et observation/veille : 6 requêtes sans modification ; vacance 1 842 ans internes et rapport naturel ×8, ancrage inconnu. · C23
+- 17 avr. 1298 · 16h08 — **MEM-ANT-001 · EMPR-ANT-001 · archivage et veille**. Sept vestiges pré-Maeris, empreinte historique découverte le 2 avril 22h31 ; STD-MEM-HIST et STD-VEILLE-DIM actifs, RECH-COH ouverte, aucune nouvelle dimension/homologie. · C23
+- 17 avr. 1298 · 16h08 — **AUD-EMPR · REG-PRIM · STD-PAT · ATLAS-DIM**. Maeris morte liée consciente, autorité nécromantique assimilée par Rei ; couche primitive enregistrée, patrimoine protégé et veille homologie intégrée. Atlas dimensionnel historique créé, aucune connexion nouvelle. · C23
+- 17 avr. 1298 · 16h08 — **ATLAS-DIM-V3-1608 · AUD-DIM-SIG/COMP/TEMP**. 10 dossiers, 7 portails d’expédition, 6 ancrages, 7 repères particuliers non exhaustifs ; 5 rapports manquants demeurent inconnus, aucune fusion de dossiers ni modification temporelle. · C23
+- 17 avr. 1298 · 16h08 — **AUD-ANC-ORG-001 · ancrages organiques et étendue des mondes**. Six dossiers ANC-001 à 006 ; fonction actuelle non détectée, trois hypothèses ouvertes, correction générale sur petite taille possible des mondes et neuf champs d’étendue. Aucune nouvelle capacité, ouverture ou expérience. · C23
 
 ## Dossiers ouverts : état, responsabilités et obstacles
-108 projets recensés ; 83 non clôturés au sens documentaire. Statuts : Terminé 24, À lancer 5, En cours 52, Actif 13, Suspendu 1, En attente 1, Exécuté · suivi 1, Préparation active 1, En préparation 1, Projet non activé 1, À organiser 1, En étude 1, Partiel 1, Étude en cours 1, Extension active · sous conditions 1, Validé sous conditions · exécution différée 1, Étude terminée 1, En attente des profils et conditions géologiques 1.
+111 projets recensés ; 86 non clôturés au sens documentaire. Statuts : Terminé 24, À lancer 5, En cours 52, Actif 13, Suspendu 1, En attente 1, Exécuté · suivi 1, Préparation active 1, En préparation 1, Projet non activé 1, À organiser 1, En étude 1, Partiel 1, Étude en cours 1, Extension active · sous conditions 1, Validé sous conditions · exécution différée 1, Étude terminée 1, En attente des profils et conditions géologiques 1, Recherche passive ouverte 1, Actif · ATLAS-DIM-V3-1608 1, Relevé enregistré 1.
 
 ### Échéances encore ouvertes
 - **Premier essai territorial déchets** — Six essais réussis · Trent · échéance RP : 17 avril 1298 · vers 12h20. Échantillons intacts ; longues distances, volumes, liquides, dangereux à valider. · C23 12h26–12h42
@@ -67,23 +67,23 @@ Source principale : Chapitre 23 · 16h08 · C23-1608-MON-05 (autorisation condit
 - **Reconstitution de batailles historiques** — En étude · Cassian / Darius / Varek. Simulations possibles, données attestées distinctes des hypothèses, aucun scénario lancé.
 
 ### Derniers projets non clôturés (sélection)
-- **AUD-SOUT-001** — Étude en cours · Autorité / responsables compétents. Diagnostic souterrain V2 · Huit points de vigilance ; scénarios hydrologiques, aucune correction physique.
-- **REG-FONC-001** — Actif · Autorité / responsables compétents. Registre foncier dynamique · 40 000 km², volumes terrestres/souterrains/aériens ; pas de surface constructible nette attestée.
-- **REG-MORPH-001** — Actif · Autorité / responsables compétents. Registre morphologique individuel · 4 878 Liens présents et futurs, mesures accessibles seulement ; aucun Rappel.
 - **EXP-STRUCT-001** — Extension active · sous conditions · Trent / Caeldran / Halvek / Varek. Tous projets futurs nécessitant validation structurelle ; 8 paliers relatifs prévus, aucun palier validé.
 - **REG-PORTANCE-001** — Actif · Autorité / responsables compétents. Registre portance · Résultats attendus ; aucun seuil admissible attesté.
 - **PROJ-CIRC-MON-001** — Validé sous conditions · exécution différée · Trent / Caeldran / Halvek / Varek. MON-05 autorisation souveraine accordée, 6 conditions en attente, travaux démarrent en jeu seulement après validations ; aucun chantier ni ouverture.
 - **ETU-RENF-STRUCT-001** — Étude terminée · Autorité. Convertie en STD-RENF-STRUCT-001 actif ; aucun renforcement réel.
 - **EXP-STRUCT-MON-001** — En attente des profils et conditions géologiques · Trent / Caeldran / Halvek / Varek. Lot rattaché à EXP-STRUCT-001, répliques artificielles uniquement, 0 résultat.
+- **RECH-COH-DIM-001** — Recherche passive ouverte · Autorité de Nécropole. Mécanismes de cohésion ; ancrage inconnu, monument interface possible. Aucun essai ni manipulation.
+- **ATLAS-DIM-001** — Actif · ATLAS-DIM-V3-1608 · Autorité de Nécropole. Huit registres, dix dossiers identifiés, historique et signatures ; aucune réactivation.
+- **REG-PRIM-001** — Relevé enregistré · Autorité de Nécropole. Couche historique primitive, cotes numériques indisponibles, aucune transformation.
 
 ## Limites de recherche et arbitrages
-20 limitations de recherche et 10 lacunes militaires renseignées ; sélection ci-dessous.
-- **Accumulateurs runo-cristallins de mana souverain** (Expérimental) : Calibration à vide en préparation ; premier stockage 0,1 mana nécessite autorisation. · C23 12h26–12h42
-- **Maturation végétale expérimentale** (Expérimental) : Herbes et graminées réagissent bien. Jeunes arbres : solidité des racines à vérifier. Pas de maturité fruitière, coefficient opérationnel général, rendement ou exportation confirmé. Lots originels intacts ; aucun stock chiffré. · C23 14h06
-- **Enseignement martial réciproque Varek / Draeven** (Préparation active · activation réelle en attente) : Participation volontaire, intensité progressive adaptée au niveau réel de Varek, diversité des adversaires, repos subjectif, rotations compatibles commandement, évaluation individuelle, surveillance corporelle et spirituelle, arrêt possible ; aucune progression automatique, ni activation réelle. · C23 15h35–15h37
-- **Temporalité et gravité combinées** (Protocole en préparation) : Coefficients indépendamment validés seulement ; essais exclusivement artificiels au départ, aucun sujet réel. · C23 15h30–15h37 · programmes expérimentaux
-- **Validation structurelle expérimentale** (ACTIVÉ SOUS CONDITIONS) : Uniquement PAR-004, reproductions artificielles, aucun mort lié ni infrastructure réelle comme éprouvette, interruption sur anomalie. · C23 · 17 avril 1298 16h08 · AUD-MORPH-001, AUD-SOUT-001, REG-FONC-001 puis PROJ-PASS-MON-001 et REG-MORPH-001 (transfert confirmé MJ)
-- **Validation expérimentale du Grand Carrefour monumental** (EN ATTENTE) : Profils morphologiques, conditions géologiques et charge de référence à établir ; simulations inertes PAR-004 seulement. · C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04
+36 limitations de recherche et 10 lacunes militaires renseignées ; sélection ci-dessous.
+- **Relevé de l’esplanade et du monument primitifs** (RELEVÉ ENREGISTRÉ) : Aucun métrage exact accessible ni activation ; fonctions inconnues. · C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001
+- **Inventaire des fonctions primitives** (CONSULTÉ) : Verrouillage/dommages non confirmés ; aucune activation. · C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001
+- **Audit des signatures et repères** (CONSULTÉ) : Pas de garantie d’exhaustivité ni ouverture possible sur chaque signature. · C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608
+- **Comparaison des signatures de portails historiques** (CONSULTÉ) : Signature de portail ≠ celle du monde, ancrage et localisation possibles. · C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608
+- **Audit des synchronisations temporelles** (CONSULTÉ) : Aucune nouvelle mesure ni changement d’écoulement temporel. · C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608
+- **Analyse comparative des six ancrages organiques historiques** (ANALYSE DOCUMENTAIRE TERMINÉE) : Pas de nouvelle capacité, sollicitation, expérience ou réactivation ; aucune généralisation à tous les portails. · C23 · 17 avril 1298 16h08 · AUD-ANC-ORG-001 · analyse non invasive des six ancrages historiques et correction d’étendue
 - **Korr** : Deux rangs de pertes manquants et un rôle ; 98 actifs, pas 102. · v102
 - **Chevaux** : 4 rangs non établis, dont Sombrevent. · v91
 - **Nhar-Kel** : Maeris : rang explicitement non attesté ; grades individuels des officiers 63 à confirmer. · nhar
@@ -92,13 +92,17 @@ Source principale : Chapitre 23 · 16h08 · C23-1608-MON-05 (autorisation condit
 - **Total 4 878** : Mouvements, positions et identités des cohortes non intégralement renseignés ; solde souverain confirmé mais somme des fiches historiques non équivalente. · latest_state
 
 ## Révision récente et conventions
-- 17 avril 1298 · 16h08 · v24 · Validation MJ · standards et projet non construit : MON-02 exact : quatre zones mises à jour sans déplacement ; MON-03/04 boulevard monumental prévisualisé (plan finalisé), 5 standards permanents, EXP-STRUCT élargi, zéro chantier, aucun résultat de portance. 89+3 passages/4 878 Liens/mana 285/285 inchangés. MON-05 : autorisation souveraine conditionnelle du plan, six conditions non validées, aucun chantier ni ouverture.
+- 17 avril 1298 · 16h08 · v25 · Validation MJ · registres et standards, sans modification physique : C23 post-MON05 : mémoire/intégrité/observation approfondies, EMPR-ANT-001 et REG-PRIM-001, 3 standards actifs (veille mise à jour), Maeris morte liée consciente déjà comptée, 1 seule autorité nécromantique. ATLAS-DIM-V3-1608 : 10 dossiers canoniques, 7 passages historiques, 6 ancrages, 7 repères non exhaustifs, 5 rapports non établis. 4 878 Liens, 89+3 passages, 285/285 mana et heure inchangés ; aucune ouverture, modification physique, temporelle ou expérimentation réelle. ; AUD-ANC-ORG-001 : six ancrages organiques ANC-001..006 enrichis, fonction actuelle non détectée, trois hypothèses ouvertes, petits mondes de portail et neuf champs d’étendue (inconnues si non attestées), aucun nouveau Lien ni résultat expérimental. Audit documentaire balises : 62 dossiers individuels (24 dernière activité attestée, 30 historiques/incertains, 4 éteints/détruits, 2 déplacés/récupérés, 2 projets), 6 lots non additifs. C23 confirme une balise orque non nommée, identité non résolue ; aucun déplacement, transit, ouverture ni coût.
 - Rang distinct du grade ; ne jamais déduire une identité d’un total.
 - Les événements du joueur ne sont actifs qu’après validation MJ.
 - Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.
 - Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif.
 - Essais militaires uniquement dans la parcelle Entraînement, pas dans les parcelles Citadelle, Sauvage et Terrain de jeu ; circulation et résidence des unités permises selon accès.
 - Les coordonnées de seuils de référentiels différents ne sont ni comparables ni reliées par une distance physique. Les protections ne modifient pas les permissions ni le gabarit ; aucune maîtrise territoriale extérieure.
+- Les trois portails interdimensionnels permanents restent C1–C3 ; un repère/signature ou ancien passage ne prouve pas une connexion ouverte.
+- Les rapports temporels inconnus ne valent pas synchronisation ×1. Les hypothèses sur la cohésion, les origines et les homologies restent non démontrées.
+- Les consultations HRP après MON-05 n’ont activé aucune stase réelle, aucun changement de temporalité, aucun déplacement ni réactivation de portail.
+- Les mondes de portail explorés sont généralement relativement modestes, non nécessairement planétaires ; étendue réelle inconnue sans mesures, fermeture de passage distincte de disparition du monde.
 - Lecture documentaire partielle : les jalons ne couvrent pas toutes les scènes, les listes ci-dessus sont des sélections.
 - Un état expérimental, une prévisualisation, une affectation nominale et une validation effective ne sont pas interchangeables.
 - Aucune consigne d’action, aucune progression narrative, aucun tirage et aucun secret MJ non joué ne sont inclus.

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "0fe571a131fe5932",
-  "codex_version": "24",
-  "updated_at_utc": "2026-12-29T00:19:22+00:00",
+  "revision": "7a36a02279b8d5e7",
+  "codex_version": "25",
+  "updated_at_utc": "2026-12-29T01:25:03+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": "CONSULTÉ ne signifie pas ACTIF. Les standards créés sans secteur désigné ne s’appliquent pas globalement.",
@@ -80,7 +80,7 @@
     {
       "id": "15",
       "name": "Mémoire du domaine",
-      "status": "Partielle"
+      "status": "Consultations approfondies · archives et protection actives"
     },
     {
       "id": "16",
@@ -105,7 +105,7 @@
     {
       "id": "20",
       "name": "Observation dimensionnelle",
-      "status": "Partielle"
+      "status": "Consultations approfondies · veille passive et atlas actifs"
     },
     {
       "id": "21",
@@ -125,7 +125,7 @@
     {
       "id": "24",
       "name": "Intégrité fondamentale du domaine",
-      "status": "Consultation limitée"
+      "status": "Consultation approfondie · intégrité encore partiellement connue"
     }
   ],
   "delegations": [
@@ -6898,6 +6898,448 @@
       "historical": false,
       "copy_text": "Autorité de Nécropole, validation conditionnelle et exécution différée du projet PROJ-CIRC-MON-001 selon la révision C23-1608-MON-04, commencement des travaux exclusivement après validation des profils morphologiques, des essais de portance, des renforcements structurels, des fondations, des conditions hydrologiques et des raccordements techniques, préservation des seize arches et des réseaux existants, mise en service après contrôle de réception, suspension et notification souveraine en cas d'incompatibilité nécessitant une modification du plan.",
       "copy_kind": "Originale"
+    },
+    {
+      "canon_ref": "MEM-HIST-001",
+      "name": "Consulter la mémoire historique intégrale",
+      "group": "Mémoire et patrimoine",
+      "status": "CONSULTÉ",
+      "detail": "Existence pré-Maeris, vacance 1 842 ans internes, créateur inconnu ; mémoire partielle.",
+      "source": "C23 · 17 avril 1298 16h08 · Consultation catégories 15/24/20",
+      "category_ids": [
+        "15"
+      ],
+      "topics": [
+        "savoir"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, consultation intégrale de la mémoire historique accessible du domaine, états antérieurs, empreintes et événements attestés, sans altération ni activation.",
+      "copy_kind": "Formulation réutilisable (texte original non accessible)",
+      "id": "AU-307"
+    },
+    {
+      "canon_ref": "ETU-MEM-3D-001",
+      "name": "Étudier la reconstitution historique tridimensionnelle",
+      "group": "Mémoire et patrimoine",
+      "status": "ÉTUDE FAVORABLE",
+      "detail": "Faisabilité partielle ; pas de restitution d’événements sans trace ni pensées.",
+      "source": "C23 · 17 avril 1298 16h08 · Consultation catégories 15/24/20",
+      "category_ids": [
+        "15",
+        "21"
+      ],
+      "topics": [
+        "savoir",
+        "territoire",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étudier la faisabilité de reconstitution tridimensionnelle des anciens états et structures du domaine à partir des traces conservées, sans modification ni invention de données.",
+      "copy_kind": "Formulation réutilisable (texte original non accessible)",
+      "id": "AU-308"
+    },
+    {
+      "canon_ref": "AUD-INT-DIM-001",
+      "name": "Consulter l’intégrité fondamentale du domaine",
+      "group": "Mémoire et patrimoine",
+      "status": "CONSULTÉ",
+      "detail": "9 composantes identifiées avec limites ; ancrage non localisé.",
+      "source": "C23 · 17 avril 1298 16h08 · Consultation catégories 15/24/20",
+      "category_ids": [
+        "24"
+      ],
+      "topics": [
+        "securite"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, consultation approfondie de l’intégrité fondamentale, de la structure dimensionnelle et de leurs dépendances, sans manipulation ni expérimentation.",
+      "copy_kind": "Formulation réutilisable (texte original non accessible)",
+      "id": "AU-309"
+    },
+    {
+      "canon_ref": "ETU-RES-DIM-001",
+      "name": "Étudier la résilience dimensionnelle",
+      "group": "Mémoire et patrimoine",
+      "status": "ÉTUDE TERMINÉE",
+      "detail": "Analyse théorique uniquement, huit conséquences envisageables, aucune immunité absolue.",
+      "source": "C23 · 17 avril 1298 16h08 · Consultation catégories 15/24/20",
+      "category_ids": [
+        "24"
+      ],
+      "topics": [
+        "securite"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude théorique passive des conséquences des altérations ou interruptions des fonctions et connexions dimensionnelles, sans essai réel.",
+      "copy_kind": "Formulation réutilisable (texte original non accessible)",
+      "id": "AU-310"
+    },
+    {
+      "canon_ref": "AUD-OBS-DIM-001",
+      "name": "Consulter l’observation dimensionnelle",
+      "group": "Atlas interdimensionnel",
+      "status": "CONSULTÉ",
+      "detail": "Capacités accessibles comparées aux limites de l’observation ; distances et balayage universel inconnus.",
+      "source": "C23 · 17 avril 1298 16h08 · Consultation catégories 15/24/20",
+      "category_ids": [
+        "20"
+      ],
+      "topics": [
+        "observation",
+        "dimension"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, consultation approfondie des signatures et connexions dimensionnelles accessibles, de leurs référentiels temporels et des capacités d’observation, sans ouverture.",
+      "copy_kind": "Formulation réutilisable (texte original non accessible)",
+      "id": "AU-311"
+    },
+    {
+      "canon_ref": "ETU-VEILLE-DIM-001",
+      "name": "Étudier la faisabilité de veille extradimensionnelle",
+      "group": "Atlas interdimensionnel",
+      "status": "ÉTUDE FAVORABLE",
+      "detail": "Favorable aux connexions propres, conditionnelle ailleurs ; activation distincte ultérieure STD-VEILLE-DIM-001.",
+      "source": "C23 · 17 avril 1298 16h08 · Consultation catégories 15/24/20",
+      "category_ids": [
+        "20"
+      ],
+      "topics": [
+        "observation",
+        "dimension"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude de faisabilité d’une veille passive des signatures accessibles et connexions propres, sans activation, émission, ouverture ni intervention extérieure.",
+      "copy_kind": "Formulation réutilisable (texte original non accessible)",
+      "id": "AU-312"
+    },
+    {
+      "canon_ref": "MEM-ANT-001",
+      "name": "Rechercher empreintes historiques pré-Maeris",
+      "group": "Mémoire et patrimoine",
+      "status": "CONSULTÉ",
+      "detail": "EMPR-ANT-001, sept vestiges historiques, trois discontinuités ; aucune origine démontrée.",
+      "source": "C23 · 17 avril 1298 16h08 · MEM-ANT-001 et empreinte primitive, standards et recherche",
+      "category_ids": [
+        "15",
+        "24"
+      ],
+      "topics": [
+        "savoir",
+        "securite"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, recherche approfondie des empreintes historiques antérieures à la reconnaissance souveraine de Maeris, identification des signatures résiduelles, transformations non attribuées, structures primitives, anciennes interactions dimensionnelles et discontinuités de mémoire, sans altération ni réactivation des empreintes.",
+      "copy_kind": "Originale",
+      "id": "AU-313"
+    },
+    {
+      "canon_ref": "STD-MEM-HIST-001",
+      "name": "Créer le standard permanent d’archivage historique",
+      "group": "Mémoire et patrimoine",
+      "status": "ACTIF",
+      "detail": "Sept registres, niveaux A–E, dates/origines/corrections conservés ; pas de souvenirs recréés.",
+      "source": "C23 · 17 avril 1298 16h08 · MEM-ANT-001 et empreinte primitive, standards et recherche",
+      "category_ids": [
+        "15",
+        "18",
+        "19"
+      ],
+      "topics": [
+        "savoir",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent d'archivage historique du domaine, conservation chronologique des états territoriaux, transformations, commandes souveraines, événements dimensionnels et signatures accessibles, distinction entre faits, empreintes et interprétations, protection des archives contre les modifications non autorisées.",
+      "copy_kind": "Originale",
+      "id": "AU-314"
+    },
+    {
+      "canon_ref": "STD-VEILLE-DIM-001",
+      "name": "Activer veille dimensionnelle passive permanente",
+      "group": "Atlas interdimensionnel",
+      "status": "ACTIF",
+      "detail": "Niveaux 0–5, surveillance des 3 connexions, archivage et notification ; aucune intervention.",
+      "source": "C23 · 17 avril 1298 16h08 · MEM-ANT-001 et empreinte primitive, standards et recherche",
+      "category_ids": [
+        "20",
+        "16",
+        "18"
+      ],
+      "topics": [
+        "observation",
+        "dimension",
+        "securite",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, activation d'une veille dimensionnelle passive permanente limitée aux signatures et connexions accessibles, surveillance des trois portails interdimensionnels, détection des perturbations, pertes de connexion et anomalies, archivage chronologique et notification souveraine, sans ouverture ni intervention extérieure.",
+      "copy_kind": "Originale",
+      "id": "AU-315"
+    },
+    {
+      "canon_ref": "RECH-COH-DIM-001",
+      "name": "Rechercher les mécanismes fondamentaux de cohésion",
+      "group": "Mémoire et patrimoine",
+      "status": "ÉTUDE OUVERTE",
+      "detail": "Analyse passive ouverte, monument interface possible, ancrage non démontré.",
+      "source": "C23 · 17 avril 1298 16h08 · MEM-ANT-001 et empreinte primitive, standards et recherche",
+      "category_ids": [
+        "24",
+        "20"
+      ],
+      "topics": [
+        "securite",
+        "observation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, recherche passive non invasive des mécanismes fondamentaux assurant la cohésion et la persistance du domaine, identification des dépendances entre énergie native, espace, temporalité, frontières et reconnaissance souveraine, sans manipulation, prélèvement ni perturbation.",
+      "copy_kind": "Originale",
+      "id": "AU-316"
+    },
+    {
+      "canon_ref": "ETU-HOMO-DIM-001",
+      "name": "Étudier la recherche de signatures homologues",
+      "group": "Atlas interdimensionnel",
+      "status": "ÉTUDE CONDITIONNELLE",
+      "detail": "Grille neuf critères, aucune homologie confirmée ni nouvelle dimension.",
+      "source": "C23 · 17 avril 1298 16h08 · MEM-ANT-001 et empreinte primitive, standards et recherche",
+      "category_ids": [
+        "20",
+        "24"
+      ],
+      "topics": [
+        "observation",
+        "dimension",
+        "securite"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude de faisabilité d'une recherche passive de signatures dimensionnelles homologues à celle du domaine, comparaison des structures accessibles, identification des ressemblances et différences, sans émission active, ouverture de portail ni établissement de connexion.",
+      "copy_kind": "Originale",
+      "id": "AU-317"
+    },
+    {
+      "canon_ref": "AUD-EMPR-001",
+      "name": "Comparer EMPR-ANT-001 et signatures souveraines",
+      "group": "Mémoire et patrimoine",
+      "status": "CONSULTÉ",
+      "detail": "Parenté du mécanisme primitif, signatures Rei/Maeris individuelles ; autorité Maeris absorbée, aucune identité démontrée.",
+      "source": "C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001",
+      "category_ids": [
+        "15",
+        "23",
+        "24"
+      ],
+      "topics": [
+        "savoir",
+        "manifestation",
+        "securite"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, analyse comparative approfondie de EMPR-ANT-001, des signatures souveraines de Rei Umbra et Maeris, identification des structures communes, différences fondamentales, propriétés spirituelles et dimensionnelles, sans activation, absorption ni fusion des empreintes.",
+      "copy_kind": "Originale",
+      "id": "AU-318"
+    },
+    {
+      "canon_ref": "REG-PRIM-001",
+      "name": "Relever monument et esplanade primitifs",
+      "group": "Mémoire et patrimoine",
+      "status": "EXÉCUTÉ",
+      "detail": "Couche historique distincte ; sept couches relevées, cotes numériques absentes du dossier accessible.",
+      "source": "C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001",
+      "category_ids": [
+        "15",
+        "21",
+        "24"
+      ],
+      "topics": [
+        "savoir",
+        "observation",
+        "architecture",
+        "securite"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, relevé tridimensionnel matériel, magique, runique, énergétique, spirituel et dimensionnel intégral du monument et de l'esplanade primitive, identification des circuits, connexions, fonctions attestées, composants inconnus et dépendances, sans démontage ni activation.",
+      "copy_kind": "Originale",
+      "id": "AU-319"
+    },
+    {
+      "canon_ref": "AUD-FONC-PRIM-001",
+      "name": "Inventorier les fonctions primitives",
+      "group": "Mémoire et patrimoine",
+      "status": "CONSULTÉ",
+      "detail": "Fonctions attestées/accessibles, verrouillage et dommages non confirmés ; aucune activation.",
+      "source": "C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001",
+      "category_ids": [
+        "15",
+        "24"
+      ],
+      "topics": [
+        "savoir",
+        "securite"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, inventaire des fonctions primitives accessibles, dormantes, inactives, endommagées, verrouillées ou non identifiées, distinction entre installations originelles et modifications souveraines ultérieures, consultation exclusive sans déverrouillage ni activation.",
+      "copy_kind": "Originale",
+      "id": "AU-320"
+    },
+    {
+      "canon_ref": "STD-PAT-PRIM-001",
+      "name": "Protéger patrimoine primitif et traces anciennes",
+      "group": "Mémoire et patrimoine",
+      "status": "ACTIF",
+      "detail": "Priorité sur standards ordinaires, intervention modificatrice soumise à validation souveraine.",
+      "source": "C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001",
+      "category_ids": [
+        "15",
+        "16",
+        "24"
+      ],
+      "topics": [
+        "savoir",
+        "securite",
+        "architecture"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de protection patrimoniale des structures primitives, empreintes historiques et circuits antérieurs à Maeris, interdiction de transformation, déplacement, recyclage ou restauration altérant leur état originel sans validation souveraine explicite, intégration aux registres historiques et architecturaux.",
+      "copy_kind": "Originale",
+      "id": "AU-321"
+    },
+    {
+      "canon_ref": "STD-VEILLE-DIM-001:HOMO",
+      "name": "Intégrer grille homologie à la veille passive",
+      "group": "Atlas interdimensionnel",
+      "status": "ACTIF",
+      "detail": "Huit familles de propriétés surveillées passivement ; zéro homologie confirmée.",
+      "source": "C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001",
+      "category_ids": [
+        "20",
+        "18",
+        "24"
+      ],
+      "topics": [
+        "observation",
+        "dimension",
+        "automatisation",
+        "securite"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, intégration permanente de la grille d'homologie dimensionnelle à STD-VEILLE-DIM-001, comparaison passive des nouvelles signatures naturellement accessibles, archivage des correspondances et notification souveraine, sans émission, ouverture de portail ni établissement de connexion.",
+      "copy_kind": "Originale",
+      "id": "AU-322"
+    },
+    {
+      "canon_ref": "ATLAS-DIM-001",
+      "name": "Créer atlas dimensionnel historique et dynamique",
+      "group": "Atlas interdimensionnel",
+      "status": "EXÉCUTÉ / ACTIF",
+      "detail": "Huit registres ; sept portails principaux historiques, temporaires et documentaires, distinction signatures/connexions, pas de réactivation.",
+      "source": "C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001",
+      "category_ids": [
+        "15",
+        "20",
+        "21",
+        "19"
+      ],
+      "topics": [
+        "savoir",
+        "observation",
+        "dimension",
+        "territoire",
+        "automatisation"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un atlas dimensionnel historique et dynamique intégral, recensement de tous les mondes visités, portails naturels, forcés, royaux, temporaires, fermés ou rompus, passages historiques documentés, signatures dimensionnelles, coordonnées et balises attestées, itinéraires d'exploration, découvertes, civilisations, ancrages, référentiels temporels et correspondances homologues, consolidation des souvenirs accessibles et archives existantes, distinction des connexions actives, historiques, hypothétiques et non accessibles, actualisation automatique sans création ni réactivation de portail.",
+      "copy_kind": "Originale (commande proposée par MJ et autorisée par joueur)",
+      "id": "AU-323"
+    },
+    {
+      "canon_ref": "AUD-DIM-SIG-001",
+      "name": "Auditer signatures et balises dimensionnelles",
+      "group": "Atlas interdimensionnel",
+      "status": "CONSULTÉ",
+      "detail": "Dix dossiers DIM-001..010, six ancrages historiques, sept repères particuliers non exhaustifs ; trois retours à expérimenter.",
+      "source": "C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+      "category_ids": [
+        "20",
+        "10",
+        "11"
+      ],
+      "topics": [
+        "observation",
+        "dimension"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, audit de toutes les signatures dimensionnelles conservées et balises existantes, identification des destinations reconnues, points d'arrivée historiques, possibilités de transit et d'ouverture royale, conditions de sécurité et données manquantes, sans ouverture ni déplacement.",
+      "copy_kind": "Originale",
+      "id": "AU-324"
+    },
+    {
+      "canon_ref": "AUD-DIM-COMP-001",
+      "name": "Comparer signatures historiques de portails",
+      "group": "Atlas interdimensionnel",
+      "status": "CONSULTÉ",
+      "detail": "Neuf correspondances ; aucune fusion de dossiers ni homologie démontrée.",
+      "source": "C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+      "category_ids": [
+        "20",
+        "15"
+      ],
+      "topics": [
+        "observation",
+        "dimension",
+        "savoir"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, comparaison intégrale des signatures de tous les portails historiques recensés, recherche des destinations dimensionnelles communes, distinction des mondes identiques, apparentés ou indépendants, sans ouverture ni établissement de connexion.",
+      "copy_kind": "Originale",
+      "id": "AU-325"
+    },
+    {
+      "canon_ref": "AUD-DIM-TEMP-001",
+      "name": "Rechercher correspondances temporelles historiques",
+      "group": "Atlas interdimensionnel",
+      "status": "CONSULTÉ",
+      "detail": "Cinq rapports manquants demeurent non établis ; six conversions dérivées, aucune nouvelle mesure.",
+      "source": "C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+      "category_ids": [
+        "20",
+        "07",
+        "15"
+      ],
+      "topics": [
+        "observation",
+        "temps",
+        "savoir"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, recherche de correspondances temporelles historiques à partir des événements simultanés attestés, relevés instrumentaux et archives des expéditions, identification des rapports calculables et des référentiels nécessitant de nouvelles mesures, sans modification temporelle.",
+      "copy_kind": "Originale",
+      "id": "AU-326"
+    },
+    {
+      "id": "AU-327",
+      "canon_ref": "AUD-ANC-ORG-001",
+      "name": "Analyser les six anciens ancrages organiques",
+      "group": "Atlas interdimensionnel",
+      "status": "CONSULTÉ",
+      "detail": "ANC-001..006, six Liens préexistants, fonction active interrompue ; trois hypothèses non confirmées, aucun essai ni nouvelle aptitude.",
+      "source": "C23 · 17 avril 1298 16h08 · AUD-ANC-ORG-001 · analyse non invasive des six ancrages historiques et correction d’étendue",
+      "category_ids": [
+        "12",
+        "15",
+        "20",
+        "24"
+      ],
+      "topics": [
+        "esprit",
+        "savoir",
+        "observation",
+        "dimension",
+        "securite"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, analyse comparative non invasive des signatures historiques des six ancrages organiques recensés, distinction entre propriétés individuelles, spirituelles et dimensionnelles, identification des mécanismes communs et des propriétés éventuellement conservées après Lien, sans sollicitation, modification ni réactivation des ancrages.",
+      "copy_kind": "Originale"
     }
   ],
   "standards": [
@@ -8344,6 +8786,49 @@
         "AU-303"
       ],
       "copy_text": "Autorité de Nécropole, création d'un standard permanent de régulation dynamique des circulations monumentales et ordinaires, détection des approches, réservation des intersections, priorité de dégagement, signalétique lumineuse, prévention des collisions, prise en compte des distances de freinage et des morphologies individuelles, intégration à STD-CIRC-MORPH-001.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-MEM-HIST-001",
+      "name": "Archivage historique permanent",
+      "type": "Standard permanent",
+      "status": "ACTIF",
+      "scope": "Protection des versions et corrections ; 7 registres historiques, classification A–E ; informations accessibles seulement.",
+      "category": "Mémoire du domaine",
+      "source": "C23 · 17 avril 1298 16h08 · MEM-ANT-001 et empreinte primitive, standards et recherche",
+      "related_commands": [
+        "AU-314"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent d'archivage historique du domaine, conservation chronologique des états territoriaux, transformations, commandes souveraines, événements dimensionnels et signatures accessibles, distinction entre faits, empreintes et interprétations, protection des archives contre les modifications non autorisées.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-VEILLE-DIM-001",
+      "name": "Veille dimensionnelle passive permanente et homologie",
+      "type": "Standard permanent",
+      "status": "ACTIF",
+      "scope": "Surveillance des 3 connexions, signatures accessibles, niveaux 0–5, grille homologie 8 critères ; aucune ouverture, fermeture ou intervention automatique.",
+      "category": "Observation dimensionnelle",
+      "source": "C23 · 17 avril 1298 16h08 · MEM-ANT-001 et empreinte primitive, standards et recherche ; C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001",
+      "related_commands": [
+        "AU-315",
+        "AU-322"
+      ],
+      "copy_text": "Autorité de Nécropole, activation d'une veille dimensionnelle passive permanente limitée aux signatures et connexions accessibles, surveillance des trois portails interdimensionnels, détection des perturbations, pertes de connexion et anomalies, archivage chronologique et notification souveraine, sans ouverture ni intervention extérieure.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-PAT-PRIM-001",
+      "name": "Protection patrimoniale des structures primitives",
+      "type": "Standard permanent",
+      "status": "ACTIF",
+      "scope": "Préserver traces et fondations, interdire transformations automatiques ; contrôle et validation souveraine avant intervention, priorité sur restauration ordinaire.",
+      "category": "Mémoire et architecture",
+      "source": "C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001",
+      "related_commands": [
+        "AU-321"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de protection patrimoniale des structures primitives, empreintes historiques et circuits antérieurs à Maeris, interdiction de transformation, déplacement, recyclage ou restauration altérant leur état originel sans validation souveraine explicite, intégration aux registres historiques et architecturaux.",
       "copy_kind": "Originale"
     }
   ],
@@ -11309,6 +11794,49 @@
         "AU-303"
       ],
       "copy_text": "Autorité de Nécropole, création d'un standard permanent de régulation dynamique des circulations monumentales et ordinaires, détection des approches, réservation des intersections, priorité de dégagement, signalétique lumineuse, prévention des collisions, prise en compte des distances de freinage et des morphologies individuelles, intégration à STD-CIRC-MORPH-001.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-MEM-HIST-001",
+      "name": "Archivage historique permanent",
+      "type": "Standard permanent",
+      "status": "ACTIF",
+      "scope": "Protection des versions et corrections ; 7 registres historiques, classification A–E ; informations accessibles seulement.",
+      "category": "Mémoire du domaine",
+      "source": "C23 · 17 avril 1298 16h08 · MEM-ANT-001 et empreinte primitive, standards et recherche",
+      "related_commands": [
+        "AU-314"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent d'archivage historique du domaine, conservation chronologique des états territoriaux, transformations, commandes souveraines, événements dimensionnels et signatures accessibles, distinction entre faits, empreintes et interprétations, protection des archives contre les modifications non autorisées.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-VEILLE-DIM-001",
+      "name": "Veille dimensionnelle passive permanente et homologie",
+      "type": "Standard permanent",
+      "status": "ACTIF",
+      "scope": "Surveillance des 3 connexions, signatures accessibles, niveaux 0–5, grille homologie 8 critères ; aucune ouverture, fermeture ou intervention automatique.",
+      "category": "Observation dimensionnelle",
+      "source": "C23 · 17 avril 1298 16h08 · MEM-ANT-001 et empreinte primitive, standards et recherche ; C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001",
+      "related_commands": [
+        "AU-315",
+        "AU-322"
+      ],
+      "copy_text": "Autorité de Nécropole, activation d'une veille dimensionnelle passive permanente limitée aux signatures et connexions accessibles, surveillance des trois portails interdimensionnels, détection des perturbations, pertes de connexion et anomalies, archivage chronologique et notification souveraine, sans ouverture ni intervention extérieure.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-PAT-PRIM-001",
+      "name": "Protection patrimoniale des structures primitives",
+      "type": "Standard permanent",
+      "status": "ACTIF",
+      "scope": "Préserver traces et fondations, interdire transformations automatiques ; contrôle et validation souveraine avant intervention, priorité sur restauration ordinaire.",
+      "category": "Mémoire et architecture",
+      "source": "C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001",
+      "related_commands": [
+        "AU-321"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de protection patrimoniale des structures primitives, empreintes historiques et circuits antérieurs à Maeris, interdiction de transformation, déplacement, recyclage ou restauration altérant leur état originel sans validation souveraine explicite, intégration aux registres historiques et architecturaux.",
       "copy_kind": "Originale"
     }
   ]

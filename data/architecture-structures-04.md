@@ -1,6 +1,6 @@
 # REG-CART-001 · Fiches architecturales 4/5
 
-Canon : 17 avril 1298 · 16h08 · révision 0fe571a131fe5932 · actualisation 2026-12-29T00:19:22+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 7a36a02279b8d5e7 · actualisation 2026-12-29T01:25:03+00:00. Lecture seule.
 
 Chaque ligne identifie une fiche, non une nouvelle construction. Les niveaux, polygones, ouvertures et détails complets sont dans le [JSON](architecture-structures-04.json). Ne jamais sommer parents/enfants.
 

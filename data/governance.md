@@ -1,6 +1,6 @@
 # Conseil des infrastructures · audits et registres
 
-Canon : 17 avril 1298 · 16h08 · révision 0fe571a131fe5932 · actualisation 2026-12-29T00:19:22+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 7a36a02279b8d5e7 · actualisation 2026-12-29T01:25:03+00:00. Lecture seule.
 
 **État du MJ à 16h08 : AUD-MORPH-001 partiel, AUD-SOUT-001 V2 étude ouverte, REG-FONC-001 et REG-MORPH-001 actifs, REG-PORTANCE-001 résultats attendus, EXP-STRUCT-001 activé sous conditions.**
 

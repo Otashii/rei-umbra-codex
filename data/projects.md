@@ -1,6 +1,6 @@
 # Projets et chantiers
 
-Canon : 17 avril 1298 · 16h08 · révision 0fe571a131fe5932 · actualisation 2026-12-29T00:19:22+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 7a36a02279b8d5e7 · actualisation 2026-12-29T01:25:03+00:00. Lecture seule.
 
 | Projet | État | Responsables | Résultats / obstacles | Échéance |
 | --- | --- | --- | --- | --- |
@@ -112,5 +112,8 @@ Canon : 17 avril 1298 · 16h08 · révision 0fe571a131fe5932 · actualisation 20
 | PROJ-CIRC-MON-001 | Validé sous conditions · exécution différée | Trent / Caeldran / Halvek / Varek | MON-05 autorisation souveraine accordée, 6 conditions en attente, travaux démarrent en jeu seulement après validations ; aucun chantier ni ouverture. | Non attesté |
 | ETU-RENF-STRUCT-001 | Étude terminée | Autorité | Convertie en STD-RENF-STRUCT-001 actif ; aucun renforcement réel. | Non attesté |
 | EXP-STRUCT-MON-001 | En attente des profils et conditions géologiques | Trent / Caeldran / Halvek / Varek | Lot rattaché à EXP-STRUCT-001, répliques artificielles uniquement, 0 résultat. | Non attesté |
+| RECH-COH-DIM-001 | Recherche passive ouverte | Autorité de Nécropole | Mécanismes de cohésion ; ancrage inconnu, monument interface possible. Aucun essai ni manipulation. | Non attesté |
+| ATLAS-DIM-001 | Actif · ATLAS-DIM-V3-1608 | Autorité de Nécropole | Huit registres, dix dossiers identifiés, historique et signatures ; aucune réactivation. | Non attesté |
+| REG-PRIM-001 | Relevé enregistré | Autorité de Nécropole | Couche historique primitive, cotes numériques indisponibles, aucune transformation. | Non attesté |
 
 

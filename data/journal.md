@@ -1,6 +1,6 @@
 # Journal souverain
 
-Canon : 17 avril 1298 · 16h08 · révision 0fe571a131fe5932 · actualisation 2026-12-29T00:19:22+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 7a36a02279b8d5e7 · actualisation 2026-12-29T01:25:03+00:00. Lecture seule.
 
 | Dossier | Type | État | Responsable | Échéance RP | Source | Note |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -25,6 +25,11 @@ Canon : 17 avril 1298 · 16h08 · révision 0fe571a131fe5932 · actualisation 20
 | Comparaison temporalité / gravité en entraînement | Proposition | Protocole V3 préparé · activation en attente | Darius (suggestion) / Halvek | Non attesté | C23 15h30–15h37 · programmes expérimentaux | Participation volontaire, intensité progressive adaptée au niveau réel de Varek, diversité des adversaires, repos subjectif, rotations compatibles commandement, évaluation individuelle, surveillance corporelle et spirituelle, arrêt possible ; aucune progression automatique, ni activation réelle. |
 | Programme pédagogique Darius | Mission | Accepté · coordination à organiser | Darius / Varek | Non attesté | C23 15h57–15h59 | Participation occasionnelle, pas de cours commencé. |
 | Tournoi des officiers et Ilyra | Projet | Projet non activé | Rei | Non attesté | C23 16h03–16h05 | Arène envisagée, invitation non transmise. Catégories et règles à définir. |
+| STD-MEM-HIST-001 · Archivage historique | Décision | Actif | Autorité de Nécropole | Non attesté | C23 · 17 avril 1298 16h08 · MEM-ANT-001 et empreinte primitive, standards et recherche | Sept registres, cinq niveaux de fiabilité, aucune recréation de traces. |
+| STD-VEILLE-DIM-001 · Veille passive et homologie | Décision | Actif | Autorité de Nécropole | Non attesté | C23 · 17 avril 1298 16h08 · MEM-ANT-001 et empreinte primitive, standards et recherche ; C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001 | Notifications souveraines gradées, aucune émission ni ouverture/fermeture/intervention automatique. |
+| STD-PAT-PRIM-001 · Patrimoine primitif | Décision | Actif | Autorité de Nécropole | Non attesté | C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001 | Priorité sur standards ordinaires, intervention modificatrice après approbation souveraine. |
+| RECH-COH-DIM-001 · Recherche fondamentale | Projet | Recherche passive ouverte | Autorité de Nécropole | Non attesté | C23 · 17 avril 1298 16h08 · MEM-ANT-001 et empreinte primitive, standards et recherche | Ancrage non localisé et monument seulement interface possible ; aucune expérimentation réelle. |
+| ATLAS-DIM-001 · ATLAS-DIM-V3-1608 | Registre | Créé et consolidé | Autorité de Nécropole | Non attesté | C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001 ; C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608 | 10 dossiers, 7 passages historiques ; 3 connexions royales permanentes distinctes. Aucun nouveau rapport temporel ni nouvelle dimension. |
 
 
 ## Chronologie
@@ -96,5 +101,10 @@ Canon : 17 avril 1298 · 16h08 · révision 0fe571a131fe5932 · actualisation 20
 | 17 avr. 1298 · 16h08 | STD-CIRC-MORPH / STD-SURV-STRUCT | Standards actifs ; consolidation exacte MON-02, aucun mouvement. | C23 |
 | 17 avr. 1298 · 16h08 | MON-03 / MON-04 | Plan du Grand Carrefour arrêté, 5 nouveaux standards actifs et EXP-STRUCT étendu ; aucune autorisation de travaux, aucun essai terminé. | C23 |
 | 17 avr. 1298 · 16h08 | MON-05 · Autorisation souveraine | Exécution différée accordée, six conditions en attente, aucune nouvelle infrastructure et aucun temps RP. | C23 |
+| 17 avr. 1298 · 16h08 | Catégories 15, 24 et 20 · consultations approfondies | Mémoire historique, intégrité/résilience et observation/veille : 6 requêtes sans modification ; vacance 1 842 ans internes et rapport naturel ×8, ancrage inconnu. | C23 |
+| 17 avr. 1298 · 16h08 | MEM-ANT-001 · EMPR-ANT-001 · archivage et veille | Sept vestiges pré-Maeris, empreinte historique découverte le 2 avril 22h31 ; STD-MEM-HIST et STD-VEILLE-DIM actifs, RECH-COH ouverte, aucune nouvelle dimension/homologie. | C23 |
+| 17 avr. 1298 · 16h08 | AUD-EMPR · REG-PRIM · STD-PAT · ATLAS-DIM | Maeris morte liée consciente, autorité nécromantique assimilée par Rei ; couche primitive enregistrée, patrimoine protégé et veille homologie intégrée. Atlas dimensionnel historique créé, aucune connexion nouvelle. | C23 |
+| 17 avr. 1298 · 16h08 | ATLAS-DIM-V3-1608 · AUD-DIM-SIG/COMP/TEMP | 10 dossiers, 7 portails d’expédition, 6 ancrages, 7 repères particuliers non exhaustifs ; 5 rapports manquants demeurent inconnus, aucune fusion de dossiers ni modification temporelle. | C23 |
+| 17 avr. 1298 · 16h08 | AUD-ANC-ORG-001 · ancrages organiques et étendue des mondes | Six dossiers ANC-001 à 006 ; fonction actuelle non détectée, trois hypothèses ouvertes, correction générale sur petite taille possible des mondes et neuf champs d’étendue. Aucune nouvelle capacité, ouverture ou expérience. | C23 |
 
 

@@ -1,6 +1,6 @@
 # Historique des modifications
 
-Canon : 17 avril 1298 · 16h08 · révision 0fe571a131fe5932 · actualisation 2026-12-29T00:19:22+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 7a36a02279b8d5e7 · actualisation 2026-12-29T01:25:03+00:00. Lecture seule.
 
 | Date RP | Version | Événement | Type |
 | --- | --- | --- | --- |
@@ -28,6 +28,7 @@ Canon : 17 avril 1298 · 16h08 · révision 0fe571a131fe5932 · actualisation 20
 | 17 avril 1298 · 16h08 | 22 | REG-CART-001 C23-1608-ARCH-01, 1 476 fiches reprises sans doublement des 193 références antérieures, ouvertures, niveaux, fondations, routes, galeries, conduites, maquettes GLB et contrôle de 181 zones. Les 11 identifiants V1–V11 désignent à la fois un objet de plan et un axe, non deux infrastructures. Aucune modification physique ni consommation, Liens inchangés. | Relevé canonique documentaire MJ |
 | 17 avril 1298 · 16h08 | 23 | AUD-MORPH/SOUT partiels, REG-FONC actif, transfert exécuté 020/021 sur R1-005/R1-015, protections 250/500m, REG-MORPH et REG-PORTANCE actifs, EXP-STRUCT activé sous conditions. Aucun temps/mana ni nouvelle liaison ; sources terrain/architecture originales conservées en instantanés, données actuelles superposées. Annexe documentaire : 36 paroles et engagements sourcés, sans créer ni modifier une promesse RP. | Validation MJ et changement physique confirmé (portails seulement) |
 | 17 avril 1298 · 16h08 | 24 | MON-02 exact : quatre zones mises à jour sans déplacement ; MON-03/04 boulevard monumental prévisualisé (plan finalisé), 5 standards permanents, EXP-STRUCT élargi, zéro chantier, aucun résultat de portance. 89+3 passages/4 878 Liens/mana 285/285 inchangés. MON-05 : autorisation souveraine conditionnelle du plan, six conditions non validées, aucun chantier ni ouverture. | Validation MJ · standards et projet non construit |
+| 17 avril 1298 · 16h08 | 25 | C23 post-MON05 : mémoire/intégrité/observation approfondies, EMPR-ANT-001 et REG-PRIM-001, 3 standards actifs (veille mise à jour), Maeris morte liée consciente déjà comptée, 1 seule autorité nécromantique. ATLAS-DIM-V3-1608 : 10 dossiers canoniques, 7 passages historiques, 6 ancrages, 7 repères non exhaustifs, 5 rapports non établis. 4 878 Liens, 89+3 passages, 285/285 mana et heure inchangés ; aucune ouverture, modification physique, temporelle ou expérimentation réelle. ; AUD-ANC-ORG-001 : six ancrages organiques ANC-001..006 enrichis, fonction actuelle non détectée, trois hypothèses ouvertes, petits mondes de portail et neuf champs d’étendue (inconnues si non attestées), aucun nouveau Lien ni résultat expérimental. Audit documentaire balises : 62 dossiers individuels (24 dernière activité attestée, 30 historiques/incertains, 4 éteints/détruits, 2 déplacés/récupérés, 2 projets), 6 lots non additifs. C23 confirme une balise orque non nommée, identité non résolue ; aucun déplacement, transit, ouverture ni coût. | Validation MJ · registres et standards, sans modification physique |
 
 | Date RP | Registre militaire |
 | --- | --- |
@@ -42,5 +43,7 @@ Canon : 17 avril 1298 · 16h08 · révision 0fe571a131fe5932 · actualisation 20
 | 17 avril 1298 · 14h08 — consolidation documentaire | 332 lignes de ventilation vérifiées, 11 dossiers ; solde 4 878 inchangé. Trois Crocs bases 1305/1137 et planchers ; Kaelrathie corrections Borsan/Rastan ; Wyvernes 9 (6C/3D), mission terminée. |
 | 17 avril 1298 · 15h30 | 4 878 Liens actifs confirmés ; aucun nouveau coefficient militaire activé ni sujet réel engagé. Aucune promotion ou nouvelle affectation. |
 | 17 avril 1298 · 16h08 | Varek C / Draeven S confirmés (15h35). Protocole préparatoire V3, aucun entraînement réel ni changement de rang ou solde. Les géants toujours aux Confins. |
+| 17 avril 1298 · 16h08 | Clarification MJ Maeris : un seul Lien déjà compté, conscience confirmée et ancienne souveraineté nécromantique assimilée par Rei ; rang non attesté. Aucun mouvement d’effectifs. |
+| 17 avril 1298 · 16h08 | AUD-ANC-ORG-001 : six anciens ancrages liés préexistants, fonction actuelle non détectée. Aucun nouveau Lien, rang ni aptitude. |
 
 

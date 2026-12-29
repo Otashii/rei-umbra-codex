@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "0fe571a131fe5932",
-  "codex_version": "24",
-  "updated_at_utc": "2026-12-29T00:19:22+00:00",
+  "revision": "7a36a02279b8d5e7",
+  "codex_version": "25",
+  "updated_at_utc": "2026-12-29T01:25:03+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
@@ -11,7 +11,11 @@
     "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.",
     "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif.",
     "Essais militaires uniquement dans la parcelle Entraînement, pas dans les parcelles Citadelle, Sauvage et Terrain de jeu ; circulation et résidence des unités permises selon accès.",
-    "Les coordonnées de seuils de référentiels différents ne sont ni comparables ni reliées par une distance physique. Les protections ne modifient pas les permissions ni le gabarit ; aucune maîtrise territoriale extérieure."
+    "Les coordonnées de seuils de référentiels différents ne sont ni comparables ni reliées par une distance physique. Les protections ne modifient pas les permissions ni le gabarit ; aucune maîtrise territoriale extérieure.",
+    "Les trois portails interdimensionnels permanents restent C1–C3 ; un repère/signature ou ancien passage ne prouve pas une connexion ouverte.",
+    "Les rapports temporels inconnus ne valent pas synchronisation ×1. Les hypothèses sur la cohésion, les origines et les homologies restent non démontrées.",
+    "Les consultations HRP après MON-05 n’ont activé aucune stase réelle, aucun changement de temporalité, aucun déplacement ni réactivation de portail.",
+    "Les mondes de portail explorés sont généralement relativement modestes, non nécessairement planétaires ; étendue réelle inconnue sans mesures, fermeture de passage distincte de disparition du monde."
   ],
   "registry": {
     "schema_version": 1,
@@ -204,7 +208,7 @@
       },
       {
         "id": "DIP-NHAR-MAERIS",
-        "name": "Souveraineté de Maeris et reconstruction de Nhar-Kel",
+        "name": "Délégation territoriale de Maeris et reconstruction de Nhar-Kel",
         "type": "Accord de gouvernance",
         "status": "actif",
         "date": "16 avril 1298 · 11h53–11h56",
@@ -219,7 +223,7 @@
           "Vaelor",
           "Narziel"
         ],
-        "summary": "Maeris accepte la réhabilitation de Nhar-Kel et reçoit pleine responsabilité territoriale et administrative : patrimoine, reconstruction et développement. Coordination de la défense avec Varek/Korr ; aucune modification de l’autorité nécromantique ou des affectations militaires existantes. Rei s’interdit d’imposer ses troupes sur ce territoire.",
+        "summary": "Maeris accepte la réhabilitation de Nhar-Kel et reçoit pleine responsabilité territoriale et administrative : patrimoine, reconstruction et développement. Coordination de la défense avec Varek/Korr ; aucune modification de l’autorité nécromantique ou des affectations militaires existantes. Rei s’interdit d’imposer ses troupes sur ce territoire. Clarification C23 : Maeris morte liée consciente ; ancienne souveraineté nécromantique assimilée par Rei. Responsabilité territoriale administrative existante non annulée.",
         "pending": [
           {
             "action": "Inventorier bâtiments, infrastructures, ressources et terres ; consulter les anciens soldats conscients.",

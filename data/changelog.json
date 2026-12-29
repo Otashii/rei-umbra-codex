@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "0fe571a131fe5932",
-  "codex_version": "24",
-  "updated_at_utc": "2026-12-29T00:19:22+00:00",
+  "revision": "7a36a02279b8d5e7",
+  "codex_version": "25",
+  "updated_at_utc": "2026-12-29T01:25:03+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
@@ -11,7 +11,11 @@
     "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.",
     "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif.",
     "Essais militaires uniquement dans la parcelle Entraînement, pas dans les parcelles Citadelle, Sauvage et Terrain de jeu ; circulation et résidence des unités permises selon accès.",
-    "Les coordonnées de seuils de référentiels différents ne sont ni comparables ni reliées par une distance physique. Les protections ne modifient pas les permissions ni le gabarit ; aucune maîtrise territoriale extérieure."
+    "Les coordonnées de seuils de référentiels différents ne sont ni comparables ni reliées par une distance physique. Les protections ne modifient pas les permissions ni le gabarit ; aucune maîtrise territoriale extérieure.",
+    "Les trois portails interdimensionnels permanents restent C1–C3 ; un repère/signature ou ancien passage ne prouve pas une connexion ouverte.",
+    "Les rapports temporels inconnus ne valent pas synchronisation ×1. Les hypothèses sur la cohésion, les origines et les homologies restent non démontrées.",
+    "Les consultations HRP après MON-05 n’ont activé aucune stase réelle, aucun changement de temporalité, aucun déplacement ni réactivation de portail.",
+    "Les mondes de portail explorés sont généralement relativement modestes, non nécessairement planétaires ; étendue réelle inconnue sans mesures, fermeture de passage distincte de disparition du monde."
   ],
   "changes": [
     {
@@ -157,6 +161,12 @@
       "version": "24",
       "event": "MON-02 exact : quatre zones mises à jour sans déplacement ; MON-03/04 boulevard monumental prévisualisé (plan finalisé), 5 standards permanents, EXP-STRUCT élargi, zéro chantier, aucun résultat de portance. 89+3 passages/4 878 Liens/mana 285/285 inchangés. MON-05 : autorisation souveraine conditionnelle du plan, six conditions non validées, aucun chantier ni ouverture.",
       "type": "Validation MJ · standards et projet non construit"
+    },
+    {
+      "date_rp": "17 avril 1298 · 16h08",
+      "event": "C23 post-MON05 : mémoire/intégrité/observation approfondies, EMPR-ANT-001 et REG-PRIM-001, 3 standards actifs (veille mise à jour), Maeris morte liée consciente déjà comptée, 1 seule autorité nécromantique. ATLAS-DIM-V3-1608 : 10 dossiers canoniques, 7 passages historiques, 6 ancrages, 7 repères non exhaustifs, 5 rapports non établis. 4 878 Liens, 89+3 passages, 285/285 mana et heure inchangés ; aucune ouverture, modification physique, temporelle ou expérimentation réelle. ; AUD-ANC-ORG-001 : six ancrages organiques ANC-001..006 enrichis, fonction actuelle non détectée, trois hypothèses ouvertes, petits mondes de portail et neuf champs d’étendue (inconnues si non attestées), aucun nouveau Lien ni résultat expérimental. Audit documentaire balises : 62 dossiers individuels (24 dernière activité attestée, 30 historiques/incertains, 4 éteints/détruits, 2 déplacés/récupérés, 2 projets), 6 lots non additifs. C23 confirme une balise orque non nommée, identité non résolue ; aucun déplacement, transit, ouverture ni coût.",
+      "type": "Validation MJ · registres et standards, sans modification physique",
+      "version": "25"
     }
   ],
   "military_updates": [
@@ -203,6 +213,14 @@
     [
       "17 avril 1298 · 16h08",
       "Varek C / Draeven S confirmés (15h35). Protocole préparatoire V3, aucun entraînement réel ni changement de rang ou solde. Les géants toujours aux Confins."
+    ],
+    [
+      "17 avril 1298 · 16h08",
+      "Clarification MJ Maeris : un seul Lien déjà compté, conscience confirmée et ancienne souveraineté nécromantique assimilée par Rei ; rang non attesté. Aucun mouvement d’effectifs."
+    ],
+    [
+      "17 avril 1298 · 16h08",
+      "AUD-ANC-ORG-001 : six anciens ancrages liés préexistants, fonction actuelle non détectée. Aucun nouveau Lien, rang ni aptitude."
     ]
   ]
 }

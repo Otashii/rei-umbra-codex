@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "0fe571a131fe5932",
-  "codex_version": "24",
-  "updated_at_utc": "2026-12-29T00:19:22+00:00",
+  "revision": "7a36a02279b8d5e7",
+  "codex_version": "25",
+  "updated_at_utc": "2026-12-29T01:25:03+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
@@ -11,7 +11,11 @@
     "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.",
     "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif.",
     "Essais militaires uniquement dans la parcelle Entraînement, pas dans les parcelles Citadelle, Sauvage et Terrain de jeu ; circulation et résidence des unités permises selon accès.",
-    "Les coordonnées de seuils de référentiels différents ne sont ni comparables ni reliées par une distance physique. Les protections ne modifient pas les permissions ni le gabarit ; aucune maîtrise territoriale extérieure."
+    "Les coordonnées de seuils de référentiels différents ne sont ni comparables ni reliées par une distance physique. Les protections ne modifient pas les permissions ni le gabarit ; aucune maîtrise territoriale extérieure.",
+    "Les trois portails interdimensionnels permanents restent C1–C3 ; un repère/signature ou ancien passage ne prouve pas une connexion ouverte.",
+    "Les rapports temporels inconnus ne valent pas synchronisation ×1. Les hypothèses sur la cohésion, les origines et les homologies restent non démontrées.",
+    "Les consultations HRP après MON-05 n’ont activé aucune stase réelle, aucun changement de temporalité, aucun déplacement ni réactivation de portail.",
+    "Les mondes de portail explorés sont généralement relativement modestes, non nécessairement planétaires ; étendue réelle inconnue sans mesures, fermeture de passage distincte de disparition du monde."
   ],
   "total_active": 4878,
   "record_count": 4373,
@@ -166,11 +170,13 @@
       "grade": "Générale",
       "army": "Armée de Nhar-Kel",
       "unit": "Commandement",
-      "detail": "",
+      "detail": "Morte liée consciente ; ancienne autorité nécromantique assimilée par Rei. Identité, connaissances et capacités magiques personnelles conservées. Rang non attesté ; déjà comptée dans 65 Liens de Nhar-Kel.",
       "id": "",
       "source": "named",
       "date": "TXT 21 · 14 avril 1298",
-      "conscience": "Confirmée"
+      "conscience": "Confirmée",
+      "authority_source": "C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001",
+      "sovereign_authority": "Assimilée par Rei ; aucune autorité nécromantique indépendante"
     },
     {
       "name": "Narziel (Vharos)",
@@ -178,11 +184,12 @@
       "grade": "Commandant",
       "army": "Armée de Nhar-Kel",
       "unit": "Commandement",
-      "detail": "Transféré de Bahamut ; pas de nouveau Lien.",
+      "detail": "Transféré de Bahamut ; pas de nouveau Lien. Ancien ancrage organique attesté ; fonction active interrompue, capacité de redevenir ancrage non démontrée (AUD-ANC-ORG-001).",
       "id": "",
       "source": "nhar",
       "date": "TXT 21 · 14 avril 1298",
-      "conscience": "Confirmée"
+      "conscience": "Confirmée",
+      "anchor_audit_source": "C23 · 17 avril 1298 16h08 · AUD-ANC-ORG-001 · analyse non invasive des six ancrages historiques et correction d’étendue"
     },
     {
       "name": "Gorvakh",
@@ -358,11 +365,12 @@
       "grade": "Maître des Cercles",
       "army": "Sept Cercles",
       "unit": "Grands rituels",
-      "detail": "",
+      "detail": "Ancien ancrage organique attesté ; fonction active interrompue, capacité de redevenir ancrage non démontrée (AUD-ANC-ORG-001).",
       "id": "",
       "source": "named",
       "date": "TXT 21 · 14 avril 1298",
-      "conscience": "Confirmée"
+      "conscience": "Confirmée",
+      "anchor_audit_source": "C23 · 17 avril 1298 16h08 · AUD-ANC-ORG-001 · analyse non invasive des six ancrages historiques et correction d’étendue"
     },
     {
       "name": "Nargul",
@@ -859,11 +867,12 @@
       "grade": "Non attribué",
       "army": "Formations historiques",
       "unit": "Escouade Bahamut",
-      "detail": "Dernier rang attesté dans les sources historiques ; conscience non déduite.",
+      "detail": "Dernier rang attesté dans les sources historiques ; conscience non déduite. Ancien ancrage organique attesté ; fonction active interrompue, capacité de redevenir ancrage non démontrée (AUD-ANC-ORG-001).",
       "id": "",
       "source": "v11",
       "date": "1 avril 1298",
-      "conscience": "Non renseignée"
+      "conscience": "Non renseignée",
+      "anchor_audit_source": "C23 · 17 avril 1298 16h08 · AUD-ANC-ORG-001 · analyse non invasive des six ancrages historiques et correction d’étendue"
     },
     {
       "name": "Belial",
@@ -871,11 +880,12 @@
       "grade": "Non attribué",
       "army": "Formations historiques",
       "unit": "Escouade Bahamut",
-      "detail": "Dernier rang attesté dans les sources historiques ; conscience non déduite.",
+      "detail": "Dernier rang attesté dans les sources historiques ; conscience non déduite. Ancien ancrage organique attesté ; fonction active interrompue, capacité de redevenir ancrage non démontrée (AUD-ANC-ORG-001).",
       "id": "",
       "source": "v11",
       "date": "1 avril 1298",
-      "conscience": "Non renseignée"
+      "conscience": "Non renseignée",
+      "anchor_audit_source": "C23 · 17 avril 1298 16h08 · AUD-ANC-ORG-001 · analyse non invasive des six ancrages historiques et correction d’étendue"
     },
     {
       "name": "Bastion",

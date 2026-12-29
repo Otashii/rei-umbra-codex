@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "0fe571a131fe5932",
-  "codex_version": "24",
-  "updated_at_utc": "2026-12-29T00:19:22+00:00",
+  "revision": "7a36a02279b8d5e7",
+  "codex_version": "25",
+  "updated_at_utc": "2026-12-29T01:25:03+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
@@ -11,18 +11,22 @@
     "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.",
     "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif.",
     "Essais militaires uniquement dans la parcelle Entraînement, pas dans les parcelles Citadelle, Sauvage et Terrain de jeu ; circulation et résidence des unités permises selon accès.",
-    "Les coordonnées de seuils de référentiels différents ne sont ni comparables ni reliées par une distance physique. Les protections ne modifient pas les permissions ni le gabarit ; aucune maîtrise territoriale extérieure."
+    "Les coordonnées de seuils de référentiels différents ne sont ni comparables ni reliées par une distance physique. Les protections ne modifient pas les permissions ni le gabarit ; aucune maîtrise territoriale extérieure.",
+    "Les trois portails interdimensionnels permanents restent C1–C3 ; un repère/signature ou ancien passage ne prouve pas une connexion ouverte.",
+    "Les rapports temporels inconnus ne valent pas synchronisation ×1. Les hypothèses sur la cohésion, les origines et les homologies restent non démontrées.",
+    "Les consultations HRP après MON-05 n’ont activé aucune stase réelle, aucun changement de temporalité, aucun déplacement ni réactivation de portail.",
+    "Les mondes de portail explorés sont généralement relativement modestes, non nécessairement planétaires ; étendue réelle inconnue sans mesures, fermeture de passage distincte de disparition du monde."
   ],
   "registry": {
     "schema_version": 1,
-    "source_note": "Atlas documentaire non exhaustif. Les coordonnées du graphe constituent une mise en page, jamais une cosmographie. Les informations sont issues de scènes jouées et de témoignages accessibles au joueur, et ne valent pas connaissance universelle des PNJ. Les identifiants DIM/PORT/DIP/PEUP sont des clés documentaires de ce registre, pas des identifiants magiques inventés.",
+    "source_note": "Atlas documentaire consolidé : dix dossiers DIM-001..010 attestés au C23, alias des clés documentaires antérieures maintenus ; d’autres origines rapportées ou non résolues restent conservées sans preuve d’indépendance. Signature dimensionnelle ≠ signature d’un portail ≠ balise ≠ connexion ouverte. Les coordonnées graphiques sont une mise en page, jamais une cosmographie. Aucune nouvelle connexion ou modification temporelle.",
     "worlds": [
       {
         "id": "DIM-NECROPOLE",
         "name": "Nécropole",
         "status": "exploré",
         "type": "Domaine souverain",
-        "summary": "Domaine de Rei Umbra et ancienne souveraineté de Maeris. Citadelle, parcelles et infrastructures aménagées par l'Autorité.",
+        "summary": "Domaine de Rei Umbra, unique souverain nécromantique actuel ; Maeris ancienne souveraine devenue morte liée consciente, autorité assimilée. Quatre parcelles, 40 000 km² aménagés.",
         "places": [
           "Citadelle royale",
           "Parcelle Citadelle",
@@ -35,8 +39,30 @@
           "Maeris",
           "Serya Vael’Shir"
         ],
-        "time": "Référentiel Aetharis actif ; les secteurs à modulation temporelle sont distincts.",
-        "source": "C22 16 avr. 20h51 ; C23 17 avr."
+        "time": "Actuel ×1 ; naturel ×8 (192 h / 24 h Aetharis). Ne pas généraliser aux secteurs modulés.",
+        "source": "C22 16 avr. 20h51 ; C23 17 avr. ; C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+        "canonical_id": "DIM-002",
+        "signature": "Confirmée",
+        "royal_access": "Permanent",
+        "time_ratio": 1,
+        "time_ratio_natural": 8,
+        "extent": {
+          "horizontal_extent": null,
+          "vertical_extent": null,
+          "explored_area": null,
+          "total_area": null,
+          "physical_boundaries": null,
+          "dimensional_boundaries": null,
+          "spatial_geometry": null,
+          "environmental_autonomy": null,
+          "portal_dependence": "Persistance autonome historiquement confirmée sans souverain actif ; dépendance aux portails non démontrée.",
+          "status": "40 000 km² aménagés ; étendue totale inconnue",
+          "developed_area_km2": 40000,
+          "developed_horizontal_m": [
+            400000,
+            100000
+          ]
+        }
       },
       {
         "id": "DIM-AETHARIS",
@@ -54,8 +80,24 @@
         "people": [
           "Humains et peuples d’Aetharis"
         ],
-        "time": "Référentiel de comparaison : 1 h.",
-        "source": "TXT14–15 liste des huit puissances ; C22 16 avr. 15h51 et 20h51"
+        "time": "Référence ×1 : 24 h / 24 h Aetharis.",
+        "source": "TXT14–15 liste des huit puissances ; C22 16 avr. 15h51 et 20h51 ; C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+        "canonical_id": "DIM-001",
+        "signature": "Confirmée",
+        "royal_access": "Éprouvé",
+        "time_ratio": 1,
+        "extent": {
+          "horizontal_extent": null,
+          "vertical_extent": null,
+          "explored_area": null,
+          "total_area": null,
+          "physical_boundaries": null,
+          "dimensional_boundaries": null,
+          "spatial_geometry": null,
+          "environmental_autonomy": null,
+          "portal_dependence": null,
+          "status": "Étendue totale non attestée dans cet audit"
+        }
       },
       {
         "id": "DIM-KAELRATH",
@@ -74,8 +116,24 @@
           "Kareth Voss",
           "Azravel Tharn"
         ],
-        "time": "19 min 30 s pour 1 h d’Aetharis, rapport retenu au C22.",
-        "source": "TXT16–19 rapport à Althéon ; C20 12 avr. 13h35 ; C22 16 avr. 15h51"
+        "time": "×0,325 : 7 h 48 / 24 h Aetharis (19 min 30 s par heure).",
+        "source": "TXT16–19 rapport à Althéon ; C20 12 avr. 13h35 ; C22 16 avr. 15h51 ; C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+        "canonical_id": "DIM-008",
+        "signature": "Confirmée",
+        "royal_access": "À consolider",
+        "time_ratio": 0.325,
+        "extent": {
+          "horizontal_extent": null,
+          "vertical_extent": null,
+          "explored_area": null,
+          "total_area": null,
+          "physical_boundaries": null,
+          "dimensional_boundaries": null,
+          "spatial_geometry": null,
+          "environmental_autonomy": null,
+          "portal_dependence": null,
+          "status": "Monde d’expédition ; étendue physique à instruire, ne pas présumer un monde planétaire."
+        }
       },
       {
         "id": "DIM-NHAR-KEL",
@@ -90,8 +148,24 @@
           "Maeris",
           "Caeldran"
         ],
-        "time": "4 h pour 1 h d’Aetharis, rapport retenu au C22.",
-        "source": "C21 ; C22 16 avr. 15h51, 20h51 et 21h31"
+        "time": "×4 : 96 h / 24 h Aetharis.",
+        "source": "C21 ; C22 16 avr. 15h51, 20h51 et 21h31 ; C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+        "canonical_id": "DIM-005",
+        "signature": "Confirmée",
+        "royal_access": "Éprouvé",
+        "time_ratio": 4,
+        "extent": {
+          "horizontal_extent": null,
+          "vertical_extent": null,
+          "explored_area": null,
+          "total_area": null,
+          "physical_boundaries": null,
+          "dimensional_boundaries": null,
+          "spatial_geometry": null,
+          "environmental_autonomy": null,
+          "portal_dependence": null,
+          "status": "Monde d’expédition ; étendue physique à instruire, ne pas présumer un monde planétaire."
+        }
       },
       {
         "id": "DIM-THAR-VEYR",
@@ -109,15 +183,31 @@
           "Défenseurs de Thar-Veyr",
           "Atlas (colosse lié)"
         ],
-        "time": "Référentiel incomplet, indisponible à la consultation du C22 20h51 ; estimations historiques distinctes.",
-        "source": "C21 14 avr. 02h05 et 14h30 ; C22 16 avr. 20h51"
+        "time": "×6 : 144 h / 24 h Aetharis, rapport confirmé par consultation C23.",
+        "source": "C21 14 avr. 02h05 et 14h30 ; C22 16 avr. 20h51 ; C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+        "canonical_id": "DIM-009",
+        "signature": "Confirmée",
+        "royal_access": "Éprouvé historiquement",
+        "time_ratio": 6,
+        "extent": {
+          "horizontal_extent": null,
+          "vertical_extent": null,
+          "explored_area": null,
+          "total_area": null,
+          "physical_boundaries": null,
+          "dimensional_boundaries": null,
+          "spatial_geometry": null,
+          "environmental_autonomy": null,
+          "portal_dependence": null,
+          "status": "Monde d’expédition ; étendue physique à instruire, ne pas présumer un monde planétaire."
+        }
       },
       {
         "id": "DIM-ORC",
         "name": "Monde orc (nom non attesté)",
         "status": "exploré",
         "type": "Monde des Trois Crocs",
-        "summary": "Domaine des Trois Crocs et théâtre des campagnes de Varkhen et du Sanctuaire. Portail A de Veyl fermé le 5 février 1298 à 03h11 ; cela n’implique pas la disparition du monde.",
+        "summary": "Domaine des Trois Crocs et théâtre des campagnes de Varkhen et du Sanctuaire. Portail A de Veyl fermé le 5 février 1298 à 03h11 ; cela n’implique pas la disparition du monde. Retour royal éprouvé et balise dimensionnelle attestée ; pas de quatrième portail permanent actuel.",
         "places": [
           "Varkhen",
           "Sanctuaire",
@@ -129,8 +219,24 @@
           "Varkhen",
           "Vor’Ghar"
         ],
-        "time": "Non attesté dans ce registre.",
-        "source": "TXT09–11 récit du domaine des Trois Crocs ; TXT12–13 5 fév. 03h11"
+        "time": "Non établi ; mesures indépendantes nécessaires.",
+        "source": "TXT09–11 récit du domaine des Trois Crocs ; TXT12–13 5 fév. 03h11 ; C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+        "canonical_id": "DIM-007",
+        "signature": "Confirmée",
+        "royal_access": "Éprouvé",
+        "time_ratio": null,
+        "extent": {
+          "horizontal_extent": null,
+          "vertical_extent": null,
+          "explored_area": null,
+          "total_area": null,
+          "physical_boundaries": null,
+          "dimensional_boundaries": null,
+          "spatial_geometry": null,
+          "environmental_autonomy": null,
+          "portal_dependence": null,
+          "status": "Monde d’expédition ; étendue physique à instruire, ne pas présumer un monde planétaire."
+        }
       },
       {
         "id": "DIM-NARETH",
@@ -141,7 +247,19 @@
         "places": [],
         "people": [],
         "time": "Non attesté.",
-        "source": "TXT14–15 interrogatoire de Varesh Dalkor ; TXT16–19 rapport à Althéon"
+        "source": "TXT14–15 interrogatoire de Varesh Dalkor ; TXT16–19 rapport à Althéon",
+        "extent": {
+          "horizontal_extent": null,
+          "vertical_extent": null,
+          "explored_area": null,
+          "total_area": null,
+          "physical_boundaries": null,
+          "dimensional_boundaries": null,
+          "spatial_geometry": null,
+          "environmental_autonomy": null,
+          "portal_dependence": null,
+          "status": "Étendue totale non attestée dans cet audit"
+        }
       },
       {
         "id": "DIM-VELKORA",
@@ -152,7 +270,19 @@
         "places": [],
         "people": [],
         "time": "Non attesté.",
-        "source": "TXT14–15 / TXT16–19 rapport à Althéon"
+        "source": "TXT14–15 / TXT16–19 rapport à Althéon",
+        "extent": {
+          "horizontal_extent": null,
+          "vertical_extent": null,
+          "explored_area": null,
+          "total_area": null,
+          "physical_boundaries": null,
+          "dimensional_boundaries": null,
+          "spatial_geometry": null,
+          "environmental_autonomy": null,
+          "portal_dependence": null,
+          "status": "Étendue totale non attestée dans cet audit"
+        }
       },
       {
         "id": "DIM-OSSANDOR",
@@ -163,7 +293,19 @@
         "places": [],
         "people": [],
         "time": "Non attesté.",
-        "source": "TXT14–15 / TXT16–19 rapport à Althéon"
+        "source": "TXT14–15 / TXT16–19 rapport à Althéon",
+        "extent": {
+          "horizontal_extent": null,
+          "vertical_extent": null,
+          "explored_area": null,
+          "total_area": null,
+          "physical_boundaries": null,
+          "dimensional_boundaries": null,
+          "spatial_geometry": null,
+          "environmental_autonomy": null,
+          "portal_dependence": null,
+          "status": "Étendue totale non attestée dans cet audit"
+        }
       },
       {
         "id": "DIM-SARTHAK",
@@ -176,8 +318,24 @@
           "Sarthak",
           "Tessari (origine dimensionnelle précise non attestée)"
         ],
-        "time": "Non attesté.",
-        "source": "C21 14 avr. 02h05, 14h58"
+        "time": "Non établi ; mesures indépendantes nécessaires.",
+        "source": "C21 14 avr. 02h05, 14h58 ; C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+        "canonical_id": "DIM-010",
+        "signature": "Documentée",
+        "royal_access": "Non validé",
+        "time_ratio": null,
+        "extent": {
+          "horizontal_extent": null,
+          "vertical_extent": null,
+          "explored_area": null,
+          "total_area": null,
+          "physical_boundaries": null,
+          "dimensional_boundaries": null,
+          "spatial_geometry": null,
+          "environmental_autonomy": null,
+          "portal_dependence": null,
+          "status": "Étendue totale non attestée dans cet audit"
+        }
       },
       {
         "id": "DIM-INCONNU-BISCUIT",
@@ -190,7 +348,19 @@
           "Biscuit"
         ],
         "time": "Non attesté.",
-        "source": "TXT16–19 18h26, registre Biscuit"
+        "source": "TXT16–19 18h26, registre Biscuit",
+        "extent": {
+          "horizontal_extent": null,
+          "vertical_extent": null,
+          "explored_area": null,
+          "total_area": null,
+          "physical_boundaries": null,
+          "dimensional_boundaries": null,
+          "spatial_geometry": null,
+          "environmental_autonomy": null,
+          "portal_dependence": null,
+          "status": "Étendue totale non attestée dans cet audit"
+        }
       },
       {
         "id": "DIM-INCONNU-CONFINS",
@@ -201,7 +371,100 @@
         "places": [],
         "people": [],
         "time": "Non attesté.",
-        "source": "C21 15 avril 09h34–09h38 ; C22 15 avril 17h10"
+        "source": "C21 15 avril 09h34–09h38 ; C22 15 avril 17h10",
+        "extent": {
+          "horizontal_extent": null,
+          "vertical_extent": null,
+          "explored_area": null,
+          "total_area": null,
+          "physical_boundaries": null,
+          "dimensional_boundaries": null,
+          "spatial_geometry": null,
+          "environmental_autonomy": null,
+          "portal_dependence": null,
+          "status": "Étendue totale non attestée dans cet audit"
+        }
+      },
+      {
+        "id": "DIM-ROCHE-NOIRE",
+        "name": "Monde de Roche-Noire",
+        "status": "exploré",
+        "type": "Destination d’expédition historique",
+        "places": [],
+        "people": [],
+        "summary": "Portail historique Roche-Noire E réévalué D, fermé ; signature conservée, ouverture royale non éprouvée.",
+        "time": "Non établi ; mesures indépendantes nécessaires.",
+        "source": "C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+        "canonical_id": "DIM-003",
+        "signature": "Conservée",
+        "royal_access": "À expérimenter",
+        "time_ratio": null,
+        "extent": {
+          "horizontal_extent": null,
+          "vertical_extent": null,
+          "explored_area": null,
+          "total_area": null,
+          "physical_boundaries": null,
+          "dimensional_boundaries": null,
+          "spatial_geometry": null,
+          "environmental_autonomy": null,
+          "portal_dependence": null,
+          "status": "Monde d’expédition ; étendue physique à instruire, ne pas présumer un monde planétaire."
+        }
+      },
+      {
+        "id": "DIM-BAHAMUT",
+        "name": "Monde de Bahamut",
+        "status": "exploré",
+        "type": "Destination d’expédition historique",
+        "places": [],
+        "people": [],
+        "summary": "Portail historique Meroval B, fermé ; signature conservée, point d’arrivée stable non validé.",
+        "time": "Non établi ; mesures indépendantes nécessaires.",
+        "source": "C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+        "canonical_id": "DIM-004",
+        "signature": "Conservée",
+        "royal_access": "À expérimenter",
+        "time_ratio": null,
+        "extent": {
+          "horizontal_extent": null,
+          "vertical_extent": null,
+          "explored_area": null,
+          "total_area": null,
+          "physical_boundaries": null,
+          "dimensional_boundaries": null,
+          "spatial_geometry": null,
+          "environmental_autonomy": null,
+          "portal_dependence": null,
+          "status": "Monde d’expédition ; étendue physique à instruire, ne pas présumer un monde planétaire."
+        }
+      },
+      {
+        "id": "DIM-BELIAL",
+        "name": "Monde de Belial",
+        "status": "exploré",
+        "type": "Destination d’expédition historique",
+        "places": [],
+        "people": [],
+        "summary": "Portail historique de l’ancienne carrière D, fermé ; signature conservée, coordonnées d’arrivée insuffisantes.",
+        "time": "Non établi ; mesures indépendantes nécessaires.",
+        "source": "C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+        "canonical_id": "DIM-006",
+        "signature": "Conservée",
+        "royal_access": "À expérimenter",
+        "time_ratio": null,
+        "extent": {
+          "horizontal_extent": null,
+          "vertical_extent": null,
+          "explored_area": null,
+          "total_area": null,
+          "physical_boundaries": null,
+          "dimensional_boundaries": null,
+          "spatial_geometry": null,
+          "environmental_autonomy": null,
+          "portal_dependence": null,
+          "status": "Monde d’expédition ; étendue physique à instruire, ne pas présumer un monde planétaire."
+        }
       }
     ],
     "portals": [
@@ -245,8 +508,15 @@
         "destination": "Veyl ↔ monde orc",
         "type": "naturel",
         "status": "fermé",
-        "summary": "Rang A. Fermeture constatée depuis les deux mondes le 5 fév. 1298 à 03h11. Aucun passage résiduel attesté.",
-        "source": "TXT12–13 5 fév. 03h11"
+        "summary": "Rang A. Fermeture constatée depuis les deux mondes le 5 fév. 1298 à 03h11. Aucun passage résiduel attesté. Signature conservée, accès royal orc éprouvé (non permanent actuel).",
+        "source": "TXT12–13 5 fév. 03h11 ; C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+        "signature": "Conservée",
+        "historical_rank": "A",
+        "anchor": "Vor’Ghar",
+        "anchor_rank": "A",
+        "historical_expedition": true,
+        "anchor_id": "ANC-005",
+        "historical_rank_final": "A"
       },
       {
         "id": "PORT-MENHAREL",
@@ -255,8 +525,15 @@
         "destination": "Menharel · Sylvaris ↔ Dominion",
         "type": "artificiel",
         "status": "fermé",
-        "summary": "Effondrement complet de la membrane le 28 mars à 09h46 ; aucune connexion active détectée dans le rapport. Le retour par un autre passage reste une éventualité, pas une certitude.",
-        "source": "TXT14–15 bilan de Menharel, 28 mars ; TXT16–19 rapport à Althéon"
+        "summary": "Effondrement complet de la membrane le 28 mars à 09h46 ; aucune connexion active détectée dans le rapport. Le retour par un autre passage reste une éventualité, pas une certitude. Même dossier historique que Traverse kaelrathie ; accès royal à consolider.",
+        "source": "TXT14–15 bilan de Menharel, 28 mars ; TXT16–19 rapport à Althéon ; C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+        "signature": "Conservée",
+        "historical_rank": "B",
+        "anchor": "Gardien de la Traverse",
+        "anchor_rank": "A",
+        "historical_expedition": true,
+        "anchor_id": "ANC-006",
+        "historical_rank_final": "B"
       },
       {
         "id": "PORT-KHARDEM",
@@ -266,7 +543,9 @@
         "type": "historique",
         "status": "historique",
         "summary": "Invasion de 1218, rang S dans le récit historique. Rôle de l’Enclume de Khar-Dem comme ancrage et implication kaelrathie établis. État moderne d'un passage au même emplacement non vérifié.",
-        "source": "TXT16–19 rapport à Althéon"
+        "source": "TXT16–19 rapport à Althéon",
+        "documentary_only": true,
+        "traversed_by_rei": false
       },
       {
         "id": "PORT-CONF-NAT",
@@ -286,7 +565,9 @@
         "type": "naturel",
         "status": "fermé",
         "summary": "Ancien scellement de Maeris ; fermeture définitive confirmée le 14 avr. 1298. Non traversable.",
-        "source": "C21 14 avr. 14h58"
+        "source": "C21 14 avr. 14h58",
+        "documentary_only": true,
+        "traversed_by_rei": false
       },
       {
         "id": "PORT-BAL-MAERIS",
@@ -327,6 +608,116 @@
         "status": "inconnu",
         "summary": "Connexion permanente déclarée historiquement, état courant non vérifié.",
         "source": "TXT14–15 rapport de Menharel"
+      },
+      {
+        "id": "PORT-ROCHE-NOIRE",
+        "to": "DIM-ROCHE-NOIRE",
+        "destination": "Roche-Noire",
+        "type": "naturel",
+        "status": "fermé",
+        "summary": "Destination reconnue, ouverture royale non éprouvée.",
+        "source": "C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+        "signature": "Conservée",
+        "historical_rank": "E → D",
+        "anchor": "Prédateur de Roche-Noire",
+        "anchor_rank": "C",
+        "from": "DIM-AETHARIS",
+        "historical_expedition": true,
+        "anchor_id": "ANC-001",
+        "historical_rank_final": "D"
+      },
+      {
+        "id": "PORT-MEROVAL",
+        "to": "DIM-BAHAMUT",
+        "destination": "Meroval",
+        "type": "naturel",
+        "status": "fermé",
+        "summary": "Destination conservée, point d’arrivée stable non validé.",
+        "source": "C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+        "signature": "Conservée",
+        "historical_rank": "B",
+        "anchor": "Bahamut",
+        "anchor_rank": "B",
+        "from": "DIM-AETHARIS",
+        "historical_expedition": true,
+        "anchor_id": "ANC-002",
+        "historical_rank_final": "B"
+      },
+      {
+        "id": "PORT-RUINES-NHAR",
+        "to": "DIM-NHAR-KEL",
+        "destination": "Ruines",
+        "type": "naturel",
+        "status": "fermé",
+        "summary": "Même destination que l’ancienne arche de Caeldran ; C3 distinct et actif.",
+        "source": "C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+        "signature": "Conservée",
+        "historical_rank": "C",
+        "anchor": "Narziel",
+        "anchor_rank": "C supérieur",
+        "from": "DIM-AETHARIS",
+        "historical_expedition": true,
+        "anchor_id": "ANC-003",
+        "historical_rank_final": "C"
+      },
+      {
+        "id": "PORT-CARRIERE-BELIAL",
+        "to": "DIM-BELIAL",
+        "destination": "Ancienne carrière",
+        "type": "naturel",
+        "status": "fermé",
+        "summary": "Destination reconnue, coordonnées d’arrivée insuffisantes.",
+        "source": "C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+        "signature": "Conservée",
+        "historical_rank": "D",
+        "anchor": "Belial",
+        "anchor_rank": "C inférieur",
+        "from": "DIM-AETHARIS",
+        "historical_expedition": true,
+        "anchor_id": "ANC-004",
+        "historical_rank_final": "D"
+      },
+      {
+        "id": "PORT-ROY-MAERIS-HIST",
+        "from": "DIM-NECROPOLE",
+        "to": "DIM-THAR-VEYR",
+        "destination": "Portail royal de Maeris",
+        "type": "royal",
+        "status": "dissipé",
+        "summary": "Historique, signature conservée ; accès royal éprouvé historiquement. Distinct de la balise MAERIS et du Dernier Seuil ; aucune seconde autorité souveraine active.",
+        "source": "C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001 ; C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+        "historical_expedition": true,
+        "signature": "Conservée"
+      },
+      {
+        "id": "PORT-ROY-VEYL-HIST",
+        "from": "DIM-NECROPOLE",
+        "to": "DIM-AETHARIS",
+        "destination": "Veyl · manifestations temporaires",
+        "type": "royal",
+        "status": "historique",
+        "summary": "Ouvertures temporaires/expérimentales archivées ; dates et seuils exacts incomplets, aucune ouverture permanente attestée.",
+        "source": "C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001 ; C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608"
+      },
+      {
+        "id": "PORT-ROY-ORC-HIST",
+        "from": "DIM-NECROPOLE",
+        "to": "DIM-ORC",
+        "destination": "Monde orc · manifestations temporaires",
+        "type": "royal",
+        "status": "historique",
+        "summary": "Accès royal éprouvé et balise dimensionnelle existante ; ne pas assimiler à l’actif permanent actuel.",
+        "source": "C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001 ; C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608"
+      },
+      {
+        "id": "PORT-ROY-ESMERAN-HIST",
+        "from": "DIM-NECROPOLE",
+        "to": "DIM-AETHARIS",
+        "destination": "Esméran · manifestations temporaires",
+        "type": "royal",
+        "status": "historique",
+        "summary": "Manifestations temporaires, y compris usages de proches ; dates/coordonnées insuffisamment documentées.",
+        "source": "C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001 ; C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608"
       }
     ],
     "polities": [
@@ -617,6 +1008,668 @@
         "source": "C21 14 avr. 14h30",
         "note": "Rappel de cohorte V3 ; pas un tarif de portail."
       }
-    ]
+    ],
+    "atlas_id": "ATLAS-DIM-001",
+    "revision": "ATLAS-DIM-V3-1608",
+    "date_rp": "17 avril 1298 · 16h08",
+    "source": "C23 · 17 avril 1298 16h08 · Consultation catégories 15/24/20 ; C23 · 17 avril 1298 16h08 · MEM-ANT-001 et empreinte primitive, standards et recherche ; C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001 ; C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+    "registers": [
+      {
+        "id": "REG-DIM-001",
+        "name": "Dimensions identifiées"
+      },
+      {
+        "id": "REG-DIM-PORT-001",
+        "name": "Historique des portails"
+      },
+      {
+        "id": "REG-DIM-SIG-001",
+        "name": "Signatures dimensionnelles"
+      },
+      {
+        "id": "REG-DIM-TEMP-001",
+        "name": "Rapports temporels"
+      },
+      {
+        "id": "REG-DIM-EXP-001",
+        "name": "Explorations et découvertes"
+      },
+      {
+        "id": "REG-DIM-HOMO-001",
+        "name": "Correspondances dimensionnelles"
+      },
+      {
+        "id": "REG-DIM-ANC-001",
+        "name": "Ancrages attestés"
+      },
+      {
+        "id": "REG-DIM-CIV-001",
+        "name": "Peuples et civilisations"
+      }
+    ],
+    "limits": [
+      "Dix dossiers identifiés ≠ dix dimensions toutes distinctes. Aucun nouveau regroupement justifié ni homologie fondamentale démontrée.",
+      "Les mondes Nareth, Velkora, Ossandor et les origines de Biscuit et du portail des Confins restent des dossiers documentaires distincts non assimilés ; pas de rapprochement sans preuve.",
+      "Points d’arrivée historiques et balises secondaires non exhaustifs. Aucune coordonnée ni ouverture sûre inventée.",
+      "Les Confins, Veyl, Auréliane et Esméran sont dans Aetharis. Les trois portails royaux actifs sont uniquement C1, C2, C3.",
+      "Les rapports temporels inconnus ne valent pas synchronisation ×1. Les coordonnées de référentiels locaux ne forment pas de distances interdimensionnelles.",
+      "Illustrations non canoniques et schémas non métriques. Les rangs des anciens ancrages sont historiques."
+    ],
+    "dimension_aliases": [
+      {
+        "canonical_id": "DIM-001",
+        "world_id": "DIM-AETHARIS",
+        "name": "Aetharis"
+      },
+      {
+        "canonical_id": "DIM-002",
+        "world_id": "DIM-NECROPOLE",
+        "name": "Nécropole"
+      },
+      {
+        "canonical_id": "DIM-003",
+        "world_id": "DIM-ROCHE-NOIRE",
+        "name": "Monde de Roche-Noire"
+      },
+      {
+        "canonical_id": "DIM-004",
+        "world_id": "DIM-BAHAMUT",
+        "name": "Monde de Bahamut"
+      },
+      {
+        "canonical_id": "DIM-005",
+        "world_id": "DIM-NHAR-KEL",
+        "name": "Nhar-Kel"
+      },
+      {
+        "canonical_id": "DIM-006",
+        "world_id": "DIM-BELIAL",
+        "name": "Monde de Belial"
+      },
+      {
+        "canonical_id": "DIM-007",
+        "world_id": "DIM-ORC",
+        "name": "Monde orc"
+      },
+      {
+        "canonical_id": "DIM-008",
+        "world_id": "DIM-KAELRATH",
+        "name": "Kaelrath"
+      },
+      {
+        "canonical_id": "DIM-009",
+        "world_id": "DIM-THAR-VEYR",
+        "name": "Thar-Veyr"
+      },
+      {
+        "canonical_id": "DIM-010",
+        "world_id": "DIM-SARTHAK",
+        "name": "Monde des Sarthaks"
+      }
+    ],
+    "temporal": [
+      {
+        "world_id": "DIM-AETHARIS",
+        "canonical_id": "DIM-001",
+        "name": "Aetharis",
+        "ratio_current": 1,
+        "ratio_natural": null,
+        "hours_per_24a": 24,
+        "status": "Rapport établi",
+        "source": "C23 · 17 avril 1298 16h08 · Consultation catégories 15/24/20 ; C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608"
+      },
+      {
+        "world_id": "DIM-NECROPOLE",
+        "canonical_id": "DIM-002",
+        "name": "Nécropole",
+        "ratio_current": 1,
+        "ratio_natural": 8,
+        "hours_per_24a": 24,
+        "status": "Rapport établi",
+        "source": "C23 · 17 avril 1298 16h08 · Consultation catégories 15/24/20 ; C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608"
+      },
+      {
+        "world_id": "DIM-ROCHE-NOIRE",
+        "canonical_id": "DIM-003",
+        "name": "Monde de Roche-Noire",
+        "ratio_current": null,
+        "ratio_natural": null,
+        "hours_per_24a": null,
+        "status": "Mesures nécessaires",
+        "source": "C23 · 17 avril 1298 16h08 · Consultation catégories 15/24/20 ; C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608"
+      },
+      {
+        "world_id": "DIM-BAHAMUT",
+        "canonical_id": "DIM-004",
+        "name": "Monde de Bahamut",
+        "ratio_current": null,
+        "ratio_natural": null,
+        "hours_per_24a": null,
+        "status": "Mesures nécessaires",
+        "source": "C23 · 17 avril 1298 16h08 · Consultation catégories 15/24/20 ; C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608"
+      },
+      {
+        "world_id": "DIM-NHAR-KEL",
+        "canonical_id": "DIM-005",
+        "name": "Nhar-Kel",
+        "ratio_current": 4,
+        "ratio_natural": null,
+        "hours_per_24a": 96,
+        "status": "Rapport établi",
+        "source": "C23 · 17 avril 1298 16h08 · Consultation catégories 15/24/20 ; C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608"
+      },
+      {
+        "world_id": "DIM-BELIAL",
+        "canonical_id": "DIM-006",
+        "name": "Monde de Belial",
+        "ratio_current": null,
+        "ratio_natural": null,
+        "hours_per_24a": null,
+        "status": "Mesures nécessaires",
+        "source": "C23 · 17 avril 1298 16h08 · Consultation catégories 15/24/20 ; C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608"
+      },
+      {
+        "world_id": "DIM-ORC",
+        "canonical_id": "DIM-007",
+        "name": "Monde orc",
+        "ratio_current": null,
+        "ratio_natural": null,
+        "hours_per_24a": null,
+        "status": "Mesures nécessaires",
+        "source": "C23 · 17 avril 1298 16h08 · Consultation catégories 15/24/20 ; C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608"
+      },
+      {
+        "world_id": "DIM-KAELRATH",
+        "canonical_id": "DIM-008",
+        "name": "Kaelrath",
+        "ratio_current": 0.325,
+        "ratio_natural": null,
+        "hours_per_24a": 7.8,
+        "status": "Rapport établi",
+        "source": "C23 · 17 avril 1298 16h08 · Consultation catégories 15/24/20 ; C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608"
+      },
+      {
+        "world_id": "DIM-THAR-VEYR",
+        "canonical_id": "DIM-009",
+        "name": "Thar-Veyr",
+        "ratio_current": 6,
+        "ratio_natural": null,
+        "hours_per_24a": 144,
+        "status": "Rapport établi",
+        "source": "C23 · 17 avril 1298 16h08 · Consultation catégories 15/24/20 ; C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608"
+      },
+      {
+        "world_id": "DIM-SARTHAK",
+        "canonical_id": "DIM-010",
+        "name": "Monde des Sarthaks",
+        "ratio_current": null,
+        "ratio_natural": null,
+        "hours_per_24a": null,
+        "status": "Mesures nécessaires",
+        "source": "C23 · 17 avril 1298 16h08 · Consultation catégories 15/24/20 ; C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608"
+      }
+    ],
+    "temporal_conversions": [
+      {
+        "reference": "Nhar-Kel",
+        "target": "Aetharis",
+        "hours": 6,
+        "display": "6 h",
+        "status": "Calcul dérivé"
+      },
+      {
+        "reference": "Nhar-Kel",
+        "target": "Thar-Veyr",
+        "hours": 36,
+        "display": "36 h",
+        "status": "Calcul dérivé"
+      },
+      {
+        "reference": "Thar-Veyr",
+        "target": "Aetharis",
+        "hours": 4,
+        "display": "4 h",
+        "status": "Calcul dérivé"
+      },
+      {
+        "reference": "Thar-Veyr",
+        "target": "Nhar-Kel",
+        "hours": 16,
+        "display": "16 h",
+        "status": "Calcul dérivé"
+      },
+      {
+        "reference": "Kaelrath",
+        "target": "Aetharis",
+        "hours": 73.84615384615384,
+        "display": "≈ 73 h 51",
+        "status": "Calcul dérivé"
+      },
+      {
+        "reference": "Nécropole naturelle",
+        "target": "Aetharis",
+        "hours": 3,
+        "display": "3 h",
+        "status": "Calcul dérivé"
+      }
+    ],
+    "historical_anchors": [
+      {
+        "portal_id": "PORT-ROCHE-NOIRE",
+        "portal_name": "Roche-Noire",
+        "rank": "E → D",
+        "anchor": "Prédateur de Roche-Noire",
+        "anchor_rank": "C",
+        "source": "C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608 ; registre Ilyra du 31 mars 1298",
+        "status": "Historique ; rang actuel non déduit",
+        "id": "ANC-001",
+        "portal_rank": "D",
+        "passage_nature": "Naturel",
+        "origin_imprint": "Conservée",
+        "linked_to_rei": true,
+        "historical_anchor_active": "Attesté",
+        "current_anchor_function": "Non détectée",
+        "reactivation": "Non démontrée",
+        "audit_source": "C23 · 17 avril 1298 16h08 · AUD-ANC-ORG-001 · analyse non invasive des six ancrages historiques et correction d’étendue"
+      },
+      {
+        "portal_id": "PORT-MEROVAL",
+        "portal_name": "Meroval",
+        "rank": "B",
+        "anchor": "Bahamut",
+        "anchor_rank": "B",
+        "source": "C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608 ; registre Ilyra du 31 mars 1298",
+        "status": "Historique ; rang actuel non déduit",
+        "id": "ANC-002",
+        "portal_rank": "B",
+        "passage_nature": "Naturel",
+        "origin_imprint": "Conservée",
+        "linked_to_rei": true,
+        "historical_anchor_active": "Attesté",
+        "current_anchor_function": "Non détectée",
+        "reactivation": "Non démontrée",
+        "audit_source": "C23 · 17 avril 1298 16h08 · AUD-ANC-ORG-001 · analyse non invasive des six ancrages historiques et correction d’étendue"
+      },
+      {
+        "portal_id": "PORT-RUINES-NHAR",
+        "portal_name": "Ruines",
+        "rank": "C",
+        "anchor": "Narziel",
+        "anchor_rank": "C supérieur",
+        "source": "C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608 ; registre Ilyra du 31 mars 1298",
+        "status": "Historique ; rang actuel non déduit",
+        "id": "ANC-003",
+        "portal_rank": "C",
+        "passage_nature": "Naturel",
+        "origin_imprint": "Nhar-Kel identifié",
+        "linked_to_rei": true,
+        "historical_anchor_active": "Attesté",
+        "current_anchor_function": "Non détectée",
+        "reactivation": "Non démontrée",
+        "audit_source": "C23 · 17 avril 1298 16h08 · AUD-ANC-ORG-001 · analyse non invasive des six ancrages historiques et correction d’étendue"
+      },
+      {
+        "portal_id": "PORT-CARRIERE-BELIAL",
+        "portal_name": "Ancienne carrière",
+        "rank": "D",
+        "anchor": "Belial",
+        "anchor_rank": "C inférieur",
+        "source": "C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608 ; registre Ilyra du 31 mars 1298",
+        "status": "Historique ; rang actuel non déduit",
+        "id": "ANC-004",
+        "portal_rank": "D",
+        "passage_nature": "Naturel",
+        "origin_imprint": "Conservée",
+        "linked_to_rei": true,
+        "historical_anchor_active": "Attesté",
+        "current_anchor_function": "Non détectée",
+        "reactivation": "Non démontrée",
+        "audit_source": "C23 · 17 avril 1298 16h08 · AUD-ANC-ORG-001 · analyse non invasive des six ancrages historiques et correction d’étendue"
+      },
+      {
+        "portal_id": "PORT-NAT-VEY",
+        "portal_name": "Veyl ↔ monde orc",
+        "rank": "A",
+        "anchor": "Vor’Ghar",
+        "anchor_rank": "A",
+        "source": "C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608 ; registre Ilyra du 31 mars 1298",
+        "status": "Historique ; rang actuel non déduit",
+        "id": "ANC-005",
+        "portal_rank": "A",
+        "passage_nature": "Naturel",
+        "origin_imprint": "Conservée",
+        "linked_to_rei": true,
+        "historical_anchor_active": "Attesté",
+        "current_anchor_function": "Non détectée",
+        "reactivation": "Non démontrée",
+        "audit_source": "C23 · 17 avril 1298 16h08 · AUD-ANC-ORG-001 · analyse non invasive des six ancrages historiques et correction d’étendue"
+      },
+      {
+        "portal_id": "PORT-MENHAREL",
+        "portal_name": "Menharel · Sylvaris ↔ Dominion",
+        "rank": "B",
+        "anchor": "Gardien de la Traverse",
+        "anchor_rank": "A",
+        "source": "C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608 ; registre Ilyra du 31 mars 1298",
+        "status": "Historique ; rang actuel non déduit",
+        "id": "ANC-006",
+        "portal_rank": "B",
+        "passage_nature": "Artificiel",
+        "origin_imprint": "Kaelrath identifié",
+        "linked_to_rei": true,
+        "historical_anchor_active": "Attesté",
+        "current_anchor_function": "Non détectée",
+        "reactivation": "Non démontrée",
+        "audit_source": "C23 · 17 avril 1298 16h08 · AUD-ANC-ORG-001 · analyse non invasive des six ancrages historiques et correction d’étendue"
+      }
+    ],
+    "beacons": [
+      {
+        "name": "MAERIS",
+        "type": "Perpétuelle",
+        "detail": "Repère historique de l’expédition. Pas une autorité souveraine indépendante.",
+        "status": "Historique ; accès ponctuel éprouvé",
+        "world_id": "DIM-THAR-VEYR",
+        "source": "C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+        "record_ref": "BAL-MAERIS"
+      },
+      {
+        "name": "DRAEVEN",
+        "type": "Perpétuelle",
+        "detail": "Repère associé à Draeven, position exacte non attestée ici.",
+        "status": "Existante",
+        "world_id": null,
+        "source": "C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+        "record_ref": "BAL-DRAEVEN"
+      },
+      {
+        "name": "Enclume",
+        "type": "Mobile",
+        "detail": "Déplacement avec la créature.",
+        "status": "Existante",
+        "world_id": "DIM-AETHARIS",
+        "source": "C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+        "record_ref": "BAL-ENCLUME"
+      },
+      {
+        "name": "Essai Biscuit",
+        "type": "Fixe",
+        "detail": "Confins de Noire-Ronce.",
+        "status": "Existante",
+        "world_id": "DIM-AETHARIS",
+        "source": "C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+        "record_ref": "BAL-ESSAI-BISCUIT"
+      },
+      {
+        "name": "Monde orc",
+        "type": "Extradimensionnelle",
+        "detail": "Accès éprouvé, retour royal démontré.",
+        "status": "Existante",
+        "world_id": "DIM-ORC",
+        "source": "C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+        "record_ref": "BAL-ORC-DIMENSIONNELLE"
+      },
+      {
+        "name": "Auréliane",
+        "type": "Territoriale",
+        "detail": "Connexion permanente C1.",
+        "status": "Existante",
+        "world_id": "DIM-AETHARIS",
+        "source": "C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608"
+      },
+      {
+        "name": "Ancienne arche de Caeldran",
+        "type": "Coordonnées historiques",
+        "detail": "Accès à Nhar-Kel ; ne pas inventer de coordonnées nouvelles.",
+        "status": "Historique ; accès permanent C3 actif",
+        "world_id": "DIM-NHAR-KEL",
+        "source": "C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608"
+      }
+    ],
+    "beacon_limits": "Sept repères particuliers, liste non exhaustive. Anciennes balises de Dren et secondaires territoriales à consolider ; aucun total arbitraire. Une balise peut être historique ou mobile, indépendante d’une connexion ouverte.",
+    "correspondences": [
+      {
+        "elements": "Veyl, Auréliane, Esméran, Confins",
+        "conclusion": "Même dimension : Aetharis"
+      },
+      {
+        "elements": "Portail des ruines et arche de Caeldran",
+        "conclusion": "Même destination Nhar-Kel"
+      },
+      {
+        "elements": "Portail de Veyl et accès royal orc",
+        "conclusion": "Même destination orc"
+      },
+      {
+        "elements": "Menharel et Traverse kaelrathie",
+        "conclusion": "Même dossier d’expédition"
+      },
+      {
+        "elements": "Dernier Seuil et Thar-Veyr",
+        "conclusion": "Même dimension locale"
+      },
+      {
+        "elements": "Thar-Veyr et monde des Sarthaks",
+        "conclusion": "Deux destinations reliées historiquement"
+      },
+      {
+        "elements": "Roche-Noire et monde de Bahamut",
+        "conclusion": "Identité commune non démontrée"
+      },
+      {
+        "elements": "Monde de Bahamut et monde de Belial",
+        "conclusion": "Identité commune non démontrée"
+      },
+      {
+        "elements": "Autres dimensions et Nécropole",
+        "conclusion": "Homologie fondamentale non démontrée"
+      }
+    ],
+    "return_possibilities": [
+      {
+        "world_id": "DIM-NHAR-KEL",
+        "name": "Nhar-Kel",
+        "status": "Accès permanent opérationnel",
+        "detail": "Ancienne arche de Caeldran et coordonnées historiques conservées ; C3 actif."
+      },
+      {
+        "world_id": "DIM-ORC",
+        "name": "Monde orc",
+        "status": "Retour royal éprouvé",
+        "detail": "Balise dimensionnelle existante."
+      },
+      {
+        "world_id": "DIM-BAHAMUT",
+        "name": "Monde de Bahamut",
+        "status": "Destination reconnue",
+        "detail": "Signature conservée, point d’arrivée stable non validé."
+      },
+      {
+        "world_id": "DIM-ROCHE-NOIRE",
+        "name": "Roche-Noire",
+        "status": "Destination reconnue",
+        "detail": "Signature conservée, ouverture royale non éprouvée."
+      },
+      {
+        "world_id": "DIM-BELIAL",
+        "name": "Monde de Belial",
+        "status": "Destination reconnue",
+        "detail": "Signature conservée, coordonnées d’arrivée insuffisantes."
+      }
+    ],
+    "signature_archive": {
+      "date": "2 avril 1298 · 14h15",
+      "source": "C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+      "independent_from_spiritual_links": true,
+      "subjects": [
+        "Belial",
+        "Bahamut",
+        "Vor’Ghar",
+        "Prédateur de Roche-Noire"
+      ],
+      "limits": "Signature conservée ne garantit ni coordonnées de retour stables, ni possibilité de traversée, ni indépendance de deux dimensions."
+    },
+    "active_royal_count": 3,
+    "historical_expedition_portal_count": 7,
+    "confirmed_homology_count": 0,
+    "new_dimension_count": 0,
+    "anchor_audit": {
+      "id": "AUD-ANC-ORG-001",
+      "status": "ANALYSE DOCUMENTAIRE TERMINÉE",
+      "source": "C23 · 17 avril 1298 16h08 · AUD-ANC-ORG-001 · analyse non invasive des six ancrages historiques et correction d’étendue",
+      "date_rp": "17 avril 1298 · 16h08",
+      "linked_subject_count": 6,
+      "new_links": 0,
+      "source_types": [
+        "Empreintes conservées",
+        "Relevés des Veilleurs",
+        "Archives d’expéditions",
+        "Observations spirituelles passives"
+      ],
+      "components": [
+        {
+          "name": "Identité individuelle",
+          "after_link": "Conservée"
+        },
+        {
+          "name": "Aptitudes personnelles attestées",
+          "after_link": "Conservées"
+        },
+        {
+          "name": "Signature spirituelle",
+          "after_link": "Reliée au réseau de Rei"
+        },
+        {
+          "name": "Empreinte dimensionnelle historique",
+          "after_link": "Conservation attestée pour plusieurs sujets"
+        },
+        {
+          "name": "Fonction active d’ancrage",
+          "after_link": "Interrompue"
+        },
+        {
+          "name": "Capacité de redevenir un ancrage",
+          "after_link": "Non démontrée"
+        }
+      ],
+      "properties": [
+        {
+          "property": "Espèce commune",
+          "result": "Non"
+        },
+        {
+          "property": "Morphologie commune",
+          "result": "Non"
+        },
+        {
+          "property": "Classe magique commune",
+          "result": "Non"
+        },
+        {
+          "property": "Conscience obligatoire",
+          "result": "Non démontrée"
+        },
+        {
+          "property": "Corrélation entre rang et portail",
+          "result": "Observée sur 6/6"
+        },
+        {
+          "property": "Dépendance du passage à organisme",
+          "result": "Observée sur 6/6"
+        },
+        {
+          "property": "Signature universelle d’ancrage",
+          "result": "Non isolée"
+        },
+        {
+          "property": "Persistance de la fonction après Lien",
+          "result": "Non démontrée"
+        }
+      ],
+      "historical_rank_gap": "Maximum un rang sur six cas ; aucune loi universelle établie.",
+      "particularities": [
+        {
+          "name": "Vor’Ghar",
+          "detail": "Conscient de sa fonction de son vivant ; connaissances complémentaires, aucun nouvel interrogatoire."
+        },
+        {
+          "name": "Gardien de la Traverse",
+          "detail": "Organisme intégré à installation dimensionnelle artificielle kaelrathie ; analogie avec portails naturels non démontrée."
+        }
+      ],
+      "hypotheses": [
+        {
+          "id": "H-ANC-01",
+          "name": "Ancrage intrinsèque",
+          "status": "Hypothèse ouverte",
+          "detail": "Propriété naturelle rendant certaines créatures utilisables comme ancrage."
+        },
+        {
+          "id": "H-ANC-02",
+          "name": "Ancrage attribué",
+          "status": "Hypothèse ouverte",
+          "detail": "Mécanisme de portail sélectionnant un organisme compatible et lui attribuant cette fonction."
+        },
+        {
+          "id": "H-ANC-03",
+          "name": "Ancrage relationnel",
+          "status": "Hypothèse ouverte",
+          "detail": "Fonction dépendante de la relation créature-portail-dimension ; pourrait disparaître avec rupture de relation."
+        }
+      ],
+      "limits": "Six cas historiques ; neutralisation a fermé chaque passage. Aucune sollicitation, réactivation, nouvelle aptitude ou expérience réelle. Complète études Halvek du 1er avril 1298 sans les réinitialiser ; signature actuelle d’ancien ancrage possiblement différente d’un ancrage actif."
+    },
+    "extent_policy": {
+      "id": "REG-DIM-001",
+      "source": "C23 · 17 avril 1298 16h08 · AUD-ANC-ORG-001 · analyse non invasive des six ancrages historiques et correction d’étendue",
+      "note": "Les mondes de portail explorés sont généralement des espaces relativement modestes, non nécessairement des mondes planétaires. Étendue physique distincte de nature extradimensionnelle. Aucun continent ou dimension inconnue inventé. Fermeture d’un accès ≠ disparition du monde.",
+      "fields": [
+        {
+          "key": "horizontal_extent",
+          "name": "Étendue horizontale",
+          "detail": "Dimensions réelles du monde"
+        },
+        {
+          "key": "vertical_extent",
+          "name": "Étendue verticale",
+          "detail": "Limites aériennes et souterraines"
+        },
+        {
+          "key": "explored_area",
+          "name": "Superficie explorée",
+          "detail": "Territoire effectivement parcouru"
+        },
+        {
+          "key": "total_area",
+          "name": "Superficie totale",
+          "detail": "Mesurée ou inconnue"
+        },
+        {
+          "key": "physical_boundaries",
+          "name": "Frontières physiques",
+          "detail": "Limites observables"
+        },
+        {
+          "key": "dimensional_boundaries",
+          "name": "Frontières dimensionnelles",
+          "detail": "Limites magiques"
+        },
+        {
+          "key": "spatial_geometry",
+          "name": "Géométrie spatiale",
+          "detail": "Forme et continuité du monde"
+        },
+        {
+          "key": "environmental_autonomy",
+          "name": "Autonomie environnementale",
+          "detail": "Atmosphère, climat, ressources"
+        },
+        {
+          "key": "portal_dependence",
+          "name": "Dépendance aux portails",
+          "detail": "Persistance après fermeture"
+        }
+      ]
+    }
   }
 }

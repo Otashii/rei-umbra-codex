@@ -1,6 +1,6 @@
 # Mémoire documentaire du monde
 
-Canon : 17 avril 1298 · 16h08 · révision 0fe571a131fe5932 · actualisation 2026-12-29T00:19:22+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 7a36a02279b8d5e7 · actualisation 2026-12-29T01:25:03+00:00. Lecture seule.
 
 **REVUE DOCUMENTAIRE, PAS UN ORDRE NI UN ÉTAT RP ACTUEL.**
 

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "0fe571a131fe5932",
-  "codex_version": "24",
-  "updated_at_utc": "2026-12-29T00:19:22+00:00",
+  "revision": "7a36a02279b8d5e7",
+  "codex_version": "25",
+  "updated_at_utc": "2026-12-29T01:25:03+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
@@ -11,7 +11,11 @@
     "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.",
     "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif.",
     "Essais militaires uniquement dans la parcelle Entraînement, pas dans les parcelles Citadelle, Sauvage et Terrain de jeu ; circulation et résidence des unités permises selon accès.",
-    "Les coordonnées de seuils de référentiels différents ne sont ni comparables ni reliées par une distance physique. Les protections ne modifient pas les permissions ni le gabarit ; aucune maîtrise territoriale extérieure."
+    "Les coordonnées de seuils de référentiels différents ne sont ni comparables ni reliées par une distance physique. Les protections ne modifient pas les permissions ni le gabarit ; aucune maîtrise territoriale extérieure.",
+    "Les trois portails interdimensionnels permanents restent C1–C3 ; un repère/signature ou ancien passage ne prouve pas une connexion ouverte.",
+    "Les rapports temporels inconnus ne valent pas synchronisation ×1. Les hypothèses sur la cohésion, les origines et les homologies restent non démontrées.",
+    "Les consultations HRP après MON-05 n’ont activé aucune stase réelle, aucun changement de temporalité, aucun déplacement ni réactivation de portail.",
+    "Les mondes de portail explorés sont généralement relativement modestes, non nécessairement planétaires ; étendue réelle inconnue sans mesures, fermeture de passage distincte de disparition du monde."
   ],
   "registry": {
     "source": "C23 10h52–11h03",
@@ -207,6 +211,51 @@
         "owner": "Rei",
         "source": "C23 16h03–16h05",
         "note": "Arène envisagée, invitation non transmise. Catégories et règles à définir."
+      },
+      {
+        "id": "JRN-022",
+        "name": "STD-MEM-HIST-001 · Archivage historique",
+        "type": "Décision",
+        "state": "Actif",
+        "owner": "Autorité de Nécropole",
+        "source": "C23 · 17 avril 1298 16h08 · MEM-ANT-001 et empreinte primitive, standards et recherche",
+        "note": "Sept registres, cinq niveaux de fiabilité, aucune recréation de traces."
+      },
+      {
+        "id": "JRN-023",
+        "name": "STD-VEILLE-DIM-001 · Veille passive et homologie",
+        "type": "Décision",
+        "state": "Actif",
+        "owner": "Autorité de Nécropole",
+        "source": "C23 · 17 avril 1298 16h08 · MEM-ANT-001 et empreinte primitive, standards et recherche ; C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001",
+        "note": "Notifications souveraines gradées, aucune émission ni ouverture/fermeture/intervention automatique."
+      },
+      {
+        "id": "JRN-024",
+        "name": "STD-PAT-PRIM-001 · Patrimoine primitif",
+        "type": "Décision",
+        "state": "Actif",
+        "owner": "Autorité de Nécropole",
+        "source": "C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001",
+        "note": "Priorité sur standards ordinaires, intervention modificatrice après approbation souveraine."
+      },
+      {
+        "id": "JRN-025",
+        "name": "RECH-COH-DIM-001 · Recherche fondamentale",
+        "type": "Projet",
+        "state": "Recherche passive ouverte",
+        "owner": "Autorité de Nécropole",
+        "source": "C23 · 17 avril 1298 16h08 · MEM-ANT-001 et empreinte primitive, standards et recherche",
+        "note": "Ancrage non localisé et monument seulement interface possible ; aucune expérimentation réelle."
+      },
+      {
+        "id": "JRN-026",
+        "name": "ATLAS-DIM-001 · ATLAS-DIM-V3-1608",
+        "type": "Registre",
+        "state": "Créé et consolidé",
+        "owner": "Autorité de Nécropole",
+        "source": "C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001 ; C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+        "note": "10 dossiers, 7 passages historiques ; 3 connexions royales permanentes distinctes. Aucun nouveau rapport temporel ni nouvelle dimension."
       }
     ]
   },
@@ -605,6 +654,36 @@
       "17 avr. 1298 · 16h08",
       "MON-05 · Autorisation souveraine",
       "Exécution différée accordée, six conditions en attente, aucune nouvelle infrastructure et aucun temps RP.",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 16h08",
+      "Catégories 15, 24 et 20 · consultations approfondies",
+      "Mémoire historique, intégrité/résilience et observation/veille : 6 requêtes sans modification ; vacance 1 842 ans internes et rapport naturel ×8, ancrage inconnu.",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 16h08",
+      "MEM-ANT-001 · EMPR-ANT-001 · archivage et veille",
+      "Sept vestiges pré-Maeris, empreinte historique découverte le 2 avril 22h31 ; STD-MEM-HIST et STD-VEILLE-DIM actifs, RECH-COH ouverte, aucune nouvelle dimension/homologie.",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 16h08",
+      "AUD-EMPR · REG-PRIM · STD-PAT · ATLAS-DIM",
+      "Maeris morte liée consciente, autorité nécromantique assimilée par Rei ; couche primitive enregistrée, patrimoine protégé et veille homologie intégrée. Atlas dimensionnel historique créé, aucune connexion nouvelle.",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 16h08",
+      "ATLAS-DIM-V3-1608 · AUD-DIM-SIG/COMP/TEMP",
+      "10 dossiers, 7 portails d’expédition, 6 ancrages, 7 repères particuliers non exhaustifs ; 5 rapports manquants demeurent inconnus, aucune fusion de dossiers ni modification temporelle.",
+      "C23"
+    ],
+    [
+      "17 avr. 1298 · 16h08",
+      "AUD-ANC-ORG-001 · ancrages organiques et étendue des mondes",
+      "Six dossiers ANC-001 à 006 ; fonction actuelle non détectée, trois hypothèses ouvertes, correction générale sur petite taille possible des mondes et neuf champs d’étendue. Aucune nouvelle capacité, ouverture ou expérience.",
       "C23"
     ]
   ]

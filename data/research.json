@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "0fe571a131fe5932",
-  "codex_version": "24",
-  "updated_at_utc": "2026-12-29T00:19:22+00:00",
+  "revision": "7a36a02279b8d5e7",
+  "codex_version": "25",
+  "updated_at_utc": "2026-12-29T01:25:03+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
@@ -11,7 +11,11 @@
     "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.",
     "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif.",
     "Essais militaires uniquement dans la parcelle Entraînement, pas dans les parcelles Citadelle, Sauvage et Terrain de jeu ; circulation et résidence des unités permises selon accès.",
-    "Les coordonnées de seuils de référentiels différents ne sont ni comparables ni reliées par une distance physique. Les protections ne modifient pas les permissions ni le gabarit ; aucune maîtrise territoriale extérieure."
+    "Les coordonnées de seuils de référentiels différents ne sont ni comparables ni reliées par une distance physique. Les protections ne modifient pas les permissions ni le gabarit ; aucune maîtrise territoriale extérieure.",
+    "Les trois portails interdimensionnels permanents restent C1–C3 ; un repère/signature ou ancien passage ne prouve pas une connexion ouverte.",
+    "Les rapports temporels inconnus ne valent pas synchronisation ×1. Les hypothèses sur la cohésion, les origines et les homologies restent non démontrées.",
+    "Les consultations HRP après MON-05 n’ont activé aucune stase réelle, aucun changement de temporalité, aucun déplacement ni réactivation de portail.",
+    "Les mondes de portail explorés sont généralement relativement modestes, non nécessairement planétaires ; étendue réelle inconnue sans mesures, fermeture de passage distincte de disparition du monde."
   ],
   "registry": {
     "id": "STD-RECH-001",
@@ -528,6 +532,166 @@
         "source": "C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04",
         "results": "Lot rattaché, aucun résultat ni temps écoulé.",
         "limits": "Profils morphologiques, conditions géologiques et charge de référence à établir ; simulations inertes PAR-004 seulement."
+      },
+      {
+        "id": "MEM-HIST-001",
+        "name": "Mémoire historique intégrale",
+        "domain": "Mémoire du domaine",
+        "state": "CONSULTÉ",
+        "owner": "Autorité de Nécropole",
+        "source": "C23 · 17 avril 1298 16h08 · Consultation catégories 15/24/20",
+        "results": "Domaine pré-Maeris ; vacance souveraine 1 842 ans internes, naturel ×8.",
+        "limits": "Créateur/date/origine inconnus ; pas d’accès aux pensées ni d’omniscience."
+      },
+      {
+        "id": "ETU-MEM-3D-001",
+        "name": "Reconstitution tridimensionnelle historique",
+        "domain": "Mémoire du domaine",
+        "state": "FAISABILITÉ PARTIELLE",
+        "owner": "Autorité de Nécropole",
+        "source": "C23 · 17 avril 1298 16h08 · Consultation catégories 15/24/20",
+        "results": "États attestés et traces conservées exploitées.",
+        "limits": "Impossible sans empreinte ; schémas non métriques."
+      },
+      {
+        "id": "AUD-INT-DIM-001",
+        "name": "Intégrité fondamentale du domaine",
+        "domain": "Dimension",
+        "state": "CONSULTÉ",
+        "owner": "Autorité de Nécropole",
+        "source": "C23 · 17 avril 1298 16h08 · Consultation catégories 15/24/20",
+        "results": "9 composantes identifiables, autonomie sans souverain confirmée historiquement.",
+        "limits": "Ancrage et cohésion non identifiés ; aucune expérimentation."
+      },
+      {
+        "id": "ETU-RES-DIM-001",
+        "name": "Résilience dimensionnelle",
+        "domain": "Dimension",
+        "state": "ÉTUDE THÉORIQUE TERMINÉE",
+        "owner": "Autorité de Nécropole",
+        "source": "C23 · 17 avril 1298 16h08 · Consultation catégories 15/24/20",
+        "results": "8 événements et conséquences envisageables.",
+        "limits": "Aucun test réel ni immunité absolue démontrée."
+      },
+      {
+        "id": "AUD-OBS-DIM-001",
+        "name": "Observation dimensionnelle",
+        "domain": "Dimension",
+        "state": "CONSULTÉ",
+        "owner": "Autorité de Nécropole",
+        "source": "C23 · 17 avril 1298 16h08 · Consultation catégories 15/24/20",
+        "results": "Signatures enregistrées, portails propres et connexions accessibles.",
+        "limits": "Pas de carte universelle, distance ou observation visuelle distante démontrée."
+      },
+      {
+        "id": "ETU-VEILLE-DIM-001",
+        "name": "Faisabilité veille passive extradimensionnelle",
+        "domain": "Dimension",
+        "state": "FAISABILITÉ PARTIELLE",
+        "owner": "Autorité de Nécropole",
+        "source": "C23 · 17 avril 1298 16h08 · Consultation catégories 15/24/20",
+        "results": "Surveillance 3 portails et signatures propres favorable.",
+        "limits": "Activation distincte STD-VEILLE-DIM-001 ensuite confirmée."
+      },
+      {
+        "id": "MEM-ANT-001",
+        "name": "Recherche historique pré-Maeris",
+        "domain": "Patrimoine",
+        "state": "CONSULTÉ",
+        "owner": "Autorité de Nécropole",
+        "source": "C23 · 17 avril 1298 16h08 · MEM-ANT-001 et empreinte primitive, standards et recherche",
+        "results": "EMPR-ANT-001, 7 vestiges, 3 discontinuités.",
+        "limits": "Aucun troisième souverain, créateur ou origine individuelle établi."
+      },
+      {
+        "id": "RECH-COH-DIM-001",
+        "name": "Mécanismes fondamentaux de cohésion",
+        "domain": "Dimension",
+        "state": "RECHERCHE PASSIVE OUVERTE",
+        "owner": "Autorité de Nécropole",
+        "source": "C23 · 17 avril 1298 16h08 · MEM-ANT-001 et empreinte primitive, standards et recherche",
+        "results": "Autonomie de persistance confirmée. Monument interface possible, pas ancrage démontré.",
+        "limits": "Aucun prélèvement ni sollicitation réelle, hypothèse explicitement distincte."
+      },
+      {
+        "id": "ETU-HOMO-DIM-001",
+        "name": "Homologie dimensionnelle",
+        "domain": "Dimension",
+        "state": "FAISABILITÉ CONDITIONNELLE",
+        "owner": "Autorité de Nécropole",
+        "source": "C23 · 17 avril 1298 16h08 · MEM-ANT-001 et empreinte primitive, standards et recherche ; C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001",
+        "results": "9 critères d’étude, grille permanente de veille à 8 familles. Aucune homologie ni nouvelle dimension.",
+        "limits": "Analyse de signatures accessibles seulement ; pas de balayage universel."
+      },
+      {
+        "id": "AUD-EMPR-001",
+        "name": "Comparaison empreinte primitive et signatures royales",
+        "domain": "Patrimoine",
+        "state": "CONSULTÉ",
+        "owner": "Autorité de Nécropole",
+        "source": "C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001",
+        "results": "Parenté structurelle, empreinte mécanisme et non individu identifié ; Maeris autorité assimilée, identité conservée.",
+        "limits": "Aucune fusion/absorption d’empreinte primitive ni origine divine démontrée."
+      },
+      {
+        "id": "REG-PRIM-001",
+        "name": "Relevé de l’esplanade et du monument primitifs",
+        "domain": "Patrimoine",
+        "state": "RELEVÉ ENREGISTRÉ",
+        "owner": "Autorité de Nécropole",
+        "source": "C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001",
+        "results": "Sept couches documentées, convergence primitive proposée.",
+        "limits": "Aucun métrage exact accessible ni activation ; fonctions inconnues."
+      },
+      {
+        "id": "AUD-FONC-PRIM-001",
+        "name": "Inventaire des fonctions primitives",
+        "domain": "Patrimoine",
+        "state": "CONSULTÉ",
+        "owner": "Autorité de Nécropole",
+        "source": "C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001",
+        "results": "Fonctions attestées et éléments inconnus distincts.",
+        "limits": "Verrouillage/dommages non confirmés ; aucune activation."
+      },
+      {
+        "id": "AUD-DIM-SIG-001",
+        "name": "Audit des signatures et repères",
+        "domain": "Dimension",
+        "state": "CONSULTÉ",
+        "owner": "Autorité de Nécropole",
+        "source": "C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+        "results": "10 dossiers DIM, 6 ancrages historiques, 7 balises/repères particuliers.",
+        "limits": "Pas de garantie d’exhaustivité ni ouverture possible sur chaque signature."
+      },
+      {
+        "id": "AUD-DIM-COMP-001",
+        "name": "Comparaison des signatures de portails historiques",
+        "domain": "Dimension",
+        "state": "CONSULTÉ",
+        "owner": "Autorité de Nécropole",
+        "source": "C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+        "results": "9 correspondances ; aucune fusion ni homologie.",
+        "limits": "Signature de portail ≠ celle du monde, ancrage et localisation possibles."
+      },
+      {
+        "id": "AUD-DIM-TEMP-001",
+        "name": "Audit des synchronisations temporelles",
+        "domain": "Temporalité",
+        "state": "CONSULTÉ",
+        "owner": "Autorité de Nécropole",
+        "source": "C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+        "results": "5 rapports inconnus persistent, 6 conversions calculées à partir des rapports connus.",
+        "limits": "Aucune nouvelle mesure ni changement d’écoulement temporel."
+      },
+      {
+        "id": "AUD-ANC-ORG-001",
+        "name": "Analyse comparative des six ancrages organiques historiques",
+        "domain": "Dimension / signatures spirituelles",
+        "state": "ANALYSE DOCUMENTAIRE TERMINÉE",
+        "owner": "Autorité de Nécropole · complète recherches Halvek",
+        "source": "C23 · 17 avril 1298 16h08 · AUD-ANC-ORG-001 · analyse non invasive des six ancrages historiques et correction d’étendue",
+        "results": "ANC-001 à 006, signatures différenciées, fonctionnement initial interrompu ; corrélation rang/portail 6/6 avec écart maximal d’un rang ; trois hypothèses ouvertes.",
+        "limits": "Pas de nouvelle capacité, sollicitation, expérience ou réactivation ; aucune généralisation à tous les portails."
       }
     ]
   },

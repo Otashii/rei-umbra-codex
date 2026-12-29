@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "0fe571a131fe5932",
-  "codex_version": "24",
-  "updated_at_utc": "2026-12-29T00:19:22+00:00",
+  "revision": "7a36a02279b8d5e7",
+  "codex_version": "25",
+  "updated_at_utc": "2026-12-29T01:25:03+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
@@ -11,12 +11,16 @@
     "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.",
     "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif.",
     "Essais militaires uniquement dans la parcelle Entraînement, pas dans les parcelles Citadelle, Sauvage et Terrain de jeu ; circulation et résidence des unités permises selon accès.",
-    "Les coordonnées de seuils de référentiels différents ne sont ni comparables ni reliées par une distance physique. Les protections ne modifient pas les permissions ni le gabarit ; aucune maîtrise territoriale extérieure."
+    "Les coordonnées de seuils de référentiels différents ne sont ni comparables ni reliées par une distance physique. Les protections ne modifient pas les permissions ni le gabarit ; aucune maîtrise territoriale extérieure.",
+    "Les trois portails interdimensionnels permanents restent C1–C3 ; un repère/signature ou ancien passage ne prouve pas une connexion ouverte.",
+    "Les rapports temporels inconnus ne valent pas synchronisation ×1. Les hypothèses sur la cohésion, les origines et les homologies restent non démontrées.",
+    "Les consultations HRP après MON-05 n’ont activé aucune stase réelle, aucun changement de temporalité, aucun déplacement ni réactivation de portail.",
+    "Les mondes de portail explorés sont généralement relativement modestes, non nécessairement planétaires ; étendue réelle inconnue sans mesures, fermeture de passage distincte de disparition du monde."
   ],
   "sovereign": "Rei Umbra",
   "queen": "Serya Vael’Shir",
   "location": "Nécropole · Parcelle Entraînement · Académie militaire (devant le passage de retour)",
-  "source": "Chapitre 23 · 16h08 · C23-1608-MON-05 (autorisation conditionnelle, plan non construit)",
+  "source": "Chapitre 23 · 17 avril 1298 16h08 · ATLAS-DIM-V3-1608, AUD-ANC-ORG-001 et audit documentaire des balises",
   "military_updated_rp": "17 avril 1298 · 16h08",
   "facts": [
     {
@@ -51,7 +55,7 @@
       "label": "Territoire",
       "value": 40000,
       "unit": "km²",
-      "source": "Chapitre 23 · 16h08 · C23-1608-MON-05 (autorisation conditionnelle, plan non construit)",
+      "source": "Chapitre 23 · 17 avril 1298 16h08 · ATLAS-DIM-V3-1608, AUD-ANC-ORG-001 et audit documentaire des balises",
       "note": "4 parcelles répertoriées."
     },
     {
@@ -163,45 +167,45 @@
       "label": "Recensement des consciences",
       "value": 100,
       "unit": "%",
-      "source": "Chapitre 23 · 16h08 · C23-1608-MON-05 (autorisation conditionnelle, plan non construit)",
+      "source": "Chapitre 23 · 17 avril 1298 16h08 · ATLAS-DIM-V3-1608, AUD-ANC-ORG-001 et audit documentaire des balises",
       "note": "Classification exhaustive : Non ; nouveaux éveils confirmés : 0."
     }
   ],
   "recent_events": [
     {
       "date_rp": "17 avr. 1298 · 16h08",
-      "title": "Diagnostiques et foncier",
-      "detail": "AUD-MORPH-001 et AUD-SOUT-001 partiels ; REG-FONC-001 actif, pas de correction.",
-      "source": "C23"
-    },
-    {
-      "date_rp": "17 avr. 1298 · 16h08",
-      "title": "Transfert monumental 020/021",
-      "detail": "R1-005 et R1-015 activés après transfert ; 80×80, réceptions 160×160 et 100m libre, rayon permanent250/surveillance500 ; aucun temps ni mana.",
-      "source": "C23"
-    },
-    {
-      "date_rp": "17 avr. 1298 · 16h08",
-      "title": "REG-MORPH / EXP-STRUCT / REG-PORTANCE",
-      "detail": "Registres actifs, essais artificiels conditionnels, aucun palier validé.",
-      "source": "C23"
-    },
-    {
-      "date_rp": "17 avr. 1298 · 16h08",
-      "title": "STD-CIRC-MORPH / STD-SURV-STRUCT",
-      "detail": "Standards actifs ; consolidation exacte MON-02, aucun mouvement.",
-      "source": "C23"
-    },
-    {
-      "date_rp": "17 avr. 1298 · 16h08",
-      "title": "MON-03 / MON-04",
-      "detail": "Plan du Grand Carrefour arrêté, 5 nouveaux standards actifs et EXP-STRUCT étendu ; aucune autorisation de travaux, aucun essai terminé.",
-      "source": "C23"
-    },
-    {
-      "date_rp": "17 avr. 1298 · 16h08",
       "title": "MON-05 · Autorisation souveraine",
       "detail": "Exécution différée accordée, six conditions en attente, aucune nouvelle infrastructure et aucun temps RP.",
+      "source": "C23"
+    },
+    {
+      "date_rp": "17 avr. 1298 · 16h08",
+      "title": "Catégories 15, 24 et 20 · consultations approfondies",
+      "detail": "Mémoire historique, intégrité/résilience et observation/veille : 6 requêtes sans modification ; vacance 1 842 ans internes et rapport naturel ×8, ancrage inconnu.",
+      "source": "C23"
+    },
+    {
+      "date_rp": "17 avr. 1298 · 16h08",
+      "title": "MEM-ANT-001 · EMPR-ANT-001 · archivage et veille",
+      "detail": "Sept vestiges pré-Maeris, empreinte historique découverte le 2 avril 22h31 ; STD-MEM-HIST et STD-VEILLE-DIM actifs, RECH-COH ouverte, aucune nouvelle dimension/homologie.",
+      "source": "C23"
+    },
+    {
+      "date_rp": "17 avr. 1298 · 16h08",
+      "title": "AUD-EMPR · REG-PRIM · STD-PAT · ATLAS-DIM",
+      "detail": "Maeris morte liée consciente, autorité nécromantique assimilée par Rei ; couche primitive enregistrée, patrimoine protégé et veille homologie intégrée. Atlas dimensionnel historique créé, aucune connexion nouvelle.",
+      "source": "C23"
+    },
+    {
+      "date_rp": "17 avr. 1298 · 16h08",
+      "title": "ATLAS-DIM-V3-1608 · AUD-DIM-SIG/COMP/TEMP",
+      "detail": "10 dossiers, 7 portails d’expédition, 6 ancrages, 7 repères particuliers non exhaustifs ; 5 rapports manquants demeurent inconnus, aucune fusion de dossiers ni modification temporelle.",
+      "source": "C23"
+    },
+    {
+      "date_rp": "17 avr. 1298 · 16h08",
+      "title": "AUD-ANC-ORG-001 · ancrages organiques et étendue des mondes",
+      "detail": "Six dossiers ANC-001 à 006 ; fonction actuelle non détectée, trois hypothèses ouvertes, correction générale sur petite taille possible des mondes et neuf champs d’étendue. Aucune nouvelle capacité, ouverture ou expérience.",
       "source": "C23"
     }
   ],
@@ -223,29 +227,14 @@
     "Extension active · sous conditions": 1,
     "Validé sous conditions · exécution différée": 1,
     "Étude terminée": 1,
-    "En attente des profils et conditions géologiques": 1
+    "En attente des profils et conditions géologiques": 1,
+    "Recherche passive ouverte": 1,
+    "Actif · ATLAS-DIM-V3-1608": 1,
+    "Relevé enregistré": 1
   },
-  "projects_total": 108,
-  "open_project_count": 83,
+  "projects_total": 111,
+  "open_project_count": 86,
   "recent_open_projects": [
-    {
-      "name": "AUD-SOUT-001",
-      "state": "Étude en cours",
-      "owner": "Autorité / responsables compétents",
-      "note": "Diagnostic souterrain V2 · Huit points de vigilance ; scénarios hydrologiques, aucune correction physique."
-    },
-    {
-      "name": "REG-FONC-001",
-      "state": "Actif",
-      "owner": "Autorité / responsables compétents",
-      "note": "Registre foncier dynamique · 40 000 km², volumes terrestres/souterrains/aériens ; pas de surface constructible nette attestée."
-    },
-    {
-      "name": "REG-MORPH-001",
-      "state": "Actif",
-      "owner": "Autorité / responsables compétents",
-      "note": "Registre morphologique individuel · 4 878 Liens présents et futurs, mesures accessibles seulement ; aucun Rappel."
-    },
     {
       "name": "EXP-STRUCT-001",
       "state": "Extension active · sous conditions",
@@ -275,6 +264,24 @@
       "state": "En attente des profils et conditions géologiques",
       "owner": "Trent / Caeldran / Halvek / Varek",
       "note": "Lot rattaché à EXP-STRUCT-001, répliques artificielles uniquement, 0 résultat."
+    },
+    {
+      "name": "RECH-COH-DIM-001",
+      "state": "Recherche passive ouverte",
+      "owner": "Autorité de Nécropole",
+      "note": "Mécanismes de cohésion ; ancrage inconnu, monument interface possible. Aucun essai ni manipulation."
+    },
+    {
+      "name": "ATLAS-DIM-001",
+      "state": "Actif · ATLAS-DIM-V3-1608",
+      "owner": "Autorité de Nécropole",
+      "note": "Huit registres, dix dossiers identifiés, historique et signatures ; aucune réactivation."
+    },
+    {
+      "name": "REG-PRIM-001",
+      "state": "Relevé enregistré",
+      "owner": "Autorité de Nécropole",
+      "note": "Couche historique primitive, cotes numériques indisponibles, aucune transformation."
     }
   ],
   "intrigues": [
@@ -445,55 +452,55 @@
       "note": "BOT-COL-003 au carrefour. Stocks Confins en essai ; pas de plantation massive ou floraison attestée."
     }
   ],
-  "research_limit_count": 20,
+  "research_limit_count": 36,
   "research_limits": [
     {
-      "id": "EXP-URG-ACC-001",
-      "name": "Accumulateurs runo-cristallins de mana souverain",
-      "state": "Expérimental",
-      "owner": "Halvek / Falko / Sept Cercles",
-      "source": "C23 12h26–12h42",
-      "limits": "Calibration à vide en préparation ; premier stockage 0,1 mana nécessite autorisation."
+      "id": "REG-PRIM-001",
+      "name": "Relevé de l’esplanade et du monument primitifs",
+      "state": "RELEVÉ ENREGISTRÉ",
+      "owner": "Autorité de Nécropole",
+      "source": "C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001",
+      "limits": "Aucun métrage exact accessible ni activation ; fonctions inconnues."
     },
     {
-      "id": "PROJ-BOT-EXP-001",
-      "name": "Maturation végétale expérimentale",
-      "state": "Expérimental",
-      "owner": "Issen",
-      "source": "C23 14h06",
-      "limits": "Herbes et graminées réagissent bien. Jeunes arbres : solidité des racines à vérifier. Pas de maturité fruitière, coefficient opérationnel général, rendement ou exportation confirmé. Lots originels intacts ; aucun stock chiffré."
+      "id": "AUD-FONC-PRIM-001",
+      "name": "Inventaire des fonctions primitives",
+      "state": "CONSULTÉ",
+      "owner": "Autorité de Nécropole",
+      "source": "C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001",
+      "limits": "Verrouillage/dommages non confirmés ; aucune activation."
     },
     {
-      "id": "PROTO-ENT-001",
-      "name": "Enseignement martial réciproque Varek / Draeven",
-      "state": "Préparation active · activation réelle en attente",
-      "owner": "Varek / Draeven / Halvek",
-      "source": "C23 15h35–15h37",
-      "limits": "Participation volontaire, intensité progressive adaptée au niveau réel de Varek, diversité des adversaires, repos subjectif, rotations compatibles commandement, évaluation individuelle, surveillance corporelle et spirituelle, arrêt possible ; aucune progression automatique, ni activation réelle."
+      "id": "AUD-DIM-SIG-001",
+      "name": "Audit des signatures et repères",
+      "state": "CONSULTÉ",
+      "owner": "Autorité de Nécropole",
+      "source": "C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+      "limits": "Pas de garantie d’exhaustivité ni ouverture possible sur chaque signature."
     },
     {
-      "id": "EXP-COMB-001",
-      "name": "Temporalité et gravité combinées",
-      "state": "Protocole en préparation",
-      "owner": "Halvek / spécialistes",
-      "source": "C23 15h30–15h37 · programmes expérimentaux",
-      "limits": "Coefficients indépendamment validés seulement ; essais exclusivement artificiels au départ, aucun sujet réel."
+      "id": "AUD-DIM-COMP-001",
+      "name": "Comparaison des signatures de portails historiques",
+      "state": "CONSULTÉ",
+      "owner": "Autorité de Nécropole",
+      "source": "C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+      "limits": "Signature de portail ≠ celle du monde, ancrage et localisation possibles."
     },
     {
-      "id": "EXP-STRUCT-001",
-      "name": "Validation structurelle expérimentale",
-      "state": "ACTIVÉ SOUS CONDITIONS",
-      "owner": "Trent / Caeldran / Halvek / Varek",
-      "source": "C23 · 17 avril 1298 16h08 · AUD-MORPH-001, AUD-SOUT-001, REG-FONC-001 puis PROJ-PASS-MON-001 et REG-MORPH-001 (transfert confirmé MJ)",
-      "limits": "Uniquement PAR-004, reproductions artificielles, aucun mort lié ni infrastructure réelle comme éprouvette, interruption sur anomalie."
+      "id": "AUD-DIM-TEMP-001",
+      "name": "Audit des synchronisations temporelles",
+      "state": "CONSULTÉ",
+      "owner": "Autorité de Nécropole",
+      "source": "C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608",
+      "limits": "Aucune nouvelle mesure ni changement d’écoulement temporel."
     },
     {
-      "id": "EXP-STRUCT-MON-001",
-      "name": "Validation expérimentale du Grand Carrefour monumental",
-      "state": "EN ATTENTE",
-      "owner": "Trent / Caeldran / Halvek / Varek",
-      "source": "C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04",
-      "limits": "Profils morphologiques, conditions géologiques et charge de référence à établir ; simulations inertes PAR-004 seulement."
+      "id": "AUD-ANC-ORG-001",
+      "name": "Analyse comparative des six ancrages organiques historiques",
+      "state": "ANALYSE DOCUMENTAIRE TERMINÉE",
+      "owner": "Autorité de Nécropole · complète recherches Halvek",
+      "source": "C23 · 17 avril 1298 16h08 · AUD-ANC-ORG-001 · analyse non invasive des six ancrages historiques et correction d’étendue",
+      "limits": "Pas de nouvelle capacité, sollicitation, expérience ou réactivation ; aucune généralisation à tous les portails."
     }
   ],
   "audit_gap_count": 10,
@@ -536,9 +543,9 @@
   },
   "latest_change": {
     "date_rp": "17 avril 1298 · 16h08",
-    "version": "24",
-    "event": "MON-02 exact : quatre zones mises à jour sans déplacement ; MON-03/04 boulevard monumental prévisualisé (plan finalisé), 5 standards permanents, EXP-STRUCT élargi, zéro chantier, aucun résultat de portance. 89+3 passages/4 878 Liens/mana 285/285 inchangés. MON-05 : autorisation souveraine conditionnelle du plan, six conditions non validées, aucun chantier ni ouverture.",
-    "type": "Validation MJ · standards et projet non construit"
+    "version": "25",
+    "event": "C23 post-MON05 : mémoire/intégrité/observation approfondies, EMPR-ANT-001 et REG-PRIM-001, 3 standards actifs (veille mise à jour), Maeris morte liée consciente déjà comptée, 1 seule autorité nécromantique. ATLAS-DIM-V3-1608 : 10 dossiers canoniques, 7 passages historiques, 6 ancrages, 7 repères non exhaustifs, 5 rapports non établis. 4 878 Liens, 89+3 passages, 285/285 mana et heure inchangés ; aucune ouverture, modification physique, temporelle ou expérimentation réelle. ; AUD-ANC-ORG-001 : six ancrages organiques ANC-001..006 enrichis, fonction actuelle non détectée, trois hypothèses ouvertes, petits mondes de portail et neuf champs d’étendue (inconnues si non attestées), aucun nouveau Lien ni résultat expérimental. Audit documentaire balises : 62 dossiers individuels (24 dernière activité attestée, 30 historiques/incertains, 4 éteints/détruits, 2 déplacés/récupérés, 2 projets), 6 lots non additifs. C23 confirme une balise orque non nommée, identité non résolue ; aucun déplacement, transit, ouverture ni coût.",
+    "type": "Validation MJ · registres et standards, sans modification physique"
   },
   "limitations": [
     "Rang distinct du grade ; ne jamais déduire une identité d’un total.",
@@ -547,6 +554,10 @@
     "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif.",
     "Essais militaires uniquement dans la parcelle Entraînement, pas dans les parcelles Citadelle, Sauvage et Terrain de jeu ; circulation et résidence des unités permises selon accès.",
     "Les coordonnées de seuils de référentiels différents ne sont ni comparables ni reliées par une distance physique. Les protections ne modifient pas les permissions ni le gabarit ; aucune maîtrise territoriale extérieure.",
+    "Les trois portails interdimensionnels permanents restent C1–C3 ; un repère/signature ou ancien passage ne prouve pas une connexion ouverte.",
+    "Les rapports temporels inconnus ne valent pas synchronisation ×1. Les hypothèses sur la cohésion, les origines et les homologies restent non démontrées.",
+    "Les consultations HRP après MON-05 n’ont activé aucune stase réelle, aucun changement de temporalité, aucun déplacement ni réactivation de portail.",
+    "Les mondes de portail explorés sont généralement relativement modestes, non nécessairement planétaires ; étendue réelle inconnue sans mesures, fermeture de passage distincte de disparition du monde.",
     "Lecture documentaire partielle : les jalons ne couvrent pas toutes les scènes, les listes ci-dessus sont des sélections.",
     "Un état expérimental, une prévisualisation, une affectation nominale et une validation effective ne sont pas interchangeables.",
     "Aucune consigne d’action, aucune progression narrative, aucun tirage et aucun secret MJ non joué ne sont inclus.",

@@ -1,6 +1,6 @@
 # Registre militaire consolidé
 
-Canon : 17 avril 1298 · 16h08 · révision 0fe571a131fe5932 · actualisation 2026-12-29T00:19:22+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 7a36a02279b8d5e7 · actualisation 2026-12-29T01:25:03+00:00. Lecture seule.
 
 [Ventilation détaillée des armées, rôles, rangs et affectations](army-detail.md) · [JSON](army-detail.json)
 
@@ -15,7 +15,7 @@ Canon : 17 avril 1298 · 16h08 · révision 0fe571a131fe5932 · actualisation 20
 | Gorvakh | Trois Crocs | Varek | B |
 | Kareth Voss | Armée kaelrathie | Varek | B |
 | Borsan Mereth | Second de Voss | Kareth Voss | C |
-| Maeris | Armée de Nhar-Kel | Rei Umbra | Délégation propre confirmée |
+| Maeris | Armée de Nhar-Kel | Rei Umbra | Morte liée consciente · générale · délégation propre confirmée ; ancienne autorité nécromantique assimilée par Rei |
 | Narziel | Commandant Nhar-Kel | Maeris | C très haut |
 | Vor’Ghar | Sept Cercles | Rei / Cassian / Darius / Varek | A · exception à la chaîne orque |
 | Dren Vask | Reconnaissance | Haut commandement | D haut |
@@ -170,7 +170,7 @@ Rangs : E=1402, D=289, C=28, B=4.
 C20 10 avr. 10h39–10h43 : cinq corps officiels, Voss général, Borsan second (grade d’origine garde C de la cohorte historique 114 ; retrait de son comptage du Rempart). Rastan commandant C (ancien officier C de la cohorte Voss 1 609 ; extraction d’un cadre générique). Les totaux de métier historique ne changent pas : seules les imputations par corps sont corrigées. Les 26 cadres restent 22 officiers et 4 sous-officiers, avec Maïssé C/Julek D connus, corps non communiqué ; 24 autres non ventilés. Totaux par corps = planchers documentés, pas de ventilation individuelle définitive.
 
 ## Armée de Nhar-Kel — 65 (14 avril 1298)
-Chef : Maeris ; second : Narziel. 65 : 63 anciens (13 E,32 D,14 C,4 B), Narziel C et Maeris (rang non fixé). Maeris générale ; Narziel commandant. Officiers subalternes non désignés. Aucune réorganisation supplémentaire jouée.
+Chef : Maeris ; second : Narziel. 65 : 63 anciens (13 E,32 D,14 C,4 B), Narziel C et Maeris (rang non fixé). Maeris générale ; Narziel commandant. Officiers subalternes non désignés. Aucune réorganisation supplémentaire jouée. C23 : Maeris morte liée consciente, ancienne autorité nécromantique assimilée par Rei ; pas de nouveau Lien ni modification de l’effectif.
 
 Rangs : E=13, D=32, C=15, B=4, À confirmer=1.
 

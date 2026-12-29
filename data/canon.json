@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "0fe571a131fe5932",
-  "codex_version": "24",
-  "updated_at_utc": "2026-12-29T00:19:22+00:00",
+  "revision": "7a36a02279b8d5e7",
+  "codex_version": "25",
+  "updated_at_utc": "2026-12-29T01:25:03+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
@@ -11,7 +11,11 @@
     "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.",
     "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif.",
     "Essais militaires uniquement dans la parcelle Entraînement, pas dans les parcelles Citadelle, Sauvage et Terrain de jeu ; circulation et résidence des unités permises selon accès.",
-    "Les coordonnées de seuils de référentiels différents ne sont ni comparables ni reliées par une distance physique. Les protections ne modifient pas les permissions ni le gabarit ; aucune maîtrise territoriale extérieure."
+    "Les coordonnées de seuils de référentiels différents ne sont ni comparables ni reliées par une distance physique. Les protections ne modifient pas les permissions ni le gabarit ; aucune maîtrise territoriale extérieure.",
+    "Les trois portails interdimensionnels permanents restent C1–C3 ; un repère/signature ou ancien passage ne prouve pas une connexion ouverte.",
+    "Les rapports temporels inconnus ne valent pas synchronisation ×1. Les hypothèses sur la cohésion, les origines et les homologies restent non démontrées.",
+    "Les consultations HRP après MON-05 n’ont activé aucune stase réelle, aucun changement de temporalité, aucun déplacement ni réactivation de portail.",
+    "Les mondes de portail explorés sont généralement relativement modestes, non nécessairement planétaires ; étendue réelle inconnue sans mesures, fermeture de passage distincte de disparition du monde."
   ],
   "sovereign": "Rei Umbra",
   "queen": "Serya Vael’Shir",
@@ -47,7 +51,11 @@
     "Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.",
     "Les niveaux artificiels stables ne valent pas validation militaire réelle ; ne pas déduire gain de maîtrise, de rang ou entraînement exécuté du temps subjectif.",
     "Essais militaires uniquement dans la parcelle Entraînement, pas dans les parcelles Citadelle, Sauvage et Terrain de jeu ; circulation et résidence des unités permises selon accès.",
-    "Les coordonnées de seuils de référentiels différents ne sont ni comparables ni reliées par une distance physique. Les protections ne modifient pas les permissions ni le gabarit ; aucune maîtrise territoriale extérieure."
+    "Les coordonnées de seuils de référentiels différents ne sont ni comparables ni reliées par une distance physique. Les protections ne modifient pas les permissions ni le gabarit ; aucune maîtrise territoriale extérieure.",
+    "Les trois portails interdimensionnels permanents restent C1–C3 ; un repère/signature ou ancien passage ne prouve pas une connexion ouverte.",
+    "Les rapports temporels inconnus ne valent pas synchronisation ×1. Les hypothèses sur la cohésion, les origines et les homologies restent non démontrées.",
+    "Les consultations HRP après MON-05 n’ont activé aucune stase réelle, aucun changement de temporalité, aucun déplacement ni réactivation de portail.",
+    "Les mondes de portail explorés sont généralement relativement modestes, non nécessairement planétaires ; étendue réelle inconnue sans mesures, fermeture de passage distincte de disparition du monde."
   ],
   "territorial_passages": [
     {
@@ -11527,7 +11535,7 @@
       "gravity_factor": 1
     }
   ],
-  "source": "Chapitre 23 · 16h08 · C23-1608-MON-05 (autorisation conditionnelle, plan non construit)",
+  "source": "Chapitre 23 · 17 avril 1298 16h08 · ATLAS-DIM-V3-1608, AUD-ANC-ORG-001 et audit documentaire des balises",
   "knowledge_limits": {
     "source": "C23 15h30–16h08",
     "note": "Umbra connaissent les aménagements présentés, les projets et réserves sous leurs restrictions. Huit visiteurs ont franchi le Carrefour historique, Grand Carrefour (15h49), puis PASS-TERR-039 vers Académie (15h54). Accès familial autorisé depuis salle secrète ; Darius autorisé à enseigner occasionnellement, coordination Varek en attente. Cassian souhaite reconstituer des batailles ; aucune simulation lancée. Prochaine destination Sauvage puis jardins, non franchie à 16h08. Lyria à Esmeran, géants toujours aux Confins. Les vivants n’entendent pas le Lien ; Corven ignore destination des plantes. Elenya n’est pas la mère de Nerys.",
@@ -11923,6 +11931,12 @@
   "passage_endpoint_aliases": {
     "Carrefour de la Citadelle": "Carrefour des portails",
     "MIL-12-ACAD": "MIL-12-ACAD-001"
+  },
+  "sovereign_authority": {
+    "current": "Rei Umbra",
+    "current_count": 1,
+    "former_maeris": "Assimilée lors de son Lien, identité/capacités conservées",
+    "source": "C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001"
   },
   "links_actifs": 4878,
   "liens_registre_fiches": 4373,
@@ -61207,9 +61221,9 @@
     ],
     [
       "Maeris",
-      "Ancienne souveraine",
-      "Statut particulier",
-      "Ancienne souveraine de Nhar-Kel, dirige son armée ; salon réattribué et reconnaissance prévue."
+      "Générale Nhar-Kel · ancienne souveraine de la Nécropole",
+      "Morte liée consciente",
+      "Ancienne autorité nécromantique assimilée par Rei ; identité, connaissances et capacités magiques personnelles conservées. Administration territoriale Nhar-Kel existante distincte. Rang de puissance non attesté. C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001"
     ],
     [
       "Caeldran",
