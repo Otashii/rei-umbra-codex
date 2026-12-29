@@ -1,45 +1,57 @@
-# Centre de recherche
+# research
+Canon : 17 avril 1298 · 16h08 · édition 27 · révision a29a6adb0b920b4d
+**Synthèse publique du RP fictif Rei Umbra. Dérivée du même canon, sans localisation précise, dimensions, plans, installations techniques, détails des opérations, responsables des installations, données personnelles ni secrets MJ. Une absence dans ce miroir ne vaut pas absence ou inconnue dans le canon. Le Codex intégral reste distinct de cette projection en lecture seule.**
 
-Canon : 17 avril 1298 · 16h08 · révision d0c541df9268e8ed · actualisation 2026-12-29T03:19:35+00:00. Lecture seule.
+## records
+| id | state |
+| --- | --- |
+| EXP-TEMP-MIL-001 | Expérimental |
+| EXP-GRAV-001 | Expérimental |
+| EXP-DEST-004 | Expérimental |
+| PROJ-SIM-MIL-001 | Calibration |
+| EXP-BIO-EXPORT-001 | ACTIF · premiers prélèvements reçus, attente spécimens fruitiers et essais |
+| PROJ-FOUDRE-001 | Calibration |
+| PROJ-MES-MIL-001 | Calibration |
+| PROTO-COG-001 | En cours |
+| Non publié | Faible charge validée |
+| EXP-REST-001 | Suspendu |
+| EXP-DEC-TRANS-001 | Expérimental |
+| EXP-SOL-REST-001 | Attente déficit |
+| EXP-RAP-URG-001 | Simulation |
+| PROJ-URG-001 | Expérimental |
+| EXP-URG-ACC-001 | Expérimental |
+| PROJ-BOT-EXP-001 | Expérimental |
+| PROTO-ENT-001 | Préparation active · activation réelle en attente |
+| EXP-COMB-001 | Protocole en préparation |
+| EXP-STRUCT-001 | ACTIVÉ SOUS CONDITIONS |
+| EXP-STRUCT-MON-001 | EN ATTENTE |
+| MEM-HIST-001 | CONSULTÉ |
+| ETU-MEM-3D-001 | FAISABILITÉ PARTIELLE |
+| AUD-INT-DIM-001 | CONSULTÉ |
+| ETU-RES-DIM-001 | ÉTUDE THÉORIQUE TERMINÉE |
+| AUD-OBS-DIM-001 | CONSULTÉ |
+| ETU-VEILLE-DIM-001 | FAISABILITÉ PARTIELLE |
+| MEM-ANT-001 | CONSULTÉ |
+| RECH-COH-DIM-001 | RECHERCHE PASSIVE OUVERTE |
+| ETU-HOMO-DIM-001 | FAISABILITÉ CONDITIONNELLE |
+| AUD-EMPR-001 | CONSULTÉ |
+| REG-PRIM-001 | RELEVÉ ENREGISTRÉ |
+| AUD-FONC-PRIM-001 | CONSULTÉ |
+| AUD-DIM-SIG-001 | CONSULTÉ |
+| AUD-DIM-COMP-001 | CONSULTÉ |
+| AUD-DIM-TEMP-001 | CONSULTÉ |
+| AUD-ANC-ORG-001 | ANALYSE DOCUMENTAIRE TERMINÉE |
+| AUD-ANC-DES-001 | CONSULTÉ |
+| ETU-ANC-LIB-001 | ÉTUDE OUVERTE |
+| REG-DIM-GEO-001 | PARTIEL |
+| AUD-CONN-FOND-001 | CONSULTÉ |
+| ETU-ANC-SIM-001 | ÉTUDE FAVORABLE |
+| AUD-ANC-NAR-001 | CONSULTÉ |
+| AUD-ANC-BIO-001 | CONSULTÉ |
+| MIL-05-LAB-ANC-001 | EXÉCUTÉ / CALIBRATION |
+| AUD-DIM-FRONT-001 | CONSULTÉ |
+| AUD-PORT-CYCLE-001 | CONSULTÉ |
 
-| ID | Nom | État | Responsable | Résultat documenté | Limites | Source |
-| --- | --- | --- | --- | --- | --- | --- |
-| EXP-TEMP-MIL-001 | Temporalité militaire | Expérimental | Halvek / Trent | [{"factor":1,"state":"Référence validée"},{"factor":10,"state":"Matériel et spirituel artificiels validés"},{"factor":25,"state":"Stabilité artificielle confirmée"},{"factor":50,"state":"Matière stable, contrôle spirituel en cours"},{"factor":100,"state":"En attente"},{"factor":250,"state":"En attente"},{"factor":500,"state":"En attente"},{"factor":1000,"state":"En attente"},{"factor":10000,"state":"En attente"}] | ×10 modèles matériels/spirituels artificiels validés ; ×25 stabilité artificielle confirmée (validation opérationnelle non annoncée). ×50 contrôle de l’anomalie de synchronisation ; aucun mort lié en essai prolongé. Coefficients supérieurs en attente. Secteurs ×1, restauration inchangée. Progression automatique conditionnée aux validations artificielles, notifications souveraines actives. | C23 15h30–15h37 · programmes expérimentaux |
-| EXP-GRAV-001 | Gravitation | Expérimental | Halvek / Trent | [{"factor":0,"result":"Stable sur matière","source":"C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV"},{"factor":0.25,"result":"Stable sur matière","source":"C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV"},{"factor":0.5,"result":"Stable sur matière","source":"C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV"},{"factor":1,"result":"Référence","source":"C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV"},{"factor":1.5,"result":"Stable sur matière","source":"C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV"},{"factor":2,"result":"Stable sur matière","source":"C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV"},{"factor":3,"result":"Stable sur matière","source":"C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV"},{"factor":5,"result":"Stable sur matière","source":"C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV"},{"factor":10,"result":"Premier cycle matériel réussi, répétition nécessaire","source":"C23 15h27–15h30 · audit EXP-TEMP-MIL / EXP-GRAV"}] | 4 chambres gravitationnelles distinctes des 4 temporelles ; masse réelle conservée ; contraintes mécaniques réelles, dommages corporels possibles chez les morts. Aucun sujet vivant ni vrai Lien engagé. Essai combiné non réalisé. Répétitions ×10 et mesures simulées, notification d’anomalie et interruption automatique. | C23 15h30–15h37 · programmes expérimentaux |
-| EXP-DEST-004 | Confinement destructif | Expérimental | Halvek / Trent | [{"charge_relative":1,"result":"Confinement stable / contenu"},{"charge_relative":2,"result":"Confinement stable / contenu"},{"charge_relative":4,"result":"Confinement stable / contenu"},{"charge_relative":8,"result":"Confinement stable / contenu"},{"charge_relative":16,"result":"Confinement stable / contenu"},{"charge_relative":32,"result":"Charge relative 32 contenue ; inspection terminée sans rupture"}] | Charges artificielles relatives, pas des rangs ; vraie destruction spirituelle non validée. Inspection charge 16 : barrières intactes. | C23 12h26–12h42 |
-| PROJ-SIM-MIL-001 | Simulateurs artificiels | Calibration | Varek / Trent | "27 prototypes ; premières adaptations défensives conditionnelles, non déployés" | Pas d’âme, rang ou Lien. | C23 11h31–11h46 |
-| EXP-BIO-EXPORT-001 | Export biologique | ACTIF · premiers prélèvements reçus, attente spécimens fruitiers et essais | Issen / Edric | [{"eau":"Importée","id":"BIO-A","nutriments":"Importés","substrat":"Importé"},{"eau":"Native","id":"BIO-B","nutriments":"Natifs","substrat":"Natif"},{"eau":"Native","id":"BIO-C","nutriments":"Importés","substrat":"Importé"},{"eau":"Importée","id":"BIO-D","nutriments":"Natifs","substrat":"Natif"},{"eau":"Native","id":"BIO-E","nutriments":"Importés","substrat":"Natif"},{"eau":"Mixte","id":"BIO-F","nutriments":"Mixtes","substrat":"Mixte"}] | Premiers végétaux témoins installés ; aucun fruit exporté ni résultat d’export validé. | C23 11h31–11h46 |
-| PROJ-FOUDRE-001 | Massif REL-03 spécialisé | Calibration | Tharok / Halvek | "CONSTRUIT · essais inertes concluants, manifestations réelles en attente" | Manifestations réelles verrouillées. | C23 11h31–11h46 |
-| PROJ-MES-MIL-001 | Instruments militaires | Calibration | Trent / Halvek | "Trois instruments fonctionnels à ×1 sur références physiques ordinaires (IDs non précisés dans extrait) ; calibration des autres et plages maximales en cours" | Aucun résultat individuel ou rang induit. | C23 10h38–10h44 |
-| PROTO-COG-001 | Diagnostic cognitif | En cours | Saëlan / Autorité | "Aucun nouvel éveil confirmé" | Volontariat et aucune modification artificielle. | C23 10h52–11h03 |
-| Matrice régulation | Matrice Soleil noir | Faible charge validée | Halvek / Sept Cercles | "Transfert 5→4,9 puis 4,9→4,8 ; rendement aller-retour 96%, aucune extrapolation. Rappel d’urgence alimenté non testé, transfert Rei à expérimenter." | Transfert massif, Rei et Rappel non testés, native interdite. | C23 11h31–11h46 |
-| EXP-REST-001 | Restauration accélérée | Suspendu | Autorité / Saëlan | "Programme abandonné sur décision joueur ; délais naturels verrouillés, quatre chambres libérées." | Aucune accélération sur véritables Liens. | C23 11h31–11h46 |
-| EXP-DEC-TRANS-001 | Transport automatisé déchets importés | Expérimental | Trent | [{"final_kg":1,"id":"001","initial_kg":1,"matter":"Métal","result":"Réussi · aucune altération détectée"},{"final_kg":5,"id":"002","initial_kg":5,"matter":"Métal","result":"Réussi · aucune altération détectée"},{"final_kg":2,"id":"003","initial_kg":2,"matter":"Bois sec","result":"Réussi · aucune altération détectée"},{"final_kg":3,"id":"004","initial_kg":3,"matter":"Céramique","result":"Réussi · aucune altération détectée"},{"final_kg":1,"id":"005","initial_kg":1,"matter":"Verre","result":"Réussi · aucune altération détectée"},{"final_kg":10,"id":"006","initial_kg":10,"matter":"Matières mélangées","result":"Réussi · aucune altération détectée"}] | Longue distance, grosses charges, liquides et dangereux restent à valider. Aucune généralisation des 1 384 collecteurs, vivants/corps/Liens exclus. | C23 12h26–12h42 |
-| EXP-SOL-REST-001 | Restitution du mana à Rei | Attente déficit | Halvek / Falko | "Signature royale confirmée, connexion compatible, interruption configurée. Rendement réel et restitution extradimensionnelle non testés ; aucun transfert sans déficit et autorisation." | Aucun transfert effectif, maximum 285. | C23 11h46–11h56 |
-| EXP-RAP-URG-001 | Rappel automatique comptable | Simulation | Halvek / Sept Cercles | [{"cost":2,"count":1},{"cost":8,"count":4},{"cost":2,"count":25},{"cost":4,"count":100},{"cost":14,"count":1000},{"cost":58,"count":4878}] | Aucun Rappel ou prélèvement réel. | C23 11h56–12h12 |
-| PROJ-URG-001 | Accumulateurs runo-cristallins indépendants | Expérimental | Halvek / Falko | "URG-001 construit ; 4 prototypes à vide, aucune charge. Capacité 100/200 uniquement cible." | Aucune recharge native ou automatique. | C23 12h26–12h42 |
-| EXP-URG-ACC-001 | Accumulateurs runo-cristallins de mana souverain | Expérimental | Halvek / Falko / Sept Cercles | [{"composition":"Support runique natif","id":"ACC-EXP-01","state":"Assemblé à vide"},{"composition":"Cristal natif","id":"ACC-EXP-02","state":"Assemblé à vide"},{"composition":"Cristal et réseau runique","id":"ACC-EXP-03","state":"Assemblé à vide"},{"composition":"Structure multicouche","id":"ACC-EXP-04","state":"Assemblé à vide"}] | Calibration à vide en préparation ; premier stockage 0,1 mana nécessite autorisation. | C23 12h26–12h42 |
-| PROJ-BOT-EXP-001 | Maturation végétale expérimentale | Expérimental | Issen | [{"factor":1,"result":"Enracinement normal","state":"Observé"},{"factor":10,"result":"Germination et premières pousses","state":"Observé"},{"factor":25,"result":"Développement végétatif observable","state":"Observé"},{"factor":50,"result":"Essai en cours sous surveillance renforcée","state":"Expérimental"},{"factor_range":[100,1000],"result":"En attente de validation progressive","state":"Non validé"}] | Herbes et graminées réagissent bien. Jeunes arbres : solidité des racines à vérifier. Pas de maturité fruitière, coefficient opérationnel général, rendement ou exportation confirmé. Lots originels intacts ; aucun stock chiffré. | C23 14h06 |
-| PROTO-ENT-001 | Enseignement martial réciproque Varek / Draeven | Préparation active · activation réelle en attente | Varek / Draeven / Halvek | "V3 acceptée par Autorité ; Varek et Draeven intéressés ; aucun entraînement accéléré ni gain de rang." | Participation volontaire, intensité progressive adaptée au niveau réel de Varek, diversité des adversaires, repos subjectif, rotations compatibles commandement, évaluation individuelle, surveillance corporelle et spirituelle, arrêt possible ; aucune progression automatique, ni activation réelle. | C23 15h35–15h37 |
-| EXP-COMB-001 | Temporalité et gravité combinées | Protocole en préparation | Halvek / spécialistes | "Programme préparé, suivi des validations et anomalies actif." | Coefficients indépendamment validés seulement ; essais exclusivement artificiels au départ, aucun sujet réel. | C23 15h30–15h37 · programmes expérimentaux |
-| EXP-STRUCT-001 | Validation structurelle expérimentale | ACTIVÉ SOUS CONDITIONS | Trent / Caeldran / Halvek / Varek | "12 modules et REG-PORTANCE-001 actifs, progression automatique conditionnée; aucun palier ni charge validés." | Uniquement PAR-004, reproductions artificielles, aucun mort lié ni infrastructure réelle comme éprouvette, interruption sur anomalie. | C23 · 17 avril 1298 16h08 · AUD-MORPH-001, AUD-SOUT-001, REG-FONC-001 puis PROJ-PASS-MON-001 et REG-MORPH-001 (transfert confirmé MJ) |
-| EXP-STRUCT-MON-001 | Validation expérimentale du Grand Carrefour monumental | EN ATTENTE | Trent / Caeldran / Halvek / Varek | "Lot rattaché, aucun résultat ni temps écoulé." | Profils morphologiques, conditions géologiques et charge de référence à établir ; simulations inertes PAR-004 seulement. | C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04 |
-| MEM-HIST-001 | Mémoire historique intégrale | CONSULTÉ | Autorité de Nécropole | "Domaine pré-Maeris ; vacance souveraine 1 842 ans internes, naturel ×8." | Créateur/date/origine inconnus ; pas d’accès aux pensées ni d’omniscience. | C23 · 17 avril 1298 16h08 · Consultation catégories 15/24/20 |
-| ETU-MEM-3D-001 | Reconstitution tridimensionnelle historique | FAISABILITÉ PARTIELLE | Autorité de Nécropole | "États attestés et traces conservées exploitées." | Impossible sans empreinte ; schémas non métriques. | C23 · 17 avril 1298 16h08 · Consultation catégories 15/24/20 |
-| AUD-INT-DIM-001 | Intégrité fondamentale du domaine | CONSULTÉ | Autorité de Nécropole | "9 composantes identifiables, autonomie sans souverain confirmée historiquement." | Ancrage et cohésion non identifiés ; aucune expérimentation. | C23 · 17 avril 1298 16h08 · Consultation catégories 15/24/20 |
-| ETU-RES-DIM-001 | Résilience dimensionnelle | ÉTUDE THÉORIQUE TERMINÉE | Autorité de Nécropole | "8 événements et conséquences envisageables." | Aucun test réel ni immunité absolue démontrée. | C23 · 17 avril 1298 16h08 · Consultation catégories 15/24/20 |
-| AUD-OBS-DIM-001 | Observation dimensionnelle | CONSULTÉ | Autorité de Nécropole | "Signatures enregistrées, portails propres et connexions accessibles." | Pas de carte universelle, distance ou observation visuelle distante démontrée. | C23 · 17 avril 1298 16h08 · Consultation catégories 15/24/20 |
-| ETU-VEILLE-DIM-001 | Faisabilité veille passive extradimensionnelle | FAISABILITÉ PARTIELLE | Autorité de Nécropole | "Surveillance 3 portails et signatures propres favorable." | Activation distincte STD-VEILLE-DIM-001 ensuite confirmée. | C23 · 17 avril 1298 16h08 · Consultation catégories 15/24/20 |
-| MEM-ANT-001 | Recherche historique pré-Maeris | CONSULTÉ | Autorité de Nécropole | "EMPR-ANT-001, 7 vestiges, 3 discontinuités." | Aucun troisième souverain, créateur ou origine individuelle établi. | C23 · 17 avril 1298 16h08 · MEM-ANT-001 et empreinte primitive, standards et recherche |
-| RECH-COH-DIM-001 | Mécanismes fondamentaux de cohésion | RECHERCHE PASSIVE OUVERTE | Autorité de Nécropole | "Autonomie de persistance confirmée. Monument interface possible, pas ancrage démontré." | Aucun prélèvement ni sollicitation réelle, hypothèse explicitement distincte. | C23 · 17 avril 1298 16h08 · MEM-ANT-001 et empreinte primitive, standards et recherche |
-| ETU-HOMO-DIM-001 | Homologie dimensionnelle | FAISABILITÉ CONDITIONNELLE | Autorité de Nécropole | "9 critères d’étude, grille permanente de veille à 8 familles. Aucune homologie ni nouvelle dimension." | Analyse de signatures accessibles seulement ; pas de balayage universel. | C23 · 17 avril 1298 16h08 · MEM-ANT-001 et empreinte primitive, standards et recherche ; C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001 |
-| AUD-EMPR-001 | Comparaison empreinte primitive et signatures royales | CONSULTÉ | Autorité de Nécropole | "Parenté structurelle, empreinte mécanisme et non individu identifié ; Maeris autorité assimilée, identité conservée." | Aucune fusion/absorption d’empreinte primitive ni origine divine démontrée. | C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001 |
-| REG-PRIM-001 | Relevé de l’esplanade et du monument primitifs | RELEVÉ ENREGISTRÉ | Autorité de Nécropole | "Sept couches documentées, convergence primitive proposée." | Aucun métrage exact accessible ni activation ; fonctions inconnues. | C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001 |
-| AUD-FONC-PRIM-001 | Inventaire des fonctions primitives | CONSULTÉ | Autorité de Nécropole | "Fonctions attestées et éléments inconnus distincts." | Verrouillage/dommages non confirmés ; aucune activation. | C23 · 17 avril 1298 16h08 · AUD-EMPR-001, REG-PRIM-001, ATLAS-DIM-001 |
-| AUD-DIM-SIG-001 | Audit des signatures et repères | CONSULTÉ | Autorité de Nécropole | "10 dossiers DIM, 6 ancrages historiques, 7 balises/repères particuliers." | Pas de garantie d’exhaustivité ni ouverture possible sur chaque signature. | C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608 |
-| AUD-DIM-COMP-001 | Comparaison des signatures de portails historiques | CONSULTÉ | Autorité de Nécropole | "9 correspondances ; aucune fusion ni homologie." | Signature de portail ≠ celle du monde, ancrage et localisation possibles. | C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608 |
-| AUD-DIM-TEMP-001 | Audit des synchronisations temporelles | CONSULTÉ | Autorité de Nécropole | "5 rapports inconnus persistent, 6 conversions calculées à partir des rapports connus." | Aucune nouvelle mesure ni changement d’écoulement temporel. | C23 · 17 avril 1298 16h08 · AUD-DIM-SIG/COMP/TEMP-001 · ATLAS-DIM-V3-1608 |
-| AUD-ANC-ORG-001 | Analyse comparative des six ancrages organiques historiques | ANALYSE DOCUMENTAIRE TERMINÉE | Autorité de Nécropole · complète recherches Halvek | "ANC-001 à 006, signatures différenciées, fonctionnement initial interrompu ; corrélation rang/portail 6/6 avec écart maximal d’un rang ; trois hypothèses ouvertes." | Pas de nouvelle capacité, sollicitation, expérience ou réactivation ; aucune généralisation à tous les portails. | C23 · 17 avril 1298 16h08 · AUD-ANC-ORG-001 · analyse non invasive des six ancrages historiques et correction d’étendue |
+## notice
+Suivi documentaire seulement, détails des expériences, modules, sites et installations omis.
 
-
-Les validations sur modèles artificiels ne sont pas une validation des véritables Liens.
