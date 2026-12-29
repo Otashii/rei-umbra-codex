@@ -1,9 +1,9 @@
 # Briefing MJ
 
-Canon : 17 avril 1298 · 16h08 · révision 7a36a02279b8d5e7 · actualisation 2026-12-29T01:25:03+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision d0c541df9268e8ed · actualisation 2026-12-29T03:19:35+00:00. Lecture seule.
 
 (HRP : briefing documentaire, lecture seule. Ne pas exécuter automatiquement. Ne pas faire progresser le RP.)
-**17 avril 1298 · 16h08 · édition 25**
+**17 avril 1298 · 16h08 · édition 26**
 Souverain : Rei Umbra · Reine : Serya Vael’Shir · Lieu : Nécropole · Parcelle Entraînement · Académie militaire (devant le passage de retour).
 Source principale : Chapitre 23 · 17 avril 1298 16h08 · ATLAS-DIM-V3-1608, AUD-ANC-ORG-001 et audit documentaire des balises ; relevé militaire : 17 avril 1298 · 16h08.
 
@@ -92,7 +92,7 @@ Source principale : Chapitre 23 · 17 avril 1298 16h08 · ATLAS-DIM-V3-1608, AUD
 - **Total 4 878** : Mouvements, positions et identités des cohortes non intégralement renseignés ; solde souverain confirmé mais somme des fiches historiques non équivalente. · latest_state
 
 ## Révision récente et conventions
-- 17 avril 1298 · 16h08 · v25 · Validation MJ · registres et standards, sans modification physique : C23 post-MON05 : mémoire/intégrité/observation approfondies, EMPR-ANT-001 et REG-PRIM-001, 3 standards actifs (veille mise à jour), Maeris morte liée consciente déjà comptée, 1 seule autorité nécromantique. ATLAS-DIM-V3-1608 : 10 dossiers canoniques, 7 passages historiques, 6 ancrages, 7 repères non exhaustifs, 5 rapports non établis. 4 878 Liens, 89+3 passages, 285/285 mana et heure inchangés ; aucune ouverture, modification physique, temporelle ou expérimentation réelle. ; AUD-ANC-ORG-001 : six ancrages organiques ANC-001..006 enrichis, fonction actuelle non détectée, trois hypothèses ouvertes, petits mondes de portail et neuf champs d’étendue (inconnues si non attestées), aucun nouveau Lien ni résultat expérimental. Audit documentaire balises : 62 dossiers individuels (24 dernière activité attestée, 30 historiques/incertains, 4 éteints/détruits, 2 déplacés/récupérés, 2 projets), 6 lots non additifs. C23 confirme une balise orque non nommée, identité non résolue ; aucun déplacement, transit, ouverture ni coût.
+- 17 avril 1298 · 16h08 · v26 · Documentation historique · aucune modification physique : Complément documentaire C20/C21 : quatre clous de dépouilles historiques individualisés (ENCLUME 01, VHAR-KEL 01/02, clou du colosse Atlas), cinq dossiers enrichis (NYSSARA, ATTAQUE DREN, DRAEVEN, ESSAI BISCUIT, CONFINS). 66 dossiers de balises, 6 lots non additifs, 24 dernier état actif attesté, 34 historiques/incertains, 4 détruits/éteints, 2 déplacés/récupérés, 2 projets. Aucun nouveau repère de transit garanti, aucune nouvelle action RP ; 4878 Liens, 89+3 passages, mana 285/285, heure inchangée. Aucun TXT intégral C20/C21/C23 trouvé : vérifications ciblées des conversations, distinction des preuves et des états inconnus.
 - Rang distinct du grade ; ne jamais déduire une identité d’un total.
 - Les événements du joueur ne sont actifs qu’après validation MJ.
 - Ne pas utiliser les hypothèses, propositions et trous documentaires comme faits établis.

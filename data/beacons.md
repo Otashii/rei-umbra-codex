@@ -1,6 +1,6 @@
 # La Salle des Ancrages · registre documentaire des balises
 
-Canon : 17 avril 1298 · 16h08 · révision 7a36a02279b8d5e7 · actualisation 2026-12-29T01:25:03+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision d0c541df9268e8ed · actualisation 2026-12-29T03:19:35+00:00. Lecture seule.
 
 **Dernier état attesté, jamais garantie d’accès actuel. Aucun déplacement ni connexion exécutés. Les lots et repères de dépouilles sont séparés ; les dossiers d’identité non résolue ne sont pas des balises supplémentaires certaines.**
 
@@ -10,10 +10,10 @@ Canon : 17 avril 1298 · 16h08 · révision 7a36a02279b8d5e7 · actualisation 20
 | BAL-VEYL | VEYL | Fixe | Dernier emplacement fixe attesté ; revalidation récente absente | Aetharis | Veyl · cavité rocheuse hors des voies fréquentées | Couteau de lancer | 27 décembre 1297 · 18h01 | REI_UMBRA_HISTORIQUES_TXT_07_A_08_INTEGRAUX.txt · C7 ligne 18640 |
 | BAL-GARRIK-ANCIEN | GARRIK | Mobile (historique) | Boucle fermée / mana récupéré | Aetharis | Veyl · demeure Vael’Shir (dernier emplacement de récupération) | Ancien couteau de Garrik | 27 décembre 1297 · 12h49 | REI_UMBRA_HISTORIQUES_TXT_07_A_08_INTEGRAUX.txt · C7 lignes 17200–17208, 17248–17262 |
 | BAL-CONFINS-VAREK | Balise de Varek — Confins | Fixe | Accessible, attestée historique puis confirmée par audit 06/04 | Aetharis | Confins de Noire-Ronce · salle inférieure protégée d’un ancien ouvrage de pierre | Couteau-balise fixe | 6 avril 1298 · 17h15 | REI_UMBRA_TXT_16_A_19_INTEGRAUX.txt · C18 lignes 157276–157294 |
-| BAL-CONFINS | CONFINS | Fixe | Accessible, dernier transit confirmé | Aetharis | Confins de Noire-Ronce · ancienne construction fortifiée, cavité de maçonnerie sur hauteur rocheuse | Couteau-balise fixe | 6 avril 1298 · 17h18 | REI_UMBRA_TXT_16_A_19_INTEGRAUX.txt · C18 ligne 157404 |
+| BAL-CONFINS | CONFINS | Fixe | Accessible, dernier transit confirmé | Aetharis | Confins de Noire-Ronce · ancienne construction fortifiée, cavité de maçonnerie sur hauteur rocheuse | Couteau-balise fixe | 13 avril 1298 · 11h15 | C20 · 13 avril 1298 11h15–11h15min20s · sortie sur CONFINS |
 | BAL-ATTAQUE-VAREK | ATTAQUE VAREK | Mobile (déposée temporairement) | Dernier usage confirmé au monde orc ; porteur actuel et récupération non attestés | Monde orc | Plateau méridional · affleurement rocheux protecteur (dernier emplacement connu) | Varek à la création ; état actuel du support non attesté | 13 avril 1298 · 11h14 (inventaire de principe, dernière position matérielle antérieure) | C20 · 13 avril 1298 11h14 « Le réseau de balises des généraux » |
 | BAL-ATTAQUE-GARRIK | ATTAQUE GARRIK | Mobile | Récupérée du plateau ; portée à Kaelrath au dernier contrôle | Kaelrath | Auprès de Garrik · théâtre kaelrathi (dernier emplacement attesté) | Garrik Vorn | 13 avril 1298 · 11h14 (inventaire de principe, dernière position matérielle antérieure) | C20 · 13 avril 1298 11h14 « Le réseau de balises des généraux » |
-| BAL-ATTAQUE-DREN | ATTAQUE DREN | Mobile | Portée lors du dernier contrôle ; transit confirmé à Thar-Veyr | Thar-Veyr | Auprès de Dren · terrasse rocheuse extérieure du massif intérieur (dernier emplacement directement attesté) | Dren Vask | 14 avril 1298 · 11h04 | C21 · 14 avril 1298 11h03–11h04 « Le retour à Thar-Veyr » |
+| BAL-ATTAQUE-DREN | ATTAQUE DREN | Mobile | Portée lors du dernier contrôle ; transit confirmé à Thar-Veyr | Thar-Veyr | Auprès de Dren · massif intérieur, promontoire rocheux ; dernier transit 14/04 11h06 | Dren Vask | 14 avril 1298 · 11h06 | C21 · 14 avril 1298 11h06 · « Les deux lames du cauchemar » |
 | BAL-ATTAQUE-KAERUN | ATTAQUE KAERUN | Mobile | Active et portée au dernier état ; situation récente inconnue | Monde orc | Plateau orc (dernier emplacement du support) | Kaerun Vhaldris | 13 avril 1298 · 11h14 (inventaire de principe, dernière position matérielle antérieure) | C20 · 13 avril 1298 11h14 « Le réseau de balises des généraux » |
 | BAL-ATTAQUE-KORR | ATTAQUE KORR | Mobile | Active sur Korr lors du dernier contrôle ; pas de localisation récente du support | Monde orc | Auprès de Korr sur le front orc | Korr | 2 février 1298 · 14h08 | REI_UMBRA_TXT_12_A_13_INTEGRAUX.txt · C12 lignes 37499, 37681 |
 | BAL-SALLE-COMMANDEMENT | SALLE DE COMMANDEMENT | Fixe | Installée ; plusieurs usages attestés | Aetharis | Auréliane · salle de commandement secrète | Dague-balise | 2 avril 1298 · 9h28 | REI_UMBRA_TXT_16_A_19_INTEGRAUX.txt · C16 ligne 36610 |
@@ -25,11 +25,11 @@ Canon : 17 avril 1298 · 16h08 · révision 7a36a02279b8d5e7 · actualisation 20
 | BAL-LYRIA-ESMERAN | LYRIA ESMERAN | Fixe | Active au dernier contrôle et utilisée | Aetharis | Esméran · chambre de Lyria à l’académie ; objet exact non attesté | Objet fixe non spécifié | 6 avril 1298 · 13h49 | REI_UMBRA_TXT_16_A_19_INTEGRAUX.txt · C18 ligne 155596 |
 | BAL-INVITATION | INVITATION | Signal ponctuel | Rompue volontairement par Lyria | Aetharis | Esméran | Enveloppe d’invitation | 3 avril 1298 · 18h55 | REI_UMBRA_TXT_16_A_19_INTEGRAUX.txt · C18 ligne 98030 |
 | BAL-ATTAQUE-BORSAN | ATTAQUE BORSAN | Mobile | Active, revenue avec Borsan au dernier contrôle | Nécropole | Auprès de Borsan · Nécropole | Dague de Borsan | 8 avril 1298 · 10h18 | REI_UMBRA_TXT_16_A_19_INTEGRAUX.txt · C19 ligne 191370 |
-| BAL-NYSSARA | NYSSARA | Mobile | Balise mobile opérationnelle, dernier usage confirmé | Aetharis | Auprès de Nyssara (dernier théâtre : Aetharis) | Selle royale biplace | 7 avril 1298 · 10h58 | REI_UMBRA_TXT_16_A_19_INTEGRAUX.txt · C19 ligne 176516 |
+| BAL-NYSSARA | NYSSARA | Mobile | Mobile ; dernier fonctionnement attesté le 14/04 à Thar-Veyr | Thar-Veyr | Dernier transit sur la selle en vol au massif intérieur de Thar-Veyr. Nyssara revenue à la Nécropole ; position actuelle de la selle non vérifiée. | Selle royale biplace | 14 avril 1298 · 11h05 | C21 · 14 avril 1298 11h05 · « Attaque depuis les cieux » |
 | BAL-ENCLUME | ENCLUME | Mobile | Active, usage individuel puis collectif confirmé | Aetharis | Confins de Noire-Ronce · plateforme dorsale de L’Enclume | Plaque fixée sur plateforme dorsale | 17 avril 1298 · 16h08 | C23 · ATLAS-DIM-V3-1608, audit II, balises particulières |
 | BAL-SEUIL | SEUIL | Fixe | Fonctionnelle le 16/04 à 20h58 ; état après la mission de Halvek non revalidé | Thar-Veyr | Dernier Seuil · ancienne installation dimensionnelle | Support non détaillé | 16 avril 1298 · 20h58 | REI_UMBRA_CHAT_22_INTEGRAL_TABLEAUX_RESTAURES.txt · C22 lignes 36233–36249 |
 | BAL-MAERIS | MAERIS | Fixe perpétuelle | Opérationnelle au test du 13–14 avril ; repère historique recensé C23, disponibilité actuelle non confirmée | Thar-Veyr | Plateau MAERIS · saillie rocheuse compacte à quelques mètres de l’arrivée royale initiale | Roche solidaire du plateau | 17 avril 1298 · 16h08 | C23 · ATLAS-DIM-V3-1608, audit II, balises particulières |
-| BAL-DRAEVEN | DRAEVEN | Mobile perpétuelle (vorace après modification) | Repère associé à Draeven, explicitement recensé | Thar-Veyr | Support mobile récupéré par Draeven ; dernier emplacement matériel attesté : Thar-Veyr | Draeven Khol · couteau / dague | 17 avril 1298 · 16h08 | C23 · ATLAS-DIM-V3-1608, audit II, balises particulières |
+| BAL-DRAEVEN | DRAEVEN | Mobile perpétuelle (vorace après modification) | Repère associé à Draeven, explicitement recensé ; dernier support vu en Nécropole le 15/04 | Nécropole | Secteur extérieur de restauration massive, Nécropole ; Draeven montre sa dague balisée le 15/04. Position actuelle non attestée. | Draeven Khol · couteau / dague | 17 avril 1298 · 16h08 | C23 · ATLAS-DIM-V3-1608, audit II, balises particulières |
 | BAL-ESSAI-BISCUIT | ESSAI BISCUIT | Fixe | Repère fixe utilisé le 15/04 puis recensé C23 | Aetharis | Confins de Noire-Ronce · Plateau des Pierres Muettes | Support non détaillé | 17 avril 1298 · 16h08 | C23 · ATLAS-DIM-V3-1608, audit II, balises particulières |
 | BAL-ORC-DIMENSIONNELLE | Balise dimensionnelle orc | Dossier d’identité non résolue (destination extradimensionnelle) | Balise existante ; retour royal éprouvé | Monde orc | Point d’arrivée exact non spécifié dans dernier audit | Support non identifié | 17 avril 1298 · 16h08 | C23 · ATLAS-DIM-V3-1608, audit II |
 | BAL-DREN-01 | DREN 1 | Fixe de campagne | Installée lors de la campagne ; maintien actuel non attesté | Kaelrath | Ravine dissimulée | Support individuel transporté puis déposé par Dren | 8 avril 1298 · 16h48 | REI_UMBRA_TXT_16_A_19_INTEGRAUX.txt · C19 ligne 197914 |
@@ -68,6 +68,10 @@ Canon : 17 avril 1298 · 16h08 · révision 7a36a02279b8d5e7 · actualisation 20
 | BAL-PLAQUETTE-SERYA-ORIGINALE | Plaquette originale de Serya | Mobile personnelle historique | Centrale intacte au dernier contrôle de l’original ; coins déjà utilisés | Aetharis | Auprès de Serya, dernier témoin au cabinet du marquis | Serya | 25 décembre 1297 · 12h14 | REI_UMBRA_HISTORIQUES_TXT_04_A_06_INTEGRAUX.txt · C6 lignes 134054–134094 |
 | BAL-CASSIAN-PIECES | Deux pièces de cuivre de Cassian | Mobile personnelle (cohorte de deux supports) | 2 marques intactes à la dernière vérification, non individualisées | Aetharis | Auprès de Cassian à Auréliane | Cassian Umbra | 21 janvier 1298 · 11h39 | REI_UMBRA_HISTORIQUES_TXT_07_A_08_INTEGRAUX.txt · C8 ligne 82607 |
 | BAL-DARIUS-COUTEAU | DARIUS (couteau) | Mobile personnelle historique | Créée et remise ; statut de continuité avec ATTAQUE DARIUS non attesté | Aetharis | Ancien moulin de Bréval · auprès de Darius, dernière position attestée | Darius Umbra | 20 décembre 1297 · 19h54 | REI_UMBRA_HISTORIQUES_TXT_04_A_06_INTEGRAUX.txt · C4 lignes 44864–44894 |
+| BAL-CLOU-ATLAS | Clou du colosse de Thar-Veyr (Atlas) | Marquage de dépouille | Signature et usage pour Lien attestés ; présence du support après Rappel/restauration non attestée | Thar-Veyr | Massif intérieur · plaque de la dépouille du colosse (dernier emplacement matériel attesté) | Clou fixé par Dren sur une plaque solidaire du corps | 14 avril 1298 · 22h43 | C21 · 15 avril 1298 07h22 · « Correction HRP restauration » |
+| BAL-ENCLUME-01 | ENCLUME 01 | Marquage de dépouille | Balisage et Lien historiques ; état du clou après Rappel et restauration inconnu | Kaelrath | Bassin de Vhar-Kel · fragment osseux encore solidaire du Kharvold | Clou de balisage de Halvek | 12 avril 1298 · 19h06 | C20 · 12 avril 1298 19h06 · « Le danger de la fosse » |
+| BAL-VHAR-KEL-01 | VHAR-KEL 01 | Marquage de dépouille | Signature répondante après Rappel de l’Enclume ; corps lié et restauré ensuite, état du support inconnu | Kaelrath | Bassin de Vhar-Kel · cavité proche du crâne de l’Enclume | Clou de récupération · Squelette probablement kaelrathi | 12 avril 1298 · 19h52 | C20 · 12 avril 1298 19h50–19h52 · « Le Rappel de l’Enclume » |
+| BAL-VHAR-KEL-02 | VHAR-KEL 02 | Marquage de dépouille | Signature répondante après Rappel de l’Enclume ; corps lié et restauré ensuite, état du support inconnu | Kaelrath | Bassin de Vhar-Kel · cavité proche du crâne de l’Enclume | Clou de récupération · Deuxième humanoïde enseveli | 12 avril 1298 · 19h52 | C20 · 12 avril 1298 19h50–19h52 · « Le Rappel de l’Enclume » |
 
 
 ## Cycle de vie détaillé
@@ -114,6 +118,7 @@ Distincte de la première balise VAREK et du point mobile ATTAQUE GARRIK.
 | 13 janvier 1298 | Installation | Installation par Garrik, date confirmée par correction rétrospective. | Aetharis | Construction fortifiée | REI_UMBRA_TXT_16_A_19_INTEGRAUX.txt · C18 lignes 157284–157288 |
 | 6 avril 1298 · 17h15 | Vérification | Deux points fixes indépendants demeurent établis. | Aetharis | Confins | REI_UMBRA_TXT_16_A_19_INTEGRAUX.txt · C18 lignes 157276–157294 |
 | 6 avril 1298 · 17h18 | Usage | Transit conjoint Rei/Serya par cette balise. | Aetharis | Ancienne construction fortifiée | REI_UMBRA_TXT_16_A_19_INTEGRAUX.txt · C18 ligne 157404 |
+| 13 avril 1298 · 11h15 | Usage | Sortie réussie sur la balise CONFINS installée par Garrik le 13 janvier ; balise intacte, ancienne fortification étroite. | Aetharis | Confins · cavité de maçonnerie sur hauteur rocheuse | C20 · 13 avril 1298 11h15–11h15min20s · sortie sur CONFINS |
 
 
 ### BAL-ATTAQUE-VAREK · ATTAQUE VAREK
@@ -154,6 +159,7 @@ Distincte des 12 balises DREN fixes de Kaelrath. Déplacement confirmé en C21 ;
 | 7 avril 1298 · 22h26 | Usage | Transfert des douze balises DREN 1–12 sur le point personnel. | Kaelrath | Kaelrath | REI_UMBRA_TXT_16_A_19_INTEGRAUX.txt · C19 lignes 184658–184687 |
 | 14 avril 1298 · 10h58 | Récupération / déplacement | Dren quitte galerie avec sa balise mobile ; support évacué sur terrasse extérieure. | Thar-Veyr | Massif intérieur · terrasse près de Nyssara | C21 · 14 avril 1298 10h58 « Évacuation des profondeurs » |
 | 14 avril 1298 · 11h04 | Usage | Rei et Draeven arrivent ensemble sur ATTAQUE DREN auprès de Dren et Orsenn. | Thar-Veyr | Massif intérieur · terrasse rocheuse extérieure | C21 · 14 avril 1298 11h03–11h04 « Le retour à Thar-Veyr » |
+| 14 avril 1298 · 11h06 | Usage | Rei réapparaît sur le promontoire via ATTAQUE DREN. | Thar-Veyr | Massif intérieur · terrasse rocheuse / promontoire | C21 · 14 avril 1298 11h06 · « Les deux lames du cauchemar » |
 
 
 ### BAL-ATTAQUE-KAERUN · ATTAQUE KAERUN
@@ -254,11 +260,15 @@ Même principe qu’ATTAQUE GARRIK ; un seul support et aucune double création.
 
 
 ### BAL-NYSSARA · NYSSARA
-Le support se déplace avec la selle, pas un point fixe.
+Ne pas considérer le dernier point de transit comme emplacement actuel. Nyssara revenue à la Nécropole le 14/04 à 14h30 ; support non inspecté séparément.
 | Date RP | Événement | Détail | Monde | Lieu | Source |
 | --- | --- | --- | --- | --- | --- |
 | 6 avril 1298 · 20h10 | Vérification historique | La selle royale possède une balise intégrée NYSSARA. | Aetharis | Auprès de Nyssara | REI_UMBRA_TXT_16_A_19_INTEGRAUX.txt · C18 ligne 164386 |
 | 7 avril 1298 · 10h58 | Usage | Sortie réussie sur la selle mobile, sans blessure. | Aetharis | Auprès de Nyssara | REI_UMBRA_TXT_16_A_19_INTEGRAUX.txt · C19 ligne 176516 |
+| 12 avril 1298 · 15h20–16h17 | Usage | Dren sort sur NYSSARA, balise intégrée à la selle, en Kaelrath. | Kaelrath | Bassin de Vhar-Kel · ravine | C20 · 12 avril 1298 15h20–16h17 · « La balise » |
+| 14 avril 1298 · 11h05 | Usage en vol | Rei apparaît auprès de la selle en vol à Thar-Veyr ; le transit réussit. | Thar-Veyr | Massif intérieur · en altitude | C21 · 14 avril 1298 11h05 · « Attaque depuis les cieux » |
+| 14 avril 1298 · 13h46 | Déplacement du porteur | Nyssara quitte la terrasse rocheuse et vole vers le Dernier Seuil. | Thar-Veyr | Vers le Dernier Seuil | C21 · 14 avril 1298 13h46 · « Nyssara, retour au Dernier Seuil » |
+| 14 avril 1298 · 14h30 | Retour du porteur | Nyssara revenue à la Nécropole ; aucune inspection séparée de la selle attestée. | Nécropole | Non précisé | C21 · 14 avril 1298 14h30 · bilan MJ à Auréliane |
 
 
 ### BAL-ENCLUME · ENCLUME
@@ -289,12 +299,14 @@ Nom et fonctionnement historique attestés ; disponibilité actuelle non confirm
 
 
 ### BAL-DRAEVEN · DRAEVEN
-Le dernier audit C23 confirme le repère nommé, sans emplacement actuel du porteur. Support récupéré ; ne pas créer un point fixe dans le massif.
+Support mobile récupéré puis vu avec Draeven le 15/04 en Nécropole. Audit C23 confirme le repère nommé sans préciser son emplacement.
 | Date RP | Événement | Détail | Monde | Lieu | Source |
 | --- | --- | --- | --- | --- | --- |
 | 13 avril 1298 · 18h02–18h03 | Création / remise | Rei crée sur un couteau de lancer et le confie à Draeven, qui le range. | Thar-Veyr | Hauteurs du sanctuaire souterrain | C21 · 13 avril 1298 18h02 « Une précaution avant le grand saut » |
 | 14 avril 1298 · 10h58 | Modification | Rei transforme le support existant en balise vorace perpétuelle ; le rend à Draeven ; pas de deuxième repère. | Nécropole | Atelier des réserves | C21 · 14 avril 1298 10h58 « La dague vorace » |
 | 14 avril 1298 · 11h05 | Récupération | Dague plantée récupérée et rendue à Draeven, indemne. | Thar-Veyr | Massif intérieur | C21 · 14 avril 1298 11h05 « Récupération » |
+| 14 avril 1298 · 11h05 | Usage temporaire | Draeven dépose momentanément sa dague ; Rei sort auprès du support ; aucune deuxième balise. | Thar-Veyr | Massif intérieur | C21 · 14 avril 1298 11h05 · « La dague du rang S » |
+| 15 avril 1298 · 08h19 | Vérification matérielle | Draeven sort sa dague balisée et la montre à la famille ; le support existe à cette date. | Nécropole | Secteur extérieur de restauration massive | C21 · 15 avril 1298 07h50–08h19 · « Le récit de Draeven » |
 | 17 avril 1298 · 16h08 | Audit | « DRAEVEN \| Perpétuelle \| Repère associé à Draeven ». | Non attesté | Non attesté précisément | C23 · ATLAS-DIM-V3-1608, audit II, balises particulières |
 
 
@@ -302,6 +314,7 @@ Le dernier audit C23 confirme le repère nommé, sans emplacement actuel du port
 Ne pas fusionner avec les deux anciennes balises historiques des Confins.
 | Date RP | Événement | Détail | Monde | Lieu | Source |
 | --- | --- | --- | --- | --- | --- |
+| 13 avril 1298 · 11h39 | Vérification | Balise encore répondante, installée lors de la première visite du Plateau. | Aetharis | Confins de Noire-Ronce · Plateau des Pierres Muettes | C20 · 13 avril 1298 11h39 · « Retour aux Pierres Muettes » |
 | 15 avril 1298 · 08h38–08h41 | Usage | Passage royal ouvert sur ESSAI BISCUIT ; famille, Varek et Draeven arrivent au plateau des Pierres Muettes. | Aetharis | Confins de Noire-Ronce · Plateau des Pierres Muettes | C21 · 15 avril 1298 08h38–08h41, « Le Plateau des Pierres Muettes » |
 | 17 avril 1298 · 16h08 | Audit | « Essai Biscuit \| Fixe \| Confins de Noire-Ronce ». | Aetharis | Confins | C23 · ATLAS-DIM-V3-1608, audit II, balises particulières |
 
@@ -637,6 +650,43 @@ Darius porte aussi un bouton de manchette signal distinct. Possible alias d’AT
 | 20 décembre 1297 · 19h54 | Création / remise | Rei marque un couteau « Balise Darius » et le confie à son frère ; le bouton permet d’alerter. | Aetharis | Ancien moulin de Bréval | REI_UMBRA_HISTORIQUES_TXT_04_A_06_INTEGRAUX.txt · C4 lignes 44864–44894 |
 
 
+### BAL-CLOU-ATLAS · Clou du colosse de Thar-Veyr (Atlas)
+Nom Atlas attesté ultérieurement. Ce support a permis la tentative de Lien ; ce n’est pas une balise de transit établie. Atlas a été rappelé puis restauré ; conservation du clou inconnue.
+| Date RP | Événement | Détail | Monde | Lieu | Source |
+| --- | --- | --- | --- | --- | --- |
+| 14 avril 1298 · 12h45 | Installation | Dren enfonce le dispositif dans une plaque intacte solidaire de la carapace ; signature vérifiée. | Thar-Veyr | Massif intérieur · dépouille du colosse | C21 · 14 avril 1298 12h45 · « Une dernière précaution » |
+| 14 avril 1298 · 13h46 | Vérification | Orsenn confirme le clou solidement fixé. | Thar-Veyr | Massif intérieur | C21 · 14 avril 1298 13h46 · « Trois spécialistes restent sur le terrain » |
+| 14 avril 1298 · 22h43 | Usage pour Lien | Lien réussi du colosse SS via la balise ; corps encore à Thar-Veyr. | Thar-Veyr | Massif intérieur | C21 · 14 avril 1298 22h43 · « Une première historique » |
+| 14 avril 1298 · 22h45 | Rappel du corps | Corps rappelé, puis entièrement restauré au plus tard 15/04 02h45 ; sort du clou non précisé. | Nécropole | Secteur extérieur de restauration massive | C21 · 15 avril 1298 07h22 · « Correction HRP restauration » |
+
+
+### BAL-ENCLUME-01 · ENCLUME 01
+Distincte de BAL-ENCLUME, la plaque dorsale créée ultérieurement. Aucun transit via ENCLUME 01 attesté.
+| Date RP | Événement | Détail | Monde | Lieu | Source |
+| --- | --- | --- | --- | --- | --- |
+| 12 avril 1298 · 16h08 | Installation | Dren fixe un clou sur un fragment osseux compact encore solidaire de la structure enterrée et vérifie la signature. | Kaelrath | Bassin de Vhar-Kel | C20 · 12 avril 1298 16h08 · « La balise » |
+| 12 avril 1298 · 19h06 | Vérification | Registre confirme Enclume liée, non rappelée et ENCLUME 01 active. | Kaelrath | Bassin de Vhar-Kel | C20 · 12 avril 1298 19h06 · « Le danger de la fosse » |
+| 12 avril 1298 · 19h50–19h52 | Rappel du corps | Enclume rappelée et restauration commencée ; le clou n’est pas explicitement revérifié. | Nécropole | Aire des créatures colossales | C20 · 12 avril 1298 19h50–19h52 · « Le Rappel de l’Enclume » |
+
+
+### BAL-VHAR-KEL-01 · VHAR-KEL 01
+Deux supports explicitement distincts ; les individus ont été rappelés et restaurés. Ne pas traiter les clous comme balises de transit ou comme encore actives sans preuve.
+| Date RP | Événement | Détail | Monde | Lieu | Source |
+| --- | --- | --- | --- | --- | --- |
+| 12 avril 1298 · 18h56–19h03 | Installation | Dren fixe un clou à la dépouille et confirme VHAR-KEL 01. Deux individus, deux signatures distinctes. | Kaelrath | Bassin de Vhar-Kel · cavité | C20 · 12 avril 1298 18h56–19h03 · « Retour sous l’Enclume » |
+| 12 avril 1298 · 19h52 | Vérification | La dépouille est davantage ensevelie après le Rappel de l’Enclume ; signature répondante. | Kaelrath | Bassin de Vhar-Kel | C20 · 12 avril 1298 19h50–19h52 · « Le Rappel de l’Enclume » |
+| 13 avril 1298 · 11h15 | Restauration du corps | Registre constate les deux VHAR-KEL en restauration ; conservation du clou non attestée. | Nécropole | Aire de restauration humanoïde | C20 · 13 avril 1298 11h15 · « Une promesse à un géant » |
+
+
+### BAL-VHAR-KEL-02 · VHAR-KEL 02
+Deux supports explicitement distincts ; les individus ont été rappelés et restaurés. Ne pas traiter les clous comme balises de transit ou comme encore actives sans preuve.
+| Date RP | Événement | Détail | Monde | Lieu | Source |
+| --- | --- | --- | --- | --- | --- |
+| 12 avril 1298 · 18h56–19h03 | Installation | Dren fixe un clou à la dépouille et confirme VHAR-KEL 02. Deux individus, deux signatures distinctes. | Kaelrath | Bassin de Vhar-Kel · cavité | C20 · 12 avril 1298 18h56–19h03 · « Retour sous l’Enclume » |
+| 12 avril 1298 · 19h52 | Vérification | La dépouille est davantage ensevelie après le Rappel de l’Enclume ; signature répondante. | Kaelrath | Bassin de Vhar-Kel | C20 · 12 avril 1298 19h50–19h52 · « Le Rappel de l’Enclume » |
+| 13 avril 1298 · 11h15 | Restauration du corps | Registre constate les deux VHAR-KEL en restauration ; conservation du clou non attestée. | Nécropole | Aire de restauration humanoïde | C20 · 13 avril 1298 11h15 · « Une promesse à un géant » |
+
+
 ## Lots et ensembles distincts
 | Ensemble | Détail |
 | --- | --- |
@@ -649,7 +699,7 @@ Darius porte aussi un bouton de manchette signal distinct. Possible alias d’AT
 
 
 ## Couverture et réserves
-{'files': {'REI_UMBRA_HISTORIQUES_TXT_01_A_03_INTEGRAUX.txt': {'matching_lines_balise_plaquette': 753, 'source_total_lines': 186994}, 'REI_UMBRA_HISTORIQUES_TXT_04_A_06_INTEGRAUX.txt': {'matching_lines_balise_plaquette': 448, 'source_total_lines': 165112}, 'REI_UMBRA_HISTORIQUES_TXT_07_A_08_INTEGRAUX.txt': {'matching_lines_balise_plaquette': 757, 'source_total_lines': 128392}, 'REI_UMBRA_TXT_09_A_11_INTEGRAUX.txt': {'matching_lines_balise_plaquette': 545, 'source_total_lines': 152355}, 'REI_UMBRA_TXT_12_A_13_INTEGRAUX.txt': {'matching_lines_balise_plaquette': 546, 'source_total_lines': 132805}, 'REI_UMBRA_TXT_14_A_15_INTEGRAUX.txt': {'matching_lines_balise_plaquette': 276, 'source_total_lines': 84737}, 'REI_UMBRA_TXT_16_A_19_INTEGRAUX.txt': {'matching_lines_balise_plaquette': 699, 'source_total_lines': 204516}, 'REI_UMBRA_CHAT_22_INTEGRAL_TABLEAUX_RESTAURES.txt': {'matching_lines_balise_plaquette': 74, 'source_total_lines': 41205}}, 'scope': 'Tous les TXT locaux C01–19 et C22 parcourus (recherche balise/plaquette et contexte), C20 et C21 scènes ciblées de création, usage, récupération et audit, C23 audit dimensionnel lu en entier. Les supports non identifiés et les sources C20/21 non exportées empêchent une prétention d’exhaustivité absolue.', 'canonical_cutoff': '17 avril 1298 · 16h08', 'record_ids': 'Clés documentaires BAL; noms originels préservés; aucune nouvelle balise RP créée.', 'note': 'Les 62 fiches représentent des dossiers documentaires, pas 62 objets physiques distincts. Aucune coordonnée XYZ de balise non attestée n’a été inventée.'}
+{'files': {'REI_UMBRA_HISTORIQUES_TXT_01_A_03_INTEGRAUX.txt': {'matching_lines_balise_plaquette': 753, 'source_total_lines': 186994}, 'REI_UMBRA_HISTORIQUES_TXT_04_A_06_INTEGRAUX.txt': {'matching_lines_balise_plaquette': 448, 'source_total_lines': 165112}, 'REI_UMBRA_HISTORIQUES_TXT_07_A_08_INTEGRAUX.txt': {'matching_lines_balise_plaquette': 757, 'source_total_lines': 128392}, 'REI_UMBRA_TXT_09_A_11_INTEGRAUX.txt': {'matching_lines_balise_plaquette': 545, 'source_total_lines': 152355}, 'REI_UMBRA_TXT_12_A_13_INTEGRAUX.txt': {'matching_lines_balise_plaquette': 546, 'source_total_lines': 132805}, 'REI_UMBRA_TXT_14_A_15_INTEGRAUX.txt': {'matching_lines_balise_plaquette': 276, 'source_total_lines': 84737}, 'REI_UMBRA_TXT_16_A_19_INTEGRAUX.txt': {'matching_lines_balise_plaquette': 699, 'source_total_lines': 204516}, 'REI_UMBRA_CHAT_22_INTEGRAL_TABLEAUX_RESTAURES.txt': {'matching_lines_balise_plaquette': 74, 'source_total_lines': 41205}}, 'scope': 'Tous les TXT locaux C01–19 et C22 parcourus (recherche balise/plaquette et contexte), C20 et C21 scènes ciblées de création, usage, récupération et audit, C23 audit dimensionnel lu en entier. Les supports non identifiés et les sources C20/21 non exportées empêchent une prétention d’exhaustivité absolue. Inventaire complet des fichiers disponibles : aucun TXT C20/C21/C23 distinct. Deux branches C20 et scènes C21 complémentaires contrôlées directement ; quatre supports historiques individualisés retrouvés (marquage de dépouille et non transit), cinq dossiers enrichis. Pas d’exhaustivité absolue.', 'canonical_cutoff': '17 avril 1298 · 16h08', 'record_ids': 'Clés documentaires BAL; noms originels préservés; aucune nouvelle balise RP créée.', 'note': 'Les 66 fiches représentent des dossiers documentaires, pas 66 objets physiques distincts. Aucune coordonnée XYZ de balise non attestée n’a été inventée.'}
 - Aucune coordonnée XYZ attestée dans les extraits vérifiés, donc null.
 - Dernier état attesté ≠ actif aujourd’hui ; toutes les positions historiques doivent être vérifiées avant transit.
 - C23 confirme une balise de destination orc sans la nommer, ne pas supposer qu’il s’agit d’ATTAQUE VAREK.
@@ -657,3 +707,4 @@ Darius porte aussi un bouton de manchette signal distinct. Possible alias d’AT
 - Aucun décompte global déduit : les clous de corps/munitions/signal et les connexions actives ne sont pas des balises géographiques. La mention ORC-DIMENSIONNELLE n’est pas une seconde balise certaine.
 - Plaquettes centrales individualisées ; quatre coins d’urgence par support non comptés comme quatre destinations. Les lots sont des vues de couverture, pas des enregistrements à additionner.
 - C20 contrôle des balises historiques des officiers demandé mais pas réalisé dans la scène ; Voss et Gorvakh sont des projets. Les changements de monde de leurs porteurs ne prouvent pas le déplacement matériel d’un support.
+- ENCLUME 01, VHAR-KEL 01 et 02, et le clou du colosse Atlas : marquages historiques de dépouilles et non destinations de transit ; sort matériel des clous après restauration non établi.

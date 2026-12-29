@@ -1,6 +1,6 @@
 # REG-CART-001 · Conduites individualisées
 
-Canon : 17 avril 1298 · 16h08 · révision 7a36a02279b8d5e7 · actualisation 2026-12-29T01:25:03+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision d0c541df9268e8ed · actualisation 2026-12-29T03:19:35+00:00. Lecture seule.
 
 | ID | Galerie | Circuit | Diamètre (m) | Longueur de référence (m) | Longueur 3D (m) |
 | --- | --- | --- | --- | --- | --- |

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "7a36a02279b8d5e7",
-  "codex_version": "25",
-  "updated_at_utc": "2026-12-29T01:25:03+00:00",
+  "revision": "d0c541df9268e8ed",
+  "codex_version": "26",
+  "updated_at_utc": "2026-12-29T03:19:35+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
@@ -204,8 +204,8 @@
         "xyz_m": null,
         "carrier": "Couteau-balise fixe",
         "note": "Distincte de la première balise VAREK et du point mobile ATTAQUE GARRIK.",
-        "source": "REI_UMBRA_TXT_16_A_19_INTEGRAUX.txt · C18 ligne 157404",
-        "last_verified_date_rp": "6 avril 1298 · 17h18",
+        "source": "C20 · 13 avril 1298 11h15–11h15min20s · sortie sur CONFINS",
+        "last_verified_date_rp": "13 avril 1298 · 11h15",
         "events": [
           {
             "date_rp": "13 janvier 1298",
@@ -230,6 +230,14 @@
             "world": "Aetharis",
             "location": "Ancienne construction fortifiée",
             "source": "REI_UMBRA_TXT_16_A_19_INTEGRAUX.txt · C18 ligne 157404"
+          },
+          {
+            "date_rp": "13 avril 1298 · 11h15",
+            "event": "Usage",
+            "detail": "Sortie réussie sur la balise CONFINS installée par Garrik le 13 janvier ; balise intacte, ancienne fortification étroite.",
+            "world": "Aetharis",
+            "location": "Confins · cavité de maçonnerie sur hauteur rocheuse",
+            "source": "C20 · 13 avril 1298 11h15–11h15min20s · sortie sur CONFINS"
           }
         ]
       },
@@ -388,12 +396,12 @@
         "status": "Portée lors du dernier contrôle ; transit confirmé à Thar-Veyr",
         "world": "Thar-Veyr",
         "world_id": "DIM-THAR-VEYR",
-        "location": "Auprès de Dren · terrasse rocheuse extérieure du massif intérieur (dernier emplacement directement attesté)",
+        "location": "Auprès de Dren · massif intérieur, promontoire rocheux ; dernier transit 14/04 11h06",
         "xyz_m": null,
         "carrier": "Dren Vask",
         "note": "Distincte des 12 balises DREN fixes de Kaelrath. Déplacement confirmé en C21 ; position actuelle du porteur au-delà de cette scène à vérifier.",
-        "source": "C21 · 14 avril 1298 11h03–11h04 « Le retour à Thar-Veyr »",
-        "last_verified_date_rp": "14 avril 1298 · 11h04",
+        "source": "C21 · 14 avril 1298 11h06 · « Les deux lames du cauchemar »",
+        "last_verified_date_rp": "14 avril 1298 · 11h06",
         "events": [
           {
             "date_rp": "20 janvier 1298 · 16h39",
@@ -466,6 +474,14 @@
             "world": "Thar-Veyr",
             "location": "Massif intérieur · terrasse rocheuse extérieure",
             "source": "C21 · 14 avril 1298 11h03–11h04 « Le retour à Thar-Veyr »"
+          },
+          {
+            "date_rp": "14 avril 1298 · 11h06",
+            "event": "Usage",
+            "detail": "Rei réapparaît sur le promontoire via ATTAQUE DREN.",
+            "world": "Thar-Veyr",
+            "location": "Massif intérieur · terrasse rocheuse / promontoire",
+            "source": "C21 · 14 avril 1298 11h06 · « Les deux lames du cauchemar »"
           }
         ]
       },
@@ -937,15 +953,15 @@
         ],
         "type": "Mobile",
         "status_bucket": "active_attested",
-        "status": "Balise mobile opérationnelle, dernier usage confirmé",
-        "world": "Aetharis",
-        "world_id": "DIM-AETHARIS",
-        "location": "Auprès de Nyssara (dernier théâtre : Aetharis)",
+        "status": "Mobile ; dernier fonctionnement attesté le 14/04 à Thar-Veyr",
+        "world": "Thar-Veyr",
+        "world_id": "DIM-THAR-VEYR",
+        "location": "Dernier transit sur la selle en vol au massif intérieur de Thar-Veyr. Nyssara revenue à la Nécropole ; position actuelle de la selle non vérifiée.",
         "xyz_m": null,
         "carrier": "Selle royale biplace",
-        "note": "Le support se déplace avec la selle, pas un point fixe.",
-        "source": "REI_UMBRA_TXT_16_A_19_INTEGRAUX.txt · C19 ligne 176516",
-        "last_verified_date_rp": "7 avril 1298 · 10h58",
+        "note": "Ne pas considérer le dernier point de transit comme emplacement actuel. Nyssara revenue à la Nécropole le 14/04 à 14h30 ; support non inspecté séparément.",
+        "source": "C21 · 14 avril 1298 11h05 · « Attaque depuis les cieux »",
+        "last_verified_date_rp": "14 avril 1298 · 11h05",
         "events": [
           {
             "date_rp": "6 avril 1298 · 20h10",
@@ -962,6 +978,38 @@
             "world": "Aetharis",
             "location": "Auprès de Nyssara",
             "source": "REI_UMBRA_TXT_16_A_19_INTEGRAUX.txt · C19 ligne 176516"
+          },
+          {
+            "date_rp": "12 avril 1298 · 15h20–16h17",
+            "event": "Usage",
+            "detail": "Dren sort sur NYSSARA, balise intégrée à la selle, en Kaelrath.",
+            "world": "Kaelrath",
+            "location": "Bassin de Vhar-Kel · ravine",
+            "source": "C20 · 12 avril 1298 15h20–16h17 · « La balise »"
+          },
+          {
+            "date_rp": "14 avril 1298 · 11h05",
+            "event": "Usage en vol",
+            "detail": "Rei apparaît auprès de la selle en vol à Thar-Veyr ; le transit réussit.",
+            "world": "Thar-Veyr",
+            "location": "Massif intérieur · en altitude",
+            "source": "C21 · 14 avril 1298 11h05 · « Attaque depuis les cieux »"
+          },
+          {
+            "date_rp": "14 avril 1298 · 13h46",
+            "event": "Déplacement du porteur",
+            "detail": "Nyssara quitte la terrasse rocheuse et vole vers le Dernier Seuil.",
+            "world": "Thar-Veyr",
+            "location": "Vers le Dernier Seuil",
+            "source": "C21 · 14 avril 1298 13h46 · « Nyssara, retour au Dernier Seuil »"
+          },
+          {
+            "date_rp": "14 avril 1298 · 14h30",
+            "event": "Retour du porteur",
+            "detail": "Nyssara revenue à la Nécropole ; aucune inspection séparée de la selle attestée.",
+            "world": "Nécropole",
+            "location": "Non précisé",
+            "source": "C21 · 14 avril 1298 14h30 · bilan MJ à Auréliane"
           }
         ]
       },
@@ -1099,13 +1147,13 @@
         "aliases": [],
         "type": "Mobile perpétuelle (vorace après modification)",
         "status_bucket": "active_attested",
-        "status": "Repère associé à Draeven, explicitement recensé",
-        "world": "Thar-Veyr",
-        "world_id": "DIM-THAR-VEYR",
-        "location": "Support mobile récupéré par Draeven ; dernier emplacement matériel attesté : Thar-Veyr",
+        "status": "Repère associé à Draeven, explicitement recensé ; dernier support vu en Nécropole le 15/04",
+        "world": "Nécropole",
+        "world_id": "DIM-NECROPOLE",
+        "location": "Secteur extérieur de restauration massive, Nécropole ; Draeven montre sa dague balisée le 15/04. Position actuelle non attestée.",
         "xyz_m": null,
         "carrier": "Draeven Khol · couteau / dague",
-        "note": "Le dernier audit C23 confirme le repère nommé, sans emplacement actuel du porteur. Support récupéré ; ne pas créer un point fixe dans le massif.",
+        "note": "Support mobile récupéré puis vu avec Draeven le 15/04 en Nécropole. Audit C23 confirme le repère nommé sans préciser son emplacement.",
         "source": "C23 · ATLAS-DIM-V3-1608, audit II, balises particulières",
         "last_verified_date_rp": "17 avril 1298 · 16h08",
         "events": [
@@ -1132,6 +1180,22 @@
             "world": "Thar-Veyr",
             "location": "Massif intérieur",
             "source": "C21 · 14 avril 1298 11h05 « Récupération »"
+          },
+          {
+            "date_rp": "14 avril 1298 · 11h05",
+            "event": "Usage temporaire",
+            "detail": "Draeven dépose momentanément sa dague ; Rei sort auprès du support ; aucune deuxième balise.",
+            "world": "Thar-Veyr",
+            "location": "Massif intérieur",
+            "source": "C21 · 14 avril 1298 11h05 · « La dague du rang S »"
+          },
+          {
+            "date_rp": "15 avril 1298 · 08h19",
+            "event": "Vérification matérielle",
+            "detail": "Draeven sort sa dague balisée et la montre à la famille ; le support existe à cette date.",
+            "world": "Nécropole",
+            "location": "Secteur extérieur de restauration massive",
+            "source": "C21 · 15 avril 1298 07h50–08h19 · « Le récit de Draeven »"
           },
           {
             "date_rp": "17 avril 1298 · 16h08",
@@ -1161,6 +1225,14 @@
         "source": "C23 · ATLAS-DIM-V3-1608, audit II, balises particulières",
         "last_verified_date_rp": "17 avril 1298 · 16h08",
         "events": [
+          {
+            "date_rp": "13 avril 1298 · 11h39",
+            "event": "Vérification",
+            "detail": "Balise encore répondante, installée lors de la première visite du Plateau.",
+            "world": "Aetharis",
+            "location": "Confins de Noire-Ronce · Plateau des Pierres Muettes",
+            "source": "C20 · 13 avril 1298 11h39 · « Retour aux Pierres Muettes »"
+          },
           {
             "date_rp": "15 avril 1298 · 08h38–08h41",
             "event": "Usage",
@@ -2752,6 +2824,182 @@
             "source": "REI_UMBRA_HISTORIQUES_TXT_04_A_06_INTEGRAUX.txt · C4 lignes 44864–44894"
           }
         ]
+      },
+      {
+        "id": "BAL-CLOU-ATLAS",
+        "name": "Clou du colosse de Thar-Veyr (Atlas)",
+        "aliases": [],
+        "type": "Marquage de dépouille",
+        "status_bucket": "historical_or_uncertain",
+        "status": "Signature et usage pour Lien attestés ; présence du support après Rappel/restauration non attestée",
+        "world": "Thar-Veyr",
+        "world_id": "DIM-THAR-VEYR",
+        "location": "Massif intérieur · plaque de la dépouille du colosse (dernier emplacement matériel attesté)",
+        "xyz_m": null,
+        "carrier": "Clou fixé par Dren sur une plaque solidaire du corps",
+        "note": "Nom Atlas attesté ultérieurement. Ce support a permis la tentative de Lien ; ce n’est pas une balise de transit établie. Atlas a été rappelé puis restauré ; conservation du clou inconnue.",
+        "source": "C21 · 15 avril 1298 07h22 · « Correction HRP restauration »",
+        "last_verified_date_rp": "14 avril 1298 · 22h43",
+        "events": [
+          {
+            "date_rp": "14 avril 1298 · 12h45",
+            "event": "Installation",
+            "detail": "Dren enfonce le dispositif dans une plaque intacte solidaire de la carapace ; signature vérifiée.",
+            "world": "Thar-Veyr",
+            "location": "Massif intérieur · dépouille du colosse",
+            "source": "C21 · 14 avril 1298 12h45 · « Une dernière précaution »"
+          },
+          {
+            "date_rp": "14 avril 1298 · 13h46",
+            "event": "Vérification",
+            "detail": "Orsenn confirme le clou solidement fixé.",
+            "world": "Thar-Veyr",
+            "location": "Massif intérieur",
+            "source": "C21 · 14 avril 1298 13h46 · « Trois spécialistes restent sur le terrain »"
+          },
+          {
+            "date_rp": "14 avril 1298 · 22h43",
+            "event": "Usage pour Lien",
+            "detail": "Lien réussi du colosse SS via la balise ; corps encore à Thar-Veyr.",
+            "world": "Thar-Veyr",
+            "location": "Massif intérieur",
+            "source": "C21 · 14 avril 1298 22h43 · « Une première historique »"
+          },
+          {
+            "date_rp": "14 avril 1298 · 22h45",
+            "event": "Rappel du corps",
+            "detail": "Corps rappelé, puis entièrement restauré au plus tard 15/04 02h45 ; sort du clou non précisé.",
+            "world": "Nécropole",
+            "location": "Secteur extérieur de restauration massive",
+            "source": "C21 · 15 avril 1298 07h22 · « Correction HRP restauration »"
+          }
+        ]
+      },
+      {
+        "id": "BAL-ENCLUME-01",
+        "name": "ENCLUME 01",
+        "aliases": [],
+        "type": "Marquage de dépouille",
+        "status_bucket": "historical_or_uncertain",
+        "status": "Balisage et Lien historiques ; état du clou après Rappel et restauration inconnu",
+        "world": "Kaelrath",
+        "world_id": "DIM-KAELRATH",
+        "location": "Bassin de Vhar-Kel · fragment osseux encore solidaire du Kharvold",
+        "xyz_m": null,
+        "carrier": "Clou de balisage de Halvek",
+        "note": "Distincte de BAL-ENCLUME, la plaque dorsale créée ultérieurement. Aucun transit via ENCLUME 01 attesté.",
+        "source": "C20 · 12 avril 1298 19h06 · « Le danger de la fosse »",
+        "last_verified_date_rp": "12 avril 1298 · 19h06",
+        "events": [
+          {
+            "date_rp": "12 avril 1298 · 16h08",
+            "event": "Installation",
+            "detail": "Dren fixe un clou sur un fragment osseux compact encore solidaire de la structure enterrée et vérifie la signature.",
+            "world": "Kaelrath",
+            "location": "Bassin de Vhar-Kel",
+            "source": "C20 · 12 avril 1298 16h08 · « La balise »"
+          },
+          {
+            "date_rp": "12 avril 1298 · 19h06",
+            "event": "Vérification",
+            "detail": "Registre confirme Enclume liée, non rappelée et ENCLUME 01 active.",
+            "world": "Kaelrath",
+            "location": "Bassin de Vhar-Kel",
+            "source": "C20 · 12 avril 1298 19h06 · « Le danger de la fosse »"
+          },
+          {
+            "date_rp": "12 avril 1298 · 19h50–19h52",
+            "event": "Rappel du corps",
+            "detail": "Enclume rappelée et restauration commencée ; le clou n’est pas explicitement revérifié.",
+            "world": "Nécropole",
+            "location": "Aire des créatures colossales",
+            "source": "C20 · 12 avril 1298 19h50–19h52 · « Le Rappel de l’Enclume »"
+          }
+        ]
+      },
+      {
+        "id": "BAL-VHAR-KEL-01",
+        "name": "VHAR-KEL 01",
+        "aliases": [],
+        "type": "Marquage de dépouille",
+        "status_bucket": "historical_or_uncertain",
+        "status": "Signature répondante après Rappel de l’Enclume ; corps lié et restauré ensuite, état du support inconnu",
+        "world": "Kaelrath",
+        "world_id": "DIM-KAELRATH",
+        "location": "Bassin de Vhar-Kel · cavité proche du crâne de l’Enclume",
+        "xyz_m": null,
+        "carrier": "Clou de récupération · Squelette probablement kaelrathi",
+        "note": "Deux supports explicitement distincts ; les individus ont été rappelés et restaurés. Ne pas traiter les clous comme balises de transit ou comme encore actives sans preuve.",
+        "source": "C20 · 12 avril 1298 19h50–19h52 · « Le Rappel de l’Enclume »",
+        "last_verified_date_rp": "12 avril 1298 · 19h52",
+        "events": [
+          {
+            "date_rp": "12 avril 1298 · 18h56–19h03",
+            "event": "Installation",
+            "detail": "Dren fixe un clou à la dépouille et confirme VHAR-KEL 01. Deux individus, deux signatures distinctes.",
+            "world": "Kaelrath",
+            "location": "Bassin de Vhar-Kel · cavité",
+            "source": "C20 · 12 avril 1298 18h56–19h03 · « Retour sous l’Enclume »"
+          },
+          {
+            "date_rp": "12 avril 1298 · 19h52",
+            "event": "Vérification",
+            "detail": "La dépouille est davantage ensevelie après le Rappel de l’Enclume ; signature répondante.",
+            "world": "Kaelrath",
+            "location": "Bassin de Vhar-Kel",
+            "source": "C20 · 12 avril 1298 19h50–19h52 · « Le Rappel de l’Enclume »"
+          },
+          {
+            "date_rp": "13 avril 1298 · 11h15",
+            "event": "Restauration du corps",
+            "detail": "Registre constate les deux VHAR-KEL en restauration ; conservation du clou non attestée.",
+            "world": "Nécropole",
+            "location": "Aire de restauration humanoïde",
+            "source": "C20 · 13 avril 1298 11h15 · « Une promesse à un géant »"
+          }
+        ]
+      },
+      {
+        "id": "BAL-VHAR-KEL-02",
+        "name": "VHAR-KEL 02",
+        "aliases": [],
+        "type": "Marquage de dépouille",
+        "status_bucket": "historical_or_uncertain",
+        "status": "Signature répondante après Rappel de l’Enclume ; corps lié et restauré ensuite, état du support inconnu",
+        "world": "Kaelrath",
+        "world_id": "DIM-KAELRATH",
+        "location": "Bassin de Vhar-Kel · cavité proche du crâne de l’Enclume",
+        "xyz_m": null,
+        "carrier": "Clou de récupération · Deuxième humanoïde enseveli",
+        "note": "Deux supports explicitement distincts ; les individus ont été rappelés et restaurés. Ne pas traiter les clous comme balises de transit ou comme encore actives sans preuve.",
+        "source": "C20 · 12 avril 1298 19h50–19h52 · « Le Rappel de l’Enclume »",
+        "last_verified_date_rp": "12 avril 1298 · 19h52",
+        "events": [
+          {
+            "date_rp": "12 avril 1298 · 18h56–19h03",
+            "event": "Installation",
+            "detail": "Dren fixe un clou à la dépouille et confirme VHAR-KEL 02. Deux individus, deux signatures distinctes.",
+            "world": "Kaelrath",
+            "location": "Bassin de Vhar-Kel · cavité",
+            "source": "C20 · 12 avril 1298 18h56–19h03 · « Retour sous l’Enclume »"
+          },
+          {
+            "date_rp": "12 avril 1298 · 19h52",
+            "event": "Vérification",
+            "detail": "La dépouille est davantage ensevelie après le Rappel de l’Enclume ; signature répondante.",
+            "world": "Kaelrath",
+            "location": "Bassin de Vhar-Kel",
+            "source": "C20 · 12 avril 1298 19h50–19h52 · « Le Rappel de l’Enclume »"
+          },
+          {
+            "date_rp": "13 avril 1298 · 11h15",
+            "event": "Restauration du corps",
+            "detail": "Registre constate les deux VHAR-KEL en restauration ; conservation du clou non attestée.",
+            "world": "Nécropole",
+            "location": "Aire de restauration humanoïde",
+            "source": "C20 · 13 avril 1298 11h15 · « Une promesse à un géant »"
+          }
+        ]
       }
     ],
     "cohorts": [
@@ -2831,10 +3079,10 @@
           "source_total_lines": 41205
         }
       },
-      "scope": "Tous les TXT locaux C01–19 et C22 parcourus (recherche balise/plaquette et contexte), C20 et C21 scènes ciblées de création, usage, récupération et audit, C23 audit dimensionnel lu en entier. Les supports non identifiés et les sources C20/21 non exportées empêchent une prétention d’exhaustivité absolue.",
+      "scope": "Tous les TXT locaux C01–19 et C22 parcourus (recherche balise/plaquette et contexte), C20 et C21 scènes ciblées de création, usage, récupération et audit, C23 audit dimensionnel lu en entier. Les supports non identifiés et les sources C20/21 non exportées empêchent une prétention d’exhaustivité absolue. Inventaire complet des fichiers disponibles : aucun TXT C20/C21/C23 distinct. Deux branches C20 et scènes C21 complémentaires contrôlées directement ; quatre supports historiques individualisés retrouvés (marquage de dépouille et non transit), cinq dossiers enrichis. Pas d’exhaustivité absolue.",
       "canonical_cutoff": "17 avril 1298 · 16h08",
       "record_ids": "Clés documentaires BAL; noms originels préservés; aucune nouvelle balise RP créée.",
-      "note": "Les 62 fiches représentent des dossiers documentaires, pas 62 objets physiques distincts. Aucune coordonnée XYZ de balise non attestée n’a été inventée."
+      "note": "Les 66 fiches représentent des dossiers documentaires, pas 66 objets physiques distincts. Aucune coordonnée XYZ de balise non attestée n’a été inventée."
     },
     "uncertainties": [
       "Aucune coordonnée XYZ attestée dans les extraits vérifiés, donc null.",
@@ -2843,9 +3091,10 @@
       "Les homonymies BÉLIER (flèche puis couteau) et VAREK (premier accès fixe, personnelle ATTAQUE VAREK) sont distinguées ; support de BÉLIER non identifié avec certitude.",
       "Aucun décompte global déduit : les clous de corps/munitions/signal et les connexions actives ne sont pas des balises géographiques. La mention ORC-DIMENSIONNELLE n’est pas une seconde balise certaine.",
       "Plaquettes centrales individualisées ; quatre coins d’urgence par support non comptés comme quatre destinations. Les lots sont des vues de couverture, pas des enregistrements à additionner.",
-      "C20 contrôle des balises historiques des officiers demandé mais pas réalisé dans la scène ; Voss et Gorvakh sont des projets. Les changements de monde de leurs porteurs ne prouvent pas le déplacement matériel d’un support."
+      "C20 contrôle des balises historiques des officiers demandé mais pas réalisé dans la scène ; Voss et Gorvakh sont des projets. Les changements de monde de leurs porteurs ne prouvent pas le déplacement matériel d’un support.",
+      "ENCLUME 01, VHAR-KEL 01 et 02, et le clou du colosse Atlas : marquages historiques de dépouilles et non destinations de transit ; sort matériel des clous après restauration non établi."
     ],
     "date_rp": "17 avril 1298 · 16h08",
-    "source": "Audit des huit TXT C01–19 et C22, scènes ciblées C20–21, dernière synthèse MJ C23 ATLAS-DIM-V3-1608. Documentation non exécutable."
+    "source": "Audit des huit TXT C01–19 et C22, scènes ciblées C20–21, dernière synthèse MJ C23 ATLAS-DIM-V3-1608. Documentation non exécutable. ; vérifications complémentaires C20 et C21, 12–15 avril 1298"
   }
 }

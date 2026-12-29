@@ -1,6 +1,6 @@
 # Atlas interdimensionnel
 
-Canon : 17 avril 1298 · 16h08 · révision 7a36a02279b8d5e7 · actualisation 2026-12-29T01:25:03+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision d0c541df9268e8ed · actualisation 2026-12-29T03:19:35+00:00. Lecture seule.
 
 Atlas documentaire consolidé : dix dossiers DIM-001..010 attestés au C23, alias des clés documentaires antérieures maintenus ; d’autres origines rapportées ou non résolues restent conservées sans preuve d’indépendance. Signature dimensionnelle ≠ signature d’un portail ≠ balise ≠ connexion ouverte. Les coordonnées graphiques sont une mise en page, jamais une cosmographie. Aucune nouvelle connexion ou modification temporelle.
 [Registre des balises](beacons.md) · [Crypte des Origines](primitive.md)
