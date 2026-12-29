@@ -1,5 +1,5 @@
 # research
-Canon : 17 avril 1298 · 17h05 · édition 28 · révision 3f60b5757c738b4f
+Canon : 17 avril 1298 · 17h23 · édition 29 · révision 337baeed2bb1ff3a
 **Synthèse publique du RP fictif Rei Umbra. Dérivée du même canon, sans localisation précise, dimensions, plans, installations techniques, détails des opérations, responsables des installations, données personnelles ni secrets MJ. Une absence dans ce miroir ne vaut pas absence ou inconnue dans le canon. Le Codex intégral reste distinct de cette projection en lecture seule.**
 
 ## records
@@ -12,7 +12,7 @@ Canon : 17 avril 1298 · 17h05 · édition 28 · révision 3f60b5757c738b4f
 | EXP-BIO-EXPORT-001 | ACTIF · premiers prélèvements reçus, attente spécimens fruitiers et essais |
 | PROJ-FOUDRE-001 | Calibration |
 | PROJ-MES-MIL-001 | Calibration |
-| PROTO-COG-001 | En cours |
+| PROTO-COG-001 | Actif · diagnostic parallèle |
 | Non publié | Faible charge validée |
 | EXP-REST-001 | Suspendu |
 | EXP-DEC-TRANS-001 | Expérimental |
@@ -51,6 +51,8 @@ Canon : 17 avril 1298 · 17h05 · édition 28 · révision 3f60b5757c738b4f
 | MIL-05-LAB-ANC-001 | EXÉCUTÉ / CALIBRATION |
 | AUD-DIM-FRONT-001 | CONSULTÉ |
 | AUD-PORT-CYCLE-001 | CONSULTÉ |
+| AUD-COG-GLOBAL-001 | Consulté · bilan individuel incomplet |
+| PROJ-ARCH-CULT-001 | Actif · conception |
 
 ## notice
 Suivi documentaire seulement, détails des expériences, modules, sites et installations omis.

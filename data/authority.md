@@ -1,5 +1,5 @@
 # authority
-Canon : 17 avril 1298 · 17h05 · édition 28 · révision 3f60b5757c738b4f
+Canon : 17 avril 1298 · 17h23 · édition 29 · révision 337baeed2bb1ff3a
 **Synthèse publique du RP fictif Rei Umbra. Dérivée du même canon, sans localisation précise, dimensions, plans, installations techniques, détails des opérations, responsables des installations, données personnelles ni secrets MJ. Une absence dans ce miroir ne vaut pas absence ou inconnue dans le canon. Le Codex intégral reste distinct de cette projection en lecture seule.**
 
 ## categories
@@ -31,10 +31,10 @@ Canon : 17 avril 1298 · 17h05 · édition 28 · révision 3f60b5757c738b4f
 | 24 | Intégrité fondamentale du domaine | Consultation approfondie · intégrité encore partiellement connue |
 
 ## command_count
-337
+340
 
 ## standard_count
-103
+119
 
 ## commands
 | id | status |
@@ -376,6 +376,9 @@ Canon : 17 avril 1298 · 17h05 · édition 28 · révision 3f60b5757c738b4f
 | AU-335 | EXÉCUTÉ / CALIBRATION |
 | AU-336 | CONSULTÉ |
 | AU-337 | CONSULTÉ |
+| AU-338 | EXÉCUTÉ / PROGRAMME ACTIF |
+| AU-339 | EXÉCUTÉ / ESSAI À VENIR |
+| AU-340 | AUTORISÉ / AUDIT PARTIEL |
 
 ## standards
 | id | status |
@@ -483,6 +486,22 @@ Canon : 17 avril 1298 · 17h05 · édition 28 · révision 3f60b5757c738b4f
 | STD-VEILLE-DIM-001 | ACTIF |
 | STD-PAT-PRIM-001 | ACTIF |
 | STD-EXP-ANC-001 | ACTIF |
+| STD-VEG-002 | ACTIF |
+| STD-VEG-003 | ACTIF |
+| STD-VEG-004 | ACTIF |
+| STD-VEG-005 | ACTIF |
+| STD-VEG-006 | ACTIF |
+| STD-VEG-AER-001 | ACTIF |
+| STD-CULT-001 | À DÉVELOPPER / AUTORISÉ |
+| STD-CULT-002 | À DÉVELOPPER / AUTORISÉ |
+| STD-CULT-003 | À DÉVELOPPER / AUTORISÉ |
+| STD-CULT-004 | À DÉVELOPPER / AUTORISÉ |
+| STD-CULT-005 | À DÉVELOPPER / AUTORISÉ |
+| STD-CULT-006 | À DÉVELOPPER / AUTORISÉ |
+| STD-CULT-007 | À DÉVELOPPER / AUTORISÉ |
+| STD-CULT-008 | À DÉVELOPPER / AUTORISÉ |
+| STD-CULT-009 | À DÉVELOPPER / AUTORISÉ |
+| STD-CULT-010 | À DÉVELOPPER / AUTORISÉ |
 
 ## notice
 Formulations et détails techniques réservés au Codex. Ces fiches ne constituent pas des commandes à exécuter.
