@@ -1,5 +1,5 @@
 # promises
-Canon : 17 avril 1298 · 16h08 · édition 27 · révision a29a6adb0b920b4d
+Canon : 17 avril 1298 · 17h05 · édition 28 · révision 3f60b5757c738b4f
 **Synthèse publique du RP fictif Rei Umbra. Dérivée du même canon, sans localisation précise, dimensions, plans, installations techniques, détails des opérations, responsables des installations, données personnelles ni secrets MJ. Une absence dans ce miroir ne vaut pas absence ou inconnue dans le canon. Le Codex intégral reste distinct de cette projection en lecture seule.**
 
 ## records
@@ -35,12 +35,13 @@ Canon : 17 avril 1298 · 16h08 · édition 27 · révision a29a6adb0b920b4d
 | SER-028 | Rei Umbra | Gorvakh | Tenu | 8 avril 1298 |
 | SER-029 | Rei Umbra | Althéon | Engagement continu | 1er avril 1298 |
 | SER-030 | Rei Umbra | Familles Umbra et Vael’Shir | Projet / intention | 3 avril 1298 |
-| SER-031 | Rei Umbra | L’Enclume, Biscuit et leur troisième compagnon | En cours attesté | 16 avril 1298 |
+| SER-031 | Rei Umbra | L’Enclume, Biscuit et Atlas | Tenu | 16 avril 1298 |
 | SER-032 | Rei Umbra | L’Enclume | Engagement continu | 16 avril 1298 |
 | SER-033 | Rei Umbra | Tharvek Sorn et les 19 autres Sarthaks | Engagement continu | 13 avril 1298 · 23h09 |
 | SER-034 | Rei Umbra | L’Enclume de Khar-Dem | Engagement continu | 13 avril 1298 · 11h15 |
 | SER-035 | Rei Umbra | L’Enclume de Khar-Dem | Engagement continu | 13 avril 1298 · 11h12 |
 | SER-036 | Kaerun Vhaldris | Rei Umbra | Engagement continu | 23 janvier 1298 · 15h28 |
+| SER-037 | Rei Umbra | L’Enclume, Biscuit, Atlas et les autres créatures | En cours attesté | 17 avril 1298 · 16h34 |
 
 ## notice
 Suivi documentaire sans parole confidentielle, détails ou échéances secrètes.
