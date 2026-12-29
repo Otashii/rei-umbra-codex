@@ -1,6 +1,6 @@
 # Centre de recherche
 
-Canon : 17 avril 1298 · 16h08 · révision ed91098d57ac5388 · actualisation 2026-12-28T23:30:22+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 0fe571a131fe5932 · actualisation 2026-12-29T00:19:22+00:00. Lecture seule.
 
 | ID | Nom | État | Responsable | Résultat documenté | Limites | Source |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -23,6 +23,7 @@ Canon : 17 avril 1298 · 16h08 · révision ed91098d57ac5388 · actualisation 20
 | PROTO-ENT-001 | Enseignement martial réciproque Varek / Draeven | Préparation active · activation réelle en attente | Varek / Draeven / Halvek | "V3 acceptée par Autorité ; Varek et Draeven intéressés ; aucun entraînement accéléré ni gain de rang." | Participation volontaire, intensité progressive adaptée au niveau réel de Varek, diversité des adversaires, repos subjectif, rotations compatibles commandement, évaluation individuelle, surveillance corporelle et spirituelle, arrêt possible ; aucune progression automatique, ni activation réelle. | C23 15h35–15h37 |
 | EXP-COMB-001 | Temporalité et gravité combinées | Protocole en préparation | Halvek / spécialistes | "Programme préparé, suivi des validations et anomalies actif." | Coefficients indépendamment validés seulement ; essais exclusivement artificiels au départ, aucun sujet réel. | C23 15h30–15h37 · programmes expérimentaux |
 | EXP-STRUCT-001 | Validation structurelle expérimentale | ACTIVÉ SOUS CONDITIONS | Trent / Caeldran / Halvek / Varek | "12 modules et REG-PORTANCE-001 actifs, progression automatique conditionnée; aucun palier ni charge validés." | Uniquement PAR-004, reproductions artificielles, aucun mort lié ni infrastructure réelle comme éprouvette, interruption sur anomalie. | C23 · 17 avril 1298 16h08 · AUD-MORPH-001, AUD-SOUT-001, REG-FONC-001 puis PROJ-PASS-MON-001 et REG-MORPH-001 (transfert confirmé MJ) |
+| EXP-STRUCT-MON-001 | Validation expérimentale du Grand Carrefour monumental | EN ATTENTE | Trent / Caeldran / Halvek / Varek | "Lot rattaché, aucun résultat ni temps écoulé." | Profils morphologiques, conditions géologiques et charge de référence à établir ; simulations inertes PAR-004 seulement. | C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04 |
 
 
 Les validations sur modèles artificiels ne sont pas une validation des véritables Liens.

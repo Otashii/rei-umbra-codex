@@ -1,6 +1,6 @@
 # Projets et chantiers
 
-Canon : 17 avril 1298 · 16h08 · révision ed91098d57ac5388 · actualisation 2026-12-28T23:30:22+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 0fe571a131fe5932 · actualisation 2026-12-29T00:19:22+00:00. Lecture seule.
 
 | Projet | État | Responsables | Résultats / obstacles | Échéance |
 | --- | --- | --- | --- | --- |
@@ -107,7 +107,10 @@ Canon : 17 avril 1298 · 16h08 · révision ed91098d57ac5388 · actualisation 20
 | REG-FONC-001 | Actif | Autorité / responsables compétents | Registre foncier dynamique · 40 000 km², volumes terrestres/souterrains/aériens ; pas de surface constructible nette attestée. | Non attesté |
 | PROJ-PASS-MON-001 | Terminé | Autorité / responsables compétents | Adaptation monumentale passages Sauvage/Jeu · 80×80, transfert final R1-005/R1-015, 72/169 ; aucune garantie de portance. | Non attesté |
 | REG-MORPH-001 | Actif | Autorité / responsables compétents | Registre morphologique individuel · 4 878 Liens présents et futurs, mesures accessibles seulement ; aucun Rappel. | Non attesté |
-| EXP-STRUCT-001 | Activé sous conditions | Autorité / responsables compétents | Programme expérimental de validation structurelle · 12 modules, artefacts seulement, PAR-004, interruption sur anomalie, aucun palier validé. | Non attesté |
+| EXP-STRUCT-001 | Extension active · sous conditions | Trent / Caeldran / Halvek / Varek | Tous projets futurs nécessitant validation structurelle ; 8 paliers relatifs prévus, aucun palier validé. | Non attesté |
 | REG-PORTANCE-001 | Actif | Autorité / responsables compétents | Registre portance · Résultats attendus ; aucun seuil admissible attesté. | Non attesté |
+| PROJ-CIRC-MON-001 | Validé sous conditions · exécution différée | Trent / Caeldran / Halvek / Varek | MON-05 autorisation souveraine accordée, 6 conditions en attente, travaux démarrent en jeu seulement après validations ; aucun chantier ni ouverture. | Non attesté |
+| ETU-RENF-STRUCT-001 | Étude terminée | Autorité | Convertie en STD-RENF-STRUCT-001 actif ; aucun renforcement réel. | Non attesté |
+| EXP-STRUCT-MON-001 | En attente des profils et conditions géologiques | Trent / Caeldran / Halvek / Varek | Lot rattaché à EXP-STRUCT-001, répliques artificielles uniquement, 0 résultat. | Non attesté |
 
 

@@ -1,6 +1,6 @@
 # Bestiaire dimensionnel documentaire
 
-Canon : 17 avril 1298 · 16h08 · révision ed91098d57ac5388 · actualisation 2026-12-28T23:30:22+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 0fe571a131fe5932 · actualisation 2026-12-29T00:19:22+00:00. Lecture seule.
 
 Index documentaire non exhaustif : espèces, familles morphologiques et individus sont distincts. Les rangs sont ceux documentés pour des individus, jamais un rang intrinsèque à une espèce. Lieux de rencontre distincts de provenance dimensionnelle. Les clés locales de fiches ne sont pas des identifiants de Liens. La galerie illustre, ne prouve pas une statistique.
 

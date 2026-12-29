@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "ed91098d57ac5388",
-  "codex_version": "23",
-  "updated_at_utc": "2026-12-28T23:30:22+00:00",
+  "revision": "0fe571a131fe5932",
+  "codex_version": "24",
+  "updated_at_utc": "2026-12-29T00:19:22+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
@@ -8472,7 +8472,7 @@
         "source": "MJ-1608"
       }
     ],
-    "post_survey_change": "PROJ-PASS-MON-001",
+    "post_survey_change": "MON-02 : emprises actives des quatre seuils et quatre places ajustées ; relevé original et maquettes historiques conservés. Aucun changement de structure, de terrain, réseau, longueur ou XYZ.",
     "active_reception_source": "C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001",
     "assets": {
       "env-grid-M.bin": {
@@ -15204,15 +15204,15 @@
             531.7154
           ],
           [
-            3311.2994,
+            3311.2995,
             507.8662
           ]
         ],
         "eau_proche": "RIV-C-01",
         "distance_horizontale_seuil_rive_m": 2763.94,
         "intersections": [],
-        "geometry_status": "XYZ de la place attesté ; azimut radial et enveloppe 88×90×80 dérivés du type R1, non nouvel export MJ",
-        "source": "Calcul documentaire XY à partir des emprises REG-ENV-001 et de la projection des réceptions après transfert ; pas de nouveau diagnostic MJ ni portance."
+        "geometry_status": "RELEVÉ MJ MON-02 · consolidation exacte ; portance inconnue",
+        "source": "C23-1608-MON-02 · contrôle environnemental MJ des zones révisées"
       },
       {
         "id": "PASS-TERR-020-B",
@@ -15225,19 +15225,19 @@
         "emprise_xy_m": [
           [
             99920.0,
-            -80.0
+            0.0
           ],
           [
             100080.0,
-            -80.0
+            0.0
           ],
           [
             100080.0,
-            80.0
+            160.0
           ],
           [
             99920.0,
-            80.0
+            160.0
           ]
         ],
         "eau_proche": "LAC-S-04B",
@@ -15246,8 +15246,8 @@
         "noyau_m": 250,
         "controle_m": 500,
         "secteur_fixe": true,
-        "geometry_status": "Dimensions et centre validés MJ ; projection carrée centrée selon le schéma de réception, sans prétendre au nouveau relevé exhaustif",
-        "source": "Calcul documentaire XY à partir des emprises REG-ENV-001 et de la projection des réceptions après transfert ; pas de nouveau diagnostic MJ ni portance."
+        "geometry_status": "RELEVÉ MJ MON-02 · consolidation exacte ; portance inconnue",
+        "source": "C23-1608-MON-02 · contrôle environnemental MJ des zones révisées"
       },
       {
         "id": "PASS-TERR-021-A",
@@ -15267,7 +15267,7 @@
             -258.4343
           ],
           [
-            3949.5136,
+            3949.5137,
             -302.4451
           ],
           [
@@ -15278,8 +15278,8 @@
         "eau_proche": "RIV-C-01",
         "distance_horizontale_seuil_rive_m": 3012.25,
         "intersections": [],
-        "geometry_status": "XYZ de la place attesté ; azimut radial et enveloppe 88×90×80 dérivés du type R1, non nouvel export MJ",
-        "source": "Calcul documentaire XY à partir des emprises REG-ENV-001 et de la projection des réceptions après transfert ; pas de nouveau diagnostic MJ ni portance."
+        "geometry_status": "RELEVÉ MJ MON-02 · consolidation exacte ; portance inconnue",
+        "source": "C23-1608-MON-02 · contrôle environnemental MJ des zones révisées"
       },
       {
         "id": "PASS-TERR-021-B",
@@ -15292,19 +15292,19 @@
         "emprise_xy_m": [
           [
             199920.0,
-            -80.0
+            0.0
           ],
           [
             200080.0,
-            -80.0
+            0.0
           ],
           [
             200080.0,
-            80.0
+            160.0
           ],
           [
             199920.0,
-            80.0
+            160.0
           ]
         ],
         "eau_proche": "LAC-J01-05B",
@@ -15313,8 +15313,8 @@
         "noyau_m": 250,
         "controle_m": 500,
         "secteur_fixe": true,
-        "geometry_status": "Dimensions et centre validés MJ ; projection carrée centrée selon le schéma de réception, sans prétendre au nouveau relevé exhaustif",
-        "source": "Calcul documentaire XY à partir des emprises REG-ENV-001 et de la projection des réceptions après transfert ; pas de nouveau diagnostic MJ ni portance."
+        "geometry_status": "RELEVÉ MJ MON-02 · consolidation exacte ; portance inconnue",
+        "source": "C23-1608-MON-02 · contrôle environnemental MJ des zones révisées"
       },
       {
         "id": "PASS-TERR-022-A",
@@ -19499,19 +19499,19 @@
         "emprise_xy_m": [
           [
             99920.0,
-            -80.0
+            0.0
           ],
           [
             100080.0,
-            -80.0
+            0.0
           ],
           [
             100080.0,
-            80.0
+            160.0
           ],
           [
             99920.0,
-            80.0
+            160.0
           ]
         ],
         "eau_proche": "LAC-S-04B",
@@ -19520,8 +19520,8 @@
         "noyau_m": 250,
         "controle_m": 500,
         "secteur_fixe": true,
-        "geometry_status": "Dimensions et centre validés MJ ; projection carrée centrée selon le schéma de réception, sans prétendre au nouveau relevé exhaustif",
-        "source": "Calcul documentaire XY à partir des emprises REG-ENV-001 et de la projection des réceptions après transfert ; pas de nouveau diagnostic MJ ni portance."
+        "geometry_status": "RELEVÉ MJ MON-02 · consolidation exacte ; portance inconnue",
+        "source": "C23-1608-MON-02 · contrôle environnemental MJ des zones révisées"
       },
       {
         "id": "PASS-TERR-021-B",
@@ -19534,19 +19534,19 @@
         "emprise_xy_m": [
           [
             199920.0,
-            -80.0
+            0.0
           ],
           [
             200080.0,
-            -80.0
+            0.0
           ],
           [
             200080.0,
-            80.0
+            160.0
           ],
           [
             199920.0,
-            80.0
+            160.0
           ]
         ],
         "eau_proche": "LAC-J01-05B",
@@ -19555,8 +19555,8 @@
         "noyau_m": 250,
         "controle_m": 500,
         "secteur_fixe": true,
-        "geometry_status": "Dimensions et centre validés MJ ; projection carrée centrée selon le schéma de réception, sans prétendre au nouveau relevé exhaustif",
-        "source": "Calcul documentaire XY à partir des emprises REG-ENV-001 et de la projection des réceptions après transfert ; pas de nouveau diagnostic MJ ni portance."
+        "geometry_status": "RELEVÉ MJ MON-02 · consolidation exacte ; portance inconnue",
+        "source": "C23-1608-MON-02 · contrôle environnemental MJ des zones révisées"
       }
     ],
     "records_by_parcel": {

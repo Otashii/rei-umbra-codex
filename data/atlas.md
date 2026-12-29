@@ -1,6 +1,6 @@
 # Atlas souverain
 
-Canon : 17 avril 1298 · 16h08 · révision ed91098d57ac5388 · actualisation 2026-12-28T23:30:22+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 0fe571a131fe5932 · actualisation 2026-12-29T00:19:22+00:00. Lecture seule.
 
 ## Territoire
 | Parcelle | Centre X | Centre Y | Bornes X | Bornes Y | km² |
@@ -326,6 +326,9 @@ Canon : 17 avril 1298 · 16h08 · révision ed91098d57ac5388 · actualisation 20
 | 17 avril 1298 · 16h08 | MIL | RELEVÉ | Routes 1 342 400m, galeries 1 094 800m, conduites 3 878 600m ; totaux historiques conservés. |
 | 17 avril 1298 · 16h08 | PASS-TERR-020 | TRANSFÉRÉ · ACTIF | R2-008 → R1-005 à [3378.044, 433.159, 6]; 80×80, centre destination verrouillé. |
 | 17 avril 1298 · 16h08 | PASS-TERR-021 | TRANSFÉRÉ · ACTIF | R2-009 → R1-015 à [3892.525, -220.054, 6]; 80×80, centre destination verrouillé. |
+| 17 avril 1298 · 16h08 | PROJ-CIRC-MON-001 | PROJET · PLAN ARRÊTÉ | R525 / 100 m ; 16 arches, 10 intersections, 116,38 m de galeries de visite prévues. Aucun chantier ni métrage actif. |
+| 17 avril 1298 · 16h08 | PASS-TERR-020/021 | ACTIF · relevé exact | MON-02 confirme A exact et zones B 160×160 vers le nord ; XYZ et protections inchangés. |
+| 17 avril 1298 · 16h08 | PROJ-CIRC-MON-001 | VALIDÉ SOUS CONDITIONS · NON CONSTRUIT | Plan MON-04 autorisé MON-05 ; six conditions toutes en attente. Les 129 axes actifs restent inchangés. |
 
 
 [Plan original PDF historique](/atlas-original.pdf) · [Plan de masse PNG historique](/citadelle-original.png)
@@ -393,6 +396,9 @@ Terrain interpolé à partir de la grille attestée 100 m ; les vues d’ensembl
 ## REG-CART-001 · architecture de référence à 16h08
 [Relevé architecture](architecture.md) · [Index et contrôles](architecture.json). 1476 fiches détaillées dans les cinq pages de structures, réseaux et ouvertures. Les 193 références historiques restent ancrées ; aucune construction ni modification physique.
 
+## Grand Carrefour monumental — projet non construit
+MON-04 plan finalisé, MON-05 autorisation souveraine conditionnelle, six conditions en attente. Consulter [le plan et les conditions](governance.md) et les géométries projetées dans [governance.json](governance.json). Ne pas les intégrer aux 129 axes actifs avant exécution attestée.
+
 ## Parcelle Entraînement — PAR-004
 | ID | Secteur | X | Y | Largeur | Longueur | Superficie | État | Installations |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -458,8 +464,8 @@ Surface brute : 246 km². Relevés enrichis par REG-ENV-001 ; voir environment.m
 | PASS-TERR-017 | MIL-12-CAR-001 | MIL-16 Logistique | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
 | PASS-TERR-018 | Carrefour de la Citadelle | CAR-TERR-001 | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
 | PASS-TERR-019 | CAR-TERR-001 | Parcelle Citadelle | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
-| PASS-TERR-020 | CAR-TERR-001 | Parcelle Sauvage | [80, 80] | ACTIF | C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001 |
-| PASS-TERR-021 | CAR-TERR-001 | Terrain de jeu | [80, 80] | ACTIF | C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001 |
+| PASS-TERR-020 | CAR-TERR-001 | Parcelle Sauvage | [80, 80] | ACTIF | C23 · 16h08 · REG-PASS-001 C23-1608-MON-02 (relevé exact) |
+| PASS-TERR-021 | CAR-TERR-001 | Terrain de jeu | [80, 80] | ACTIF | C23 · 16h08 · REG-PASS-001 C23-1608-MON-02 (relevé exact) |
 | PASS-TERR-022 | CAR-TERR-001 | Parcelle Entraînement | [24, 24] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
 | PASS-TERR-023 | CAR-TERR-001 | MIL-01 Essais destructifs | [80, 80] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
 | PASS-TERR-024 | CAR-TERR-001 | MIL-02 Colosses | [80, 80] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
@@ -530,6 +536,12 @@ Surface brute : 246 km². Relevés enrichis par REG-ENV-001 ; voir environment.m
 | PASS-TERR-089 | CAR-TERR-001 | URG-001 | [8, 8] | ACTIF | C23 16h08 · REG-PASS-001_17-04-1298_1608.json (révision MJ C23-1608) |
 
 L’audit 16h08 cote les 184 extrémités et zones de réception ; voir [passages.md](passages.md) et [passages.json](passages.json). Les 241 places (72 occupées, 169 libres) sont conservées. Les 7 extrémités XY de V3 restent historiques.
+
+## Projets et prévisualisations (NON CONSTRUITS)
+| ID | Nom | État | X proposé | Y proposé | Dimensions proposées | Responsables | Détails |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PROJ-CIRC-MON-001 | Grand Carrefour monumental | PRÉVISUALISATION · MON-05 autorisé conditionnellement · aucun chantier | 3500 | 0 | Polygones cotés dans le dossier du projet | Non attesté | {"centre_xyz":[3500,0,6],"data_ref":"governance.json · registry.monumental.project","description":"Boulevard 100 m, 16 emplacements, 10 croisements. Aucune modification des 129 axes actifs.","id":"PROJ-CIRC-MON-001","name":"Grand Carrefour monumental","source":"C23 · 17 avril 1298 16h08 · MON-05, validation souveraine conditionnelle","status":"PRÉVISUALISATION · MON-05 autorisé conditionnellement · aucun chantier"} |
+
 
 ## Commande de consultation complémentaire – non exécutée
 Autorité de Nécropole, consultation documentaire des résultats effectivement enregistrés dans AUD-SOUT-001 V2, REG-PORTANCE-001 et EXP-STRUCT-001, distinction stricte entre résultats validés, études en cours et données inconnues, sans lancer d’essai, correction, déplacement ni progression du temps RP.

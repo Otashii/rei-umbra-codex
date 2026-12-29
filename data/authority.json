@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "ed91098d57ac5388",
-  "codex_version": "23",
-  "updated_at_utc": "2026-12-28T23:30:22+00:00",
+  "revision": "0fe571a131fe5932",
+  "codex_version": "24",
+  "updated_at_utc": "2026-12-29T00:19:22+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": "CONSULTÉ ne signifie pas ACTIF. Les standards créés sans secteur désigné ne s’appliquent pas globalement.",
@@ -6658,6 +6658,246 @@
       "historical": false,
       "copy_text": "Autorité de Nécropole, activation progressive du protocole EXP-STRUCT-001 après validation des profils morphologiques, progression automatique conditionnée aux résultats, interruption sur anomalie, conservation des mesures, notification des responsables et du souverain, aucune exposition des morts liés, essais exclusivement dans la parcelle Entraînement.",
       "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-297",
+      "group": "Atlas dynamique et passages",
+      "name": "Circulation morphologique individuelle",
+      "status": "EXÉCUTÉ",
+      "detail": "STD-CIRC-MORPH-001 actif ; exclure trajets incompatibles, non validés ou à preuve manquante. Aucun déplacement.",
+      "source": "C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04",
+      "category_ids": [
+        "10",
+        "11",
+        "16",
+        "18",
+        "19",
+        "21"
+      ],
+      "topics": [
+        "territoire",
+        "observation",
+        "securite"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un standard dynamique de circulation morphologique individuelle, calcul automatique des itinéraires compatibles avec REG-MORPH-001 et REG-PORTANCE-001, exclusion des infrastructures incompatibles ou non validées, actualisation de la signalétique et proposition d'itinéraires alternatifs, sans déplacement automatique des morts liés.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-298",
+      "group": "Recherche et apprentissage",
+      "name": "Surveillance structurelle permanente",
+      "status": "EXÉCUTÉ",
+      "detail": "STD-SURV-STRUCT-001 actif ; fermeture préventive danger confirmé, dégagement sûr et contrôle avant réouverture.",
+      "source": "C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04",
+      "category_ids": [
+        "10",
+        "11",
+        "16",
+        "18",
+        "19",
+        "21"
+      ],
+      "topics": [
+        "territoire",
+        "observation",
+        "securite"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de surveillance structurelle des infrastructures, détection des surcharges, fissures, affaissements, infiltrations, vibrations et déformations, notification des responsables, fermeture préventive en cas de danger confirmé, synchronisation avec AUD-SOUT-001 et REG-PORTANCE-001.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-299",
+      "group": "Atlas dynamique et passages",
+      "name": "Étude boulevard monumental Grand Carrefour",
+      "status": "ÉTUDE TERMINÉE",
+      "detail": "PROJ-CIRC-MON-001 MON-03 : 100 m, 16 arches desservies, 10 croisements, plan seulement.",
+      "source": "C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04",
+      "category_ids": [
+        "10",
+        "11",
+        "16",
+        "18",
+        "19",
+        "21"
+      ],
+      "topics": [
+        "territoire",
+        "observation",
+        "securite"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude et prévisualisation d'un réseau de circulation monumentale reliant les seize emplacements monumentaux du Grand Carrefour, largeur utile minimale de cent mètres, rayons de giration adaptés aux morphologies recensées, protection des arches, séparation des flux ordinaires, raccordement au contournement monumental et contrôle tridimensionnel des collisions, sans construction immédiate.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-300",
+      "group": "Atlas dynamique et passages",
+      "name": "Standard de conception monumentale",
+      "status": "EXÉCUTÉ",
+      "detail": "STD-IMPL-MON-001 actif ; conception adaptative et accès compatibles, aucune construction automatique.",
+      "source": "C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04",
+      "category_ids": [
+        "10",
+        "11",
+        "16",
+        "18",
+        "19",
+        "21"
+      ],
+      "topics": [
+        "territoire",
+        "observation",
+        "securite"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de conception des infrastructures monumentales, dimensionnement adaptatif selon REG-MORPH-001, marges de sécurité, portance, dégagements verticaux, giration, circulation simultanée et compatibilité avec les créatures colossales, intégration aux standards architecturaux et territoriaux.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-301",
+      "group": "Recherche et apprentissage",
+      "name": "Étude renforcement structurel adaptatif",
+      "status": "ÉTUDE TERMINÉE",
+      "detail": "ETU-RENF-STRUCT-001 faisabilité favorable sous conditions, ensuite converti en standard.",
+      "source": "C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04",
+      "category_ids": [
+        "10",
+        "11",
+        "16",
+        "18",
+        "19",
+        "21"
+      ],
+      "topics": [
+        "territoire",
+        "observation",
+        "securite"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, étude de faisabilité d'un standard de renforcement structurel adaptatif des infrastructures natives, fondations, chaussées, ponts, plateformes et galeries, dimensionnement selon les résultats de EXP-STRUCT-001, préservation des réseaux existants et validation souveraine avant modification physique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-302",
+      "group": "Recherche et apprentissage",
+      "name": "Créer standard renforcement structurel adaptatif",
+      "status": "EXÉCUTÉ",
+      "detail": "STD-RENF-STRUCT-001 actif ; simulation et autorisation souveraine avant travaux, aucune réparation nouvelle.",
+      "source": "C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04",
+      "category_ids": [
+        "10",
+        "11",
+        "16",
+        "18",
+        "19",
+        "21"
+      ],
+      "topics": [
+        "territoire",
+        "observation",
+        "securite"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création du standard permanent STD-RENF-STRUCT-001 de renforcement structurel adaptatif des infrastructures natives, dimensionnement selon les résultats validés de EXP-STRUCT-001, redistribution des charges, protection des fondations et réseaux, contrôle tridimensionnel, simulation préalable et validation souveraine obligatoire avant toute modification physique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-303",
+      "group": "Atlas dynamique et passages",
+      "name": "Régulation dynamique des circulations",
+      "status": "EXÉCUTÉ",
+      "detail": "STD-REG-CIRC-001 actif ; réservation/intersection/dégagement et signalétique, 10 équipements seulement projetés.",
+      "source": "C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04",
+      "category_ids": [
+        "10",
+        "11",
+        "16",
+        "18",
+        "19",
+        "21"
+      ],
+      "topics": [
+        "territoire",
+        "observation",
+        "securite"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de régulation dynamique des circulations monumentales et ordinaires, détection des approches, réservation des intersections, priorité de dégagement, signalétique lumineuse, prévention des collisions, prise en compte des distances de freinage et des morphologies individuelles, intégration à STD-CIRC-MORPH-001.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-304",
+      "group": "Atlas dynamique et passages",
+      "name": "Finaliser plan monument Grand Carrefour",
+      "status": "ÉTUDE TERMINÉE",
+      "detail": "MON-04 implantation arrêtée, accès techniques et appuis projetés ; dimensions finales sous conditions, zéro chantier.",
+      "source": "C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04",
+      "category_ids": [
+        "10",
+        "11",
+        "16",
+        "18",
+        "19",
+        "21"
+      ],
+      "topics": [
+        "territoire",
+        "observation",
+        "securite"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, approfondissement du projet PROJ-CIRC-MON-001, sécurisation des deux accès techniques et des quarante-huit regards concernés, dimensionnement des structures de décharge au-dessus des galeries, vérification des fondations des arches, des nappes phréatiques et des raccordements, intégration des standards monumentaux et présentation du plan définitif avant construction.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-305",
+      "group": "Recherche et apprentissage",
+      "name": "Étendre EXP-STRUCT-001 aux projets futurs",
+      "status": "EXÉCUTÉ",
+      "detail": "Extension permanente active, répliques artificielles PAR-004 uniquement, EXP-STRUCT-MON-001 rattaché, aucun essai terminé.",
+      "source": "C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04",
+      "category_ids": [
+        "10",
+        "11",
+        "16",
+        "18",
+        "19",
+        "21"
+      ],
+      "topics": [
+        "territoire",
+        "observation",
+        "securite"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, extension permanente de EXP-STRUCT-001 aux futurs projets architecturaux et territoriaux, reproduction artificielle des infrastructures projetées dans la parcelle Entraînement, essais de charge individualisés et collectifs, mesure des déformations, fatigue, ruptures et marges de sécurité, archivage des résultats et interdiction de toute expérimentation destructive sur les infrastructures réelles.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "AU-306",
+      "group": "Atlas dynamique et passages",
+      "name": "Valider conditionnellement le Grand Carrefour monumental",
+      "status": "EXÉCUTÉ",
+      "detail": "Autorisation souveraine enregistrée pour MON-04 ; 6 conditions préalables en attente, aucun chantier ni ouverture.",
+      "source": "C23 · 17 avril 1298 16h08 · MON-05, validation souveraine conditionnelle",
+      "category_ids": [
+        "10",
+        "11",
+        "16",
+        "18",
+        "19",
+        "21"
+      ],
+      "topics": [
+        "territoire",
+        "observation",
+        "securite"
+      ],
+      "historical": false,
+      "copy_text": "Autorité de Nécropole, validation conditionnelle et exécution différée du projet PROJ-CIRC-MON-001 selon la révision C23-1608-MON-04, commencement des travaux exclusivement après validation des profils morphologiques, des essais de portance, des renforcements structurels, des fondations, des conditions hydrologiques et des raccordements techniques, préservation des seize arches et des réseaux existants, mise en service après contrôle de réception, suspension et notification souveraine en cas d'incompatibilité nécessitant une modification du plan.",
+      "copy_kind": "Originale"
     }
   ],
   "standards": [
@@ -8034,6 +8274,76 @@
         "AU-296"
       ],
       "copy_text": "Autorité de Nécropole, création d'un protocole expérimental de validation structurelle des infrastructures monumentales, reproduction artificielle des masses, pressions au sol, charges dynamiques et contraintes morphologiques des créatures colossales, essais progressifs exclusivement dans la parcelle Entraînement, documentation des seuils de résistance et des incompatibilités, sans exposition des morts liés.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-CIRC-MORPH-001",
+      "name": "Circulation morphologique individuelle",
+      "type": "Standard permanent",
+      "status": "ACTIF",
+      "scope": "Trajets validés par profil, portance et droits ; jamais un déplacement automatique.",
+      "category": "Architecture et territoire",
+      "source": "C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04",
+      "related_commands": [
+        "AU-297"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard dynamique de circulation morphologique individuelle, calcul automatique des itinéraires compatibles avec REG-MORPH-001 et REG-PORTANCE-001, exclusion des infrastructures incompatibles ou non validées, actualisation de la signalétique et proposition d'itinéraires alternatifs, sans déplacement automatique des morts liés.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-SURV-STRUCT-001",
+      "name": "Surveillance structurelle permanente",
+      "type": "Standard permanent",
+      "status": "ACTIF",
+      "scope": "Diagnostic signalé, réserve de dégagement, danger confirmé fermeture et réouverture contrôlée.",
+      "category": "Architecture et territoire",
+      "source": "C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04",
+      "related_commands": [
+        "AU-298"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de surveillance structurelle des infrastructures, détection des surcharges, fissures, affaissements, infiltrations, vibrations et déformations, notification des responsables, fermeture préventive en cas de danger confirmé, synchronisation avec AUD-SOUT-001 et REG-PORTANCE-001.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-IMPL-MON-001",
+      "name": "Conception monumentale adaptative",
+      "type": "Standard permanent",
+      "status": "ACTIF",
+      "scope": "Contraintes individuelles, simultanées, réseaux et accès complets ; aucune construction automatique.",
+      "category": "Architecture et territoire",
+      "source": "C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04",
+      "related_commands": [
+        "AU-300"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de conception des infrastructures monumentales, dimensionnement adaptatif selon REG-MORPH-001, marges de sécurité, portance, dégagements verticaux, giration, circulation simultanée et compatibilité avec les créatures colossales, intégration aux standards architecturaux et territoriaux.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-RENF-STRUCT-001",
+      "name": "Renforcement structurel adaptatif",
+      "type": "Standard permanent",
+      "status": "ACTIF",
+      "scope": "Propositions sur résultats attestés, validation souveraine avant chantier.",
+      "category": "Architecture et territoire",
+      "source": "C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04",
+      "related_commands": [
+        "AU-302"
+      ],
+      "copy_text": "Autorité de Nécropole, création du standard permanent STD-RENF-STRUCT-001 de renforcement structurel adaptatif des infrastructures natives, dimensionnement selon les résultats validés de EXP-STRUCT-001, redistribution des charges, protection des fondations et réseaux, contrôle tridimensionnel, simulation préalable et validation souveraine obligatoire avant toute modification physique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-REG-CIRC-001",
+      "name": "Régulation dynamique des circulations",
+      "type": "Standard permanent",
+      "status": "ACTIF",
+      "scope": "Réservation et signalisation des intersections, priorité aux engagés, aucune entrée non validée.",
+      "category": "Architecture et territoire",
+      "source": "C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04",
+      "related_commands": [
+        "AU-303"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de régulation dynamique des circulations monumentales et ordinaires, détection des approches, réservation des intersections, priorité de dégagement, signalétique lumineuse, prévention des collisions, prise en compte des distances de freinage et des morphologies individuelles, intégration à STD-CIRC-MORPH-001.",
       "copy_kind": "Originale"
     }
   ],
@@ -9532,6 +9842,46 @@
     {
       "title": "C23 · 17 avril 1298 16h08 · AUD-MORPH-001, AUD-SOUT-001, REG-FONC-001 puis PROJ-PASS-MON-001 et REG-MORPH-001 (transfert confirmé MJ) · commande originale AU-296",
       "text": "Autorité de Nécropole, activation progressive du protocole EXP-STRUCT-001 après validation des profils morphologiques, progression automatique conditionnée aux résultats, interruption sur anomalie, conservation des mesures, notification des responsables et du souverain, aucune exposition des morts liés, essais exclusivement dans la parcelle Entraînement."
+    },
+    {
+      "title": "C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04 · commande originale AU-297",
+      "text": "Autorité de Nécropole, création d'un standard dynamique de circulation morphologique individuelle, calcul automatique des itinéraires compatibles avec REG-MORPH-001 et REG-PORTANCE-001, exclusion des infrastructures incompatibles ou non validées, actualisation de la signalétique et proposition d'itinéraires alternatifs, sans déplacement automatique des morts liés."
+    },
+    {
+      "title": "C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04 · commande originale AU-298",
+      "text": "Autorité de Nécropole, création d'un standard permanent de surveillance structurelle des infrastructures, détection des surcharges, fissures, affaissements, infiltrations, vibrations et déformations, notification des responsables, fermeture préventive en cas de danger confirmé, synchronisation avec AUD-SOUT-001 et REG-PORTANCE-001."
+    },
+    {
+      "title": "C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04 · commande originale AU-299",
+      "text": "Autorité de Nécropole, étude et prévisualisation d'un réseau de circulation monumentale reliant les seize emplacements monumentaux du Grand Carrefour, largeur utile minimale de cent mètres, rayons de giration adaptés aux morphologies recensées, protection des arches, séparation des flux ordinaires, raccordement au contournement monumental et contrôle tridimensionnel des collisions, sans construction immédiate."
+    },
+    {
+      "title": "C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04 · commande originale AU-300",
+      "text": "Autorité de Nécropole, création d'un standard permanent de conception des infrastructures monumentales, dimensionnement adaptatif selon REG-MORPH-001, marges de sécurité, portance, dégagements verticaux, giration, circulation simultanée et compatibilité avec les créatures colossales, intégration aux standards architecturaux et territoriaux."
+    },
+    {
+      "title": "C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04 · commande originale AU-301",
+      "text": "Autorité de Nécropole, étude de faisabilité d'un standard de renforcement structurel adaptatif des infrastructures natives, fondations, chaussées, ponts, plateformes et galeries, dimensionnement selon les résultats de EXP-STRUCT-001, préservation des réseaux existants et validation souveraine avant modification physique."
+    },
+    {
+      "title": "C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04 · commande originale AU-302",
+      "text": "Autorité de Nécropole, création du standard permanent STD-RENF-STRUCT-001 de renforcement structurel adaptatif des infrastructures natives, dimensionnement selon les résultats validés de EXP-STRUCT-001, redistribution des charges, protection des fondations et réseaux, contrôle tridimensionnel, simulation préalable et validation souveraine obligatoire avant toute modification physique."
+    },
+    {
+      "title": "C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04 · commande originale AU-303",
+      "text": "Autorité de Nécropole, création d'un standard permanent de régulation dynamique des circulations monumentales et ordinaires, détection des approches, réservation des intersections, priorité de dégagement, signalétique lumineuse, prévention des collisions, prise en compte des distances de freinage et des morphologies individuelles, intégration à STD-CIRC-MORPH-001."
+    },
+    {
+      "title": "C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04 · commande originale AU-304",
+      "text": "Autorité de Nécropole, approfondissement du projet PROJ-CIRC-MON-001, sécurisation des deux accès techniques et des quarante-huit regards concernés, dimensionnement des structures de décharge au-dessus des galeries, vérification des fondations des arches, des nappes phréatiques et des raccordements, intégration des standards monumentaux et présentation du plan définitif avant construction."
+    },
+    {
+      "title": "C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04 · commande originale AU-305",
+      "text": "Autorité de Nécropole, extension permanente de EXP-STRUCT-001 aux futurs projets architecturaux et territoriaux, reproduction artificielle des infrastructures projetées dans la parcelle Entraînement, essais de charge individualisés et collectifs, mesure des déformations, fatigue, ruptures et marges de sécurité, archivage des résultats et interdiction de toute expérimentation destructive sur les infrastructures réelles."
+    },
+    {
+      "title": "C23 · 17 avril 1298 16h08 · MON-05, validation souveraine conditionnelle · commande originale AU-306",
+      "text": "Autorité de Nécropole, validation conditionnelle et exécution différée du projet PROJ-CIRC-MON-001 selon la révision C23-1608-MON-04, commencement des travaux exclusivement après validation des profils morphologiques, des essais de portance, des renforcements structurels, des fondations, des conditions hydrologiques et des raccordements techniques, préservation des seize arches et des réseaux existants, mise en service après contrôle de réception, suspension et notification souveraine en cas d'incompatibilité nécessitant une modification du plan."
     }
   ],
   "magic_registry": {
@@ -10889,6 +11239,76 @@
         "AU-296"
       ],
       "copy_text": "Autorité de Nécropole, création d'un protocole expérimental de validation structurelle des infrastructures monumentales, reproduction artificielle des masses, pressions au sol, charges dynamiques et contraintes morphologiques des créatures colossales, essais progressifs exclusivement dans la parcelle Entraînement, documentation des seuils de résistance et des incompatibilités, sans exposition des morts liés.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-CIRC-MORPH-001",
+      "name": "Circulation morphologique individuelle",
+      "type": "Standard permanent",
+      "status": "ACTIF",
+      "scope": "Trajets validés par profil, portance et droits ; jamais un déplacement automatique.",
+      "category": "Architecture et territoire",
+      "source": "C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04",
+      "related_commands": [
+        "AU-297"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard dynamique de circulation morphologique individuelle, calcul automatique des itinéraires compatibles avec REG-MORPH-001 et REG-PORTANCE-001, exclusion des infrastructures incompatibles ou non validées, actualisation de la signalétique et proposition d'itinéraires alternatifs, sans déplacement automatique des morts liés.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-SURV-STRUCT-001",
+      "name": "Surveillance structurelle permanente",
+      "type": "Standard permanent",
+      "status": "ACTIF",
+      "scope": "Diagnostic signalé, réserve de dégagement, danger confirmé fermeture et réouverture contrôlée.",
+      "category": "Architecture et territoire",
+      "source": "C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04",
+      "related_commands": [
+        "AU-298"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de surveillance structurelle des infrastructures, détection des surcharges, fissures, affaissements, infiltrations, vibrations et déformations, notification des responsables, fermeture préventive en cas de danger confirmé, synchronisation avec AUD-SOUT-001 et REG-PORTANCE-001.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-IMPL-MON-001",
+      "name": "Conception monumentale adaptative",
+      "type": "Standard permanent",
+      "status": "ACTIF",
+      "scope": "Contraintes individuelles, simultanées, réseaux et accès complets ; aucune construction automatique.",
+      "category": "Architecture et territoire",
+      "source": "C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04",
+      "related_commands": [
+        "AU-300"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de conception des infrastructures monumentales, dimensionnement adaptatif selon REG-MORPH-001, marges de sécurité, portance, dégagements verticaux, giration, circulation simultanée et compatibilité avec les créatures colossales, intégration aux standards architecturaux et territoriaux.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-RENF-STRUCT-001",
+      "name": "Renforcement structurel adaptatif",
+      "type": "Standard permanent",
+      "status": "ACTIF",
+      "scope": "Propositions sur résultats attestés, validation souveraine avant chantier.",
+      "category": "Architecture et territoire",
+      "source": "C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04",
+      "related_commands": [
+        "AU-302"
+      ],
+      "copy_text": "Autorité de Nécropole, création du standard permanent STD-RENF-STRUCT-001 de renforcement structurel adaptatif des infrastructures natives, dimensionnement selon les résultats validés de EXP-STRUCT-001, redistribution des charges, protection des fondations et réseaux, contrôle tridimensionnel, simulation préalable et validation souveraine obligatoire avant toute modification physique.",
+      "copy_kind": "Originale"
+    },
+    {
+      "id": "STD-REG-CIRC-001",
+      "name": "Régulation dynamique des circulations",
+      "type": "Standard permanent",
+      "status": "ACTIF",
+      "scope": "Réservation et signalisation des intersections, priorité aux engagés, aucune entrée non validée.",
+      "category": "Architecture et territoire",
+      "source": "C23 · 17 avril 1298 16h08 · C23-1608-MON-02 à MON-04",
+      "related_commands": [
+        "AU-303"
+      ],
+      "copy_text": "Autorité de Nécropole, création d'un standard permanent de régulation dynamique des circulations monumentales et ordinaires, détection des approches, réservation des intersections, priorité de dégagement, signalétique lumineuse, prévention des collisions, prise en compte des distances de freinage et des morphologies individuelles, intégration à STD-CIRC-MORPH-001.",
       "copy_kind": "Originale"
     }
   ]

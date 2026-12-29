@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "ed91098d57ac5388",
-  "codex_version": "23",
-  "updated_at_utc": "2026-12-28T23:30:22+00:00",
+  "revision": "0fe571a131fe5932",
+  "codex_version": "24",
+  "updated_at_utc": "2026-12-29T00:19:22+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
@@ -1317,6 +1317,20 @@
         "image": "/arch-citadelle-1608.webp",
         "thumbnail": "/arch-citadelle-1608-thumb.webp",
         "image_sha256": "288ff608cc7148b77649277f064a675f352549d84cb5c74282fce997e43543c9"
+      },
+      {
+        "id": "VIS-051",
+        "title": "Grand Carrefour monumental · plan MON-04 (projet)",
+        "category": "Cartes & lieux",
+        "status": "Prévisualisation MJ · non construit",
+        "note": "Image du plan finalisé : 16 parvis, 10 intersections, anneau déplacé projeté. Aucun chantier ni circulation nouvelle autorisés. JSON MON-04 prime.",
+        "source": "C23 · Grand_Carrefour_MON04.png",
+        "source_filename": "Grand_Carrefour_MON04.png",
+        "subjects": [],
+        "linked_named_records": [],
+        "image": "/mon04.webp",
+        "thumbnail": "/mon04-thumb.webp",
+        "image_sha256": "32f0986e7bbd00d750dc7bd0b193016014ad08b54e7e0dc7acad66e5b3e6e95f"
       }
     ]
   },

@@ -1,6 +1,6 @@
 # Journal souverain
 
-Canon : 17 avril 1298 · 16h08 · révision ed91098d57ac5388 · actualisation 2026-12-28T23:30:22+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 0fe571a131fe5932 · actualisation 2026-12-29T00:19:22+00:00. Lecture seule.
 
 | Dossier | Type | État | Responsable | Échéance RP | Source | Note |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -93,5 +93,8 @@ Canon : 17 avril 1298 · 16h08 · révision ed91098d57ac5388 · actualisation 20
 | 17 avr. 1298 · 16h08 | Diagnostiques et foncier | AUD-MORPH-001 et AUD-SOUT-001 partiels ; REG-FONC-001 actif, pas de correction. | C23 |
 | 17 avr. 1298 · 16h08 | Transfert monumental 020/021 | R1-005 et R1-015 activés après transfert ; 80×80, réceptions 160×160 et 100m libre, rayon permanent250/surveillance500 ; aucun temps ni mana. | C23 |
 | 17 avr. 1298 · 16h08 | REG-MORPH / EXP-STRUCT / REG-PORTANCE | Registres actifs, essais artificiels conditionnels, aucun palier validé. | C23 |
+| 17 avr. 1298 · 16h08 | STD-CIRC-MORPH / STD-SURV-STRUCT | Standards actifs ; consolidation exacte MON-02, aucun mouvement. | C23 |
+| 17 avr. 1298 · 16h08 | MON-03 / MON-04 | Plan du Grand Carrefour arrêté, 5 nouveaux standards actifs et EXP-STRUCT étendu ; aucune autorisation de travaux, aucun essai terminé. | C23 |
+| 17 avr. 1298 · 16h08 | MON-05 · Autorisation souveraine | Exécution différée accordée, six conditions en attente, aucune nouvelle infrastructure et aucun temps RP. | C23 |
 
 

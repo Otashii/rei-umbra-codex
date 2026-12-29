@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "ed91098d57ac5388",
-  "codex_version": "23",
-  "updated_at_utc": "2026-12-28T23:30:22+00:00",
+  "revision": "0fe571a131fe5932",
+  "codex_version": "24",
+  "updated_at_utc": "2026-12-29T00:19:22+00:00",
   "date_rp": "17 avril 1298 · 16h08",
   "mode": "lecture seule",
   "rules": [
@@ -2547,12 +2547,12 @@
         80
       ],
       "time_factor": 1,
-      "source": "C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001",
+      "source": "C23 · 16h08 · REG-PASS-001 C23-1608-MON-02 (relevé exact)",
       "reception_center_xy": [
         100000,
         0
       ],
-      "note": "Transfert exécuté, identifiants préservés, aucune nouvelle liaison, portance non garantie. XYZ de la place attesté ; azimut radial et enveloppe 88×90×80 dérivés du type R1, non nouvel export MJ. Dimensions et centre validés MJ ; projection carrée centrée selon le schéma de réception, sans prétendre au nouveau relevé exhaustif.",
+      "note": "Transfert confirmé, MON-02 : réceptions replaniﬁées au nord sans déplacement du seuil ni deuxième aire physique. Circulation individuelle conditionnée à la portance.",
       "hub_place": "R2-008",
       "origin_x": 3378.044,
       "origin_y": 433.159,
@@ -2576,9 +2576,9 @@
         ],
         "altitude_m": 6,
         "azimut_sortie_deg": 344.2754,
-        "environnement": "CAR-TERR-001 • R1-005 · monumental",
-        "raccordement": "Anneau 1 → raccordement monumental à contrôler ; terminal non certifié.",
-        "origine_xy": "REG-CART-001 C23-1608-ARCH-01, places_carrefour, coordonnées du milieu des emplacements · R1-005",
+        "environnement": "CAR-TERR-001 • R1-005",
+        "raccordement": "Anneau monumental R1 → CAR-ANN-2 → CAR-RAD-3 selon gabarit et portance",
+        "origine_xy": "V3 • R1-005",
         "id": "PASS-TERR-020-A",
         "zone_id": "ZR-PASS-TERR-020-A",
         "largeur_zone_m": 88,
@@ -2598,20 +2598,21 @@
             531.7154
           ],
           [
-            3311.2994,
+            3311.2995,
             507.8662
           ]
         ],
-        "protection": "Réservation territoriale • projection du gabarit type R1, contrôle tridimensionnel complémentaire requis",
-        "source_z": "REG-CART-001 C23-1608-ARCH-01, places_carrefour, coordonnées du milieu des emplacements · Z +6 m",
+        "protection": "Réservation territoriale et contrôle avant transit",
+        "source_z": "Relevé MJ • 16 h 08",
         "environment_audit": {
           "nearest_water_id": "RIV-C-01",
           "horizontal_distance_to_bank_m": 2763.94,
           "intersections": [],
-          "source": "Calcul documentaire XY à partir des emprises REG-ENV-001 et de la projection des réceptions après transfert ; pas de nouveau diagnostic MJ ni portance.",
-          "status": "CALCUL DOCUMENTAIRE · contrôle en plan seulement"
+          "source": "C23-1608-MON-02 · contrôle environnemental MJ des zones révisées",
+          "status": "CONTRÔLE MJ · limites structurelles et hydrologiques maintenues"
         },
-        "geometry_status": "XYZ de la place attesté ; azimut radial et enveloppe 88×90×80 dérivés du type R1, non nouvel export MJ"
+        "geometry_status": "RELEVÉ MJ MON-02 · consolidation exacte ; portance inconnue",
+        "limite": "Entre les montants, largeur utile 80 m sur les 1,5 premiers mètres. Les marges du parvis ne sont pas franchissables au droit des pieds."
       },
       "B": {
         "repere": "NEC",
@@ -2623,7 +2624,7 @@
         "altitude_m": 184,
         "azimut_sortie_deg": 0,
         "environnement": "Sauvage • replat rocheux sec en terrain ouvert",
-        "raccordement": "Raccordement monumental 100 m validé ; tracé longitudinal et portance à confirmer.",
+        "raccordement": "Dégagement nord → terrain naturel praticable",
         "origine_xy": "Centre de réception V3 • seuil confirmé MJ",
         "id": "PASS-TERR-020-B",
         "zone_id": "ZR-PASS-TERR-020-B",
@@ -2633,22 +2634,22 @@
         "emprise_xy_m": [
           [
             99920.0,
-            -80.0
+            0.0
           ],
           [
             100080.0,
-            -80.0
+            0.0
           ],
           [
             100080.0,
-            80.0
+            160.0
           ],
           [
             99920.0,
-            80.0
+            160.0
           ]
         ],
-        "protection": "Noyau permanent rayon 250 m et surveillance 500 m ; réception 160×160 m, 100 m libre ; aucune certification de portance.",
+        "protection": "Noyau permanent rayon 250 m, surveillance 500 m, sortie nord 160 × 160 m ; aucune validation de portance.",
         "source_z": "Relevé MJ • 16 h 08",
         "ancrage_central": true,
         "noyau_protege_rayon_m": 250,
@@ -2658,10 +2659,10 @@
           "nearest_water_id": "LAC-S-04B",
           "horizontal_distance_to_bank_m": 8858.9,
           "intersections": [],
-          "source": "Calcul documentaire XY à partir des emprises REG-ENV-001 et de la projection des réceptions après transfert ; pas de nouveau diagnostic MJ ni portance.",
-          "status": "CALCUL DOCUMENTAIRE · contrôle en plan seulement"
+          "source": "C23-1608-MON-02 · contrôle environnemental MJ des zones révisées",
+          "status": "CONTRÔLE MJ · limites structurelles et hydrologiques maintenues"
         },
-        "geometry_status": "Dimensions et centre validés MJ ; projection carrée centrée selon le schéma de réception, sans prétendre au nouveau relevé exhaustif"
+        "geometry_status": "RELEVÉ MJ MON-02 · consolidation exacte ; portance inconnue"
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Parcelle Sauvage.",
       "access": "Circulation autorisée dans le domaine. Faune prioritaire hors accueil. Aucun essai militaire.",
@@ -2674,7 +2675,7 @@
       "destination_z": 184,
       "gravity_factor": 1,
       "origin_slot": "R1-005",
-      "reception_update": "Monumental 80×80 ; noyau externe permanent 250 m, surveillance 500 m, portance non certifiée."
+      "reception_update": "MON-02 : emprise de sortie nord précise au B ; anciens carrés centrés V23 archivés, protections 250/500 maintenues."
     },
     {
       "id": "PASS-TERR-021",
@@ -2688,12 +2689,12 @@
         80
       ],
       "time_factor": 1,
-      "source": "C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001",
+      "source": "C23 · 16h08 · REG-PASS-001 C23-1608-MON-02 (relevé exact)",
       "reception_center_xy": [
         200000,
         0
       ],
-      "note": "Transfert exécuté, identifiants préservés, aucune nouvelle liaison, portance non garantie. XYZ de la place attesté ; azimut radial et enveloppe 88×90×80 dérivés du type R1, non nouvel export MJ. Dimensions et centre validés MJ ; projection carrée centrée selon le schéma de réception, sans prétendre au nouveau relevé exhaustif.",
+      "note": "Transfert confirmé, MON-02 : réceptions replaniﬁées au nord sans déplacement du seuil ni deuxième aire physique. Circulation individuelle conditionnée à la portance.",
       "hub_place": "R2-009",
       "origin_x": 3892.525,
       "origin_y": -220.054,
@@ -2717,9 +2718,9 @@
         ],
         "altitude_m": 6,
         "azimut_sortie_deg": 119.2755,
-        "environnement": "CAR-TERR-001 • R1-015 · monumental",
-        "raccordement": "Anneau 1 → raccordement monumental à contrôler ; terminal non certifié.",
-        "origine_xy": "REG-CART-001 C23-1608-ARCH-01, places_carrefour, coordonnées du milieu des emplacements · R1-015",
+        "environnement": "CAR-TERR-001 • R1-015",
+        "raccordement": "Anneau monumental R1 → CAR-ANN-2 → CAR-RAD-8 selon gabarit et portance",
+        "origine_xy": "V3 • R1-015",
         "id": "PASS-TERR-021-A",
         "zone_id": "ZR-PASS-TERR-021-A",
         "largeur_zone_m": 88,
@@ -2735,7 +2736,7 @@
             -258.4343
           ],
           [
-            3949.5136,
+            3949.5137,
             -302.4451
           ],
           [
@@ -2743,16 +2744,17 @@
             -225.6846
           ]
         ],
-        "protection": "Réservation territoriale • projection du gabarit type R1, contrôle tridimensionnel complémentaire requis",
-        "source_z": "REG-CART-001 C23-1608-ARCH-01, places_carrefour, coordonnées du milieu des emplacements · Z +6 m",
+        "protection": "Réservation territoriale et contrôle avant transit",
+        "source_z": "Relevé MJ • 16 h 08",
         "environment_audit": {
           "nearest_water_id": "RIV-C-01",
           "horizontal_distance_to_bank_m": 3012.25,
           "intersections": [],
-          "source": "Calcul documentaire XY à partir des emprises REG-ENV-001 et de la projection des réceptions après transfert ; pas de nouveau diagnostic MJ ni portance.",
-          "status": "CALCUL DOCUMENTAIRE · contrôle en plan seulement"
+          "source": "C23-1608-MON-02 · contrôle environnemental MJ des zones révisées",
+          "status": "CONTRÔLE MJ · limites structurelles et hydrologiques maintenues"
         },
-        "geometry_status": "XYZ de la place attesté ; azimut radial et enveloppe 88×90×80 dérivés du type R1, non nouvel export MJ"
+        "geometry_status": "RELEVÉ MJ MON-02 · consolidation exacte ; portance inconnue",
+        "limite": "Entre les montants, largeur utile 80 m sur les 1,5 premiers mètres. Les marges du parvis ne sont pas franchissables au droit des pieds."
       },
       "B": {
         "repere": "NEC",
@@ -2764,7 +2766,7 @@
         "altitude_m": 236,
         "azimut_sortie_deg": 0,
         "environnement": "Terrain de jeu • terrasse sèche sur roche stable",
-        "raccordement": "Raccordement monumental 100 m validé ; tracé longitudinal et portance à confirmer.",
+        "raccordement": "Dégagement nord → sortie naturelle recontrôlée à chaque cycle",
         "origine_xy": "Centre de réception V3 • seuil confirmé MJ",
         "id": "PASS-TERR-021-B",
         "zone_id": "ZR-PASS-TERR-021-B",
@@ -2774,22 +2776,22 @@
         "emprise_xy_m": [
           [
             199920.0,
-            -80.0
+            0.0
           ],
           [
             200080.0,
-            -80.0
+            0.0
           ],
           [
             200080.0,
-            80.0
+            160.0
           ],
           [
             199920.0,
-            80.0
+            160.0
           ]
         ],
-        "protection": "Noyau permanent rayon 250 m et surveillance 500 m ; réception 160×160 m, 100 m libre ; aucune certification de portance.",
+        "protection": "Noyau permanent rayon 250 m, surveillance 500 m, sortie nord 160 × 160 m ; aucune validation de portance.",
         "source_z": "Relevé MJ • 16 h 08",
         "ancrage_central": true,
         "noyau_protege_rayon_m": 250,
@@ -2799,10 +2801,10 @@
           "nearest_water_id": "LAC-J01-05B",
           "horizontal_distance_to_bank_m": 5994.6,
           "intersections": [],
-          "source": "Calcul documentaire XY à partir des emprises REG-ENV-001 et de la projection des réceptions après transfert ; pas de nouveau diagnostic MJ ni portance.",
-          "status": "CALCUL DOCUMENTAIRE · contrôle en plan seulement"
+          "source": "C23-1608-MON-02 · contrôle environnemental MJ des zones révisées",
+          "status": "CONTRÔLE MJ · limites structurelles et hydrologiques maintenues"
         },
-        "geometry_status": "Dimensions et centre validés MJ ; projection carrée centrée selon le schéma de réception, sans prétendre au nouveau relevé exhaustif"
+        "geometry_status": "RELEVÉ MJ MON-02 · consolidation exacte ; portance inconnue"
       },
       "historical_note": "V3 : position du côté Carrefour attestée ; altitude et volumes non communiqués. Destination Terrain de jeu.",
       "access": "Loisirs. Entrées suspendues dès H−2, sorties possibles jusqu’à évacuation. Fermeture intégrale à vide. Aucun essai militaire.",
@@ -2815,7 +2817,7 @@
       "destination_z": 236,
       "gravity_factor": 1,
       "origin_slot": "R1-015",
-      "reception_update": "Monumental 80×80 ; noyau externe permanent 250 m, surveillance 500 m, portance non certifiée."
+      "reception_update": "MON-02 : emprise de sortie nord précise au B ; anciens carrés centrés V23 archivés, protections 250/500 maintenues."
     },
     {
       "id": "PASS-TERR-022",
@@ -11525,7 +11527,7 @@
       "gravity_factor": 1
     }
   ],
-  "source": "Chapitre 23 · 17 avril 1298 16h08, REG-CART-001, registres de diagnostic et transfert monumental",
+  "source": "Chapitre 23 · 16h08 · C23-1608-MON-05 (autorisation conditionnelle, plan non construit)",
   "knowledge_limits": {
     "source": "C23 15h30–16h08",
     "note": "Umbra connaissent les aménagements présentés, les projets et réserves sous leurs restrictions. Huit visiteurs ont franchi le Carrefour historique, Grand Carrefour (15h49), puis PASS-TERR-039 vers Académie (15h54). Accès familial autorisé depuis salle secrète ; Darius autorisé à enseigner occasionnellement, coordination Varek en attente. Cassian souhaite reconstituer des batailles ; aucune simulation lancée. Prochaine destination Sauvage puis jardins, non franchie à 16h08. Lyria à Esmeran, géants toujours aux Confins. Les vivants n’entendent pas le Lien ; Corven ignore destination des plantes. Elenya n’est pas la mère de Nerys.",
@@ -14611,7 +14613,7 @@
       "id": "REG-PASS-001",
       "state": "ACTIF · audit complet",
       "count": 89,
-      "source": "C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001",
+      "source": "REG-PASS-001 · C23-1608-MON-02, relevé exact de consolidation après transfert (sans nouveau mouvement).",
       "note": "89 passages territoriaux et 3 interdimensionnels ; 184 seuils, 181 NEC / 3 externes. PASS-TERR-020/021 déplacés au Grand Carrefour et agrandis, aucune nouvelle liaison. 72 places occupées, 169 libres. Statut actif ; pas de garantie de portance.",
       "reserved": [],
       "audit": {
@@ -14780,6 +14782,102 @@
             "calculated_environment_intersections": {
               "A": [],
               "B": []
+            },
+            "edition23_projection_A": {
+              "repere": "NEC",
+              "xyz_m": [
+                3378.044,
+                433.159,
+                6
+              ],
+              "altitude_m": 6,
+              "azimut_sortie_deg": 344.2754,
+              "environnement": "CAR-TERR-001 • R1-005 · monumental",
+              "raccordement": "Anneau 1 → raccordement monumental à contrôler ; terminal non certifié.",
+              "origine_xy": "REG-CART-001 C23-1608-ARCH-01, places_carrefour, coordonnées du milieu des emplacements · R1-005",
+              "id": "PASS-TERR-020-A",
+              "zone_id": "ZR-PASS-TERR-020-A",
+              "largeur_zone_m": 88,
+              "profondeur_zone_m": 90,
+              "hauteur_libre_min_m": 80,
+              "emprise_xy_m": [
+                [
+                  3335.6907,
+                  421.2344
+                ],
+                [
+                  3420.3973,
+                  445.0836
+                ],
+                [
+                  3396.0061,
+                  531.7154
+                ],
+                [
+                  3311.2994,
+                  507.8662
+                ]
+              ],
+              "protection": "Réservation territoriale • projection du gabarit type R1, contrôle tridimensionnel complémentaire requis",
+              "source_z": "REG-CART-001 C23-1608-ARCH-01, places_carrefour, coordonnées du milieu des emplacements · Z +6 m",
+              "environment_audit": {
+                "nearest_water_id": "RIV-C-01",
+                "horizontal_distance_to_bank_m": 2763.94,
+                "intersections": [],
+                "source": "Calcul documentaire XY à partir des emprises REG-ENV-001 et de la projection des réceptions après transfert ; pas de nouveau diagnostic MJ ni portance.",
+                "status": "CALCUL DOCUMENTAIRE · contrôle en plan seulement"
+              },
+              "geometry_status": "XYZ de la place attesté ; azimut radial et enveloppe 88×90×80 dérivés du type R1, non nouvel export MJ"
+            },
+            "edition23_projection_B": {
+              "repere": "NEC",
+              "xyz_m": [
+                100000,
+                0,
+                184
+              ],
+              "altitude_m": 184,
+              "azimut_sortie_deg": 0,
+              "environnement": "Sauvage • replat rocheux sec en terrain ouvert",
+              "raccordement": "Raccordement monumental 100 m validé ; tracé longitudinal et portance à confirmer.",
+              "origine_xy": "Centre de réception V3 • seuil confirmé MJ",
+              "id": "PASS-TERR-020-B",
+              "zone_id": "ZR-PASS-TERR-020-B",
+              "largeur_zone_m": 160,
+              "profondeur_zone_m": 160,
+              "hauteur_libre_min_m": 100,
+              "emprise_xy_m": [
+                [
+                  99920.0,
+                  -80.0
+                ],
+                [
+                  100080.0,
+                  -80.0
+                ],
+                [
+                  100080.0,
+                  80.0
+                ],
+                [
+                  99920.0,
+                  80.0
+                ]
+              ],
+              "protection": "Noyau permanent rayon 250 m et surveillance 500 m ; réception 160×160 m, 100 m libre ; aucune certification de portance.",
+              "source_z": "Relevé MJ • 16 h 08",
+              "ancrage_central": true,
+              "noyau_protege_rayon_m": 250,
+              "tampon_exterieur_rayon_m": 500,
+              "exclusion_renouvellement": true,
+              "environment_audit": {
+                "nearest_water_id": "LAC-S-04B",
+                "horizontal_distance_to_bank_m": 8858.9,
+                "intersections": [],
+                "source": "Calcul documentaire XY à partir des emprises REG-ENV-001 et de la projection des réceptions après transfert ; pas de nouveau diagnostic MJ ni portance.",
+                "status": "CALCUL DOCUMENTAIRE · contrôle en plan seulement"
+              },
+              "geometry_status": "Dimensions et centre validés MJ ; projection carrée centrée selon le schéma de réception, sans prétendre au nouveau relevé exhaustif"
             }
           },
           "PASS-TERR-021": {
@@ -14891,18 +14989,221 @@
             "calculated_environment_intersections": {
               "A": [],
               "B": []
+            },
+            "edition23_projection_A": {
+              "repere": "NEC",
+              "xyz_m": [
+                3892.525,
+                -220.054,
+                6
+              ],
+              "altitude_m": 6,
+              "azimut_sortie_deg": 119.2755,
+              "environnement": "CAR-TERR-001 • R1-015 · monumental",
+              "raccordement": "Anneau 1 → raccordement monumental à contrôler ; terminal non certifié.",
+              "origine_xy": "REG-CART-001 C23-1608-ARCH-01, places_carrefour, coordonnées du milieu des emplacements · R1-015",
+              "id": "PASS-TERR-021-A",
+              "zone_id": "ZR-PASS-TERR-021-A",
+              "largeur_zone_m": 88,
+              "profondeur_zone_m": 90,
+              "hauteur_libre_min_m": 80,
+              "emprise_xy_m": [
+                [
+                  3914.0414,
+                  -181.6737
+                ],
+                [
+                  3871.0086,
+                  -258.4343
+                ],
+                [
+                  3949.5136,
+                  -302.4451
+                ],
+                [
+                  3992.5465,
+                  -225.6846
+                ]
+              ],
+              "protection": "Réservation territoriale • projection du gabarit type R1, contrôle tridimensionnel complémentaire requis",
+              "source_z": "REG-CART-001 C23-1608-ARCH-01, places_carrefour, coordonnées du milieu des emplacements · Z +6 m",
+              "environment_audit": {
+                "nearest_water_id": "RIV-C-01",
+                "horizontal_distance_to_bank_m": 3012.25,
+                "intersections": [],
+                "source": "Calcul documentaire XY à partir des emprises REG-ENV-001 et de la projection des réceptions après transfert ; pas de nouveau diagnostic MJ ni portance.",
+                "status": "CALCUL DOCUMENTAIRE · contrôle en plan seulement"
+              },
+              "geometry_status": "XYZ de la place attesté ; azimut radial et enveloppe 88×90×80 dérivés du type R1, non nouvel export MJ"
+            },
+            "edition23_projection_B": {
+              "repere": "NEC",
+              "xyz_m": [
+                200000,
+                0,
+                236
+              ],
+              "altitude_m": 236,
+              "azimut_sortie_deg": 0,
+              "environnement": "Terrain de jeu • terrasse sèche sur roche stable",
+              "raccordement": "Raccordement monumental 100 m validé ; tracé longitudinal et portance à confirmer.",
+              "origine_xy": "Centre de réception V3 • seuil confirmé MJ",
+              "id": "PASS-TERR-021-B",
+              "zone_id": "ZR-PASS-TERR-021-B",
+              "largeur_zone_m": 160,
+              "profondeur_zone_m": 160,
+              "hauteur_libre_min_m": 100,
+              "emprise_xy_m": [
+                [
+                  199920.0,
+                  -80.0
+                ],
+                [
+                  200080.0,
+                  -80.0
+                ],
+                [
+                  200080.0,
+                  80.0
+                ],
+                [
+                  199920.0,
+                  80.0
+                ]
+              ],
+              "protection": "Noyau permanent rayon 250 m et surveillance 500 m ; réception 160×160 m, 100 m libre ; aucune certification de portance.",
+              "source_z": "Relevé MJ • 16 h 08",
+              "ancrage_central": true,
+              "noyau_protege_rayon_m": 250,
+              "tampon_exterieur_rayon_m": 500,
+              "exclusion_renouvellement": true,
+              "environment_audit": {
+                "nearest_water_id": "LAC-J01-05B",
+                "horizontal_distance_to_bank_m": 5994.6,
+                "intersections": [],
+                "source": "Calcul documentaire XY à partir des emprises REG-ENV-001 et de la projection des réceptions après transfert ; pas de nouveau diagnostic MJ ni portance.",
+                "status": "CALCUL DOCUMENTAIRE · contrôle en plan seulement"
+              },
+              "geometry_status": "Dimensions et centre validés MJ ; projection carrée centrée selon le schéma de réception, sans prétendre au nouveau relevé exhaustif"
             }
           }
         },
         "zone_overlap_xy_count": 0,
-        "zone_overlap_method": "SAT projetée entre les 184 zones de même repère. A : gabarits types R1 reconstruits ; B : carrés documentaires centrés ; aucune certification 3D, manœuvre ou portance.",
-        "note": "R1-005 et R1-015 sont exacts d’après le REG-CART-001. Le texte MJ les décrit comme diamétralement opposés, mais leur séparation angulaire calculée est 135° et non 180°. Aucun déplacement supplémentaire n’est déduit. Les GLB précédents figurent l’état antérieur.",
+        "zone_overlap_method": "Contrôle MJ MON-02 : 181 réceptions NEC sans chevauchement ni collision recensée sur les quatre emprises révisées ; vérification Dot SAT sur 184 zones par référentiel, zéro recoupement. Des volumes non modélisés, la capacité portante et les hautes eaux restent non validés.",
+        "note": "MON-02 confirme les quatre emprises exactes et les 181 XYZ. A : azimuts et parvis cotés, B : sortie 160×160 m vers le nord, ancienne projection carrée centrée V23 conservée uniquement dans les snapshots. Aucun nouveau transfert ni seconde aire physique. Deux emplacements séparés de 135,0001° et 831,491 m, non diamétralement opposés.",
         "angle_between_selected_places_deg": 135,
         "source_snapshots": [
           "REG-PASS-001 C23-1608",
           "REG-ENV-001 C23-1608-TOPO-01",
           "REG-CART-001 C23-1608-ARCH-01"
-        ]
+        ],
+        "mon02_controls": {
+          "projet": "PROJ-PASS-MON-001",
+          "etat": "Transfert terminé en jeu. Aucun passage dupliqué.",
+          "portee": "181 réceptions internes comparées en plan. Pour les quatre zones révisées, croisement des emprises et cotes verticales du bâti, pieds des autres arches, galeries et dangers environnementaux répertoriés. Aux centres, rayon de contrôle 500 m. À CAR-TERR, contrôle élargi sur 100 m de largeur jusque 100 m du seuil après les pieds. Les volumes non modélisés, la capacité portante et les niveaux hydrologiques extrêmes ne sont pas validés.",
+          "intersections_receptions": [],
+          "details": {
+            "PASS-TERR-020-A": {
+              "rive_m": 2763.94,
+              "eau": "RIV-C-01",
+              "conflits_env": [],
+              "conflits_bati": [],
+              "autres_pieds": [],
+              "galeries_en_projection": [
+                "GAL-CAR-ANN-2"
+              ],
+              "marge_min_dessus_galerie_m": 3.4,
+              "voies_en_projection": [
+                "CAR-ANN-2"
+              ],
+              "axe_de_sortie_xy_m": [
+                [
+                  3329.506,
+                  421.0618
+                ],
+                [
+                  3425.7635,
+                  448.1632
+                ],
+                [
+                  3399.0714,
+                  542.9672
+                ],
+                [
+                  3302.8139,
+                  515.8659
+                ]
+              ]
+            },
+            "PASS-TERR-020-B": {
+              "rive_m": 8858.9,
+              "eau": "LAC-S-04B",
+              "conflits_env": [],
+              "conflits_bati": [],
+              "autres_pieds": [],
+              "galeries_en_projection": [],
+              "marge_min_dessus_galerie_m": null,
+              "voies_en_projection": []
+            },
+            "PASS-TERR-021-A": {
+              "rive_m": 3012.25,
+              "eau": "RIV-C-01",
+              "conflits_env": [],
+              "conflits_bati": [],
+              "autres_pieds": [],
+              "galeries_en_projection": [
+                "GAL-CAR-ANN-2"
+              ],
+              "marge_min_dessus_galerie_m": 3.4,
+              "voies_en_projection": [
+                "CAR-ANN-2"
+              ],
+              "axe_de_sortie_xy_m": [
+                [
+                  3918.2926,
+                  -177.1785
+                ],
+                [
+                  3869.3917,
+                  -264.4063
+                ],
+                [
+                  3955.3024,
+                  -312.5689
+                ],
+                [
+                  4004.2033,
+                  -225.341
+                ]
+              ]
+            },
+            "PASS-TERR-021-B": {
+              "rive_m": 5994.6,
+              "eau": "LAC-J01-05B",
+              "conflits_env": [],
+              "conflits_bati": [],
+              "autres_pieds": [],
+              "galeries_en_projection": [],
+              "marge_min_dessus_galerie_m": null,
+              "voies_en_projection": []
+            }
+          },
+          "places_libres_monumentales": [
+            "R1-001",
+            "R1-002",
+            "R1-003",
+            "R1-016"
+          ],
+          "occupation": {
+            "centrale": 1,
+            "monumentales": 12,
+            "collectives": 27,
+            "ordinaires": 32,
+            "libres": 169
+          },
+          "distance_xy_entre_arches_m": 831.491,
+          "angle_court_deg": 135.0001
+        }
       }
     },
     "restoration_registry": {
@@ -26523,7 +26824,7 @@
             "source": "MJ-1608"
           }
         ],
-        "post_survey_change": "PROJ-PASS-MON-001",
+        "post_survey_change": "MON-02 : emprises actives des quatre seuils et quatre places ajustées ; relevé original et maquettes historiques conservés. Aucun changement de structure, de terrain, réseau, longueur ou XYZ.",
         "active_reception_source": "C23 · 17 avril 1298 16h08 · PROJ-PASS-MON-001 transfert final exécuté ; emplacement REG-CART-001"
       }
     },
@@ -57663,7 +57964,7 @@
           "Compatibilité exhaustive des croisements souterrains à vérifier"
         ],
         "old_reference_count": 193,
-        "post_survey_change": "PROJ-PASS-MON-001",
+        "post_survey_change": "MON-02 : emprises actives des quatre seuils et quatre places ajustées ; relevé original et maquettes historiques conservés. Aucun changement de structure, de terrain, réseau, longueur ou XYZ.",
         "model_note": "Les GLB et le JSON REG-CART-001 original conservent le relevé antérieur au transfert. La consultation actuelle superpose les seuils et places issus du modèle D.state et REG-PASS ; aucune nouvelle maquette MJ livrée."
       }
     },

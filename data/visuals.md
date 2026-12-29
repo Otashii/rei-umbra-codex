@@ -1,6 +1,6 @@
 # Banque des références visuelles
 
-Canon : 17 avril 1298 · 16h08 · révision ed91098d57ac5388 · actualisation 2026-12-28T23:30:22+00:00. Lecture seule.
+Canon : 17 avril 1298 · 16h08 · révision 0fe571a131fe5932 · actualisation 2026-12-29T00:19:22+00:00. Lecture seule.
 
 47 références de l’archive officielle, plus le plan de masse historique. Tharvek Sorn exclu : portrait non validé. Les illustrations ne remplacent pas le canon textuel. Aucun nouveau visuel généré.
 
@@ -56,5 +56,6 @@ Canon : 17 avril 1298 · 16h08 · révision ed91098d57ac5388 · actualisation 20
 | VIS-048 | Citadelle de la Nécropole — plan de masse | Cartes & lieux | Plan historique 08h43 | Citadelle_17-04-1298.png | Le plan interactif actualisé prime pour les nouveaux métrés. |
 | VIS-049 | Carte environnementale de la Nécropole · REG-ENV-001 | Cartes & lieux | Carte canonique MJ · 16h08 | Atlas_reliefs_1608.png | Carte de référence fournie par le MJ, conversion WebP du PNG original. Les coordonnées, emprises et profils du registre priment sur la représentation visuelle. |
 | VIS-050 | Citadelle royale et plans du palais · REG-CART-001 | Cartes & lieux | Planche canonique MJ · 16h08 | Citadelle_architecture_1608.png | Conversion WebP du PNG original. Les mesures et niveaux du registre priment sur les détails visuels schématiques. |
+| VIS-051 | Grand Carrefour monumental · plan MON-04 (projet) | Cartes & lieux | Prévisualisation MJ · non construit | Grand_Carrefour_MON04.png | Image du plan finalisé : 16 parvis, 10 intersections, anneau déplacé projeté. Aucun chantier ni circulation nouvelle autorisés. JSON MON-04 prime. |
 
 Les visuels ne sont pas une source de statistiques. Images disponibles dans la galerie du site interactif.
